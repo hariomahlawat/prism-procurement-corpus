@@ -34,11 +34,11 @@ All figures are actual, produced by `python3 tools/summarise.py` from the regist
 | Measure | Count |
 |---|---:|
 | Documents registered | 314 (35 before) |
-| Documents with a PDF held | 273 |
-| Documents without a PDF | 41 |
-| Candidate addresses registered, all tried | 327 |
+| Documents with a PDF held | 274 |
+| Documents without a PDF | 40 |
+| Candidate addresses registered, all tried | 330 |
 | Download attempts, including retries | 355 |
-| Successful / failed attempts | 303 / 49 |
+| Successful / failed attempts | 306 / 49 |
 | Addresses that never worked | 41 |
 | Different files held | 280 (12,637 pages) |
 | Files found identical at more than one address | 9 |

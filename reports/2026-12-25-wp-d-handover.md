@@ -7,7 +7,7 @@
 | | Documents |
 |---|---:|
 | Registered | 314 |
-| With a file held privately | 273 |
+| With a file held privately | 274 |
 | Details only, no file | 40 |
 | Admitted | 0 |
 
