@@ -1,0 +1,731 @@
+{
+ "schema_version": 1,
+ "note": "Which registered documents answer which buying question. A working map by an automated assessor, not a legal opinion. 'main' = read these first; 'other' = related.",
+ "topics": [
+  {
+   "id": "powers-army",
+   "priority": 0,
+   "topic": "Who may sanction an Army purchase, and up to what amount",
+   "main": [
+    "dfpds-2026"
+   ],
+   "other": [
+    "dfpm-2026",
+    "doe-conferences-2018-05",
+    "mod-desw-dgr-powers-2018-05",
+    "mod-echs-alc-drugs-2025-04",
+    "mod-dma-gsii-2022-10",
+    "mod-qs-2018-07",
+    "mod-echs-2019-07",
+    "mod-echs-na-medicines-2022-03",
+    "mod-echs-2024-07",
+    "adb-ird-sop-2023",
+    "doe-hospitality-2017-10",
+    "doe-prepaid-electricity-2021-07",
+    "doe-vehicle-scrapping-2022-12"
+   ],
+   "conflicts": [
+    "mod-funded-organisations-limits",
+    "public-relations-grant-limits",
+    "stores-loss-by-theft-heading",
+    "single-valid-offer-powers"
+   ],
+   "gap": "MoD letters that the schedules cite are not public. MoD's own list of amendments could not be read."
+  },
+  {
+   "id": "dpm",
+   "priority": 0,
+   "topic": "How an Army revenue purchase is run, step by step",
+   "main": [
+    "dpm-2025-vol1",
+    "dpm-2025-vol2"
+   ],
+   "other": [
+    "dfpm-2026"
+   ],
+   "conflicts": [
+    "deviation-from-standard-conditions",
+    "purchase-order-without-contract-limit",
+    "limited-tender-form-limit",
+    "exchange-rate-date",
+    "option-and-repeat-order-cap",
+    "amc-period",
+    "denial-clause-in-contract-form",
+    "liquidated-damages-base",
+    "liquidated-damages-ceiling",
+    "price-variation-minimum-period"
+   ],
+   "gap": "DPM 2009's changes of 2010 and 2015 are missing; they still apply to tenders issued up to 31.10.2025."
+  },
+  {
+   "id": "gfr",
+   "priority": 0,
+   "topic": "General Financial Rules and their changes",
+   "main": [
+    "gfr-2017-consolidated-2026-01",
+    "doe-gfr151-2026-05",
+    "doe-gfr-rule310-2026-05"
+   ],
+   "other": [
+    "doe-gfr-amend-2024-07",
+    "doe-gfr-amend-2019-04",
+    "doe-gfr-contingency-fund-2022-05",
+    "doe-gfr-rule152-2017-07",
+    "doe-gfr-rule153-2020-02",
+    "dfpr-2024",
+    "dfpr-annexure1-2026-06",
+    "dfpr-writeoff-2024-04",
+    "doe-appraisal-2016-08"
+   ],
+   "conflicts": [
+    "secretary-contract-powers",
+    "handloom-share"
+   ],
+   "gap": null
+  },
+  {
+   "id": "gem-buying",
+   "priority": 0,
+   "topic": "Buying on GeM: direct purchase, bid, reverse auction and terms",
+   "main": [
+    "gfr-2017-consolidated-2026-01",
+    "dpm-2025-vol1",
+    "gem-gtc-4-v129"
+   ],
+   "other": [
+    "gem-overview-2025-11",
+    "doe-gem-rule149-2018-01",
+    "doe-gem-automobiles-2022-01",
+    "doe-pbp-2022-09",
+    "doe-pbp-2023-01",
+    "doe-award-details-2023-10"
+   ],
+   "conflicts": [
+    "bid-security-exempt-firms-gem",
+    "bid-security-rate-gem",
+    "security-return-time-gem",
+    "bid-submission-time-gem",
+    "single-seller-on-gem"
+   ],
+   "gap": "GeM's own site and files cannot be opened from outside India. The terms held are a mirror copy."
+  },
+  {
+   "id": "gem-outside",
+   "priority": 0,
+   "topic": "Buying outside GeM",
+   "main": [
+    "doe-gem-outside-2021-06",
+    "gfr-2017-consolidated-2026-01"
+   ],
+   "other": [
+    "doe-gem-scogem-2020-02",
+    "doe-scientific-2024-05",
+    "doe-scientific-2024-07",
+    "doe-scientific-2025-06"
+   ],
+   "conflicts": [
+    "gem-availability-report-exception",
+    "custom-bid-before-local-purchase",
+    "emergency-small-purchase-item-on-gem",
+    "research-equipment-outside-gem"
+   ],
+   "gap": null
+  },
+  {
+   "id": "gem-disputes",
+   "priority": 0,
+   "topic": "Seller faults and complaints on GeM",
+   "main": [
+    "gem-incident-management-2026-06"
+   ],
+   "other": [
+    "gem-gtc-4-v129"
+   ],
+   "conflicts": [],
+   "gap": "The policy in force from 09.06.2026 could not be opened. Only old versions are held."
+  },
+  {
+   "id": "gem-payment",
+   "priority": 0,
+   "topic": "Payment on GeM",
+   "main": [
+    "doe-gem-payment-2020-01",
+    "doe-gem-payment-2020-12"
+   ],
+   "other": [
+    "gem-gtc-4-v129"
+   ],
+   "conflicts": [
+    "consignee-rejection-time-gem"
+   ],
+   "gap": null
+  },
+  {
+   "id": "bid-security",
+   "priority": 0,
+   "topic": "Bid security and performance security",
+   "main": [
+    "gfr-2017-consolidated-2026-01",
+    "dpm-2025-vol1",
+    "doe-perf-security-2024-01"
+   ],
+   "other": [
+    "doe-surety-bonds-2022-02",
+    "doe-epbg-2022-08",
+    "doe-bid-security-return-2022-04",
+    "doe-perf-security-multiyear-2023-05",
+    "doe-rule170-2017-07"
+   ],
+   "conflicts": [
+    "performance-security-rate",
+    "performance-security-waiver",
+    "emd-registered-firms",
+    "warranty-guarantee-rate",
+    "security-guard-performance-security",
+    "mse-nsic-registration-enough",
+    "bid-security-exempt-firms-gem",
+    "bid-security-rate-gem",
+    "security-return-time-gem"
+   ],
+   "gap": null
+  },
+  {
+   "id": "price",
+   "priority": 0,
+   "topic": "Lowest price: abnormally low bids, withdrawal of the lowest bidder, nil bids",
+   "main": [
+    "doe-alb-2026-11",
+    "dpm-2025-vol1",
+    "doe-l1-withdrawal-2022-04"
+   ],
+   "other": [
+    "doe-alb-2020-02",
+    "doe-alb-aps-2020-11",
+    "doe-nil-bid-2016",
+    "doe-erv-it-2013"
+   ],
+   "conflicts": [
+    "l1-backs-out-development-contract",
+    "erv-base-date",
+    "debarred-firm-is-l1"
+   ],
+   "gap": null
+  },
+  {
+   "id": "quality",
+   "priority": 0,
+   "topic": "Quality as well as price (QCBS)",
+   "main": [
+    "doe-qcbs-2023-11",
+    "dpm-2025-vol1"
+   ],
+   "other": [
+    "doe-project-management-2021",
+    "doe-project-management-amendment-2024",
+    "doe-turnover-consultancy-2020-07"
+   ],
+   "conflicts": [
+    "qcbs-for-non-consultancy",
+    "qcbs-quality-weight",
+    "qop-technical-committee-members",
+    "who-declares-qop",
+    "qcbs-approval-for-consultancy-and-ict",
+    "it-project-qcbs-weight"
+   ],
+   "gap": null
+  },
+  {
+   "id": "debarment",
+   "priority": 0,
+   "topic": "Debarring a firm",
+   "main": [
+    "doe-debarment-2026-05",
+    "doe-gfr151-2026-05",
+    "doe-debarment-2021",
+    "dpm-2025-vol1"
+   ],
+   "other": [
+    "doe-mii-debarment-2017-07"
+   ],
+   "conflicts": [
+    "debarment-text-in-dpm",
+    "debarment-period",
+    "debarment-allied-firms",
+    "debarred-firm-is-l1",
+    "contracts-after-debarment",
+    "buying-from-debarred-sole-source",
+    "who-may-debar",
+    "false-local-content-debarment-circulation",
+    "debarment-list-portal",
+    "false-local-content-debarment-minimum"
+   ],
+   "gap": null
+  },
+  {
+   "id": "force-majeure",
+   "priority": 0,
+   "topic": "Force majeure and extension of time",
+   "main": [
+    "doe-force-majeure-2026-04",
+    "dpm-2025-vol1"
+   ],
+   "other": [
+    "doe-force-majeure-2020-02"
+   ],
+   "conflicts": [
+    "force-majeure-periods",
+    "force-majeure-west-asia-extension"
+   ],
+   "gap": null
+  },
+  {
+   "id": "disputes",
+   "priority": 0,
+   "topic": "Arbitration, mediation and awards",
+   "main": [
+    "doe-arbitration-mediation-2024-06",
+    "doe-rule227a-2021",
+    "dpm-2025-vol1"
+   ],
+   "other": [],
+   "conflicts": [
+    "arbitration-value-limit",
+    "arbitration-seat",
+    "arbitration-timing-and-appointment"
+   ],
+   "gap": null
+  },
+  {
+   "id": "global-tender",
+   "priority": 0,
+   "topic": "Global tenders and the Rs 200 crore bar",
+   "main": [
+    "doe-gte-rule-2020-05",
+    "doe-gte-consolidated-2021-08",
+    "cabsec-gte-portal-2022-05"
+   ],
+   "other": [
+    "doe-gte",
+    "doe-gte-2021-09",
+    "doe-gte-authority-2020-05",
+    "doe-gte-clar-2020-08",
+    "doe-gte-clar-2021-03",
+    "doe-gte-clar-2021-04",
+    "doe-gte-consolidated-2021-06",
+    "doe-gte-drugs-2024-06",
+    "doe-gte-drugs-2024-08",
+    "doe-gte-drugs-2025-01",
+    "doe-gte-medical-devices-2024-06",
+    "doe-gte-medical-devices-2025-02",
+    "doe-gte-recommendations-2023",
+    "doe-gte-spares-2020-10",
+    "doe-mdb-2021-07"
+   ],
+   "conflicts": [
+    "gte-approving-authority",
+    "gte-drugs-exemption",
+    "indian-agent-registration"
+   ],
+   "gap": "The order of 29.08.2022 on IT hardware and software was not found."
+  },
+  {
+   "id": "land-border",
+   "priority": 0,
+   "topic": "Bidders from countries that share a land border",
+   "main": [
+    "doe-rule144xi-order4",
+    "doe-rule144xi-amend-2023-02"
+   ],
+   "other": [
+    "doe-rule144xi-exempt-2023-09",
+    "dpiit-land-border-format-2023-04"
+   ],
+   "conflicts": [
+    "land-border-who-registers"
+   ],
+   "gap": null
+  },
+  {
+   "id": "mse",
+   "priority": 1,
+   "topic": "Preference for micro and small firms",
+   "main": [
+    "mse-order-2012",
+    "mse-order-amend-2018",
+    "mse-order-amend-2021",
+    "mse-order-amend-2022",
+    "msmed-act-2006"
+   ],
+   "other": [
+    "mse-faq-2022",
+    "mse-faq-2022-03",
+    "msme-classification-2020-06",
+    "msme-classification-2025-03",
+    "msme-public-procurement",
+    "msme-reclassification-2022-10",
+    "msme-traders-2021-07",
+    "msme-udyam-assist-2023-03",
+    "msme-udyam-nic-2020-12",
+    "msmed-amendment-act-2026",
+    "doe-mse-mii-concurrent-2023-05"
+   ],
+   "conflicts": [
+    "mse-and-mii-quantity",
+    "mse-military-spares-exemption",
+    "mse-nsic-registration-enough"
+   ],
+   "gap": "The amendments of 2021 and 2022 are links only."
+  },
+  {
+   "id": "startups",
+   "priority": 1,
+   "topic": "Relaxation for startups",
+   "main": [
+    "doe-startup-2016-09",
+    "startup-definition-2026-02"
+   ],
+   "other": [
+    "doe-startup-2016-07",
+    "doe-startup-2017-07",
+    "doe-startup-turnover-2020-06",
+    "doe-demerged-2023-10"
+   ],
+   "conflicts": [
+    "startup-relaxation-optional",
+    "startup-sector-limit"
+   ],
+   "gap": null
+  },
+  {
+   "id": "mii",
+   "priority": 1,
+   "topic": "Preference for local suppliers (Make in India)",
+   "main": [
+    "dpiit-ppp-mii-2024-07",
+    "dpiit-ppp-mii-2025-07"
+   ],
+   "other": [
+    "dpiit-ppp-mii",
+    "dpiit-ppp-mii-faq",
+    "dpiit-mii-committee-17-2024-11",
+    "dpiit-mii-grievance-2021-09",
+    "dpiit-mii-scope-2022-11",
+    "dpiit-mii-services-value-2021-03",
+    "dpiit-uk-class2-2026-07",
+    "doe-mii-eligibility-2018-04",
+    "doe-mse-mii-concurrent-2023-05"
+   ],
+   "conflicts": [
+    "mii-order-version-in-dpm",
+    "mii-order-version-in-goods-manual",
+    "mse-and-mii-quantity",
+    "false-local-content-debarment-circulation",
+    "local-content-certificate-timing",
+    "false-local-content-debarment-minimum",
+    "class1-threshold-who-prescribes"
+   ],
+   "gap": null
+  },
+  {
+   "id": "mii-items",
+   "priority": 1,
+   "topic": "Items that only Class-I local suppliers may bid for",
+   "main": [
+    "dpiit-mii-notified-items",
+    "ddp-mii-notification-2020-08",
+    "mhi-mii-automobile-2020",
+    "dpiit-mii-paper-2021-02"
+   ],
+   "other": [
+    "dot-mii-2024-10",
+    "meity-mii-mobile-2021-03",
+    "meity-pppmii-advisory",
+    "mhi-mii-boilers-2025-04",
+    "pharma-mii-devices-2021-02",
+    "pharma-mii-devices-2021-03",
+    "pharma-mii-guidelines-2021-02",
+    "steel-dmisp-amend-2026-10",
+    "steel-dmisp-policy-2025-12",
+    "textiles-mii-technical-textiles-2019-10"
+   ],
+   "conflicts": [
+    "closed-system-spares-vs-notified-items",
+    "technical-textiles-certificate-threshold",
+    "technical-textiles-class1-only",
+    "steel-foreign-certification-approval"
+   ],
+   "gap": "Several ministry lists were not found, among them the DDP list of 05.10.2020 and the MeitY one of 27.03.2025."
+  },
+  {
+   "id": "ifa",
+   "priority": 1,
+   "topic": "Financial advice and concurrence (IFA)",
+   "main": [
+    "dfpds-2026",
+    "dfpm-2026"
+   ],
+   "other": [
+    "cgda-ifa-2017-04",
+    "cgda-ifa-manual-withdrawal-2022",
+    "cgda-dfpds-2015-05",
+    "ifa-fac-05-2009",
+    "ifa-fac-17-2008",
+    "ifa-financial-advice-2015-16",
+    "ifa-financial-advice-2016-17-02",
+    "ifa-financial-advice-2016-17-03",
+    "ifa-saransh-2017-01"
+   ],
+   "conflicts": [],
+   "gap": "**The current IFA procedure is not held.** CGDA withdrew the 2020 manual; what replaced it is unknown."
+  },
+  {
+   "id": "audit-accounts",
+   "priority": 1,
+   "topic": "Audit and accounts codes for defence",
+   "main": [
+    "defence-audit-code-2022",
+    "defence-accounts-code-2025"
+   ],
+   "other": [
+    "dad-office-manual-part2-2014",
+    "dad-accounting-handbook-2014",
+    "dgads-manual-vol1a",
+    "dgads-manual-vol1b",
+    "dgads-manual-vol1c",
+    "cag-compliance-auditing",
+    "doe-ppi-2026-07"
+   ],
+   "conflicts": [],
+   "gap": "**The current codes are links only**; cgda.nic.in does not answer from here."
+  },
+  {
+   "id": "vigilance",
+   "priority": 1,
+   "topic": "Vigilance and the Integrity Pact",
+   "main": [
+    "cvc-master-circulars-2026",
+    "cvc-ip-sop-2023-06",
+    "cvc-vigilance-manual-2026"
+   ],
+   "other": [
+    "cvc-cte-intensive-exam-2022",
+    "cvc-withdrawal-2022",
+    "cvc-manuals-updation-2026-03",
+    "cvc-cte-common-irregularities-2002",
+    "doe-integrity-pact-2011",
+    "cci-diagnostic-toolkit"
+   ],
+   "conflicts": [
+    "integrity-pact-threshold",
+    "integrity-pact-subcontractors"
+   ],
+   "gap": "CVC's site cannot be opened from here. A circular of 05.09.2023 on the Integrity Pact was not found."
+  },
+  {
+   "id": "it-buying",
+   "priority": 1,
+   "topic": "IT hardware, software and cloud",
+   "main": [
+    "meity-cloud-procurement-guidelines",
+    "meity-cloud-empanelment-2026-07",
+    "dpm-2025-vol1"
+   ],
+   "other": [
+    "meity-model-specs-2021-08",
+    "meity-oss-policy",
+    "ewaste-rules-2022",
+    "ewaste-amend-2024-03"
+   ],
+   "conflicts": [
+    "qcbs-approval-for-consultancy-and-ict",
+    "it-project-qcbs-weight"
+   ],
+   "gap": "MeitY's model tender documents and its electronics order of 07.09.2020 were not found."
+  },
+  {
+   "id": "cctv",
+   "priority": 1,
+   "topic": "CCTV",
+   "main": [
+    "meity-cctv-circular-2026-02"
+   ],
+   "other": [
+    "meity-cctv-components-2026-12",
+    "stqc-cctv-series-2024",
+    "stqc-cctv-supply-chain-guidance"
+   ],
+   "conflicts": [],
+   "gap": "The basic order of 06.03.2024 was not found."
+  },
+  {
+   "id": "cyber",
+   "priority": 1,
+   "topic": "Cyber security conditions in contracts",
+   "main": [
+    "certin-directions-2022-04",
+    "certin-audit-policy-2025-07"
+   ],
+   "other": [
+    "certin-govt-security-guidelines",
+    "certin-oem-guidelines-2026-06",
+    "certin-sbom-v2"
+   ],
+   "conflicts": [],
+   "gap": null
+  },
+  {
+   "id": "tendering",
+   "priority": 1,
+   "topic": "Publishing tenders and e-procurement",
+   "main": [
+    "gfr-2017-consolidated-2026-01",
+    "dpm-2025-vol1"
+   ],
+   "other": [
+    "doe-cppp-2011-11",
+    "doe-cppp-2016-05",
+    "doe-eproc-2012-03",
+    "doe-eproc-2015-01"
+   ],
+   "conflicts": [
+    "non-consultancy-open-tender-limit",
+    "limited-tender-number-of-firms",
+    "limited-tender-publication",
+    "which-portal-cppp-or-depp",
+    "repeat-exemption-from-publishing",
+    "bid-submission-time-gem"
+   ],
+   "gap": null
+  },
+  {
+   "id": "manpower",
+   "priority": 1,
+   "topic": "Manpower, security and conservancy contracts",
+   "main": [
+    "doe-manpower-floor-2023-06",
+    "doe-wages-2026-05",
+    "osh-code-2020",
+    "dgr-security-guidelines-2021-05"
+   ],
+   "other": [
+    "doe-manpower-wages-2024-01",
+    "dgr-security-corrigendum-2021-06",
+    "osh-central-rules-2026",
+    "wages-central-rules-2026",
+    "labour-codes-faq-2026-10"
+   ],
+   "conflicts": [
+    "manpower-service-charge-basis",
+    "when-to-pay-security-agency",
+    "unpaid-contract-wages-liability",
+    "security-guard-performance-security"
+   ],
+   "gap": null
+  },
+  {
+   "id": "goods-manual",
+   "priority": 1,
+   "topic": "Goods: Finance Ministry manual and model tender",
+   "main": [
+    "doe-goods-2024"
+   ],
+   "other": [
+    "doe-mtd-goods-2021",
+    "doe-standards-2020-05",
+    "doe-bee-star-2013-01"
+   ],
+   "conflicts": [
+    "handloom-share",
+    "indian-agent-registration"
+   ],
+   "gap": null
+  },
+  {
+   "id": "services-manuals",
+   "priority": 2,
+   "topic": "Consultancy and other services: manuals and model tenders",
+   "main": [
+    "doe-consultancy-2025",
+    "doe-ncs-2025"
+   ],
+   "other": [
+    "doe-consultancy-criteria-2026-07",
+    "doe-consultancy-criteria-corr-2026-09",
+    "doe-mtd-consultancy-2023",
+    "doe-mtd-ncs-2021"
+   ],
+   "conflicts": [
+    "single-source-consultancy-approval",
+    "consultancy-eoi-limit",
+    "services-by-nomination",
+    "qcbs-for-non-consultancy",
+    "non-consultancy-open-tender-limit",
+    "limited-tender-number-of-firms",
+    "consultancy-evaluation-committee-below-50-lakh"
+   ],
+   "gap": null
+  },
+  {
+   "id": "works",
+   "priority": 2,
+   "topic": "Works",
+   "main": [
+    "doe-works-2025",
+    "defence-works-procedure-2020",
+    "defence-works-procedure-2020-amend-2026-06"
+   ],
+   "other": [
+    "doe-works-amend-2026-06",
+    "doe-lcc-2019-01"
+   ],
+   "conflicts": [],
+   "gap": "The Defence Works Procedure 2020 itself was not found on an official site."
+  },
+  {
+   "id": "product-orders",
+   "priority": 2,
+   "topic": "Goods that must carry the BIS mark: protective clothing, footwear, helmets",
+   "main": [
+    "qco-protective-textiles-2022",
+    "qco-footwear-leather-2024-03",
+    "qco-footwear-rubber-2024-08"
+   ],
+   "other": [
+    "qco-protective-textiles-2023-05",
+    "qco-protective-textiles-2024-09",
+    "qco-footwear-leather-2026-06",
+    "qco-helmet-police-2023-10",
+    "qco-transition-2026-06"
+   ],
+   "conflicts": [
+    "bis-mark-preferred-or-compulsory"
+   ],
+   "gap": "Not known whether Army purchases are exempt. The main rubber footwear order was not found."
+  },
+  {
+   "id": "audit-findings",
+   "priority": 2,
+   "topic": "What audit has found in Army purchases",
+   "main": [
+    "cag-army-15-2017",
+    "cag-army-19-2016"
+   ],
+   "other": [
+    "cag-army-11-2024-press",
+    "cag-army-13-2018-press",
+    "cag-army-16-2019-press",
+    "cag-army-19-2015",
+    "cag-army-28-2025",
+    "cag-army-28-2025-press",
+    "cag-army-35-2014",
+    "cag-army-36-2016",
+    "cag-army-38-2016",
+    "cag-army-44-2015",
+    "pac-ls17-55",
+    "pac-ls17-82"
+   ],
+   "conflicts": [],
+   "gap": "The full reports after 2017 were not obtained."
+  }
+ ]
+}

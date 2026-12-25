@@ -1,0 +1,27 @@
+{
+ "schema_version": 1,
+ "date": "2026-12-25",
+ "assessor": "automated; not an independent review",
+ "method": "The text of all 161 held files (OCR text where there is no text layer) was searched for restriction, copyright and permission wording. Hits inside ordinary clauses were set aside after reading the line. A marking that is only an image, or that OCR misread, can be missed.",
+ "markings": [
+  {
+   "document_id": "defence-accounts-code-2014",
+   "pdf_page": 2,
+   "wording": "For use of Defence Accounts Department only",
+   "effect": "on hold; link only"
+  },
+  {
+   "document_id": "dad-office-manual-part2-2014",
+   "pdf_page": 2,
+   "wording": "For the use in DAD; copyright DAD/CGDA",
+   "effect": "on hold; link only"
+  },
+  {
+   "document_id": "cvc-vigilance-manual-2026",
+   "pdf_page": 7,
+   "wording": "All rights reserved; no reproduction without the prior written permission of the Central Vigilance Commission",
+   "effect": "link only; permission needed"
+  }
+ ],
+ "set_aside": "'Confidential' on doe-goods-2022 p 236, doe-goods-2024 p 296, doe-consultancy-2025 p 259, doe-ncs-2025 p 257 and doe-works-2025 p 251 is in a blank form printed in the manual."
+}

@@ -1,0 +1,3 @@
+# Exact versions used for the recorded evidence. Poppler and Tesseract (English) are system packages: see README.
+pdfplumber==0.11.11
+Pillow==13.0.0

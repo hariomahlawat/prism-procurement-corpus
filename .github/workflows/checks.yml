@@ -1,0 +1,54 @@
+name: checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Install Poppler and Tesseract
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-eng
+      - name: Install Python packages
+        run: python -m pip install -r requirements.txt
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Registers are valid
+        run: python tools/validate_register.py
+      - name: Registers are valid with assertions switched off
+        run: python -O tools/validate_register.py
+      - name: Readiness inventory matches the registers
+        run: python3 tools/readiness.py --check
+      - name: Every held file is in the preservation list
+        run: python tools/check_preserved.py --list
+      - name: Assessment history is append-only and nothing private is tracked
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: python tools/check_history.py --base "$BASE"
+      - name: History since the previous push of this pull request is append-only too
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ -n "$BEFORE" ] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            python tools/check_history.py --base "$BEFORE"
+          else
+            echo "no earlier commit of this pull request to compare with"
+          fi

@@ -1,0 +1,2774 @@
+{
+ "schema_version": 1,
+ "note": "What was compared, for which file, and by whom. An entry by 'automated' is information only: admission needs a registered reviewer other than the proposer.",
+ "checks": [
+  {
+   "document_id": "dpm-2025-vol1",
+   "sha256": "a818cf6dbacb6dd2e204de1b0b238540758aab43f901eab4bd54c9aef29500f8",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Read as text by two separate automated reviews; the pages of each recorded conflict were viewed. Compared with the DPM, DFPDS, DFPM, GFR and main DoE orders. Compared by topic with the other current rules on the same subject. Not read in full. Read for these topics: PDF pp 24-27, 36, 38, 40-41, 45, 51-54 (part), 56-65, 80 (part), 84, 86-91, 100-104, 113-117, 128-132, 143, 153-162, 166-171, 176, 179, 186 (part), 191, 228-229, 260, 271-272, 282. Other pages only word-searched. Compared by topic with the other current rules on the same subject. Read: pages on publishing, bid security, integrity pact, evaluation methods, ICT chapter 11, consultancy and services chapter 12, performance security, advance payment, BIS and specifications. Rest searched by word only. Compared by topic with the other current rules on the same subject. PDF pp 35-40, 44-46, 56-63, 83-91, 100-103, 113-114, 153-154, 167-169, 174-175, 200-201, 218-219, and word searches for GeM, Make in India, local content, NSIC, startup."
+  },
+  {
+   "document_id": "dpm-2025-vol2",
+   "sha256": "7daf974395a5ddc45b4d24e493b712ee7e97032c60de74d5edb3c5578a9fbe90",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Read as text by two separate automated reviews; the pages of each recorded conflict were viewed. Compared with the DPM, DFPDS, DFPM, GFR and main DoE orders. Compared by topic with the other current rules on the same subject. Not read in full. Read: pp 8-13, 17, 22-23, 26, 41-43, 68, 88-89, 91-94, 97, 99, 107-110, 113, 117 and 119 (part), 147 (part), 170. Appendix A was compared with Order 4. Compared by topic with the other current rules on the same subject. Read: Appendix O, integrity pact form, contract form p200. Rest searched by word only. Compared by topic with the other current rules on the same subject. PDF pp 21-32, 50, 89, 92, 95-100, 135-136, and the same word searches."
+  },
+  {
+   "document_id": "dfpds-2026",
+   "sha256": "4a3dc86f0c06b66c462dde2e3a64c1367e5e5ee09ab2d352608e191508dfeaa6",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Read as text by two separate automated reviews; the pages of each recorded conflict were viewed. Compared with the DPM, DFPDS, DFPM, GFR and main DoE orders. Compared by topic with the other current rules on the same subject. Word search only for all these topics. No provision found on them. Compared by topic with the other current rules on the same subject. Word search for GeM, Make in India, DPIIT and startup; PDF pp 34-35 and 135 read. 21 pages give little text and were not put through OCR."
+  },
+  {
+   "document_id": "dfpm-2026",
+   "sha256": "ca29811d5896b86b94811f0b4b9481d146d40214759e1ee75ada67a93bf931f9",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Read as text by two separate automated reviews; the pages of each recorded conflict were viewed. Compared with the DPM, DFPDS, DFPM, GFR and main DoE orders. Compared by topic with the other current rules on the same subject. Word search only for all these topics. No provision found on them. Compared by topic with the other current rules on the same subject. Word search only; nothing found on these topics. 29 pages give little text and were not put through OCR."
+  },
+  {
+   "document_id": "gfr-2017-consolidated-2026-01",
+   "sha256": "7f9fb511b47360ecd3c08280c885bdfe5113cb9b583b5b74a38ec419f1cccfb6",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Amounts, thresholds and footnotes only. Appendix 9 and the forms were not compared. Compared by topic with the other current rules on the same subject. Not read in full. Rules 144-162, 168-172 and parts of 173 read (pp 34-43); Rule 227A (pp 60-61). The limits of July 2024 were confirmed by word search for Rules 133, 139, 183, 201 and 218. Rule 310 located, not compared clause by clause. Compared by topic with the other current rules on the same subject. Read: works chapter rules 130 to 141; rules 154 to 194 on the pages cited; disposal of electronic waste p54. Rest not read. Compared by topic with the other current rules on the same subject. Rules 144(xi) to 161 (PDF pp 34-38) and 170 to 173 (pp 42-43)."
+  },
+  {
+   "document_id": "dfpr-2024",
+   "sha256": "7fcbe7283f66175422d79cf005e49e6007ad6ae156bbf217d66a36f3d47c0fad",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Amounts and Rules 11 and 21 only. Compared by topic with the other current rules on the same subject. Only pp 18-23 and 27-28 read. For civil ministries, not Defence Services Estimates."
+  },
+  {
+   "document_id": "doe-goods-2024",
+   "sha256": "351b1f6f4cde096e5be83a9e331ca0fa25c0ceda91596c2b4db6a028aaef3b4c",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Amounts, annexures 2, 3 and 28 only; not read in full. Compared by topic with the other current rules on the same subject. Not read in full. Read for these topics: pp 39, 52-53, 58-62, 92-97, 102-106, 125, 159-162, 174-175, 192-196, 200, 203, 219-222, 246-247, 251-254 (part), 317. Compared by topic with the other current rules on the same subject. PDF pp 40-50, 61-65, 117-118, 130-132, 138-141, 147, 159-160, 165, 189-190, 209-210, 349-355 (GeM payment annexure compared with the 2020 OMs: same text, already with the December 2020 change). Annexures 32 and 34 by keyword only."
+  },
+  {
+   "document_id": "dpiit-ppp-mii-2024-07",
+   "sha256": "39cd7b3ea841d0e3c948ca577d860afc402b09c8401f37659798f9ec3b5de114",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared clause by clause with the order of 16.09.2020."
+  },
+  {
+   "document_id": "dpm-2025-vol1",
+   "sha256": "a818cf6dbacb6dd2e204de1b0b238540758aab43f901eab4bd54c9aef29500f8",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Whole text searched for file numbers and dates of orders."
+  },
+  {
+   "document_id": "dpm-2025-vol2",
+   "sha256": "7daf974395a5ddc45b4d24e493b712ee7e97032c60de74d5edb3c5578a9fbe90",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Whole text searched for file numbers and dates of orders."
+  },
+  {
+   "document_id": "dfpds-2026",
+   "sha256": "4a3dc86f0c06b66c462dde2e3a64c1367e5e5ee09ab2d352608e191508dfeaa6",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Whole text searched for file numbers and dates of orders."
+  },
+  {
+   "document_id": "dfpm-2026",
+   "sha256": "ca29811d5896b86b94811f0b4b9481d146d40214759e1ee75ada67a93bf931f9",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Whole text searched for file numbers and dates of orders."
+  },
+  {
+   "document_id": "defence-works-procedure-2020-amend-2026-06",
+   "sha256": "eea669793237e02dd6b04e91c82613a1099ec541ff1e1053241b7ffda00d8db0",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Whole text searched for file numbers and dates of orders."
+  },
+  {
+   "document_id": "gfr-2017-consolidated-2026-01",
+   "sha256": "7f9fb511b47360ecd3c08280c885bdfe5113cb9b583b5b74a38ec419f1cccfb6",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Whole text searched for dated orders. Orders cited without a date were not looked for."
+  },
+  {
+   "document_id": "doe-goods-2024",
+   "sha256": "351b1f6f4cde096e5be83a9e331ca0fa25c0ceda91596c2b4db6a028aaef3b4c",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Whole text searched for dated orders. Orders cited without a date were not looked for."
+  },
+  {
+   "document_id": "doe-works-2025",
+   "sha256": "bfa6a7b80e253594b638119868cea34a3c7ee1135c5744588cb9655dd5955c87",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Whole text searched for dated orders. Orders cited without a date were not looked for."
+  },
+  {
+   "document_id": "doe-consultancy-2025",
+   "sha256": "31caec8d7ae51762a61a408f4393d717ebe55a98140214d0e42fcf04f30b0bf0",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Whole text searched for dated orders. Orders cited without a date were not looked for."
+  },
+  {
+   "document_id": "doe-ncs-2025",
+   "sha256": "0fa8bf9d0c1e8511df565e6c5f5958b62b842c700f4bc7bac18c43bc5011ecad",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Whole text searched for dated orders. Orders cited without a date were not looked for."
+  },
+  {
+   "document_id": "gem-gtc-4-v129",
+   "sha256": "6e1e97a8f9baf8f5a4b993ba3a422fc17d5ddd8ca193b92609b84678fae8edf8",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Whole text searched for dated orders. Orders cited without a date were not looked for."
+  },
+  {
+   "document_id": "dpiit-ppp-mii-2024-07",
+   "sha256": "39cd7b3ea841d0e3c948ca577d860afc402b09c8401f37659798f9ec3b5de114",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Whole text searched for dated orders. Orders cited without a date were not looked for."
+  },
+  {
+   "document_id": "doe-alb-2026-11",
+   "sha256": "45fb0167d5a3d7a3c78b987ef7987c634a75c33b9c429308bfec0949422d08ee",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-debarment-2026-05",
+   "sha256": "8e9436aa643e93322fd4043ed87e179b0530a9098f8ef1a925010efdade24b88",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-gfr151-2026-05",
+   "sha256": "0d47250b36432be4a3982159bf852e7f1c44f85b4abd7c36cabbb2099396fa4b",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-force-majeure-2026-04",
+   "sha256": "fb5c8a3df9ded4cb70534f9b543f421dd20c9b290ce89f4344c3cc7a6f2b60d9",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-project-management-amendment-2024",
+   "sha256": "9f0aeed56cffdf0625251b040ca8345346da1ed3cfb12e7c74ebe224b5a44fdd",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-rule144xi-order4",
+   "sha256": "813f7f1a972ae3da4c6060e55001b0f69af88d0bfbb83403e8912c20a458b668",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-gte",
+   "sha256": "0ffa8ad27fba5b410f06b86d69f6dbf16be12bc7d4a5b172d46d297a0f736dca",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "cvc-withdrawal-2022",
+   "sha256": "dbf4820e5de9fd20ea0e3fd961b7a566bcdc2a1f9f491f1ce030c9c8512de381",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "meity-oss-policy",
+   "sha256": "489b983624b86f787f301d3d158336abcbdf16545335e8370a21cd009e6b8aa4",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "meity-pppmii-advisory",
+   "sha256": "b29e9228b7099bf74964db5fd8336b3c00880be827d9b1b5a73965bf66703106",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-works-amend-2026-06",
+   "sha256": "8ea11b2d2f01d0ced508b81a85bca3df573cee080df9ddd4526ec79c6aba0c27",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-ppi-2026-07",
+   "sha256": "54f3a4a430cc0f5b167da66695c7727b61206d23589c98758fa5da4482bf08d1",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-consultancy-criteria-2026-07",
+   "sha256": "65b2aca822d46567408c20cc1d89282bda6db7f38608c5166c29666369657d75",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-consultancy-criteria-corr-2026-09",
+   "sha256": "40c1fcf93be48a440e190025d09d1f5e8f8fea7690bff3b94eed61d0d9cf62c8",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-wages-2026-05",
+   "sha256": "efb2c01304edeff6809d7fd15a59cd20032266c59ec99a770aaec41c54a810db",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-gte-medical-devices-2025-02",
+   "sha256": "258d9c689733b07db7b5f4aaafd85f649b59d9e21a4ee6ce557676589bbb9c12",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-gte-drugs-2025-01",
+   "sha256": "e4ef16f51ac7959d34ad638384aa2d600cafd7deea924c45456df2687b92bb2b",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-gfr-amend-2024-07",
+   "sha256": "e567a567c856530b35334b35eab05b0c48c6c2edccee55309e03fceab37a5836",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-arbitration-mediation-2024-06",
+   "sha256": "1dae9954abf1226451eab8be5c41374ccc341c28db8b4fb63b35b8aef2aaecdb",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-perf-security-2024-01",
+   "sha256": "288f87c9d25f8e2f9ddee849826debd7369d010a52dec3bc335990a14f0aa0a1",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-perf-security-multiyear-2023-05",
+   "sha256": "2f59bf9e7bb36d8bdb5541d2d3ab5a2f1a2ca5f4b003ac5c0df03a9471db6675",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-manpower-wages-2024-01",
+   "sha256": "5228107f4e447936746b68716cec406083a0b0518883ddb9a06d9f73ab2decc1",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-manpower-floor-2023-06",
+   "sha256": "4c68f443c33101866d9892c71717d6fa0540ae2dac2b06cc20aa01f02f84dfc5",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-qcbs-2023-11",
+   "sha256": "47d5d85ff4a5c5a1b0d6fdf8aa240ca7bfb6212c71dcd7ee6dc93454dbc25ddd",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-award-details-2023-10",
+   "sha256": "78d032f725292ebdfcb88e7b303a3e5d93613577008554b66bdff5025019ff5f",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-demerged-2023-10",
+   "sha256": "1f3c14cd980ba65b58de6932e9f4c14de58e81f7572dae2ff14f9c72555db559",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-rule144xi-amend-2023-02",
+   "sha256": "cc99640f6d68bc9b29eee0bfbc3776436f4b773f66479ef3448cfe232baea0a5",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-epbg-2022-08",
+   "sha256": "baff2b932e8fb49012040725646739f3b148645c6426b193649f9b826fb63425",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-bid-security-return-2022-04",
+   "sha256": "2595ef011266bc03adb05c20292253c0c5437eb8e134696a10886d5c08c8192c",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-surety-bonds-2022-02",
+   "sha256": "683ca936f66ada0f4727912238236ab5623388d8206361acb3a90622a75a6254",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-l1-withdrawal-2022-04",
+   "sha256": "b53d2f915d296435e7ed122d18ae924da43d034d7d29184bf6f4fea77896b1b5",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-debarment-2021",
+   "sha256": "eadb393b0aed5279c344a95c2987948695376eb1adfd42c2e3918c0e7f8f14fc",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-project-management-2021",
+   "sha256": "9874a1e3e2742982e558c4d65cec3a86377461815ebdce5d8157b88b8f28938a",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-rule227a-2021",
+   "sha256": "09759d0d352b70790ee524651a62300a2943e37c9782aa895cf494156b52fe27",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-gte-consolidated-2021-08",
+   "sha256": "62772f783dc47922046388716f908fe343096c3bf6c11b072a62591c79cc2b31",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-gte-2021-09",
+   "sha256": "362d119921b2c6d1cb153554136a134982a6c94b459ce728d961a20d91b92aca",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-gte-rule-2020-05",
+   "sha256": "e67968a09d9dc82bb5857e17543015f7ab0a317528a84286b00069cfdbd1acfe",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-gte-clar-2020-08",
+   "sha256": "1b1eed900506f0b30dcf72218ffd90574cd3565e5cb7e254a138303504b9cad2",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-gem-outside-2021-06",
+   "sha256": "3a828d3bb75834859e597fee8e24cdaddb36d640e4b80cc492a92e7407abaaff",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-gem-payment-2020-12",
+   "sha256": "27dcbd58778b1855e298a442cea07b5e7a76f4b1f9f30bacdab8e7b75e1abcf6",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-gfr-amend-2019-04",
+   "sha256": "4ed52186b9291ab3481cba3f472ae06893a0a0a9f25da92a593e987b8c1cb53c",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-force-majeure-2020-02",
+   "sha256": "138d1b97194139d8edc217cf288fa8c83f54870c78a17d16acb4db2ca5610c31",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-alb-2020-02",
+   "sha256": "b8525933ac55568dbf36a2b9a43cbeb26dca4ca8c23773532c4a09a276ad21a9",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-alb-aps-2020-11",
+   "sha256": "967cb732c6f0cba1396fb02d54e1d5254e0e445b9e65b45ac035eb34bc0ba4a7",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-standards-2020-05",
+   "sha256": "980ae3725761deb1706a9fb860557de403ce02571c4d9b985e739544e3c6eff5",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-lcc-2019-01",
+   "sha256": "bac8d3fb99c2384fb994df5b848225ca89181056304d84bf361da25a078364d8",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-startup-turnover-2020-06",
+   "sha256": "0a151341294ea0dffc8182dc6e829f6494ea695ea884f024a6a55a872c7677a1",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-startup-2016-09",
+   "sha256": "f8ae5115bbc317c9ee2b990e54954f37b0761d965000040c0706245e13cf1fd7",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-startup-2017-07",
+   "sha256": "190ffa44d5ca64b7379f79b802cadfa8e4eeade2bed414c5c6c6b342fcae0ff3",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-rule170-2017-07",
+   "sha256": "8e595694531df98c05a3d881df2678321007d0f0a2839dea7e235f91f1b7333e",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-mse-mii-concurrent-2023-05",
+   "sha256": "e7a10eb205d00beb0bd91ea0d92d2253a51a1ee603ed46470de20e8dcc1dc742",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-mdb-2021-07",
+   "sha256": "fd1350184362400163812f20c69570eccb009364397587aedb8ea6404293de32",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-integrity-pact-2011",
+   "sha256": "ec61460c40b6799af82ad93b338b401d7dea963e58f017e81ecf0225a2934b73",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-erv-it-2013",
+   "sha256": "95b9e1ea55d8570c98114b3a8d7c1cf1160d65dd183ec58fdb08217f0bf256c3",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-nil-bid-2016",
+   "sha256": "fae0e6bb796aecacbcc5d1ce1df93c3244052621958b941c1f2b6d75973b0a05",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "dfpr-annexure1-2026-06",
+   "sha256": "26e230fc316804d88282e4f70e8ce180214fe29c84c2d5ef94c9ea071be5a4e4",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-gfr-rule310-2026-05",
+   "sha256": "f151cf79af7161c91d63e6e314535be738ea6c7cf90ec0670e9225bcc5732704",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "dfpr-writeoff-2024-04",
+   "sha256": "cf7e14abf623b6eca2719d6cabcbc73b0f410d8abcfa767b4fbc149a4a004285",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "mse-order-2012",
+   "sha256": "0224a8b620132bbf951aac1ffbe02aa6be900c25a252b0ff03210d65c15bf5b4",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "mse-order-amend-2018",
+   "sha256": "7a987906e53e16f7b92662c5a92f42b8ada724042cfdad8be27c67d7014447b6",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "dpiit-ppp-mii-2025-07",
+   "sha256": "6a1652c02bda93a6bf8e831a13bc12a6e84af265614024fbc596ec1d5f854dca",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-gem-scogem-2020-02",
+   "sha256": "e1bfa0b3572140fffe3ec94ca1c3cea80b9fa601faf93f7797a4397e8c8de5a8",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-pbp-2022-09",
+   "sha256": "e796d198bc0f734f93252f0b2a3f83f6ea53031de04658de2324e15c4427108f",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-pbp-2023-01",
+   "sha256": "c4904be7d169a2fdaa2316b4a76c0f8c50a0ea0424428321b6e15a163f91970b",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-gfr-rule152-2017-07",
+   "sha256": "25f96edd11e6bd0c2a6e3c1e3572e2ad322a64898a9618c3b7ca71e06ee475d5",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-gfr-rule153-2020-02",
+   "sha256": "5fb9aaed886b0a30fd66b382334d7f205ff59cad29ceb208b4d3c4152c3cdc89",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-gte-clar-2021-03",
+   "sha256": "cbbf5acc0f76c24364d206d972e49f393c22146ad92beafa8db7bb038dc24bcc",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-gte-clar-2021-04",
+   "sha256": "87c7c6aa2935c3edf330039f5e2d49f4d51ec2926f2eee8429ad6e48805a2a0b",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-gte-consolidated-2021-06",
+   "sha256": "707e5f5c078c029e5bc4e580f726643f119148c4de6fe5d1275bdd86d86836a4",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-gem-payment-2020-01",
+   "sha256": "8f022de229ccf562068d5161e9502b6d881989670b86d46853f9ba11defe08e7",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-gem-rule149-2018-01",
+   "sha256": "6eab62e759497dca69ee319e5cbe779f4045155c33d8092ffd30401ee6c0d6d1",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-mii-eligibility-2018-04",
+   "sha256": "3ce57819ecece4ffb1184c586ad9503345f994a3cb72296c213579cf52f36918",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-mii-debarment-2017-07",
+   "sha256": "b3f9899086f58850bc5773df1b05488e83fc1873145ee788a70f9c0b7d5fdaf9",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-hospitality-2017-10",
+   "sha256": "a4c75186bd5d288be553242b8018dad9d91fc7d19ba2dd68f85c5f9c0d9af7ff",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-cppp-2011-11",
+   "sha256": "6e03ad5daf7f22408830b940e6429652e5af13fac9aa6cd2b439d68618d65ae3",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-cppp-2016-05",
+   "sha256": "68cde8778827e06b86985eff88b35676e87e328551c5f0837461ccd7d0a2e170",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-eproc-2012-03",
+   "sha256": "10c93105917c0f584d80fe5f185acaee387046699441a7f5048fbacffe63f993",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-eproc-2015-01",
+   "sha256": "0cf602bac05a68e7a3e5a33a240d6d0a2f50f37a7655cf787563b0413875780b",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-scientific-2024-05",
+   "sha256": "731d1b3892b7bb015d8d715b4233e8498b40966632b7e439776ba6f038c093f5",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-scientific-2025-06",
+   "sha256": "c0bafdde1095f6dca3887ed6c7c88889c306994309a22757cdce2dd542401fa1",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-gte-authority-2020-05",
+   "sha256": "92fe709fd5cbac7db48dfd45dafdfd435032e827c64b56f48b3ba3f88afdd306",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-gte-drugs-2024-06",
+   "sha256": "9754f5599b0a78dc3f22b8ce22bae980ecc7e8083cb7a93dd00d0cb7cf868689",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-gte-drugs-2024-08",
+   "sha256": "f56890a5b55a092907b49b862856630d099561df813b2d8a79213072083a410a",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-gte-medical-devices-2024-06",
+   "sha256": "e4e3da7076cc344c0b5c4f2c2f53cfddede6b5490b895ec5f32cd99d9f29d131",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-prepaid-electricity-2021-07",
+   "sha256": "e2c1d328b0922a286d87dea45c291dfef60037af6a7860fcf5e2ffdfacc0e781",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-bee-star-2013-01",
+   "sha256": "c97c6f707090c0f945d24d6460a09eb0ddd649d9e65e9c6c940ddc388e343a62",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "mod-desw-dgr-powers-2018-05",
+   "sha256": "5d3407a49437d23fe0d314c3406672c2a20ab376f39af002fb8a6bd89ed523e6",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-conferences-2018-05",
+   "sha256": "c3808dcbc8b776b00502b4f14907ee3b04473dc2ef7acb18ff483e83adab276f",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-gem-automobiles-2022-01",
+   "sha256": "0fbd2a9d2a366f18fa2965c0770bd2b22a74ad8114461580c4db4e1b04351e62",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-gte-spares-2020-10",
+   "sha256": "93acd861af64a9d28738087a1568c388738487450cd183fe64f85470ac0b1630",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-vehicle-scrapping-2022-12",
+   "sha256": "d9257a3b213a375bc113909751e733770f1a3b0babf490ca9b565c2dc51e0ae9",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-gfr-contingency-fund-2022-05",
+   "sha256": "8c0f45575102d9d4a4076487397c1f2f7e72c14cde5b2cfcb39ed0dc2c967207",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "ddp-mii-notification-2020-08",
+   "sha256": "1f8e4fba37ca26023843fead537d7abf2f8ba73c04f4905317d4f9ca1f7b1bd7",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "mhi-mii-automobile-2020",
+   "sha256": "db0d59137647c3619eb39e347da181ca21d373eabdb6fabea75133aad26b8ae1",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "mhi-mii-boilers-2025-04",
+   "sha256": "182d431983709cd51dc9e490e96ebc8ef4029a4423155baf0aee00031b0b5ef4",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "textiles-mii-technical-textiles-2019-10",
+   "sha256": "ee199c0ae2860d0dcecfd87451def445f1042b2261d1f0fd49093cfd2c479f6b",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "dpiit-mii-paper-2021-02",
+   "sha256": "e77e08e6e89e431e35d7deeba3d05b2c81389765d79731908412a8a734ae242d",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "dpiit-mii-services-value-2021-03",
+   "sha256": "b13e5628b65f6018354efa4dc61008e335f5eaed9a3626acbb30cb27f5e02af3",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "dpiit-mii-scope-2022-11",
+   "sha256": "eea664a76ac1983cc3737520bebe172730f0f81ee8c26eb56c35da7fe6a5511d",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "steel-dmisp-amend-2026-10",
+   "sha256": "a65811e30bed21749fe842602c431d5d9d3ecba19858a76a52a7557902934353",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "dot-mii-2024-10",
+   "sha256": "0d797b6cc301091035eef9a4e08d3e439f98d6449ccfe0c16147a5c1c06b958c",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "meity-mii-mobile-2021-03",
+   "sha256": "73ac00e811570f0c05815d41003beb4de0d7e69cf8868957a4d997b54fd9ce10",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "pharma-mii-devices-2021-03",
+   "sha256": "e485f87f8dbd34ce8544237bb0076c14fe6aa539ad11b0d29cf5a57a174a8f1d",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "pharma-mii-guidelines-2021-02",
+   "sha256": "a9b6eaba6b81ad8c2d29667391c8d8cd2978fea6dbc6e98693fecd26317f5b25",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "msme-classification-2020-06",
+   "sha256": "e3e6ddbc244b4128fdf017972720b885b40b2804074aa4f6c604801a3331b138",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "msme-classification-2025-03",
+   "sha256": "45310e54698781d38330b825f591d6a56611e9f1710fe96cf665631e4f62ad55",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "msme-reclassification-2022-10",
+   "sha256": "8897db9664d051e8e7bb1857f33aa0c5057f040f7570ae23fe974298d8ded78a",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "msme-traders-2021-07",
+   "sha256": "1ac4d2bdcc92018459c13e9d5e2ad3b3a142647ef772d5c9ed4056f8f29d37f4",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "msme-udyam-nic-2020-12",
+   "sha256": "bc1cee52e8fe2764bc0aa3e100d0dfd623db35480073c60f38a37c7d0b40712c",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "msme-udyam-assist-2023-03",
+   "sha256": "e870f33b79834eb7cfdf73960adc1b697af2e0314abffa0a653a0216129e5b12",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "msmed-act-2006",
+   "sha256": "2ecd1527ad2f91b591c1e4f38ae4b0133e85eb8d4a47179274828b8879115697",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "msmed-amendment-act-2026",
+   "sha256": "b3f0dd79c46e32af3c0e5b497c90d0bfe5d943352b15c664f1b3a40707fde1e2",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "startup-definition-2026-02",
+   "sha256": "0abeaeaa40c732e837c5d0604cb13378678e0731eb411c95f644f1970192fe45",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "certin-directions-2022-04",
+   "sha256": "202c2f3953d792dcfb3ecb3634fc82ab75437ee596de89b8d59a211e8e42431f",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "meity-cctv-circular-2026-02",
+   "sha256": "19a2bb4a93a3c8e18b32f3a8f5ab5433390823838dcb1bded5420c9a58b6e679",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "ewaste-amend-2024-03",
+   "sha256": "e15a599fd195bc4ad69a5d64134d22366228e2dd0a8d0953d7a76aba175689e0",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "dgr-security-guidelines-2021-05",
+   "sha256": "b5f659bfbc08c996ebcf12ca022da2330c7523f874326fa2c5baf53746976e42",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "dgr-security-corrigendum-2021-06",
+   "sha256": "2e603b3f3c4e6108109de538b8f033d25e1908ab6001038e16dbebb5f9e218ec",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "qco-protective-textiles-2022",
+   "sha256": "468fec962a71a0b354ace42d060642069a10d69efd89ac95f2623e884a652875",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "qco-protective-textiles-2023-05",
+   "sha256": "acd4978e354623b16ac6d4c8c3d50629ae5be5528166dd617092f8bd04add14f",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "English text read in full. The only order it cites, S.O. 1707(E), is registered."
+  },
+  {
+   "document_id": "qco-protective-textiles-2023-05",
+   "sha256": "acd4978e354623b16ac6d4c8c3d50629ae5be5528166dd617092f8bd04add14f",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "English text read in full and compared with the main order and the amendment of 2024."
+  },
+  {
+   "document_id": "qco-protective-textiles-2024-09",
+   "sha256": "05f7d4f557eeceb70541f8877bd31f9bb3cdb7204daa3e64847488d6bef9f92d",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "qco-footwear-leather-2024-03",
+   "sha256": "720694f0d2988e2f127c9d7d807d33f1fab55e40d43dc3fc810121d881b7bebd",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "qco-footwear-leather-2026-06",
+   "sha256": "905b16193ac61dc3bf0782dc9b703c035e6b06a1aef23fe054a6f5035bfc1d07",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "qco-footwear-rubber-2024-08",
+   "sha256": "388015467b5a9d5bc4eebb55e24b0cb3ca11d58b167e881c4913ceb14476e9b4",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "qco-helmet-police-2023-10",
+   "sha256": "3a0abdaa91b05b1c563706bbaa56f06d9c9b953a59f8c0f8454e99c1b92f4ce3",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "qco-transition-2026-06",
+   "sha256": "74747115815219db3f76e0a4efbed9316a531e9f73e2cf4a5af413657509c3ab",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-gte-rule-2020-05",
+   "sha256": "e67968a09d9dc82bb5857e17543015f7ab0a317528a84286b00069cfdbd1acfe",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full (2 pages)."
+  },
+  {
+   "document_id": "doe-gte-consolidated-2021-08",
+   "sha256": "62772f783dc47922046388716f908fe343096c3bf6c11b072a62591c79cc2b31",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full; the annexed forms were read once and not compared line by line with June 2021."
+  },
+  {
+   "document_id": "cabsec-gte-portal-2022-05",
+   "sha256": "e88959520d34b391a01fe758102eb1e58254974e96c8e28df3ced85965c6f139",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full; p 5 by OCR."
+  },
+  {
+   "document_id": "doe-gte",
+   "sha256": "0ffa8ad27fba5b410f06b86d69f6dbf16be12bc7d4a5b172d46d297a0f736dca",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "doe-gte-2021-09",
+   "sha256": "362d119921b2c6d1cb153554136a134982a6c94b459ce728d961a20d91b92aca",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "doe-gte-authority-2020-05",
+   "sha256": "92fe709fd5cbac7db48dfd45dafdfd435032e827c64b56f48b3ba3f88afdd306",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full by OCR; the page image was not opened."
+  },
+  {
+   "document_id": "doe-gte-clar-2020-08",
+   "sha256": "1b1eed900506f0b30dcf72218ffd90574cd3565e5cb7e254a138303504b9cad2",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "doe-gte-clar-2021-03",
+   "sha256": "cbbf5acc0f76c24364d206d972e49f393c22146ad92beafa8db7bb038dc24bcc",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "doe-gte-clar-2021-04",
+   "sha256": "87c7c6aa2935c3edf330039f5e2d49f4d51ec2926f2eee8429ad6e48805a2a0b",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "doe-gte-consolidated-2021-06",
+   "sha256": "707e5f5c078c029e5bc4e580f726643f119148c4de6fe5d1275bdd86d86836a4",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "doe-gte-drugs-2024-06",
+   "sha256": "9754f5599b0a78dc3f22b8ce22bae980ecc7e8083cb7a93dd00d0cb7cf868689",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Memorandum read (pp 1-2 by OCR). The drug list was not checked item by item."
+  },
+  {
+   "document_id": "doe-gte-drugs-2024-08",
+   "sha256": "f56890a5b55a092907b49b862856630d099561df813b2d8a79213072083a410a",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Memorandum read on the page image. The drug list was not checked item by item."
+  },
+  {
+   "document_id": "doe-gte-drugs-2025-01",
+   "sha256": "e4ef16f51ac7959d34ad638384aa2d600cafd7deea924c45456df2687b92bb2b",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Memorandum read on the page image. The drug list was not checked item by item."
+  },
+  {
+   "document_id": "doe-gte-medical-devices-2024-06",
+   "sha256": "e4e3da7076cc344c0b5c4f2c2f53cfddede6b5490b895ec5f32cd99d9f29d131",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Memorandum read. Device list only sampled."
+  },
+  {
+   "document_id": "doe-gte-medical-devices-2025-02",
+   "sha256": "258d9c689733b07db7b5f4aaafd85f649b59d9e21a4ee6ce557676589bbb9c12",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Memorandum read. Device list only sampled, and not compared with 2024."
+  },
+  {
+   "document_id": "doe-gte-recommendations-2023",
+   "sha256": "69619e5374d2e0d989d9a713c2fe80ab2da7d7e6ba187d7c7ba0d8dece6cf82d",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read by OCR; p 4 also on the image. Pages 28-35 and 37-41 (reprints) only sampled."
+  },
+  {
+   "document_id": "doe-gte-spares-2020-10",
+   "sha256": "93acd861af64a9d28738087a1568c388738487450cd183fe64f85470ac0b1630",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full by OCR."
+  },
+  {
+   "document_id": "doe-mdb-2021-07",
+   "sha256": "fd1350184362400163812f20c69570eccb009364397587aedb8ea6404293de32",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "doe-rule144xi-order4",
+   "sha256": "813f7f1a972ae3da4c6060e55001b0f69af88d0bfbb83403e8912c20a458b668",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full by OCR; pp 2-3 also on the image."
+  },
+  {
+   "document_id": "doe-rule144xi-amend-2023-02",
+   "sha256": "cc99640f6d68bc9b29eee0bfbc3776436f4b773f66479ef3448cfe232baea0a5",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "doe-rule144xi-exempt-2023-09",
+   "sha256": "b3e43f931631914d9021d96da15880d9a5a9ed259cea246221b898809ba5ed06",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "dpiit-land-border-format-2023-04",
+   "sha256": "9b1971cc089196aae1c77244ddab2b3367ddee827e9c2072efc4c6a3fe01313e",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Pages 1-12 read. Pages 13-20 not read."
+  },
+  {
+   "document_id": "doe-alb-2026-11",
+   "sha256": "45fb0167d5a3d7a3c78b987ef7987c634a75c33b9c429308bfec0949422d08ee",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "doe-l1-withdrawal-2022-04",
+   "sha256": "b53d2f915d296435e7ed122d18ae924da43d034d7d29184bf6f4fea77896b1b5",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read on the page image."
+  },
+  {
+   "document_id": "doe-alb-2020-02",
+   "sha256": "b8525933ac55568dbf36a2b9a43cbeb26dca4ca8c23773532c4a09a276ad21a9",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "doe-alb-aps-2020-11",
+   "sha256": "967cb732c6f0cba1396fb02d54e1d5254e0e445b9e65b45ac035eb34bc0ba4a7",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "doe-nil-bid-2016",
+   "sha256": "fae0e6bb796aecacbcc5d1ce1df93c3244052621958b941c1f2b6d75973b0a05",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "doe-erv-it-2013",
+   "sha256": "95b9e1ea55d8570c98114b3a8d7c1cf1160d65dd183ec58fdb08217f0bf256c3",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "doe-debarment-2026-05",
+   "sha256": "8e9436aa643e93322fd4043ed87e179b0530a9098f8ef1a925010efdade24b88",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "doe-gfr151-2026-05",
+   "sha256": "0d47250b36432be4a3982159bf852e7f1c44f85b4abd7c36cabbb2099396fa4b",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full; p 2 also on the image."
+  },
+  {
+   "document_id": "doe-debarment-2021",
+   "sha256": "eadb393b0aed5279c344a95c2987948695376eb1adfd42c2e3918c0e7f8f14fc",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full; pp 4-7 also on the image."
+  },
+  {
+   "document_id": "doe-mii-debarment-2017-07",
+   "sha256": "b3f9899086f58850bc5773df1b05488e83fc1873145ee788a70f9c0b7d5fdaf9",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Page 1 read on the image. The attached 2017 order was read once."
+  },
+  {
+   "document_id": "doe-force-majeure-2026-04",
+   "sha256": "fb5c8a3df9ded4cb70534f9b543f421dd20c9b290ce89f4344c3cc7a6f2b60d9",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full; p 2 also on the image."
+  },
+  {
+   "document_id": "doe-force-majeure-2020-02",
+   "sha256": "138d1b97194139d8edc217cf288fa8c83f54870c78a17d16acb4db2ca5610c31",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "doe-arbitration-mediation-2024-06",
+   "sha256": "1dae9954abf1226451eab8be5c41374ccc341c28db8b4fb63b35b8aef2aaecdb",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full. No difference from the Goods Manual found on the Rs 10 crore norm."
+  },
+  {
+   "document_id": "doe-rule227a-2021",
+   "sha256": "09759d0d352b70790ee524651a62300a2943e37c9782aa895cf494156b52fe27",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full. The 75 per cent rule agrees with GFR p 60 and DPM Volume I p 160."
+  },
+  {
+   "document_id": "doe-perf-security-2024-01",
+   "sha256": "288f87c9d25f8e2f9ddee849826debd7369d010a52dec3bc335990a14f0aa0a1",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full (OCR). Rate and forms agree with the GFR consolidation, p 42."
+  },
+  {
+   "document_id": "doe-surety-bonds-2022-02",
+   "sha256": "683ca936f66ada0f4727912238236ab5623388d8206361acb3a90622a75a6254",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full (OCR). Carried into the GFR consolidation."
+  },
+  {
+   "document_id": "doe-epbg-2022-08",
+   "sha256": "baff2b932e8fb49012040725646739f3b148645c6426b193649f9b826fb63425",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full (OCR). Carried into the GFR consolidation."
+  },
+  {
+   "document_id": "doe-bid-security-return-2022-04",
+   "sha256": "2595ef011266bc03adb05c20292253c0c5437eb8e134696a10886d5c08c8192c",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full (OCR). DPM Volume I p 101 and Goods Manual p 160 agree."
+  },
+  {
+   "document_id": "doe-perf-security-multiyear-2023-05",
+   "sha256": "2f59bf9e7bb36d8bdb5541d2d3ab5a2f1a2ca5f4b003ac5c0df03a9471db6675",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full (OCR). DPM Volume I p 168 also allows yearly reduction."
+  },
+  {
+   "document_id": "doe-rule170-2017-07",
+   "sha256": "8e595694531df98c05a3d881df2678321007d0f0a2839dea7e235f91f1b7333e",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full (OCR). Compared with DPM Volume I pp 53 and 101."
+  },
+  {
+   "document_id": "doe-qcbs-2023-11",
+   "sha256": "47d5d85ff4a5c5a1b0d6fdf8aa240ca7bfb6212c71dcd7ee6dc93454dbc25ddd",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full (OCR). The Rs 10 crore line agrees with the DPM and the Non-Consultancy Manual."
+  },
+  {
+   "document_id": "doe-project-management-2021",
+   "sha256": "9874a1e3e2742982e558c4d65cec3a86377461815ebdce5d8157b88b8f28938a",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full (OCR). Only section 15 was compared in detail; paras on works were not compared with a works manual."
+  },
+  {
+   "document_id": "doe-project-management-amendment-2024",
+   "sha256": "9f0aeed56cffdf0625251b040ca8345346da1ed3cfb12e7c74ebe224b5a44fdd",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Both pages read on the image."
+  },
+  {
+   "document_id": "doe-turnover-consultancy-2020-07",
+   "sha256": "17bc00a7b3800f83851376404508cf00fba3624e381ee8584ae484f21fe0e933",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full (OCR). Advice agrees with DPM Volume II p 61 and Consultancy Manual p 133."
+  },
+  {
+   "document_id": "doe-gfr-rule310-2026-05",
+   "sha256": "f151cf79af7161c91d63e6e314535be738ea6c7cf90ec0670e9225bcc5732704",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read (OCR), except that the middle of p 3 and the top of p 4 were skimmed. Land transfer, not purchase: not compared with defence land rules."
+  },
+  {
+   "document_id": "doe-gfr-amend-2024-07",
+   "sha256": "e567a567c856530b35334b35eab05b0c48c6c2edccee55309e03fceab37a5836",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full (OCR). Rules 149, 154, 155, 161, 162 compared with the consolidation and DPM limits: they agree."
+  },
+  {
+   "document_id": "doe-gfr-amend-2019-04",
+   "sha256": "4ed52186b9291ab3481cba3f472ae06893a0a0a9f25da92a593e987b8c1cb53c",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full (OCR). Compared with the consolidation for Rules 147, 149, 150 and 155."
+  },
+  {
+   "document_id": "doe-gfr-contingency-fund-2022-05",
+   "sha256": "8c0f45575102d9d4a4076487397c1f2f7e72c14cde5b2cfcb39ed0dc2c967207",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read by OCR. The 40 per cent figure is in the consolidation (Appendix 6). No use in a purchase case."
+  },
+  {
+   "document_id": "doe-gfr-rule152-2017-07",
+   "sha256": "25f96edd11e6bd0c2a6e3c1e3572e2ad322a64898a9618c3b7ca71e06ee475d5",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full (OCR)."
+  },
+  {
+   "document_id": "doe-gfr-rule153-2020-02",
+   "sha256": "5fb9aaed886b0a30fd66b382334d7f205ff59cad29ceb208b4d3c4152c3cdc89",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full (OCR)."
+  },
+  {
+   "document_id": "dfpr-annexure1-2026-06",
+   "sha256": "26e230fc316804d88282e4f70e8ce180214fe29c84c2d5ef94c9ea071be5a4e4",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Page 1 and part of p 2 read. Not in force until 2027-28; object heads not compared."
+  },
+  {
+   "document_id": "dfpr-writeoff-2024-04",
+   "sha256": "cf7e14abf623b6eca2719d6cabcbc73b0f410d8abcfa767b4fbc149a4a004285",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full (OCR). Same text and limits as DFPR 2024 pp 20-22."
+  },
+  {
+   "document_id": "doe-appraisal-2016-08",
+   "sha256": "62a1e84e731a6579e74a436bb4575c3b2d7399ec631b0164ee699874ad7c01b7",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Pages 1-5 read by OCR; annexes on pp 6-16 not read. DFPR 2024 p 27 states that it continues."
+  },
+  {
+   "document_id": "doe-ncs-2025",
+   "sha256": "0fa8bf9d0c1e8511df565e6c5f5958b62b842c700f4bc7bac18c43bc5011ecad",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read: pp 92-95 and part of 244. Other pages only word-searched. Compared by topic with the other current rules on the same subject. Read on selection methods, labour clauses, manpower, security and IT services; rest searched. Compared by topic with the other current rules on the same subject. PDF pp 30, 48-49, 80, 100, 110, 124; the Make in India and GeM parts (pp 32-38, 102-104) by keyword only."
+  },
+  {
+   "document_id": "doe-consultancy-2025",
+   "sha256": "31caec8d7ae51762a61a408f4393d717ebe55a98140214d0e42fcf04f30b0bf0",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Word search only, for quality weights and turnover (hits on pp 89, 133-134, 151). Full pages not read. Compared by topic with the other current rules on the same subject. Read on integrity pact, selection methods, evaluation, IT projects, substitution of staff; rest searched. Compared by topic with the other current rules on the same subject. PDF pp 48-49; MSE, Make in India and GeM parts by keyword only."
+  },
+  {
+   "document_id": "cvc-ip-sop-2023-06",
+   "sha256": "d1266021d3bce199286831f7454765070e56619b67d578acceffc7807ff316ce",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. All 10 pages, by OCR."
+  },
+  {
+   "document_id": "cvc-withdrawal-2022",
+   "sha256": "dbf4820e5de9fd20ea0e3fd961b7a566bcdc2a1f9f491f1ce030c9c8512de381",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. All 3 pages, by OCR."
+  },
+  {
+   "document_id": "doe-integrity-pact-2011",
+   "sha256": "ec61460c40b6799af82ad93b338b401d7dea963e58f017e81ecf0225a2934b73",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "cvc-cte-intensive-exam-2022",
+   "sha256": "fccdd677445fa998f37456f2ce7d3a71a5006def24bad59af72d2b9fd5d0f7db",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read on reporting limits and selection of cases; limits checked on page image (p10)."
+  },
+  {
+   "document_id": "cvc-vigilance-manual-2026",
+   "sha256": "68059555c0558e4cc294b5a5b03d8a5ace1389f1c04795ab4cd12e7120cdf7c7",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read on procurement, intensive examination and reporting limits (pp 115 to 117); p116 checked on page image. Rest searched only."
+  },
+  {
+   "document_id": "cvc-master-circulars-2026",
+   "sha256": "8890ecf4ba25e1142e5ae54ac8810f93836b44c8ebeab0dc83b0462c369c1015",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Searched for procurement subjects and complaints; not read in full."
+  },
+  {
+   "document_id": "cci-diagnostic-toolkit",
+   "sha256": "772067005157b4e17bcde81af972960445c34abb581287ecb9e25450d11d6707",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Searched for tendering subjects only; not read in full."
+  },
+  {
+   "document_id": "meity-cloud-procurement-guidelines",
+   "sha256": "d149decc80a4d2b3eec7ecdd1cb983ca1898f22db2e42806135cf99de666ffc5",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read pp 1 to 11, 19 to 25, 36, 38 to 40. The document calls itself advisory."
+  },
+  {
+   "document_id": "meity-cloud-empanelment-2026-07",
+   "sha256": "ee4457332e7d1e2c7a8127c9a0a946c719090de93b1610b7033cd4c63e312349",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read pp 18 to 21 and 38 to 42; rest searched for logs, incidents and audits."
+  },
+  {
+   "document_id": "meity-model-specs-2021-08",
+   "sha256": "3d2dd17cc589a70332ab2ac8bfbe904d5ddd1220439be7b8154b38fe4beb61d2",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. All 6 pages."
+  },
+  {
+   "document_id": "meity-oss-policy",
+   "sha256": "489b983624b86f787f301d3d158336abcbdf16545335e8370a21cd009e6b8aa4",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. All 8 pages. Agrees with DPM p245, which refers to it."
+  },
+  {
+   "document_id": "ewaste-rules-2022",
+   "sha256": "d03f8744bc79d67a94b06e1020537e93d15572b0cf1d575cb32b76c89f30a5fb",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. English part searched and rules 2, 3, 8 and 11 read. Agrees with GFR p54."
+  },
+  {
+   "document_id": "ewaste-amend-2024-03",
+   "sha256": "e15a599fd195bc4ad69a5d64134d22366228e2dd0a8d0953d7a76aba175689e0",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. English text read."
+  },
+  {
+   "document_id": "meity-cctv-circular-2026-02",
+   "sha256": "19a2bb4a93a3c8e18b32f3a8f5ab5433390823838dcb1bded5420c9a58b6e679",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "meity-cctv-components-2026-12",
+   "sha256": "71a9a564013199b518aea0e86568e865d68d5de114c40b50ece481dda1a95b1f",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "stqc-cctv-series-2024",
+   "sha256": "0ad1f87923739941872271f29fc2ddcc14b8727be244fbfe7680940a7bab8cb5",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "stqc-cctv-supply-chain-guidance",
+   "sha256": "152fb2a45f5bdb4e4e6e5f5185cfdf0f33b77ebcf8303eb9bfb45ad9040da6c3",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full. No conflict found among the four CCTV papers."
+  },
+  {
+   "document_id": "certin-directions-2022-04",
+   "sha256": "202c2f3953d792dcfb3ecb3634fc82ab75437ee596de89b8d59a211e8e42431f",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Directions and Annexure I (pp 2 to 5) read. Reporting in 6 hours and logs for 180 days agree with the other CERT-In papers."
+  },
+  {
+   "document_id": "certin-audit-policy-2025-07",
+   "sha256": "ad2b9b38d5af8e1c55d450f7122059d65546bf7be904ba5ace59cbd1fcc3bc09",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read pp 14 and 42; rest searched. Yearly audit agrees with the government guidelines."
+  },
+  {
+   "document_id": "certin-govt-security-guidelines",
+   "sha256": "bca0e5b8ac45f20fd5f41977634dbdaf6c0b7d7185feddabda0d8170e1a513d5",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read pp 8 and 24; rest searched for logs, audits, reporting and software parts lists."
+  },
+  {
+   "document_id": "certin-oem-guidelines-2026-06",
+   "sha256": "137d933fe49f9bf0f1e95ccb896873ad56116649469922cbd4a647e270d82b7a",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read pp 7 to 10; rest searched."
+  },
+  {
+   "document_id": "certin-sbom-v2",
+   "sha256": "28aa48f329114d665f8e4f8c4d2f33baf4981e29168a318e6e719c11a5ff5151",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Searched only."
+  },
+  {
+   "document_id": "doe-manpower-floor-2023-06",
+   "sha256": "4c68f443c33101866d9892c71717d6fa0540ae2dac2b06cc20aa01f02f84dfc5",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full; p2 checked on page image."
+  },
+  {
+   "document_id": "doe-manpower-wages-2024-01",
+   "sha256": "5228107f4e447936746b68716cec406083a0b0518883ddb9a06d9f73ab2decc1",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "doe-wages-2026-05",
+   "sha256": "efb2c01304edeff6809d7fd15a59cd20032266c59ec99a770aaec41c54a810db",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full; p3 checked on page image."
+  },
+  {
+   "document_id": "osh-code-2020",
+   "sha256": "9ce8f68b88f725fbce4fadfb45d9ddc3ed7a5f59d92a2ebd3d5bd7ebb1c83891",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Contract labour part read."
+  },
+  {
+   "document_id": "osh-central-rules-2026",
+   "sha256": "e70b1398caedc1f28f0e135bbed9fd942d5435669eeffdef04ef2050b3665fae",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Contract labour rules and list of replaced rules read."
+  },
+  {
+   "document_id": "wages-central-rules-2026",
+   "sha256": "39fd8e7c94ea7515c285f1a5e35fe77697adce4a0f557fe0f1393bb82d9b91aa",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. List of replaced rules and contractor parts read."
+  },
+  {
+   "document_id": "labour-codes-faq-2026-10",
+   "sha256": "f6837ef4696609ccf20221dcf48fc83d135029d313147367c8fe2f9bd72ea90d",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Searched on contract labour and wages."
+  },
+  {
+   "document_id": "dgr-security-guidelines-2021-05",
+   "sha256": "b5f659bfbc08c996ebcf12ca022da2330c7523f874326fa2c5baf53746976e42",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Main text read; p7 checked on page image."
+  },
+  {
+   "document_id": "dgr-security-corrigendum-2021-06",
+   "sha256": "2e603b3f3c4e6108109de538b8f033d25e1908ab6001038e16dbebb5f9e218ec",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Main text read, wage tables sampled; p4 checked on page image."
+  },
+  {
+   "document_id": "doe-cppp-2011-11",
+   "sha256": "6e03ad5daf7f22408830b940e6429652e5af13fac9aa6cd2b439d68618d65ae3",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "doe-cppp-2016-05",
+   "sha256": "68cde8778827e06b86985eff88b35676e87e328551c5f0837461ccd7d0a2e170",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "doe-eproc-2012-03",
+   "sha256": "10c93105917c0f584d80fe5f185acaee387046699441a7f5048fbacffe63f993",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "doe-eproc-2015-01",
+   "sha256": "0cf602bac05a68e7a3e5a33a240d6d0a2f50f37a7655cf787563b0413875780b",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "doe-consultancy-criteria-2026-07",
+   "sha256": "65b2aca822d46567408c20cc1d89282bda6db7f38608c5166c29666369657d75",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Pages 1 to 4 and part of 5 read; the rest repeats the manual."
+  },
+  {
+   "document_id": "doe-consultancy-criteria-corr-2026-09",
+   "sha256": "40c1fcf93be48a440e190025d09d1f5e8f8fea7690bff3b94eed61d0d9cf62c8",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Checked for what it corrects."
+  },
+  {
+   "document_id": "doe-mtd-consultancy-2023",
+   "sha256": "47108be03580a3a874fe3a2448be2fde1a71bb59a28a7613f46601eb33b8b471",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Searched for limits, percentages and repealed Acts; not read in full."
+  },
+  {
+   "document_id": "doe-mtd-ncs-2021",
+   "sha256": "d9d5137e5b2c60bc30c3f3fa4d5ad229be97c9b3a9b56933b32780b016b5ad53",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Searched for limits, percentages and repealed Acts; not read in full."
+  },
+  {
+   "document_id": "doe-works-2025",
+   "sha256": "bfa6a7b80e253594b638119868cea34a3c7ee1135c5744588cb9655dd5955c87",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read pp 72, 89 to 91, 103, 115, 141 and 161; rest searched for values and periods. Works limits agree with GFR pp 30 to 32."
+  },
+  {
+   "document_id": "doe-works-amend-2026-06",
+   "sha256": "8ea11b2d2f01d0ced508b81a85bca3df573cee080df9ddd4526ec79c6aba0c27",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "doe-lcc-2019-01",
+   "sha256": "bac8d3fb99c2384fb994df5b848225ca89181056304d84bf361da25a078364d8",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full, by OCR. Agrees with GFR Rule 136(1)(iii)."
+  },
+  {
+   "document_id": "defence-works-procedure-2020-amend-2026-06",
+   "sha256": "eea669793237e02dd6b04e91c82613a1099ec541ff1e1053241b7ffda00d8db0",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read by OCR; money figures not checked on the page image, and nothing is reported from it."
+  },
+  {
+   "document_id": "qco-protective-textiles-2022",
+   "sha256": "468fec962a71a0b354ace42d060642069a10d69efd89ac95f2623e884a652875",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. English text read in full."
+  },
+  {
+   "document_id": "qco-protective-textiles-2024-09",
+   "sha256": "05f7d4f557eeceb70541f8877bd31f9bb3cdb7204daa3e64847488d6bef9f92d",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. English text read in full."
+  },
+  {
+   "document_id": "qco-footwear-leather-2024-03",
+   "sha256": "720694f0d2988e2f127c9d7d807d33f1fab55e40d43dc3fc810121d881b7bebd",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. English text read in full."
+  },
+  {
+   "document_id": "qco-footwear-rubber-2024-08",
+   "sha256": "388015467b5a9d5bc4eebb55e24b0cb3ca11d58b167e881c4913ceb14476e9b4",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. English text read in full."
+  },
+  {
+   "document_id": "qco-footwear-leather-2026-06",
+   "sha256": "905b16193ac61dc3bf0782dc9b703c035e6b06a1aef23fe054a6f5035bfc1d07",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. English text read in full."
+  },
+  {
+   "document_id": "qco-helmet-police-2023-10",
+   "sha256": "3a0abdaa91b05b1c563706bbaa56f06d9c9b953a59f8c0f8454e99c1b92f4ce3",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. English text read in full."
+  },
+  {
+   "document_id": "qco-transition-2026-06",
+   "sha256": "74747115815219db3f76e0a4efbed9316a531e9f73e2cf4a5af413657509c3ab",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. English text read in full."
+  },
+  {
+   "document_id": "mse-order-2012",
+   "sha256": "0224a8b620132bbf951aac1ffbe02aa6be900c25a252b0ff03210d65c15bf5b4",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full by OCR; PDF p 7 checked against the image. Compared with the 2018 change, both FAQs, DPM, Goods Manual, GFR and GeM terms."
+  },
+  {
+   "document_id": "mse-order-amend-2018",
+   "sha256": "7a987906e53e16f7b92662c5a92f42b8ada724042cfdad8be27c67d7014447b6",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "mse-faq-2022",
+   "sha256": "d63682d19244b4c27809cd78bcba2d1357c86dd28831e420d39cbe3c74474a99",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "mse-faq-2022-03",
+   "sha256": "76578b83ce855218e77d9bfee645483d54eddd08c4d9d29ce4d0428c30aa2ae7",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full by OCR; PDF p 2 checked against the image."
+  },
+  {
+   "document_id": "msmed-act-2006",
+   "sha256": "2ecd1527ad2f91b591c1e4f38ae4b0133e85eb8d4a47179274828b8879115697",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Sections 11 to 21 only (PDF pp 9-10)."
+  },
+  {
+   "document_id": "msmed-amendment-act-2026",
+   "sha256": "b3f0dd79c46e32af3c0e5b497c90d0bfe5d943352b15c664f1b3a40707fde1e2",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "msme-classification-2020-06",
+   "sha256": "e3e6ddbc244b4128fdf017972720b885b40b2804074aa4f6c604801a3331b138",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. English text read in full."
+  },
+  {
+   "document_id": "msme-classification-2025-03",
+   "sha256": "45310e54698781d38330b825f591d6a56611e9f1710fe96cf665631e4f62ad55",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. English text read: PDF p 2 and the 2020 reprint on pp 7-9. Hindi text not read."
+  },
+  {
+   "document_id": "msme-reclassification-2022-10",
+   "sha256": "8897db9664d051e8e7bb1857f33aa0c5057f040f7570ae23fe974298d8ded78a",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "msme-traders-2021-07",
+   "sha256": "1ac4d2bdcc92018459c13e9d5e2ad3b3a142647ef772d5c9ed4056f8f29d37f4",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full by OCR."
+  },
+  {
+   "document_id": "msme-udyam-assist-2023-03",
+   "sha256": "e870f33b79834eb7cfdf73960adc1b697af2e0314abffa0a653a0216129e5b12",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "msme-udyam-nic-2020-12",
+   "sha256": "bc1cee52e8fe2764bc0aa3e100d0dfd623db35480073c60f38a37c7d0b40712c",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full by OCR."
+  },
+  {
+   "document_id": "doe-mse-mii-concurrent-2023-05",
+   "sha256": "e7a10eb205d00beb0bd91ea0d92d2253a51a1ee603ed46470de20e8dcc1dc742",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full by OCR. The 12 against 19 conflict was already recorded; nothing further found."
+  },
+  {
+   "document_id": "doe-startup-2016-07",
+   "sha256": "3154b7ea70d240a2656eb0b505f74375c4d2f6b89197e53c204c55474f60abf3",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. The OM (PDF pp 1-3) and the procurement part of the action plan (pp 17-18). Other pages not read."
+  },
+  {
+   "document_id": "doe-startup-2016-09",
+   "sha256": "f8ae5115bbc317c9ee2b990e54954f37b0761d965000040c0706245e13cf1fd7",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full; checked against the image."
+  },
+  {
+   "document_id": "doe-startup-2017-07",
+   "sha256": "190ffa44d5ca64b7379f79b802cadfa8e4eeade2bed414c5c6c6b342fcae0ff3",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "doe-startup-turnover-2020-06",
+   "sha256": "0a151341294ea0dffc8182dc6e829f6494ea695ea884f024a6a55a872c7677a1",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "startup-definition-2026-02",
+   "sha256": "0abeaeaa40c732e837c5d0604cb13378678e0731eb411c95f644f1970192fe45",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. English text read in full."
+  },
+  {
+   "document_id": "doe-demerged-2023-10",
+   "sha256": "1f3c14cd980ba65b58de6932e9f4c14de58e81f7572dae2ff14f9c72555db559",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full by OCR. No conflict found."
+  },
+  {
+   "document_id": "dpiit-ppp-mii-2024-07",
+   "sha256": "893b59ded228ebc0f800dfbd4bceeaab38f1ae7746fe724df7b43c296e428b0a",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full; the held file has 10 numbered pages of the Order."
+  },
+  {
+   "document_id": "dpiit-ppp-mii-2025-07",
+   "sha256": "6a1652c02bda93a6bf8e831a13bc12a6e84af265614024fbc596ec1d5f854dca",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full. Rs 50 lakh exemption is for scientific and research institutions only."
+  },
+  {
+   "document_id": "dpiit-ppp-mii-faq",
+   "sha256": "97debeb80ec149e9d31e9d923492834bb87966193edf736f7ebf07333e38c426",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full. Agrees with the 2024 Order."
+  },
+  {
+   "document_id": "dpiit-mii-committee-17-2024-11",
+   "sha256": "9ef7659fd00e6e8ab0292d4ff9b2abc83e0b2015e9d83e0e8294c549da079416",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read, except part of PDF p 13. No conflict with the Order found."
+  },
+  {
+   "document_id": "dpiit-mii-grievance-2021-09",
+   "sha256": "38bb5d5bbd87e7e09c97f47c79a7a167db7d4e00b910785bfcf801b9403e663d",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "dpiit-mii-scope-2022-11",
+   "sha256": "eea664a76ac1983cc3737520bebe172730f0f81ee8c26eb56c35da7fe6a5511d",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "dpiit-mii-services-value-2021-03",
+   "sha256": "b13e5628b65f6018354efa4dc61008e335f5eaed9a3626acbb30cb27f5e02af3",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full. Agrees with the FAQ and the telecom order."
+  },
+  {
+   "document_id": "dpiit-uk-class2-2026-07",
+   "sha256": "02257ea83c8ca1169e70e5b50642e78f7d2dff115e7c2ba895598f850cf17b25",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full. Not for Army purchases."
+  },
+  {
+   "document_id": "doe-mii-eligibility-2018-04",
+   "sha256": "3ce57819ecece4ffb1184c586ad9503345f994a3cb72296c213579cf52f36918",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full by OCR."
+  },
+  {
+   "document_id": "dpiit-mii-notified-items",
+   "sha256": "47ecc03a5ae6cd5ceac6ca6666faa5819b896fece3c86986fb29c56eeec576e6",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full. The notifications behind its links were not all held."
+  },
+  {
+   "document_id": "ddp-mii-notification-2020-08",
+   "sha256": "1f8e4fba37ca26023843fead537d7abf2f8ba73c04f4905317d4f9ca1f7b1bd7",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full. 24 items held; the DPIIT list counts 46 with a later notification of 05.10.2020 that was not held."
+  },
+  {
+   "document_id": "mhi-mii-automobile-2020",
+   "sha256": "db0d59137647c3619eb39e347da181ca21d373eabdb6fabea75133aad26b8ae1",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "dpiit-mii-paper-2021-02",
+   "sha256": "e77e08e6e89e431e35d7deeba3d05b2c81389765d79731908412a8a734ae242d",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "dot-mii-2024-10",
+   "sha256": "0d797b6cc301091035eef9a4e08d3e439f98d6449ccfe0c16147a5c1c06b958c",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. English text, PDF pp 13-21."
+  },
+  {
+   "document_id": "meity-mii-mobile-2021-03",
+   "sha256": "73ac00e811570f0c05815d41003beb4de0d7e69cf8868957a4d997b54fd9ce10",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "meity-pppmii-advisory",
+   "sha256": "b29e9228b7099bf74964db5fd8336b3c00880be827d9b1b5a73965bf66703106",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "mhi-mii-boilers-2025-04",
+   "sha256": "182d431983709cd51dc9e490e96ebc8ef4029a4423155baf0aee00031b0b5ef4",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read. Its steel plates and seamless pipes also fall under the steel policy, which adds the melt and pour condition; both can be met together, so not reported as a conflict."
+  },
+  {
+   "document_id": "pharma-mii-devices-2021-02",
+   "sha256": "83b719b5a0c0658b2d2d5141bd1e38c40a54f7970c4285740ec84c52516327be",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Covering order (PDF pp 1-2, by OCR) and item list from p 3, first 80 items. Manufacturers list not read."
+  },
+  {
+   "document_id": "pharma-mii-devices-2021-03",
+   "sha256": "e485f87f8dbd34ce8544237bb0076c14fe6aa539ad11b0d29cf5a57a174a8f1d",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Order and item list, PDF pp 1-3, by OCR. Manufacturers list not read."
+  },
+  {
+   "document_id": "pharma-mii-guidelines-2021-02",
+   "sha256": "a9b6eaba6b81ad8c2d29667391c8d8cd2978fea6dbc6e98693fecd26317f5b25",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full by OCR."
+  },
+  {
+   "document_id": "steel-dmisp-policy-2025-12",
+   "sha256": "c56993f83440898d5a74dda8a6d69e18d43ff2ab8a66983d261fe7c60c65875e",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. English text, PDF pp 32-39 (policy and Appendix A). Appendices B and C and forms after p 39 not read; they concern steel plants."
+  },
+  {
+   "document_id": "steel-dmisp-amend-2026-10",
+   "sha256": "a65811e30bed21749fe842602c431d5d9d3ecba19858a76a52a7557902934353",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. English text read in full."
+  },
+  {
+   "document_id": "textiles-mii-technical-textiles-2019-10",
+   "sha256": "ee199c0ae2860d0dcecfd87451def445f1042b2261d1f0fd49093cfd2c479f6b",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "gem-gtc-4-v129",
+   "sha256": "6e1e97a8f9baf8f5a4b993ba3a422fc17d5ddd8ca193b92609b84678fae8edf8",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full. It adds a position to four recorded conflicts: liquidated-damages-ceiling (p 34: ceiling on the total contract value), performance-security-rate (p 28: up to 5 per cent), performance-security-waiver (p 28: none for direct and L1 purchases, so up to Rs 10 lakh) and force-majeure-periods (p 35: 10 days and 90 days)."
+  },
+  {
+   "document_id": "doe-gem-rule149-2018-01",
+   "sha256": "6eab62e759497dca69ee319e5cbe779f4045155c33d8092ffd30401ee6c0d6d1",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full by OCR."
+  },
+  {
+   "document_id": "doe-gem-automobiles-2022-01",
+   "sha256": "0fbd2a9d2a366f18fa2965c0770bd2b22a74ad8114461580c4db4e1b04351e62",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read; the enclosed OM is a poor scan. Agrees with GFR Rule 149(i) note, DPM para 5.2.1(a)(iv) and GeM terms."
+  },
+  {
+   "document_id": "doe-pbp-2022-09",
+   "sha256": "e796d198bc0f734f93252f0b2a3f83f6ea53031de04658de2324e15c4427108f",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full by OCR. The one-year trial has run out on its terms, but the 2024 Goods Manual (p 141) and GeM terms (p 52) still provide for it."
+  },
+  {
+   "document_id": "doe-pbp-2023-01",
+   "sha256": "c4904be7d169a2fdaa2316b4a76c0f8c50a0ea0424428321b6e15a163f91970b",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "doe-award-details-2023-10",
+   "sha256": "78d032f725292ebdfcb88e7b303a3e5d93613577008554b66bdff5025019ff5f",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full. Goods Manual p 203 agrees."
+  },
+  {
+   "document_id": "doe-gem-outside-2021-06",
+   "sha256": "3a828d3bb75834859e597fee8e24cdaddb36d640e4b80cc492a92e7407abaaff",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full by OCR. Conflict with DPM already recorded."
+  },
+  {
+   "document_id": "doe-gem-scogem-2020-02",
+   "sha256": "e1bfa0b3572140fffe3ec94ca1c3cea80b9fa601faf93f7797a4397e8c8de5a8",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full. DPM p 85 and Goods Manual p 140 agree."
+  },
+  {
+   "document_id": "doe-scientific-2024-05",
+   "sha256": "731d1b3892b7bb015d8d715b4233e8498b40966632b7e439776ba6f038c093f5",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. PDF p 1 and part of p 2 read; limits taken from the 2025 OM that changes them."
+  },
+  {
+   "document_id": "doe-scientific-2024-07",
+   "sha256": "0320b3b92d0d4296c5e0b75c9994d7f76c8ea19baf85b8f0aaad0389a8e46191",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read by OCR. The CSIR letter (pp 1-3) applies to CSIR only."
+  },
+  {
+   "document_id": "doe-scientific-2025-06",
+   "sha256": "c0bafdde1095f6dca3887ed6c7c88889c306994309a22757cdce2dd542401fa1",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. OM (PDF pp 2-3) checked against the images. The registry note says it is not for the Army; para 2(x) names institutes under any ministry, so see research-equipment-outside-gem."
+  },
+  {
+   "document_id": "doe-gem-payment-2020-01",
+   "sha256": "8f022de229ccf562068d5161e9502b6d881989670b86d46853f9ba11defe08e7",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full by OCR; PDF p 6 checked against the image."
+  },
+  {
+   "document_id": "doe-gem-payment-2020-12",
+   "sha256": "27dcbd58778b1855e298a442cea07b5e7a76f4b1f9f30bacdab8e7b75e1abcf6",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared by topic with the other current rules on the same subject. Read in full."
+  },
+  {
+   "document_id": "dfpr-2024",
+   "sha256": "7fcbe7283f66175422d79cf005e49e6007ad6ae156bbf217d66a36f3d47c0fad",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-mtd-goods-2021",
+   "sha256": "0ed86df24d2e6350bc850a462d8c301b502e9b1d8f6544331bc0a2b87f2f041c",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-mtd-ncs-2021",
+   "sha256": "d9d5137e5b2c60bc30c3f3fa4d5ad229be97c9b3a9b56933b32780b016b5ad53",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-mtd-consultancy-2023",
+   "sha256": "47108be03580a3a874fe3a2448be2fde1a71bb59a28a7613f46601eb33b8b471",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-startup-2016-07",
+   "sha256": "3154b7ea70d240a2656eb0b505f74375c4d2f6b89197e53c204c55474f60abf3",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "mod-echs-alc-drugs-2025-04",
+   "sha256": "4f686102b8506398a6c6bf499b45cf39e0257f2408ee4ca6161324ca0656769d",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "cabsec-gte-portal-2022-05",
+   "sha256": "e88959520d34b391a01fe758102eb1e58254974e96c8e28df3ced85965c6f139",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-gte-recommendations-2023",
+   "sha256": "69619e5374d2e0d989d9a713c2fe80ab2da7d7e6ba187d7c7ba0d8dece6cf82d",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "dpiit-mii-grievance-2021-09",
+   "sha256": "38bb5d5bbd87e7e09c97f47c79a7a167db7d4e00b910785bfcf801b9403e663d",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "dpiit-land-border-format-2023-04",
+   "sha256": "9b1971cc089196aae1c77244ddab2b3367ddee827e9c2072efc4c6a3fe01313e",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "steel-dmisp-policy-2025-12",
+   "sha256": "c56993f83440898d5a74dda8a6d69e18d43ff2ab8a66983d261fe7c60c65875e",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "pharma-mii-devices-2021-02",
+   "sha256": "83b719b5a0c0658b2d2d5141bd1e38c40a54f7970c4285740ec84c52516327be",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "certin-audit-policy-2025-07",
+   "sha256": "ad2b9b38d5af8e1c55d450f7122059d65546bf7be904ba5ace59cbd1fcc3bc09",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "meity-cloud-empanelment-2026-07",
+   "sha256": "ee4457332e7d1e2c7a8127c9a0a946c719090de93b1610b7033cd4c63e312349",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "meity-cctv-components-2026-12",
+   "sha256": "71a9a564013199b518aea0e86568e865d68d5de114c40b50ece481dda1a95b1f",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "ewaste-rules-2022",
+   "sha256": "d03f8744bc79d67a94b06e1020537e93d15572b0cf1d575cb32b76c89f30a5fb",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "osh-code-2020",
+   "sha256": "9ce8f68b88f725fbce4fadfb45d9ddc3ed7a5f59d92a2ebd3d5bd7ebb1c83891",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "osh-central-rules-2026",
+   "sha256": "e70b1398caedc1f28f0e135bbed9fd942d5435669eeffdef04ef2050b3665fae",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "wages-central-rules-2026",
+   "sha256": "39fd8e7c94ea7515c285f1a5e35fe77697adce4a0f557fe0f1393bb82d9b91aa",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "cvc-cte-intensive-exam-2022",
+   "sha256": "fccdd677445fa998f37456f2ce7d3a71a5006def24bad59af72d2b9fd5d0f7db",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "cvc-master-circulars-2026",
+   "sha256": "8890ecf4ba25e1142e5ae54ac8810f93836b44c8ebeab0dc83b0462c369c1015",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-scientific-2024-07",
+   "sha256": "0320b3b92d0d4296c5e0b75c9994d7f76c8ea19baf85b8f0aaad0389a8e46191",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "cvc-ip-sop-2023-06",
+   "sha256": "d1266021d3bce199286831f7454765070e56619b67d578acceffc7807ff316ce",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-appraisal-2016-08",
+   "sha256": "62a1e84e731a6579e74a436bb4575c3b2d7399ec631b0164ee699874ad7c01b7",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
+  },
+  {
+   "document_id": "doe-mtd-goods-2021",
+   "sha256": "0ed86df24d2e6350bc850a462d8c301b502e9b1d8f6544331bc0a2b87f2f041c",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Searched by topic (bid and performance security, debarment, Make in India, MSE, arbitration) and compared with the Goods Manual and GFR; not read in full."
+  },
+  {
+   "document_id": "doe-standards-2020-05",
+   "sha256": "980ae3725761deb1706a9fb860557de403ce02571c4d9b985e739544e3c6eff5",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Read in full; compared with GFR Rule 144(iii) and DPM para on specifications."
+  },
+  {
+   "document_id": "doe-hospitality-2017-10",
+   "sha256": "a4c75186bd5d288be553242b8018dad9d91fc7d19ba2dd68f85c5f9c0d9af7ff",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Read in full; DPM Vol. II p 124 also makes the buyer pay for inspection travel."
+  },
+  {
+   "document_id": "doe-prepaid-electricity-2021-07",
+   "sha256": "e2c1d328b0922a286d87dea45c291dfef60037af6a7860fcf5e2ffdfacc0e781",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Read in full; no other current rule on prepaid electricity found by word search in DPM, DFPDS and DFPM."
+  },
+  {
+   "document_id": "doe-bee-star-2013-01",
+   "sha256": "c97c6f707090c0f945d24d6460a09eb0ddd649d9e65e9c6c940ddc388e343a62",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Read in full; no other star rating rule found by word search in DPM, DFPDS and DFPM."
+  },
+  {
+   "document_id": "mod-desw-dgr-powers-2018-05",
+   "sha256": "5d3407a49437d23fe0d314c3406672c2a20ab376f39af002fb8a6bd89ed523e6",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared with DFPDS 2026 PDF p 43 note 4, which keeps it in use."
+  },
+  {
+   "document_id": "mod-echs-alc-drugs-2025-04",
+   "sha256": "4f686102b8506398a6c6bf499b45cf39e0257f2408ee4ca6161324ca0656769d",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Main letters compared with DFPDS 2026 Schedule 24 (PDF pp 62-63); enclosures not compared."
+  },
+  {
+   "document_id": "doe-conferences-2018-05",
+   "sha256": "c3808dcbc8b776b00502b4f14907ee3b04473dc2ef7acb18ff483e83adab276f",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared with DFPDS 2026 Sub-Schedule 19.1 (PDF p 49), whose note 5 applies it."
+  },
+  {
+   "document_id": "doe-vehicle-scrapping-2022-12",
+   "sha256": "d9257a3b213a375bc113909751e733770f1a3b0babf490ca9b565c2dc51e0ae9",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Read in full; compared by word search with DPM, and with DFPDS Sub-Schedules 22.8 and 22.9 (PDF p 59)."
+  },
+  {
+   "document_id": "mod-echs-2019-07",
+   "sha256": "381c6f6d77d7c8eed93f8c36613b18f68037aeeb51da354cf73f8e000f563c62",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Read in full from unverified OCR."
+  },
+  {
+   "document_id": "mod-echs-2019-07",
+   "sha256": "381c6f6d77d7c8eed93f8c36613b18f68037aeeb51da354cf73f8e000f563c62",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Read in full from unverified OCR; compared with DFPDS 2026 Schedule 24 (PDF p 63) and the ECHS medicine letters."
+  },
+  {
+   "document_id": "mod-echs-na-medicines-2022-03",
+   "sha256": "4d06d5903f4bceb7bbdc154761d7f83287fbc6c3d304995807fdb50fff17abf2",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Read in full from unverified OCR."
+  },
+  {
+   "document_id": "mod-echs-na-medicines-2022-03",
+   "sha256": "4d06d5903f4bceb7bbdc154761d7f83287fbc6c3d304995807fdb50fff17abf2",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Read in full from unverified OCR; compared with DFPDS 2026 Schedule 24 (PDF p 63) and the ECHS medicine letters."
+  }
+ ]
+}

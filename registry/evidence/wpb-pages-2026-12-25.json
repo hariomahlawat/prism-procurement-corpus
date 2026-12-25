@@ -1,0 +1,1471 @@
+{
+ "schema_version": 1,
+ "date": "2026-12-25",
+ "assessor": "automated research agents; not an independent review",
+ "note": "What was seen on the pages of the documents added in work package B, and where a fact about an older record came from. No publisher text is copied.",
+ "documents": [
+  {
+   "document_id": "cabsec-gte-portal-2022-05",
+   "sha256": "e88959520d34b391a01fe758102eb1e58254974e96c8e28df3ced85965c6f139",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "CSIR letter dated 26/07/2022"
+    },
+    {
+     "page": 3,
+     "what_was_seen": "D.O. letter of Secretary (Coordination) dated 2 May 2022"
+    }
+   ]
+  },
+  {
+   "document_id": "cag-army-11-2024-press",
+   "sha256": "81395e1b32ef5c274998c8a296bfb7d035e01b31257a5a034c7d3ab2e7c31b54",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Heading and date 17 December 2024"
+    },
+    {
+     "page": 4,
+     "what_was_seen": "Item 7: Rs 8,400 against Rs 4,500, extra Rs 80.72 lakh (page viewed as image)"
+    }
+   ]
+  },
+  {
+   "document_id": "cag-army-13-2018-press",
+   "sha256": "4f91522d0033979ff5305301b889d771438b71e0e2bc05ee9bcc73c10a34089e",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Heading, date 07 August 2018, para 2.1"
+    },
+    {
+     "page": 2,
+     "what_was_seen": "Para 2.2, Rs 4.56 crore"
+    }
+   ]
+  },
+  {
+   "document_id": "cag-army-16-2019-press",
+   "sha256": "9e95cef6a0c66b2e227bbbbaa8572c485ec3d890732a2c361ab2b5e28deb4247",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Date 03 February 2020 and Chapter 2 summary"
+    },
+    {
+     "page": 2,
+     "what_was_seen": "Banned ammunition, Rs 39.04 crore"
+    }
+   ]
+  },
+  {
+   "document_id": "cag-army-36-2016",
+   "sha256": "e083db08e48734b9c19ad444f56d0f4aa4615c391551a17d1f071e3597b45256",
+   "seen": [
+    {
+     "page": 2,
+     "what_was_seen": "Title page: report number, subject, year ended March 2016"
+    },
+    {
+     "page": 48,
+     "what_was_seen": "Para 4.1.2 delays of 725 to 2,551 days; para 4.1.3 15,240 overdue indents"
+    },
+    {
+     "page": 53,
+     "what_was_seen": "Para 4.5 spares list, Rs 1,400.85 crore contract (page viewed as image)"
+    }
+   ]
+  },
+  {
+   "document_id": "cag-army-38-2016",
+   "sha256": "1749be1a11c417b0e4f81328cf9057eb64fb5b0747d0504e16286d569201d98d",
+   "seen": [
+    {
+     "page": 59,
+     "what_was_seen": "Para 5.1.3: procurement officer also vigilance officer"
+    }
+   ]
+  },
+  {
+   "document_id": "certin-audit-policy-2025-07",
+   "sha256": "ad2b9b38d5af8e1c55d450f7122059d65546bf7be904ba5ace59cbd1fcc3bc09",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Version and date"
+    }
+   ]
+  },
+  {
+   "document_id": "certin-directions-2022-04",
+   "sha256": "202c2f3953d792dcfb3ecb3634fc82ab75437ee596de89b8d59a211e8e42431f",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Number and date"
+    },
+    {
+     "page": 2,
+     "what_was_seen": "6-hour reporting"
+    },
+    {
+     "page": 3,
+     "what_was_seen": "180-day logs"
+    }
+   ]
+  },
+  {
+   "document_id": "certin-govt-security-guidelines",
+   "sha256": "bca0e5b8ac45f20fd5f41977634dbdaf6c0b7d7185feddabda0d8170e1a513d5",
+   "seen": [
+    {
+     "page": 24,
+     "what_was_seen": "Section 8, third party access and outsourcing"
+    }
+   ]
+  },
+  {
+   "document_id": "certin-oem-guidelines-2026-06",
+   "sha256": "137d933fe49f9bf0f1e95ccb896873ad56116649469922cbd4a647e270d82b7a",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Version and date"
+    },
+    {
+     "page": 2,
+     "what_was_seen": "Scope"
+    }
+   ]
+  },
+  {
+   "document_id": "cvc-cte-intensive-exam-2022",
+   "sha256": "fccdd677445fa998f37456f2ce7d3a71a5006def24bad59af72d2b9fd5d0f7db",
+   "seen": [
+    {
+     "page": 2,
+     "what_was_seen": "Number 021/VGL/032, date 05.09.2022, Circular 19/09/22 (viewed as image; digits of the number are faint)"
+    },
+    {
+     "page": 10,
+     "what_was_seen": "Reporting limits by type of contract (viewed as image)"
+    },
+    {
+     "page": 12,
+     "what_was_seen": "Para (i): nomination, single tender, OEM and PAC contracts to be reported"
+    },
+    {
+     "page": 35,
+     "what_was_seen": "Time schedule for reports and replies"
+    },
+    {
+     "page": 42,
+     "what_was_seen": "List of documents kept ready for inspection"
+    }
+   ]
+  },
+  {
+   "document_id": "cvc-ip-sop-2021-06",
+   "sha256": "34392c0c0f536dbd6cae99941ca92be2f8ec412d05a5543a048cf6f1abc8491b",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Education Ministry memorandum enclosing the circular"
+    },
+    {
+     "page": 3,
+     "what_was_seen": "Number 015/VGL/091, 03.06.2021, Circular 06/05/21; supersedes 02/01/2017"
+    }
+   ]
+  },
+  {
+   "document_id": "cvc-ip-sop-2023-06",
+   "sha256": "d1266021d3bce199286831f7454765070e56619b67d578acceffc7807ff316ce",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Number 015/VGL/091, date 14.06.2023, Circular 04/06/23, supersession of 05/01/22 (viewed as image)"
+    },
+    {
+     "page": 4,
+     "what_was_seen": "Para 2.6: IEM role advisory, advice not binding (OCR)"
+    },
+    {
+     "page": 8,
+     "what_was_seen": "Mediation by IEMs, not more than five meetings (OCR)"
+    }
+   ]
+  },
+  {
+   "document_id": "ddp-mii-notification-2020-08",
+   "sha256": "1f8e4fba37ca26023843fead537d7abf2f8ba73c04f4905317d4f9ca1f7b1bd7",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Number, date and supersession clause"
+    },
+    {
+     "page": 2,
+     "what_was_seen": "Item table"
+    }
+   ]
+  },
+  {
+   "document_id": "defence-works-procedure-2020-amend-2026-06",
+   "sha256": "eea669793237e02dd6b04e91c82613a1099ec541ff1e1053241b7ffda00d8db0",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "DGDE covering letter, File 751/20/L/DE/Misc/10 Vol-V, handwritten day appears to be 17, July 2026"
+    },
+    {
+     "page": 2,
+     "what_was_seen": "MoD D(Lands) ID 369/SO(II)/D(Lands)/2022 (Pt-2) dated 07.07.2026"
+    },
+    {
+     "page": 3,
+     "what_was_seen": "MoD letter dated 24 June 2026; sanction of the President; para 2 effective from date of issue; para 3 continuation of MoD ID 231(7)/2025/DFPDS/Budget-II dated 03.06.2026"
+    },
+    {
+     "page": 5,
+     "what_was_seen": "Appendix D, Rs lakh, order: without IFA authorised/special, with IFA authorised/special. COAS 500/40/15000/600; QMG -/-/9000/450; GOC-in-C 300/10/10000/500; Corps or Area Cdr and Cat A Comdt (Lt Gen) 150/6/5000/225; Div Cdr and equivalents 100/2/3000/150; Stn Cdr of rank Brig, Bde, RR Sectors 30/1/1000/50; CO/OC below Brig 10/1/250/15"
+    },
+    {
+     "page": 6,
+     "what_was_seen": "Notes: no splitting. A project with authorised and special works goes to the CFA for special works when the special items together exceed the first CFA's power for special items (note 5). RR Force revenue works limit"
+    },
+    {
+     "page": 7,
+     "what_was_seen": "Appendix J demolition, Rs lakh: COAS 1500, CISC 1200, GOC-in-C 750, Corps/Area/Cat A (Lt Gen) 500; Integrated Finance concurrence needed"
+    },
+    {
+     "page": 8,
+     "what_was_seen": "blank"
+    }
+   ]
+  },
+  {
+   "document_id": "dfpds-2021",
+   "seen": [
+    {
+     "page": "echs-financial-instructions-2022-23 p 2",
+     "what_was_seen": "MoD (Finance) letter No. 231(7)/2020/DFPDS/Budget-II dated 07 Sep 2021"
+    }
+   ]
+  },
+  {
+   "document_id": "dfpds-2026",
+   "seen": [
+    {
+     "page": 12,
+     "what_was_seen": "F No 231(7)/2026/DFPDS Desk/Bud-II, 02/06/2026; paras 1, 3, 4"
+    }
+   ]
+  },
+  {
+   "document_id": "dfpm-2015",
+   "seen": [
+    {
+     "page": "dfpm-2026 p 8",
+     "what_was_seen": "Office Order CoordA-103 dated 20.04.2015"
+    }
+   ]
+  },
+  {
+   "document_id": "dfpm-2018",
+   "seen": [
+    {
+     "page": "dfpm-2026 p 8",
+     "what_was_seen": "partially amended November 2018"
+    }
+   ]
+  },
+  {
+   "document_id": "dfpm-2026",
+   "seen": [
+    {
+     "page": 8,
+     "what_was_seen": "F No 231(7)/2026/DFPM/Bud-II, 05.11.2026; supersedes DFPM-2015/18 from 21.12.2026"
+    }
+   ]
+  },
+  {
+   "document_id": "dgr-security-corrigendum-2021-06",
+   "sha256": "2e603b3f3c4e6108109de538b8f033d25e1908ab6001038e16dbebb5f9e218ec",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Number and date read on page image"
+    },
+    {
+     "page": 3,
+     "what_was_seen": "Paras 10, 11(c) and 12 read on page image"
+    }
+   ]
+  },
+  {
+   "document_id": "dgr-security-guidelines-2012-07",
+   "sha256": "0e2a4e399c983268509dae8113dd2517c93459649a5f26ef678385820ace178b",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Number and date"
+    }
+   ]
+  },
+  {
+   "document_id": "dgr-security-guidelines-2013-01",
+   "sha256": "9dc3ff1fbe78fcb6c380914a4d1c144fe630e60e7011829f3ce857f760d776f3",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Number, date and amendment note"
+    }
+   ]
+  },
+  {
+   "document_id": "dgr-security-guidelines-2021-05",
+   "sha256": "b5f659bfbc08c996ebcf12ca022da2330c7523f874326fa2c5baf53746976e42",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Number, date and supersession read on page image"
+    },
+    {
+     "page": 7,
+     "what_was_seen": "Contract process"
+    },
+    {
+     "page": 8,
+     "what_was_seen": "Service charge limit"
+    }
+   ]
+  },
+  {
+   "document_id": "doe-conferences-2018-05",
+   "sha256": "c3808dcbc8b776b00502b4f14907ee3b04473dc2ef7acb18ff483e83adab276f",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "No.19(36)/E.Coord/2018, 30th May 2018; only proposals above Rs 40 lakh go to the Department of Expenditure"
+    },
+    {
+     "page": 2,
+     "what_was_seen": "Para 4: domestic proposals up to Rs 40 lakh decided by the Ministry with its Financial Adviser; proposals to be sent one month ahead"
+    },
+    {
+     "page": 3,
+     "what_was_seen": "Five-star hotels banned with stated exceptions; no ex post facto approval; six earlier OMs superseded; immediate effect; signed 30/5/18"
+    }
+   ]
+  },
+  {
+   "document_id": "doe-gem-automobiles-2022-01",
+   "sha256": "0fbd2a9d2a366f18fa2965c0770bd2b22a74ad8114461580c4db4e1b04351e62",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "MHA U.O. note dated 21.01.2022 forwarding the OM"
+    },
+    {
+     "page": 2,
+     "what_was_seen": "OM No.F.6/17/2021-PPD dated 18 January 2022 to CEO GeM: no ceiling limit for automobiles"
+    }
+   ]
+  },
+  {
+   "document_id": "doe-gfr-2017-om-2017-03",
+   "sha256": "5212dd6a602cf0f6ba877e851336da9f08986e4890758afec8ede5e5ceb1f8ca",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "F.No.14(3)/2015-EII(A), dated 8th March 2017; rules take effect with immediate effect; apply to autonomous bodies unless their bye-laws provide separate approved rules"
+    }
+   ]
+  },
+  {
+   "document_id": "doe-gfr-contingency-fund-2022-05",
+   "sha256": "8c0f45575102d9d4a4076487397c1f2f7e72c14cde5b2cfcb39ed0dc2c967207",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "F.No.08(18)/2021-E.IIA dated 6 May 2022"
+    }
+   ]
+  },
+  {
+   "document_id": "doe-gte-recommendations-2023",
+   "sha256": "69619e5374d2e0d989d9a713c2fe80ab2da7d7e6ba187d7c7ba0d8dece6cf82d",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "CSIR letter 17/07/2023 listing the eight OMs"
+    },
+    {
+     "page": 4,
+     "what_was_seen": "Cabinet Secretariat I.D. 213/2/1/2020-CA.IV(Vol. XVIII) dated 19 January 2023"
+    },
+    {
+     "page": 10,
+     "what_was_seen": "I.D. dated 3 March 2023: five years of purchases, 30 September date"
+    },
+    {
+     "page": 20,
+     "what_was_seen": "OM dated 12.07.2023"
+    }
+   ]
+  },
+  {
+   "document_id": "doe-gte-research-2021-01",
+   "sha256": "4094196040c342c900a902ed8a16132702dcffaced6cf2a92920aca3a2da30cc",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "No. F.20/45/2020-PPD dated 8 January 2021"
+    }
+   ]
+  },
+  {
+   "document_id": "doe-gte-semiconductor-2022-04",
+   "sha256": "cfeae2b2c620a0b644324ac626ec28e22474784de9b7c90af6313fb164623eb3",
+   "seen": [
+    {
+     "page": 2,
+     "what_was_seen": "OM dated 01.04.2022; approval by Secretary concerned; one year"
+    }
+   ]
+  },
+  {
+   "document_id": "doe-gte-spares-2020-10",
+   "sha256": "93acd861af64a9d28738087a1568c388738487450cd183fe64f85470ac0b1630",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "CSIR forwarding letter, November 2020"
+    },
+    {
+     "page": 2,
+     "what_was_seen": "No. F.12/17/2019-PPD dated 29th October 2020, para 3"
+    }
+   ]
+  },
+  {
+   "document_id": "doe-vehicle-scrapping-2022-12",
+   "sha256": "d9257a3b213a375bc113909751e733770f1a3b0babf490ca9b565c2dc51e0ae9",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "No.01(18)/2022-E.II(A) dated 09.12.2022, paras 3 to 5"
+    }
+   ]
+  },
+  {
+   "document_id": "dot-mii-2018-08",
+   "sha256": "d97ed6a642c43c315ea6a355da6b921e66d1e9678f3ab43d4b7abcb65bdddaeb",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Number and date"
+    }
+   ]
+  },
+  {
+   "document_id": "dot-mii-2021-08",
+   "sha256": "ab22e759a3fc371834c792fd7ba58187bd0fdd67c918807308a034c7a4087be7",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Number and date"
+    }
+   ]
+  },
+  {
+   "document_id": "dot-mii-2024-10",
+   "sha256": "0d797b6cc301091035eef9a4e08d3e439f98d6449ccfe0c16147a5c1c06b958c",
+   "seen": [
+    {
+     "page": 13,
+     "what_was_seen": "Number, date and supersession"
+    },
+    {
+     "page": 14,
+     "what_was_seen": "Item table with HSN codes"
+    }
+   ]
+  },
+  {
+   "document_id": "dot-trusted-sources-2021-03",
+   "sha256": "d95b0eacbdeda3ac50ed2d5acc74e5467ceaebe6fe8f8200b06d47f65266a261",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Number, date and addressees"
+    },
+    {
+     "page": 2,
+     "what_was_seen": "Duties from 15 June 2021"
+    }
+   ]
+  },
+  {
+   "document_id": "dpiit-land-border-format-2023-04",
+   "sha256": "9b1971cc089196aae1c77244ddab2b3367ddee827e9c2072efc4c6a3fe01313e",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Number, handwritten day 28 and subject read on page image"
+    }
+   ]
+  },
+  {
+   "document_id": "dpiit-mii-committee-16-2024-04",
+   "sha256": "9041651d1ec5ab0c9b9130090bf29784a35f1f8d2d49b6ec63c252169dd1e4e9",
+   "seen": [
+    {
+     "page": 4,
+     "what_was_seen": "Remark on Department of Military Affairs"
+    }
+   ]
+  },
+  {
+   "document_id": "dpiit-mii-committee-17-2024-11",
+   "sha256": "9ef7659fd00e6e8ab0292d4ff9b2abc83e0b2015e9d83e0e8294c549da079416",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Meeting and OM dates"
+    },
+    {
+     "page": 4,
+     "what_was_seen": "Advice to nodal ministries"
+    }
+   ]
+  },
+  {
+   "document_id": "dpiit-mii-grievance-2021-09",
+   "sha256": "38bb5d5bbd87e7e09c97f47c79a7a167db7d4e00b910785bfcf801b9403e663d",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Date and subject"
+    }
+   ]
+  },
+  {
+   "document_id": "dpiit-mii-notified-items",
+   "sha256": "47ecc03a5ae6cd5ceac6ca6666faa5819b896fece3c86986fb29c56eeec576e6",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Table of ministries, item counts and dates"
+    },
+    {
+     "page": 2,
+     "what_was_seen": "Remaining ministries"
+    }
+   ]
+  },
+  {
+   "document_id": "dpiit-mii-paper-2021-02",
+   "sha256": "e77e08e6e89e431e35d7deeba3d05b2c81389765d79731908412a8a734ae242d",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Number, handwritten day, table and effect read on page image"
+    }
+   ]
+  },
+  {
+   "document_id": "dpiit-mii-scope-2022-11",
+   "sha256": "eea664a76ac1983cc3737520bebe172730f0f81ee8c26eb56c35da7fe6a5511d",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Number, date and clarification"
+    }
+   ]
+  },
+  {
+   "document_id": "dpiit-mii-services-value-2021-03",
+   "sha256": "b13e5628b65f6018354efa4dc61008e335f5eaed9a3626acbb30cb27f5e02af3",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Full text read on page image"
+    }
+   ]
+  },
+  {
+   "document_id": "dpiit-ppp-mii-2024-07",
+   "sha256": "39cd7b3ea841d0e3c948ca577d860afc402b09c8401f37659798f9ec3b5de114",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Number, date and local content notes read on page image"
+    },
+    {
+     "page": 3,
+     "what_was_seen": "New paras 2A and 3.1 read on page image"
+    }
+   ]
+  },
+  {
+   "document_id": "dpiit-ppp-mii-faq",
+   "sha256": "3fdc535bda8a56facad41fd4bd9738fda222f1bd0e4cff11cff1577aec3d1725",
+   "seen": [
+    {
+     "page": 3,
+     "what_was_seen": "Q7, non-local suppliers"
+    },
+    {
+     "page": 4,
+     "what_was_seen": "Q8 to Q10"
+    },
+    {
+     "page": 5,
+     "what_was_seen": "Q11 and Q13"
+    },
+    {
+     "page": 6,
+     "what_was_seen": "Q14"
+    }
+   ]
+  },
+  {
+   "document_id": "dpiit-uk-class2-2026-07",
+   "sha256": "02257ea83c8ca1169e70e5b50642e78f7d2dff115e7c2ba895598f850cf17b25",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Number, date and scope"
+    },
+    {
+     "page": 3,
+     "what_was_seen": "20% UK content test"
+    }
+   ]
+  },
+  {
+   "document_id": "dpm-2025-vol1",
+   "seen": [
+    {
+     "page": "Vol I p 4",
+     "what_was_seen": "No. MoD(Fin)/12(1)/Bud-I/2025, 14.10.2025; effective 01.11.2025"
+    }
+   ]
+  },
+  {
+   "document_id": "dpm-2025-vol2",
+   "seen": [
+    {
+     "page": "Vol I p 4",
+     "what_was_seen": "No. MoD(Fin)/12(1)/Bud-I/2025, 14.10.2025; effective 01.11.2025"
+    }
+   ]
+  },
+  {
+   "document_id": "echs-financial-instructions-2022-23",
+   "sha256": "eed35e9817a665aa2bdd69b0c9f7228f2c8c174a217a2a7ae179c9d227cba3a5",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "25 Mar 2022 (day handwritten); references DFPDS 2016, Schedule 24 of ASP of DFPDS 2021, DPM 2009"
+    },
+    {
+     "page": 2,
+     "what_was_seen": "Para 5: MoD (Finance) letter No. 231(7)/2020/DFPDS/Budget-II dated 07 Sep 2021"
+    },
+    {
+     "page": 3,
+     "what_was_seen": "MoD letter of 09 Jul 2019 used for online medical bills; 04 Aug 2014 letter for manual bills and ALC medicine"
+    },
+    {
+     "page": 33,
+     "what_was_seen": "CGDA IFA Wing letter dated 14.02.2017 seen at low resolution"
+    }
+   ]
+  },
+  {
+   "document_id": "ewaste-amend-2024-03",
+   "sha256": "e15a599fd195bc4ad69a5d64134d22366228e2dd0a8d0953d7a76aba175689e0",
+   "seen": [
+    {
+     "page": 2,
+     "what_was_seen": "Full text"
+    }
+   ]
+  },
+  {
+   "document_id": "ewaste-rules-2022",
+   "sha256": "d03f8744bc79d67a94b06e1020537e93d15572b0cf1d575cb32b76c89f30a5fb",
+   "seen": [
+    {
+     "page": 21,
+     "what_was_seen": "Start date and bulk consumer definition"
+    },
+    {
+     "page": 24,
+     "what_was_seen": "Rule 8"
+    },
+    {
+     "page": 28,
+     "what_was_seen": "Defence equipment exemption"
+    }
+   ]
+  },
+  {
+   "document_id": "gem-handbook",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "GeM Handbook, July 2018"
+    }
+   ]
+  },
+  {
+   "document_id": "gem-im-buyer-manual-2018",
+   "sha256": "eae5683f136443f42df30b8c1a363c6dd5aa5ad6efe91073ab8ba466437e5cdb",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "GeM/2018/IM-Manual-Buyer/2.0"
+    }
+   ]
+  },
+  {
+   "document_id": "gfr-2017",
+   "sha256": "3f0ba7da7c89afeaeff68c334dad3737ec316105a15bd44695758c7b79668041",
+   "seen": [
+    {
+     "page": 2,
+     "what_was_seen": "Preface signed by Finance Secretary, dated 11th February, 2017"
+    },
+    {
+     "page": 44,
+     "what_was_seen": "Rule 158 refers to Rules 154, 155 and 156(1) and to powers in Rule 147"
+    },
+    {
+     "page": 56,
+     "what_was_seen": "Rule 206 refers to Rule 135 to Rule 176"
+    }
+   ]
+  },
+  {
+   "document_id": "gfr-2017-consolidated-2023-01",
+   "sha256": "4e0ef53c601f902819fc592f8f7f0efe2d345a8d838d31fa4ceba1faf9db4b07",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Edition text and listing date read; Rules 135-206 text searched for each change recorded in gfr_unfootnoted_changes.json"
+    }
+   ]
+  },
+  {
+   "document_id": "gfr-2017-consolidated-2023-07",
+   "sha256": "8a1e139261460082897ab2f8f63810b1b5f17d5186606779de1aca55c02d9eb5",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Edition text and listing date read; Rules 135-206 text searched for each change recorded in gfr_unfootnoted_changes.json"
+    }
+   ]
+  },
+  {
+   "document_id": "gfr-2017-consolidated-2023-12",
+   "sha256": "cfd2bd2ac66a9d697fa7a57df7fa59977ccde8445fad8676947c0ba89beb5f84",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Edition text and listing date read; Rules 135-206 text searched for each change recorded in gfr_unfootnoted_changes.json"
+    }
+   ]
+  },
+  {
+   "document_id": "gfr-2017-consolidated-2024-07",
+   "sha256": "9a705ae712470d44b062ebbe91467b00e3b7a5e28a6b8dc3991998fd4370c9c7",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Edition text and listing date read; Rules 135-206 text searched for each change recorded in gfr_unfootnoted_changes.json"
+    }
+   ]
+  },
+  {
+   "document_id": "gfr-2017-consolidated-2025-01",
+   "sha256": "f84f108e2a52fa4766ea08c89b330aef7d6050b2e79a0861679e0d6c2eb6ccac",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Edition text and listing date read; Rules 135-206 text searched for each change recorded in gfr_unfootnoted_changes.json"
+    }
+   ]
+  },
+  {
+   "document_id": "gfr-2017-consolidated-2025-07",
+   "sha256": "91e5fb4fdc15ea9e2ab08a8ecf4fe57869666f24cc858aa7c0bf3f9c5144ea7b",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Edition text and listing date read; Rules 135-206 text searched for each change recorded in gfr_unfootnoted_changes.json"
+    }
+   ]
+  },
+  {
+   "document_id": "india-uk-ceta-annex-15a",
+   "sha256": "46301259ed0ff8dbf3d0aaf5c5a53716470921de9c1a5684a5fe31b9fce7dd4d",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Entity list, no Ministry of Defence"
+    },
+    {
+     "page": 12,
+     "what_was_seen": "Exclusions in Section G"
+    }
+   ]
+  },
+  {
+   "document_id": "labour-codes-faq-2026-10",
+   "sha256": "f6837ef4696609ccf20221dcf48fc83d135029d313147367c8fe2f9bd72ea90d",
+   "seen": [
+    {
+     "page": 43,
+     "what_was_seen": "Wages if the contractor defaults"
+    },
+    {
+     "page": 45,
+     "what_was_seen": "Core and non-core work"
+    }
+   ]
+  },
+  {
+   "document_id": "meity-cctv-circular-2026-02",
+   "sha256": "19a2bb4a93a3c8e18b32f3a8f5ab5433390823838dcb1bded5420c9a58b6e679",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Number, date, base notifications"
+    },
+    {
+     "page": 2,
+     "what_was_seen": "Clarification"
+    }
+   ]
+  },
+  {
+   "document_id": "meity-cctv-components-2026-12",
+   "sha256": "71a9a564013199b518aea0e86568e865d68d5de114c40b50ece481dda1a95b1f",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Parts that may not change"
+    },
+    {
+     "page": 2,
+     "what_was_seen": "Laboratory duties"
+    }
+   ]
+  },
+  {
+   "document_id": "meity-cloud-empanelment-2026-07",
+   "sha256": "ee4457332e7d1e2c7a8127c9a0a946c719090de93b1610b7033cd4c63e312349",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Title and month"
+    },
+    {
+     "page": 3,
+     "what_was_seen": "Contents"
+    }
+   ]
+  },
+  {
+   "document_id": "meity-cloud-procurement-guidelines",
+   "sha256": "d149decc80a4d2b3eec7ecdd1cb983ca1898f22db2e42806135cf99de666ffc5",
+   "seen": [
+    {
+     "page": 3,
+     "what_was_seen": "Advisory statement"
+    },
+    {
+     "page": 10,
+     "what_was_seen": "Engagement models"
+    }
+   ]
+  },
+  {
+   "document_id": "meity-mii-cyber-2018-07",
+   "sha256": "8649d21b71e23a2a876cb5fceaa3594f635f6153f6bab7f0461a252c1434742c",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Number and date"
+    },
+    {
+     "page": 2,
+     "what_was_seen": "Ownership test"
+    }
+   ]
+  },
+  {
+   "document_id": "meity-mii-electronics-2017-09",
+   "sha256": "f07fb7d4b004a093bc27059d8d12657ab17e757e5ad8e1f64c0426168c56ff8d",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Number and date"
+    }
+   ]
+  },
+  {
+   "document_id": "meity-mii-mobile-2021-03",
+   "sha256": "73ac00e811570f0c05815d41003beb4de0d7e69cf8868957a4d997b54fd9ce10",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Number, date and restriction"
+    }
+   ]
+  },
+  {
+   "document_id": "meity-model-specs-2021-08",
+   "sha256": "3d2dd17cc589a70332ab2ac8bfbe904d5ddd1220439be7b8154b38fe4beb61d2",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Number and date"
+    },
+    {
+     "page": 3,
+     "what_was_seen": "Specification tables"
+    }
+   ]
+  },
+  {
+   "document_id": "mhi-mii-automobile-2020",
+   "sha256": "db0d59137647c3619eb39e347da181ca21d373eabdb6fabea75133aad26b8ae1",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "65% and 60% limits, para 3 Class-I restriction, blank day in date (page image)"
+    }
+   ]
+  },
+  {
+   "document_id": "mhi-mii-boilers-2025-04",
+   "sha256": "182d431983709cd51dc9e490e96ebc8ef4029a4423155baf0aee00031b0b5ef4",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Number, date and subject"
+    }
+   ]
+  },
+  {
+   "document_id": "mod-br-streamlining-2022-02",
+   "sha256": "b49e7d9feb9a192e18c3e0fdd930217ab6d2ab57e8676161fefe4cf90c44ca78",
+   "seen": [
+    {
+     "page": 2,
+     "what_was_seen": "MoD (BR) letter, 3rd February 2022; MoD (Fin/BR) ID 257/Fin/BRS/22"
+    },
+    {
+     "page": 4,
+     "what_was_seen": "Civil works sanction, revised: CE up to 50 cr, ADGBR up to 100 cr, DGBR up to 200 cr, Defence Secretary up to 300 cr, RM up to 500 cr, RM and FM up to 1000 cr, CCS beyond; annual procurement plan for vehicles, equipment and plant approved by JS(BR)"
+    }
+   ]
+  },
+  {
+   "document_id": "mod-desw-dgr-powers-2018-05",
+   "sha256": "5d3407a49437d23fe0d314c3406672c2a20ab376f39af002fb8a6bd89ed523e6",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "No.28(166) 2016/D (Res-I), 31st May 2018, addressed to DGR; For/Read amendment; DGR may delegate up to Rs 1 lakh to officers not below ADG rank in DRZs"
+    },
+    {
+     "page": 2,
+     "what_was_seen": "Supersedes MoD order 1918/BUD/DGR/Adm/170/I&C/D(Res) dated 13 July 2004; MoD(Fin/Pension) U.O. 32(11)2015/Fin/Pen dated 7.5.2018"
+    },
+    {
+     "page": 3,
+     "what_was_seen": "Schedule of seven heads, without and with IFA: contingent 2 lakh / 1 crore; training nil / full; IT 2 lakh / 1 crore (through GeM); publicity 1 lakh / 25 lakh; seminar or job fair 2 lakh / 20 lakh; legal charges full / nil; time-barred claims nil / full"
+    }
+   ]
+  },
+  {
+   "document_id": "mod-echs-2019-07",
+   "seen": [
+    {
+     "page": "listing",
+     "what_was_seen": "Payment and Re-imbursement of Medical expenses under ECHS: Processing of Online Bills by Bill Processing Agency (BPA). Dated 09.07.2019"
+    }
+   ]
+  },
+  {
+   "document_id": "mod-echs-alc-drugs-2025-04",
+   "sha256": "4f686102b8506398a6c6bf499b45cf39e0257f2408ee4ca6161324ca0656769d",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "ECHS letter B/49762/AG/ECHS/Medicine Policy, 30 Apr 2025"
+    },
+    {
+     "page": 3,
+     "what_was_seen": "MoD/DoESW corrigendum, New Delhi, 28 April 2025 (day handwritten): para 23 ceilings raised to Rs 10/6/4 lakh per month for Type A&B/C/D"
+    },
+    {
+     "page": 4,
+     "what_was_seen": "MoD(Fin/Pen) ID 10(03)/2016/FIN/Pen dated 24.09.2024"
+    },
+    {
+     "page": 7,
+     "what_was_seen": "MoD corrigendum of 30 June 2022: 5/3/2 lakh"
+    },
+    {
+     "page": 11,
+     "what_was_seen": "Powers under 24(3)/03/US(WE)/D(Res)(i) of 08 Sep 2003 as amended by 25(01)/2014 of 04 Aug 2014: Lt Col/Col 1 lakh, Brig 2 lakh, Maj Gen 3 lakh without consultation; Dy MD 5, MD ECHS 10, JS ESW 25 lakh, Secy ESW above 25 lakh with IFA"
+    },
+    {
+     "page": 14,
+     "what_was_seen": "MoD letter 22D(01)/2016/WE/D(Res-I) dated 22 August 2017"
+    }
+   ]
+  },
+  {
+   "document_id": "mod-echs-hiring-2021-08",
+   "sha256": "2c28d075e10a53ec806c3f332783b7ed5478e1dc51a66337669f440912e937bc",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "12th August 2021 (day handwritten). Per property per annum: GOC-in-C 5 lakh; Area/Sub Area Cdr 3 lakh; Station Cdr 2 lakh; above 5 lakh to the Ministry"
+    },
+    {
+     "page": 2,
+     "what_was_seen": "Signed copy list, All PCsDA/CsDA"
+    }
+   ]
+  },
+  {
+   "document_id": "msme-classification-2020-06",
+   "sha256": "e3e6ddbc244b4128fdf017972720b885b40b2804074aa4f6c604801a3331b138",
+   "seen": [
+    {
+     "page": 5,
+     "what_was_seen": "Notification text in English"
+    }
+   ]
+  },
+  {
+   "document_id": "msme-classification-2025-03",
+   "sha256": "45310e54698781d38330b825f591d6a56611e9f1710fe96cf665631e4f62ad55",
+   "seen": [
+    {
+     "page": 2,
+     "what_was_seen": "New limits and effective date"
+    }
+   ]
+  },
+  {
+   "document_id": "msme-reclassification-2022-10",
+   "sha256": "8897db9664d051e8e7bb1857f33aa0c5057f040f7570ae23fe974298d8ded78a",
+   "seen": [
+    {
+     "page": 2,
+     "what_was_seen": "New sub-paragraph (5)"
+    }
+   ]
+  },
+  {
+   "document_id": "msme-traders-2021-07",
+   "sha256": "1ac4d2bdcc92018459c13e9d5e2ad3b3a142647ef772d5c9ed4056f8f29d37f4",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Number, date and restriction"
+    }
+   ]
+  },
+  {
+   "document_id": "msme-udyam-assist-2023-03",
+   "sha256": "e870f33b79834eb7cfdf73960adc1b697af2e0314abffa0a653a0216129e5b12",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Notification text"
+    }
+   ]
+  },
+  {
+   "document_id": "msme-udyam-nic-2020-12",
+   "sha256": "bc1cee52e8fe2764bc0aa3e100d0dfd623db35480073c60f38a37c7d0b40712c",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Tables 1 and 2 read on page image"
+    }
+   ]
+  },
+  {
+   "document_id": "msmed-act-2006",
+   "sha256": "2ecd1527ad2f91b591c1e4f38ae4b0133e85eb8d4a47179274828b8879115697",
+   "seen": [
+    {
+     "page": 9,
+     "what_was_seen": "Chapter V, sections 15 to 18"
+    }
+   ]
+  },
+  {
+   "document_id": "msmed-amendment-act-2026",
+   "sha256": "b3f0dd79c46e32af3c0e5b497c90d0bfe5d943352b15c664f1b3a40707fde1e2",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Act number and assent"
+    },
+    {
+     "page": 3,
+     "what_was_seen": "Section 15A on TReDS"
+    },
+    {
+     "page": 4,
+     "what_was_seen": "Sections 18A and 19"
+    }
+   ]
+  },
+  {
+   "document_id": "osh-central-rules-2026",
+   "sha256": "e70b1398caedc1f28f0e135bbed9fd942d5435669eeffdef04ef2050b3665fae",
+   "seen": [
+    {
+     "page": 139,
+     "what_was_seen": "Number, date and rules replaced"
+    },
+    {
+     "page": 198,
+     "what_was_seen": "Rules 85 to 90"
+    },
+    {
+     "page": 201,
+     "what_was_seen": "Service conditions"
+    }
+   ]
+  },
+  {
+   "document_id": "osh-code-2020",
+   "sha256": "9ce8f68b88f725fbce4fadfb45d9ddc3ed7a5f59d92a2ebd3d5bd7ebb1c83891",
+   "seen": [
+    {
+     "page": 2,
+     "what_was_seen": "Section 1(3) and proviso"
+    },
+    {
+     "page": 39,
+     "what_was_seen": "Section 45, limit of 50"
+    }
+   ]
+  },
+  {
+   "document_id": "pac-ls17-55",
+   "sha256": "139cf6420cda04ede4e5698d1ca0862196e373ea37631af1debb53aa99930ef1",
+   "seen": [
+    {
+     "page": 2,
+     "what_was_seen": "Title page: presented and laid 14.12.2022 (viewed as image)"
+    },
+    {
+     "page": 61,
+     "what_was_seen": "Paras 2.11-2.14, tender mode for rations (viewed as image)"
+    },
+    {
+     "page": 62,
+     "what_was_seen": "Paras 2.16-2.18, local purchase (viewed as image)"
+    },
+    {
+     "page": 84,
+     "what_was_seen": "Part II, recommendations begin (OCR)"
+    }
+   ]
+  },
+  {
+   "document_id": "pac-ls17-82",
+   "sha256": "96fa48d179f257dcb9bc07271c9053bb160eaafa38d1a08e4f3f5e16f47c2d69",
+   "seen": [
+    {
+     "page": 2,
+     "what_was_seen": "Title page: presented and laid 18.12.2023"
+    },
+    {
+     "page": 17,
+     "what_was_seen": "Ministry reply on the Empowered Committee"
+    }
+   ]
+  },
+  {
+   "document_id": "pharma-mii-devices-2021-02",
+   "sha256": "83b719b5a0c0658b2d2d5141bd1e38c40a54f7970c4285740ec84c52516327be",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Start of the device list"
+    }
+   ]
+  },
+  {
+   "document_id": "pharma-mii-devices-2021-03",
+   "sha256": "e485f87f8dbd34ce8544237bb0076c14fe6aa539ad11b0d29cf5a57a174a8f1d",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Number, date and paras 1 to 5 read on page image"
+    }
+   ]
+  },
+  {
+   "document_id": "pharma-mii-guidelines-2021-02",
+   "sha256": "a9b6eaba6b81ad8c2d29667391c8d8cd2978fea6dbc6e98693fecd26317f5b25",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Number, date and 25% limit read on page image"
+    }
+   ]
+  },
+  {
+   "document_id": "pharma-mii-pli-2024-10",
+   "sha256": "a17abb929f23d9777f6958d4f7e725ba34cd28d4203d599ab3d5a22d7b775bd5",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Validity to 31.03.2025"
+    }
+   ]
+  },
+  {
+   "document_id": "power-mii-order-2020-07",
+   "sha256": "c64b7e72190e0861e6476d50f40d55e55806018a8663b179a7ab4f180fa7a483",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Number and date"
+    },
+    {
+     "page": 3,
+     "what_was_seen": "Para 10 application"
+    }
+   ]
+  },
+  {
+   "document_id": "qco-footwear-leather-2024-03",
+   "sha256": "720694f0d2988e2f127c9d7d807d33f1fab55e40d43dc3fc810121d881b7bebd",
+   "seen": [
+    {
+     "page": 3,
+     "what_was_seen": "Text and exemptions"
+    },
+    {
+     "page": 4,
+     "what_was_seen": "Items 3 to 12"
+    }
+   ]
+  },
+  {
+   "document_id": "qco-footwear-leather-2024-08",
+   "sha256": "e0056551f195966d8db8d8750b30430dfad5e9eb5246ac3a8fc630dc530d4ae3",
+   "seen": [
+    {
+     "page": 2,
+     "what_was_seen": "Full text"
+    }
+   ]
+  },
+  {
+   "document_id": "qco-footwear-leather-2026-06",
+   "sha256": "905b16193ac61dc3bf0782dc9b703c035e6b06a1aef23fe054a6f5035bfc1d07",
+   "seen": [
+    {
+     "page": 2,
+     "what_was_seen": "Full text"
+    }
+   ]
+  },
+  {
+   "document_id": "qco-footwear-rubber-2024-08",
+   "sha256": "388015467b5a9d5bc4eebb55e24b0cb3ca11d58b167e881c4913ceb14476e9b4",
+   "seen": [
+    {
+     "page": 2,
+     "what_was_seen": "Full text and reference to the main order"
+    }
+   ]
+  },
+  {
+   "document_id": "qco-helmet-police-2023-10",
+   "sha256": "3a0abdaa91b05b1c563706bbaa56f06d9c9b953a59f8c0f8454e99c1b92f4ce3",
+   "seen": [
+    {
+     "page": 2,
+     "what_was_seen": "Text and staged start dates"
+    },
+    {
+     "page": 3,
+     "what_was_seen": "Table of three standards"
+    }
+   ]
+  },
+  {
+   "document_id": "qco-protective-textiles-2022",
+   "sha256": "468fec962a71a0b354ace42d060642069a10d69efd89ac95f2623e884a652875",
+   "seen": [
+    {
+     "page": 3,
+     "what_was_seen": "Text, scope and penalty"
+    },
+    {
+     "page": 4,
+     "what_was_seen": "Items 10 to 12"
+    }
+   ]
+  },
+  {
+   "document_id": "qco-protective-textiles-2024-09",
+   "sha256": "05f7d4f557eeceb70541f8877bd31f9bb3cdb7204daa3e64847488d6bef9f92d",
+   "seen": [
+    {
+     "page": 2,
+     "what_was_seen": "Full text"
+    }
+   ]
+  },
+  {
+   "document_id": "qco-transition-2026-06",
+   "sha256": "74747115815219db3f76e0a4efbed9316a531e9f73e2cf4a5af413657509c3ab",
+   "seen": [
+    {
+     "page": 4,
+     "what_was_seen": "Clauses 2 to 4"
+    },
+    {
+     "page": 5,
+     "what_was_seen": "Duration and schedule"
+    }
+   ]
+  },
+  {
+   "document_id": "startup-definition-2026-02",
+   "sha256": "0abeaeaa40c732e837c5d0604cb13378678e0731eb411c95f644f1970192fe45",
+   "seen": [
+    {
+     "page": 6,
+     "what_was_seen": "Definition and supersession"
+    }
+   ]
+  },
+  {
+   "document_id": "steel-dmisp-amend-2026-10",
+   "sha256": "a65811e30bed21749fe842602c431d5d9d3ecba19858a76a52a7557902934353",
+   "seen": [
+    {
+     "page": 2,
+     "what_was_seen": "Full amendment text"
+    }
+   ]
+  },
+  {
+   "document_id": "steel-dmisp-policy-2025-12",
+   "sha256": "c56993f83440898d5a74dda8a6d69e18d43ff2ab8a66983d261fe7c60c65875e",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Gazette number and date"
+    },
+    {
+     "page": 35,
+     "what_was_seen": "Rs 5 lakh limit, global tender bar, EPC coverage"
+    },
+    {
+     "page": 37,
+     "what_was_seen": "Five-year validity, Appendix A"
+    }
+   ]
+  },
+  {
+   "document_id": "stqc-cctv-series-2024",
+   "sha256": "0ad1f87923739941872271f29fc2ddcc14b8727be244fbfe7680940a7bab8cb5",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Document number and series rule"
+    }
+   ]
+  },
+  {
+   "document_id": "stqc-cctv-supply-chain-guidance",
+   "sha256": "152fb2a45f5bdb4e4e6e5f5185cfdf0f33b77ebcf8303eb9bfb45ad9040da6c3",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Purpose and base notification"
+    }
+   ]
+  },
+  {
+   "document_id": "textiles-mii-technical-textiles-2019-10",
+   "sha256": "ee199c0ae2860d0dcecfd87451def445f1042b2261d1f0fd49093cfd2c479f6b",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Date (day handwritten) and number"
+    },
+    {
+     "page": 2,
+     "what_was_seen": "Percentage table read on page image"
+    }
+   ]
+  },
+  {
+   "document_id": "wages-central-rules-2026",
+   "sha256": "39fd8e7c94ea7515c285f1a5e35fe77697adce4a0f557fe0f1393bb82d9b91aa",
+   "seen": [
+    {
+     "page": 38,
+     "what_was_seen": "Number, date and rules replaced"
+    },
+    {
+     "page": 43,
+     "what_was_seen": "Payment through a contractor"
+    }
+   ]
+  },
+  {
+   "document_id": "cvc-master-circulars-2026",
+   "sha256": "8890ecf4ba25e1142e5ae54ac8810f93836b44c8ebeab0dc83b0462c369c1015",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "01/MC/2026, number 024/VGL/017-1, dated 27.07.2026; supersession text (viewed as image)"
+    },
+    {
+     "page": 18,
+     "what_was_seen": "02/MC/2026, number 024/VGL/017-2, dated 27.07.2026 (viewed as image)"
+    },
+    {
+     "page": 26,
+     "what_was_seen": "Item (ix): six CTE-type examinations a year (viewed as image)"
+    },
+    {
+     "page": 64,
+     "what_was_seen": "Para 15: tender process need not be stopped on a complaint (viewed as image)"
+    },
+    {
+     "page": 190,
+     "what_was_seen": "Para 4.1: rotation after three years (text layer)"
+    }
+   ]
+  }
+ ]
+}

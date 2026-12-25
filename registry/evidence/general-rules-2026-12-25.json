@@ -1,0 +1,634 @@
+{
+ "schema_version": 1,
+ "date": "2026-12-25",
+ "assessor": "automated; not an independent review",
+ "note": "Rules outside the tables that change what a table value means. Paraphrased, with pages. Where confirmed_on_image is false, only the text layer was read.",
+ "documents": [
+  {
+   "document_id": "dfpds-2026",
+   "sha256": "4a3dc86f0c06b66c462dde2e3a64c1367e5e5ee09ab2d352608e191508dfeaa6"
+  },
+  {
+   "document_id": "dfpm-2026",
+   "sha256": "ca29811d5896b86b94811f0b4b9481d146d40214759e1ee75ada67a93bf931f9"
+  },
+  {
+   "document_id": "dpm-2025-vol1",
+   "sha256": "a818cf6dbacb6dd2e204de1b0b238540758aab43f901eab4bd54c9aef29500f8"
+  },
+  {
+   "document_id": "dpm-2025-vol2",
+   "sha256": "7daf974395a5ddc45b4d24e493b712ee7e97032c60de74d5edb3c5578a9fbe90"
+  }
+ ],
+ "rules": [
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 12,
+   "paragraph": "Order 1",
+   "rule": "Applies from 08.06.2026 except where a different date is stated.",
+   "affects": "Every row",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 12,
+   "paragraph": "Order 4",
+   "rule": "Replaces DFPDS 2021; AoN, EAS, post-contract and non-procurement approvals from 08.06.2026 follow the 2026 powers.",
+   "affects": "Every row; cases in progress on 08.06.2026",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 12,
+   "paragraph": "Order 3",
+   "rule": "Interpretation and amendment only by the guideline para 12 route.",
+   "affects": "Every row",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 13,
+   "paragraph": "1",
+   "rule": "The sub-schedule, not the schedule, is the unit that decides the CFA.",
+   "affects": "Every row",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 13,
+   "paragraph": "2",
+   "rule": "Heads follow the CGDA Classification Handbook.",
+   "affects": "Choice of schedule",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 13,
+   "paragraph": "3.1",
+   "rule": "A procurement power covers goods and services for that item (repair, AMC, hiring), one-off or recurring, unless the sub-schedule says otherwise.",
+   "affects": "All procurement rows, all Services",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 13,
+   "paragraph": "3.2",
+   "rule": "The same power covers AoN, EAS and post-contract decisions.",
+   "affects": "All procurement rows, all Services",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 13,
+   "paragraph": "3.3",
+   "rule": "Highest CFA for local procurement is generally the C-in-C; a PSO at Service HQ may use C-in-C powers for units directly under Service HQ.",
+   "affects": "Local procurement rows; PSO rows",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 13,
+   "paragraph": "3.4",
+   "rule": "Powers cover Indian and foreign purchase unless specified, but foreign purchase is generally at Service HQ only, and import waiver is needed.",
+   "affects": "Command and lower rows for foreign purchase",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 14,
+   "paragraph": "3.5",
+   "rule": "Provisioning (review) powers equal procurement powers for CFAs authorised to carry out reviews.",
+   "affects": "Provisioning cases",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 14,
+   "paragraph": "3.6",
+   "rule": "Scaling is approved by the highest Service HQ CFA; if the highest CFA is below Service HQ, by the Vice Chief or CISC.",
+   "affects": "Scaling cases",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 14,
+   "paragraph": "3.7",
+   "rule": "CFAs may order directly on rate contracts within their own powers; a lower echelon may indent on a higher rate contract.",
+   "affects": "Rate contract orders",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 14,
+   "paragraph": "3.8 (E1)",
+   "rule": "Values are for competitive OTE/LTE and for PAC. For STE the power is 50 per cent unless the sub-schedule says otherwise. RSVS follows DPM 2025.",
+   "affects": "Every procurement row used for STE; exception ASP Schedule 9.2",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 14,
+   "paragraph": "3.9 (E1)",
+   "rule": "For AMC and service contracts the total value over the full period decides the CFA; an included AMC counts; an extension needs original plus extension value within powers, no downward price trend and satisfactory performance.",
+   "affects": "All AMC, repair and service rows",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 14,
+   "paragraph": "3.10 (E1)",
+   "rule": "Combined procurement: lead Service power is 1.5 times for two Services and 2 times for more than two.",
+   "affects": "All procurement rows in joint cases",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 14,
+   "paragraph": "4",
+   "rule": "Splitting is governed by DPM 2025.",
+   "affects": "All procurement rows, all Services",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 14,
+   "paragraph": "4.1",
+   "rule": "Annual review of needs; no splitting to avoid a higher CFA or competition.",
+   "affects": "All procurement rows, all Services",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 15,
+   "paragraph": "4.2",
+   "rule": "Annual revenue procurement plan; IFA comments within about one week.",
+   "affects": "Planning",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 15,
+   "paragraph": "5 (E1, E19)",
+   "rule": "Follow DPM, schedule notes, current Government orders, codes and SOPs. Government rules and orders, DPM and extant MoD orders prevail over an SOP, Service instruction or IFA manual. Cases not covered go to MoD.",
+   "affects": "Every row",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 15,
+   "paragraph": "6",
+   "rule": "Non-procurement powers are separate; quarterly loss write-off statement to CGDA.",
+   "affects": "Losses and other non-procurement schedules",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 15,
+   "paragraph": "7",
+   "rule": "A CFA may overrule the IFA in writing; the sanction then carries no IFA U.O. number and a quarterly report is due.",
+   "affects": "All with-IFA columns",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 16,
+   "paragraph": "8",
+   "rule": "Powers depend on budget being available.",
+   "affects": "Every row",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 16,
+   "paragraph": "9",
+   "rule": "No separate foreign exchange concurrence.",
+   "affects": "Foreign purchase",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 16,
+   "paragraph": "10",
+   "rule": "No sub-delegation; only signing may be authorised. The power belongs to the post, so an officiating incumbent may use it.",
+   "affects": "Every row; exceptions where a schedule note allows delegation",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 16,
+   "paragraph": "11",
+   "rule": "Oversight and audit of use of powers by the administrative wing.",
+   "affects": "Every row",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 16,
+   "paragraph": "12",
+   "rule": "Interpretation and amendment through the administrative wing to MoD (Fin/Budget).",
+   "affects": "Every row",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 18,
+   "paragraph": "ASP general 1",
+   "rule": "Territorial Army and JAKLI may use all Army schedules.",
+   "affects": "All ASP schedules",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 18,
+   "paragraph": "ASP general 2",
+   "rule": "EME functionaries use Schedule 4.4 powers for repair of vehicles and equipment in other schedules.",
+   "affects": "ASP 4.4 and repair rows elsewhere",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 18,
+   "paragraph": "ASP general 3",
+   "rule": "Capital and OCPP cases are excluded.",
+   "affects": "All ASP schedules",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 18,
+   "paragraph": "ASP general 4",
+   "rule": "Commandant NDC ranks as Commandant Training Establishment (Lt Gen).",
+   "affects": "Commandant rows",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 21,
+   "paragraph": "Sch 1 note 1(g)",
+   "rule": "Hiring of ambulance in a medical emergency: three times the power.",
+   "affects": "ASP 1 hiring row",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 21,
+   "paragraph": "Sch 1 note 3",
+   "rule": "Movement of arms, ammunition and explosives: twice the power.",
+   "affects": "ASP 1 transport rows",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 21,
+   "paragraph": "Sch 1 note 4",
+   "rule": "GOC-in-C NC, EC and CC, their Corps, and UB Area: three times the power for winter stocking and operational purposes. Only for formations responsible for operations in J&K, Ladakh, Himachal Pradesh, Uttarakhand, Sikkim and Arunachal Pradesh.",
+   "affects": "ASP 1 transport rows",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 21,
+   "paragraph": "Sch 1 notes 5, 6",
+   "rule": "DGSD power only for UN troop movement; VCOAS full powers for Government air freight with PIFA.",
+   "affects": "ASP 1 DGSD and VCOAS rows",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 26,
+   "paragraph": "Sch 4 note 3",
+   "rule": "Modification under 4.4 only by Command HQ, Ordnance Depots, BWG and ABW.",
+   "affects": "ASP 4.4",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 26,
+   "paragraph": "Sch 4 note 5",
+   "rule": "Local procurement above Rs 5 crore because central procurement failed needs a non-availability certificate from MGS.",
+   "affects": "ASP 4 local procurement",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 26,
+   "paragraph": "Sch 4 notes 7, 8",
+   "rule": "PMSE stores under 4.3 use 4.4 powers; E-in-C uses MGS powers for Military Survey stores.",
+   "affects": "ASP 4.3, 4.4",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 33,
+   "paragraph": "Sch 9.2",
+   "rule": "R&D on nomination: the figure is not to be cut to 50 per cent (exception to para 3.8).",
+   "affects": "ASP 9.2",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 42,
+   "paragraph": "Sch 14.1 note 2",
+   "rule": "MoD-funded organisations: JS and Dir/DS have their own limits. DFPM 2026 p 19 gives different figures.",
+   "affects": "ASP 14.1",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 43,
+   "paragraph": "Sch 14 notes",
+   "rule": "ADG(M&C) limits; DGR governed by MoD letter 28(166)/2016/D(Res-I); combined annual ceiling of Rs 200 lakh for COAS and VCOAS under 14.3.",
+   "affects": "ASP 14",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 45,
+   "paragraph": "Sch 16.1",
+   "rule": "VCOAS full powers for DoT spectrum charges.",
+   "affects": "ASP 16.1",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 52,
+   "paragraph": "Sch 20",
+   "rule": "ACSFP: annual Command ceilings and a higher VCOAS limit; extra RR ceiling for NC; 20.3 capped at 7.5 per cent.",
+   "affects": "ASP 20",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 53,
+   "paragraph": "Sch 20 notes",
+   "rule": "Vehicles at most 7.5 per cent of the annual ceiling; drones only within stated limits, with a 50 per cent of allotment cap.",
+   "affects": "ASP 20; also 11, 13, 19 for drones",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 55,
+   "paragraph": "Sch 21",
+   "rule": "Emergency powers work only after notification or RM approval; IFA consultation is decided at that time.",
+   "affects": "ASP 21",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 61,
+   "paragraph": "Sch 23",
+   "rule": "UN mission procurement needs a VCOAS decision; note still cites DAP 2020.",
+   "affects": "ASP 23",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 63,
+   "paragraph": "Sch 24 notes 7-9",
+   "rule": "ECHS medical treatment, works/utilities/hiring, and ALC medicine are governed by three separate MoD letters, not by the table.",
+   "affects": "ASP 24",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 211,
+   "paragraph": "MSP 2.1 notes",
+   "rule": "DGMS and others need approval in principle from DGAFMS; AFMSD limits; price agreements at four times central powers.",
+   "affects": "MSP 2.1",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 212,
+   "paragraph": "MSP 2.4 note 1",
+   "rule": "Price agreements at four times local powers.",
+   "affects": "MSP 2.4",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 213,
+   "paragraph": "MSP 2.5 note 3",
+   "rule": "Emergency medical powers are per patient per day.",
+   "affects": "MSP 2.5",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 34,
+   "paragraph": "Sch 9 note 4",
+   "rule": "DCOAS and ARTRAC boards; VCOAS is the higher CFA; earlier letters of 2018 and 2003 replaced.",
+   "affects": "ASP 9",
+   "confirmed_on_image": false
+  },
+  {
+   "document_id": "dfpds-2026",
+   "pdf_page": 28,
+   "paragraph": "RVS note",
+   "rule": "ADG RVS uses the power only when officiating as DG RVS, or when no DG RVS is posted (also p 24).",
+   "affects": "RVS rows",
+   "confirmed_on_image": false
+  },
+  {
+   "document_id": "dfpm-2026",
+   "pdf_page": 8,
+   "paragraph": "1",
+   "rule": "DFPM was last notified by Office Order CoordA-103 of 20.04.2015, partly amended November 2018.",
+   "affects": "History",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpm-2026",
+   "pdf_page": 8,
+   "paragraph": "2",
+   "rule": "Effective 21.12.2026; replaces DFPM 2015/18 and other separate delegations. Where AoN was already given, later approvals follow DFPM 2026.",
+   "affects": "Every row; cases in progress",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpm-2026",
+   "pdf_page": 8,
+   "paragraph": "4",
+   "rule": "DFPDS guidelines apply to the corresponding MoD schedules unless specified.",
+   "affects": "All corresponding rows; brings in 1.5x/2x, AMC and extension rules",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpm-2026",
+   "pdf_page": 8,
+   "paragraph": "5",
+   "rule": "RM directions on the procedure for RM approval prevail over DPM, DFPDS and DFPM.",
+   "affects": "RM rows",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpm-2026",
+   "pdf_page": 8,
+   "paragraph": "6",
+   "rule": "Medical capital equipment (MH 4076) follows DPM 2025 under the medical schedule.",
+   "affects": "Medical schedule",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpm-2026",
+   "pdf_page": 8,
+   "paragraph": "7",
+   "rule": "STE: Service HQ power is cut to 50 per cent; the case then goes to the MoD CFA, whose power is also cut to 50 per cent.",
+   "affects": "All procurement rows used for STE",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpm-2026",
+   "pdf_page": 9,
+   "paragraph": "8",
+   "rule": "Concurrence level depends on the CFA (RM/RRM/Secretary: FA(DS); AS/JS: JS and Addl FA).",
+   "affects": "With-concurrence columns",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpm-2026",
+   "pdf_page": 9,
+   "paragraph": "9",
+   "rule": "A value exactly on a common limit falls to the lower CFA.",
+   "affects": "Every band",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpm-2026",
+   "pdf_page": 9,
+   "paragraph": "10",
+   "rule": "Next Higher CFA entries are only for regularisation, not for a fresh AoN or EAS.",
+   "affects": "Next Higher CFA entries",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpm-2026",
+   "pdf_page": 9,
+   "paragraph": "11",
+   "rule": "Amendments follow the stated route.",
+   "affects": "Every row",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpm-2026",
+   "pdf_page": 17,
+   "paragraph": "Works note",
+   "rule": "Upper works limit is set by the CCS delegation (same note pp 36, 50, 66, those three read as text only).",
+   "affects": "Works rows",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpm-2026",
+   "pdf_page": 19,
+   "paragraph": "14.3 note 2, 14.4 note",
+   "rule": "Separate limits for MoD-funded organisations and publicity; differ from DFPDS pp 42-43.",
+   "affects": "DFPM 14.3, 14.4",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpm-2026",
+   "pdf_page": 23,
+   "paragraph": "Schedule 24 (ECHS), Note",
+   "rule": "ECHS cases above Rs 100 crore follow the DoE order of 05.08.2016. The note is printed under Schedule 24 only.",
+   "affects": "Schedule 24 rows",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpm-2026",
+   "pdf_page": 81,
+   "paragraph": "DGQA note",
+   "rule": "Full Powers for procurement means up to Rs 100 crore.",
+   "affects": "DGQA schedule",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpm-2026",
+   "pdf_page": 88,
+   "paragraph": "Part H note 3",
+   "rule": "Contract approval after EAS follows MoD ID letter of 09.04.2026.",
+   "affects": "Part H",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dfpm-2026",
+   "pdf_page": 92,
+   "paragraph": "Part I notes",
+   "rule": "Cases above Rs 100 crore go to RM; limited powers without finance; sub-delegation up to Rs 5 lakh.",
+   "affects": "Part I",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dpm-2025-vol1",
+   "pdf_page": 4,
+   "paragraph": "Issue order",
+   "rule": "DPM 2025 from 01.11.2025; RFPs issued up to 31.10.2025 stay under DPM 2009 as amended.",
+   "affects": "All cases",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dpm-2025-vol1",
+   "pdf_page": 74,
+   "paragraph": "4.4.2(c)",
+   "rule": "CFA is decided by the whole cost: extension, options, AMC/CMC, taxes and charges.",
+   "affects": "Every procurement row",
+   "confirmed_on_image": false
+  },
+  {
+   "document_id": "dpm-2025-vol1",
+   "pdf_page": 42,
+   "paragraph": "2.2.3",
+   "rule": "No splitting.",
+   "affects": "Every procurement row",
+   "confirmed_on_image": false
+  },
+  {
+   "document_id": "dpm-2025-vol1",
+   "pdf_page": 47,
+   "paragraph": "2.8.1",
+   "rule": "Emergency powers belong to certain specified authorities and are used when the Government notifies the event. Only Indian stores, spares and equipment may be bought this way; any exception, at any value, needs the approval of Raksha Mantri. This paragraph does not say that an emergency purchase escapes the 50 per cent cut for single tenders.",
+   "affects": "Emergency rows",
+   "confirmed_on_image": false
+  },
+  {
+   "document_id": "dpm-2025-vol1",
+   "pdf_page": 116,
+   "paragraph": "5.22.2",
+   "rule": "RSVS is processed under LTE/OTE powers, so the 50 per cent STE cut does not apply.",
+   "affects": "Rows used for RSVS",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dpm-2025-vol1",
+   "pdf_page": 177,
+   "paragraph": "6.35.1(b)",
+   "rule": "With an option clause the CFA is decided by original plus option value.",
+   "affects": "Every procurement row",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dpm-2025-vol1",
+   "pdf_page": 213,
+   "paragraph": "9.6.5",
+   "rule": "AMC total value decides the CFA; total period limited to five years. DFPDS para 3.9 has no such limit.",
+   "affects": "AMC rows",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dpm-2025-vol2",
+   "pdf_page": 41,
+   "paragraph": "Appendix G",
+   "rule": "Post-contract powers delegated to Service HQs by eight MoD (Finance) IDs; AMC/CMC by STE up to Rs 25 crore.",
+   "affects": "Post-contract and AMC cases",
+   "confirmed_on_image": true
+  },
+  {
+   "document_id": "dpm-2025-vol1",
+   "pdf_page": 47,
+   "paragraph": "2.7.1(a) and (b), from p 46",
+   "rule": "Goods or services made in India for the Defence Services with transferred technology or through indigenous design are bought only from the industry concerned, up to the committed period. Such cases are not treated as single tender or PAC.",
+   "affects": "STE cut",
+   "confirmed_on_image": false
+  }
+ ]
+}

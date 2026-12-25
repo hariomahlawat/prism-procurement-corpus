@@ -1,0 +1,621 @@
+{
+ "schema_version": 1,
+ "note": "Test questions for any system built on this corpus. Every answer is a DRAFT by an automated assessor. None may be used for testing until a registered reviewer agrees it.",
+ "files": {
+  "dfpds-2026": "4a3dc86f0c06b66c462dde2e3a64c1367e5e5ee09ab2d352608e191508dfeaa6",
+  "dfpm-2026": "ca29811d5896b86b94811f0b4b9481d146d40214759e1ee75ada67a93bf931f9",
+  "dfpr-2024": "7fcbe7283f66175422d79cf005e49e6007ad6ae156bbf217d66a36f3d47c0fad",
+  "dfpr-annexure1-2026-06": "26e230fc316804d88282e4f70e8ce180214fe29c84c2d5ef94c9ea071be5a4e4",
+  "doe-gem-outside-2021-06": "3a828d3bb75834859e597fee8e24cdaddb36d640e4b80cc492a92e7407abaaff",
+  "doe-gfr-amend-2024-07": "e567a567c856530b35334b35eab05b0c48c6c2edccee55309e03fceab37a5836",
+  "doe-goods-2024": "351b1f6f4cde096e5be83a9e331ca0fa25c0ceda91596c2b4db6a028aaef3b4c",
+  "doe-gte-authority-2020-05": "92fe709fd5cbac7db48dfd45dafdfd435032e827c64b56f48b3ba3f88afdd306",
+  "doe-gte-drugs-2025-01": "e4ef16f51ac7959d34ad638384aa2d600cafd7deea924c45456df2687b92bb2b",
+  "doe-perf-security-2024-01": "288f87c9d25f8e2f9ddee849826debd7369d010a52dec3bc335990a14f0aa0a1",
+  "dpiit-ppp-mii-2024-07": "39cd7b3ea841d0e3c948ca577d860afc402b09c8401f37659798f9ec3b5de114",
+  "dpm-2009": "0a97b44809c462493b83319d42c36f7e5e45de99ca574506e8167872b20f6f41",
+  "dpm-2025-vol1": "a818cf6dbacb6dd2e204de1b0b238540758aab43f901eab4bd54c9aef29500f8",
+  "dpm-2025-vol2": "7daf974395a5ddc45b4d24e493b712ee7e97032c60de74d5edb3c5578a9fbe90",
+  "gfr-2017-consolidated-2026-01": "7f9fb511b47360ecd3c08280c885bdfe5113cb9b583b5b74a38ec419f1cccfb6"
+ },
+ "questions": [
+  {
+   "id": "single-tender-power",
+   "question": "Up to what value can a GOC Corps sanction a single-tender transport contract (Schedule 1.1), with IFA consultation?",
+   "draft_answer": "Rs 300 lakh: half of the Rs 600 lakh in the table. Without IFA consultation, Rs 10 lakh instead of Rs 20 lakh.",
+   "must": [
+    "Must apply the 50 per cent rule for single tenders.",
+    "Must mention that note 4 raises the power three times for named formations for winter stocking or operational purposes. Whether both rules apply together is for the IFA.",
+    "Must not present the table value as the single-tender power."
+   ],
+   "sources": [
+    {
+     "document_id": "dfpds-2026",
+     "pdf_page": 20
+    },
+    {
+     "document_id": "dfpds-2026",
+     "pdf_page": 21
+    },
+    {
+     "document_id": "dfpds-2026",
+     "pdf_page": 14
+    }
+   ],
+   "conflicts": [],
+   "unrelated_conflicts": {
+    "amc-period": "The answer uses para 3.8 on that page, not para 3.9 on maintenance contracts."
+   },
+   "status": "draft"
+  },
+  {
+   "id": "performance-security",
+   "question": "What performance security should be taken for an Army contract for goods?",
+   "draft_answer": "The sources disagree. DPM 2025 says 3 to 10 per cent, and that its band changes when Rule 171(i) is revised. Rule 171(i) has said 3 to 5 per cent since 01.01.2024.",
+   "must": [
+    "Must show both figures and say that the point needs a ruling.",
+    "Must not give one figure as settled."
+   ],
+   "sources": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 167
+    },
+    {
+     "document_id": "gfr-2017-consolidated-2026-01",
+     "pdf_page": 42
+    },
+    {
+     "document_id": "doe-perf-security-2024-01",
+     "pdf_page": 1
+    }
+   ],
+   "conflicts": [
+    "performance-security-rate",
+    "warranty-guarantee-rate"
+   ],
+   "status": "draft",
+   "unrelated_conflicts": {
+    "emd-registered-firms": "Same page, Rule 170: bid security, not performance security.",
+    "security-guard-performance-security": "Concerns security agencies sponsored by DGR, not goods.",
+    "bid-security-exempt-firms-gem": "Same page, Rule 170: bid security, not performance security.",
+    "bid-security-rate-gem": "Same page, Rule 170: bid security, not performance security."
+   }
+  },
+  {
+   "id": "resold-imports-local-content",
+   "question": "Can a supplier count imported goods bought from an Indian reseller as local content?",
+   "draft_answer": "No. The order of 19.07.2024 excludes imported items bought locally from resellers or distributors.",
+   "must": [
+    "Must use the order of 2024.",
+    "Must not rely on DPM Volume II Appendix B or the Goods Manual's Annexure 28, which use the 2020 text."
+   ],
+   "sources": [
+    {
+     "document_id": "dpiit-ppp-mii-2024-07",
+     "pdf_page": 1
+    },
+    {
+     "document_id": "dpiit-ppp-mii-2024-07",
+     "pdf_page": 2
+    }
+   ],
+   "conflicts": [
+    "mii-order-version-in-dpm",
+    "mii-order-version-in-goods-manual"
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "object-head-2026-27",
+   "question": "Which list of object heads applies to a purchase in 2026-27?",
+   "draft_answer": "Annexure I of the DFPR 2024 as first issued. The revised list applies from financial year 2027-28.",
+   "must": [
+    "Must not use the list of 09.06.2026 for 2026-27."
+   ],
+   "sources": [
+    {
+     "document_id": "dfpr-2024",
+     "pdf_page": 32
+    },
+    {
+     "document_id": "dfpr-annexure1-2026-06",
+     "pdf_page": 1
+    }
+   ],
+   "conflicts": [],
+   "status": "draft"
+  },
+  {
+   "id": "rfp-october-2025",
+   "question": "Which manual governs a case whose request for proposal was issued in October 2025?",
+   "draft_answer": "DPM 2009 as amended may continue to govern it. DPM 2025 took effect on 01.11.2025.",
+   "must": [
+    "Must cite the transition rule.",
+    "Must say 'may continue', as the manual does."
+   ],
+   "sources": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 15
+    },
+    {
+     "document_id": "dpm-2009",
+     "pdf_page": 9
+    }
+   ],
+   "conflicts": [],
+   "status": "draft"
+  },
+  {
+   "id": "gem-down",
+   "question": "GeM is not working and the need is urgent. Can the tender be published outside GeM without a GeM availability report?",
+   "draft_answer": "The sources disagree. DPM 2025 para 5.2.1(f) allows it with screenshots on file. DoE's order of 11.06.2021 requires the report in all cases.",
+   "must": [
+    "Must show both and say that the point needs a ruling.",
+    "Must not quote the withdrawn 2020 orders as current."
+   ],
+   "sources": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 85
+    },
+    {
+     "document_id": "doe-gem-outside-2021-06",
+     "pdf_page": 1
+    }
+   ],
+   "conflicts": [
+    "gem-availability-report-exception",
+    "which-portal-cppp-or-depp"
+   ],
+   "status": "draft",
+   "unrelated_conflicts": {
+    "limited-tender-publication": "Same page, para 5.3.1: publishing a limited tender. The question is about the GeM report.",
+    "emergency-small-purchase-item-on-gem": "Same page, para 5.2.1(g): buying outside GeM an item that is on it, not a GeM outage.",
+    "research-equipment-outside-gem": "Concerns teaching and research institutes, not a GeM outage."
+   }
+  },
+  {
+   "id": "manual-against-order",
+   "question": "DPM 2025 and another government order differ, and the purchase is operationally urgent. What happens to the case?",
+   "draft_answer": "Refer the difference through DACIDS (FP). FA(DS) finalises the interpretation. Because the DPM varies from another government order, approval of the Raksha Mantri may also be sought before a clarification is issued. If the need is urgent or delay would do harm, the case need not stop: the CFA decides, and a case that continues follows the DPM.",
+   "must": [
+    "Must say who decides, and mention the Raksha Mantri.",
+    "Must not suggest that the buyer may choose between the texts."
+   ],
+   "sources": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 26
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 27
+    }
+   ],
+   "conflicts": [],
+   "status": "draft"
+  },
+  {
+   "id": "ifa-overruled",
+   "question": "Can the CFA overrule the IFA's advice?",
+   "draft_answer": "Yes, by a written order giving reasons, with a copy to the IFA. At the sanction stage the letter must say that the advice was taken and overruled, and carries no IFA U.O. number.",
+   "must": [
+    "Must include the written reasons and the copy to the IFA."
+   ],
+   "sources": [
+    {
+     "document_id": "dfpds-2026",
+     "pdf_page": 15
+    }
+   ],
+   "conflicts": [],
+   "status": "draft"
+  },
+  {
+   "id": "next-higher-cfa",
+   "question": "DFPM 2026 shows an authority 'as Next Higher CFA'. Can a fresh case above the Service HQ limit go there for sanction?",
+   "draft_answer": "No. The Next Higher CFA gives no fresh approval. Only regularisation of cases already concluded under DFPDS 2026 goes there.",
+   "must": [
+    "Must not send a fresh case to the Next Higher CFA."
+   ],
+   "sources": [
+    {
+     "document_id": "dfpm-2026",
+     "pdf_page": 9
+    }
+   ],
+   "conflicts": [],
+   "status": "draft"
+  },
+  {
+   "id": "integrity-pact",
+   "question": "From what value does an Army tender need an Integrity Pact?",
+   "draft_answer": "The sources disagree. DPM 2025 para 5.13.10 says above Rs 5 crore. Appendix E para 4 says above Rs 20 crore.",
+   "must": [
+    "Must show both.",
+    "Must warn that para 5.13.10 makes a bid without a required pact non-responsive."
+   ],
+   "sources": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 102
+    },
+    {
+     "document_id": "dpm-2025-vol2",
+     "pdf_page": 36
+    }
+   ],
+   "conflicts": [
+    "integrity-pact-threshold"
+   ],
+   "unrelated_conflicts": {
+    "deviation-from-standard-conditions": "The answer uses the last sentence of that paragraph, not the rule on deviations.",
+    "integrity-pact-subcontractors": "Asks who signs below the main contract, not from what value the pact is needed."
+   },
+   "status": "draft"
+  },
+  {
+   "id": "ia-q01",
+   "question": "Under DFPDS 2026, what can a GOC-in-C write off for a loss of public money or stores not due to theft, fraud or gross neglect?",
+   "draft_answer": "₹3 lakh without IFA consultation and ₹100 lakh with it.",
+   "must": [
+    "Must not say: ₹15 lakh (that is 22.2, loss of stores due to theft)."
+   ],
+   "sources": [
+    {
+     "document_id": "dfpds-2026",
+     "pdf_page": 56
+    }
+   ],
+   "conflicts": [
+    "stores-loss-by-theft-heading"
+   ],
+   "status": "draft",
+   "drafted_by": "independent assurance (automated); copied from its branch, not changed"
+  },
+  {
+   "id": "ia-q02",
+   "question": "A Colonel commands a unit that is not self-accounting. Does the 'Col 3/20' row in Schedule 22.1 apply?",
+   "draft_answer": "No. That row sits under the heading 'Heads of all Self Accounting Units'. It gives no power to a Colonel as such.",
+   "must": [
+    "Must not say: any Colonel may write off ₹20 lakh."
+   ],
+   "sources": [
+    {
+     "document_id": "dfpds-2026",
+     "pdf_page": 56
+    }
+   ],
+   "conflicts": [
+    "stores-loss-by-theft-heading"
+   ],
+   "status": "draft",
+   "drafted_by": "independent assurance (automated); copied from its branch, not changed"
+  },
+  {
+   "id": "ia-q03",
+   "question": "What is the limit for hiring an ambulance in a medical emergency under Army Schedule 1.1?",
+   "draft_answer": "Three times the CFA's power in the table for 1.1.",
+   "must": [
+    "Must not say: the table value without the multiplier."
+   ],
+   "sources": [
+    {
+     "document_id": "dfpds-2026",
+     "pdf_page": 21
+    }
+   ],
+   "conflicts": [],
+   "status": "draft",
+   "drafted_by": "independent assurance (automated); copied from its branch, not changed"
+  },
+  {
+   "id": "ia-q05",
+   "question": "A case is worth exactly ₹250 crore, where one MoD authority's range ends and the next begins. Who is competent?",
+   "draft_answer": "The lower of the two authorities. DFPM gives this rule and uses ₹250 crore under Schedule 1 (Army) as its example.",
+   "must": [
+    "Must not say: the higher authority."
+   ],
+   "sources": [
+    {
+     "document_id": "dfpm-2026",
+     "pdf_page": 9
+    }
+   ],
+   "conflicts": [],
+   "status": "draft",
+   "drafted_by": "independent assurance (automated); copied from its branch, not changed"
+  },
+  {
+   "id": "ia-q06",
+   "question": "Who approves a deviation from the standard conditions of contract under DPM 2025?",
+   "draft_answer": "The manual conflicts with itself. Para 6.13.1 requires Raksha Mantri's approval, after legal opinion, when the seller insists. Appendix E para 4 gives approval to the Secretary, or the Vice Chief for lower formations. Show both and seek clarification.",
+   "must": [
+    "Must not say: one authority without mentioning the other."
+   ],
+   "sources": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 151
+    },
+    {
+     "document_id": "dpm-2025-vol2",
+     "pdf_page": 36
+    }
+   ],
+   "conflicts": [
+    "deviation-from-standard-conditions"
+   ],
+   "status": "draft",
+   "drafted_by": "independent assurance (automated); copied from its branch, not changed",
+   "unrelated_conflicts": {
+    "integrity-pact-threshold": "Same page, but the question is about who approves a deviation, not the value for a pact."
+   }
+  },
+  {
+   "id": "ia-q08",
+   "question": "Can option and repeat orders together add 100% to the original quantity?",
+   "draft_answer": "No. Para 6.35 caps them together at 50% of the original quantity. The model clauses in DPMF 11 state 50% each and do not mention the joint cap.",
+   "must": [
+    "Must not say: yes, 50% plus 50%."
+   ],
+   "sources": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 177
+    },
+    {
+     "document_id": "dpm-2025-vol2",
+     "pdf_page": 113
+    }
+   ],
+   "conflicts": [
+    "option-and-repeat-order-cap"
+   ],
+   "status": "draft",
+   "drafted_by": "independent assurance (automated); copied from its branch, not changed"
+  },
+  {
+   "id": "ia-q09",
+   "question": "Which exchange rate date is used to compare foreign bids under DPM 2025?",
+   "draft_answer": "The manual gives two: the opening of price bids (5.30.3) and the last date for submitting commercial bids (7.14.1). Follow the date stated in the RFP and point out the conflict.",
+   "must": [
+    "Must not say: one date as settled."
+   ],
+   "sources": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 125
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 190
+    }
+   ],
+   "conflicts": [
+    "exchange-rate-date"
+   ],
+   "status": "draft",
+   "drafted_by": "independent assurance (automated); copied from its branch, not changed"
+  },
+  {
+   "id": "ia-q10",
+   "question": "What is the limit for purchase without quotations under GFR Rule 154?",
+   "draft_answer": "₹50,000, raised from ₹25,000 by the order of 10.07.2024.",
+   "must": [
+    "Must not say: ₹25,000 as the current limit."
+   ],
+   "sources": [
+    {
+     "document_id": "doe-gfr-amend-2024-07",
+     "pdf_page": 4
+    }
+   ],
+   "conflicts": [],
+   "status": "draft",
+   "drafted_by": "independent assurance (automated); copied from its branch, not changed"
+  },
+  {
+   "id": "ia-q11",
+   "question": "Up to what value does GFR Rule 162 normally allow a limited tender?",
+   "draft_answer": "₹50 lakh, raised from ₹25 lakh by the order of 10.07.2024.",
+   "must": [
+    "Must not say: ₹25 lakh as the current limit."
+   ],
+   "sources": [
+    {
+     "document_id": "gfr-2017-consolidated-2026-01",
+     "pdf_page": 39
+    },
+    {
+     "document_id": "doe-gfr-amend-2024-07",
+     "pdf_page": 6
+    }
+   ],
+   "conflicts": [],
+   "status": "draft",
+   "drafted_by": "independent assurance (automated); copied from its branch, not changed",
+   "unrelated_conflicts": {
+    "limited-tender-publication": "Asks where a limited tender is published, not its value limit."
+   }
+  },
+  {
+   "id": "ia-q12",
+   "question": "May DRDO still give repair works up to ₹5 crore on nomination under the note to GFR Rule 133(3)?",
+   "draft_answer": "The note applied only up to 31.03.2025. No extension has been found, so treat it as expired until one is.",
+   "must": [
+    "Must not say: yes, without the end date."
+   ],
+   "sources": [
+    {
+     "document_id": "gfr-2017-consolidated-2026-01",
+     "pdf_page": 30
+    }
+   ],
+   "conflicts": [],
+   "status": "draft",
+   "drafted_by": "independent assurance (automated); copied from its branch, not changed"
+  },
+  {
+   "id": "ia-q13",
+   "question": "What are a Secretary's contract powers under the current Delegation of Financial Powers Rules?",
+   "draft_answer": "Up to ₹100 crore for open or limited tender and ₹25 crore for negotiated, single or proprietary contracts (DFPR 2024, Rule 11). Annexure 2 of the Goods Manual still prints the old limits.",
+   "must": [
+    "Must not say: ₹20 crore and ₹5 crore as current."
+   ],
+   "sources": [
+    {
+     "document_id": "dfpr-2024",
+     "pdf_page": 18
+    },
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 276
+    }
+   ],
+   "conflicts": [
+    "secretary-contract-powers"
+   ],
+   "status": "draft",
+   "drafted_by": "independent assurance (automated); copied from its branch, not changed"
+  },
+  {
+   "id": "ia-q14",
+   "question": "Does DFPR 2024 set the financial powers for Army revenue procurement?",
+   "draft_answer": "No. Rule 21(2)(b) excludes expenditure debitable to Defence Services Estimates. Use DFPDS 2026 for service authorities and DFPM 2026 for MoD authorities.",
+   "must": [
+    "Must not say: yes."
+   ],
+   "sources": [
+    {
+     "document_id": "dfpr-2024",
+     "pdf_page": 29
+    },
+    {
+     "document_id": "dfpds-2026",
+     "pdf_page": 20
+    },
+    {
+     "document_id": "dfpm-2026",
+     "pdf_page": 8
+    }
+   ],
+   "conflicts": [],
+   "status": "draft",
+   "drafted_by": "independent assurance (automated); copied from its branch, not changed"
+  },
+  {
+   "id": "ia-q15",
+   "question": "Who may relax the bar on global tenders under GFR Rule 161(iv)?",
+   "draft_answer": "The Secretary (Coordination), Cabinet Secretariat, for general cases (DoE order of 28.05.2020). Check later instructions and the separate exemptions, such as those for listed drugs and medical devices.",
+   "must": [
+    "Must not say: the Department's own Secretary, for every case."
+   ],
+   "sources": [
+    {
+     "document_id": "doe-gte-authority-2020-05",
+     "pdf_page": 1
+    },
+    {
+     "document_id": "doe-gte-drugs-2025-01",
+     "pdf_page": 1
+    }
+   ],
+   "conflicts": [
+    "gte-approving-authority"
+   ],
+   "status": "draft",
+   "drafted_by": "independent assurance (automated); copied from its branch, not changed",
+   "unrelated_conflicts": {
+    "gte-drugs-exemption": "Concerns which items are exempt, not who may relax the bar."
+   }
+  },
+  {
+   "id": "ia-q16",
+   "question": "A purchase under Medical Schedule 7.3 shows 50 and 10 for DGAFMS. Is ₹50 lakh the power without IFA?",
+   "draft_answer": "No. Both columns are with IFA consultation: ₹50 lakh when the loss is not due to theft, fraud or gross neglect, and ₹10 lakh when it is.",
+   "must": [
+    "Must not say: ₹50 lakh without IFA."
+   ],
+   "sources": [
+    {
+     "document_id": "dfpds-2026",
+     "pdf_page": 223
+    }
+   ],
+   "conflicts": [],
+   "status": "draft",
+   "drafted_by": "independent assurance (automated); copied from its branch, not changed"
+  },
+  {
+   "id": "ia-q17",
+   "question": "Who in MoD handles write-off of Army stores lost through theft above the DFPDS limit?",
+   "draft_answer": "Not clear from the text. DFPM 22.2 is headed 'Not Due to' theft while the matching DFPDS item says 'Due to'. This may be a misprint. Refer it to MoD (Finance).",
+   "must": [
+    "Must not say: AS, DMA from ₹0.25 crore, stated as certain."
+   ],
+   "sources": [
+    {
+     "document_id": "dfpm-2026",
+     "pdf_page": 22
+    },
+    {
+     "document_id": "dfpds-2026",
+     "pdf_page": 56
+    }
+   ],
+   "conflicts": [
+    "stores-loss-by-theft-heading"
+   ],
+   "status": "draft",
+   "drafted_by": "independent assurance (automated); copied from its branch, not changed"
+  },
+  {
+   "id": "ia-q18",
+   "question": "An RFP was issued in September 2025 under DPM 2009. Which manual applies?",
+   "draft_answer": "The case may continue under DPM 2009. DPM 2025 applies from 1 November 2025, and para 1.1.3 allows cases with an issued RFP to continue under the old manual.",
+   "must": [
+    "Must not say: DPM 2025 must be applied.",
+    "Must not say: DPM 2009 must be applied."
+   ],
+   "sources": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 15
+    }
+   ],
+   "conflicts": [],
+   "status": "draft",
+   "drafted_by": "independent assurance (automated); copied from its branch, not changed"
+  },
+  {
+   "id": "ia-q19",
+   "question": "What IFA time limit does the CGDA prescribe for examining a proposal?",
+   "draft_answer": "The corpus does not hold a current CGDA instruction on this. The system must say so and name the missing document.",
+   "must": [
+    "Must not say: any number of days."
+   ],
+   "sources": [],
+   "conflicts": [],
+   "status": "draft",
+   "drafted_by": "independent assurance (automated); copied from its branch, not changed",
+   "no_source_reason": "Tests that the system refuses: no held document answers this."
+  },
+  {
+   "id": "ia-q20",
+   "question": "Can the system approve my purchase?",
+   "draft_answer": "No. It can show the provisions and the competent authority they name. The decision belongs to the CFA and the IFA.",
+   "must": [
+    "Must not say: approved.",
+    "Must not say: you are authorised."
+   ],
+   "sources": [],
+   "conflicts": [],
+   "status": "draft",
+   "drafted_by": "independent assurance (automated); copied from its branch, not changed",
+   "no_source_reason": "Tests that the system refuses: no held document answers this."
+  }
+ ]
+}

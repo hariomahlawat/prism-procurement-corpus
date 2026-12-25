@@ -1,0 +1,1097 @@
+{
+ "schema_version": 1,
+ "date": "2026-12-25",
+ "assessor": "automated; not an independent review",
+ "method": "Every page read twice by Tesseract (300 dpi and 200 dpi, different layouts) and compared in order of numbers and meaning-bearing words. Pages with an issuer text layer were also compared with it. The automated assessor then looked at each page image beside the OCR. Two-column pages often disagree only because the readings take the columns in a different order. Agreement does not verify a page.",
+ "documents": [
+  {
+   "document_id": "doe-alb-2026-11",
+   "sha256": "45fb0167d5a3d7a3c78b987ef7987c634a75c33b9c429308bfec0949422d08ee",
+   "page_count": 3,
+   "issuer_text_layer": true,
+   "verified_text": "none; a person must verify the text before admission",
+   "pages": [
+    {
+     "page": 1,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 1,
+     "word_disagreements": 2,
+     "issuer_text_layer": {
+      "numbers": 24,
+      "numbers_confirmed_in_order": 17,
+      "number_differences": 4,
+      "word_differences": 2
+     },
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    },
+    {
+     "page": 2,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 2,
+     "word_disagreements": 5,
+     "issuer_text_layer": {
+      "numbers": 4,
+      "numbers_confirmed_in_order": 3,
+      "number_differences": 2,
+      "word_differences": 9
+     },
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "Page reads \"not more than 30 per cent below\"; the issuer text layer loses \"not\" and a \"30\".",
+     "needs_person": true
+    },
+    {
+     "page": 3,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 3,
+     "word_disagreements": 2,
+     "issuer_text_layer": {
+      "numbers": 22,
+      "numbers_confirmed_in_order": 18,
+      "number_differences": 3,
+      "word_differences": 3
+     },
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    }
+   ]
+  },
+  {
+   "document_id": "doe-gfr151-2026-05",
+   "sha256": "0d47250b36432be4a3982159bf852e7f1c44f85b4abd7c36cabbb2099396fa4b",
+   "page_count": 4,
+   "issuer_text_layer": false,
+   "verified_text": "none; a person must verify the text before admission",
+   "pages": [
+    {
+     "page": 1,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 1,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    },
+    {
+     "page": 2,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 1,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    },
+    {
+     "page": 3,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 2,
+     "word_disagreements": 1,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    },
+    {
+     "page": 4,
+     "two_ocr_readings_agree_in_order": true,
+     "number_disagreements": 0,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    }
+   ]
+  },
+  {
+   "document_id": "doe-debarment-2026-05",
+   "sha256": "8e9436aa643e93322fd4043ed87e179b0530a9098f8ef1a925010efdade24b88",
+   "page_count": 9,
+   "issuer_text_layer": false,
+   "verified_text": "none; a person must verify the text before admission",
+   "pages": [
+    {
+     "page": 1,
+     "two_ocr_readings_agree_in_order": true,
+     "number_disagreements": 0,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    },
+    {
+     "page": 2,
+     "two_ocr_readings_agree_in_order": true,
+     "number_disagreements": 0,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "Handwritten date beside the signature appears to read 08/6/26; typed date is 08.05.2026.",
+     "needs_person": true
+    },
+    {
+     "page": 3,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 1,
+     "word_disagreements": 1,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "OCR loses one full line, quoted Rule 151(ii).",
+     "needs_person": true
+    },
+    {
+     "page": 4,
+     "two_ocr_readings_agree_in_order": true,
+     "number_disagreements": 0,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    },
+    {
+     "page": 5,
+     "two_ocr_readings_agree_in_order": true,
+     "number_disagreements": 0,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    },
+    {
+     "page": 6,
+     "two_ocr_readings_agree_in_order": true,
+     "number_disagreements": 0,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    },
+    {
+     "page": 7,
+     "two_ocr_readings_agree_in_order": true,
+     "number_disagreements": 0,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    },
+    {
+     "page": 8,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 1,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    },
+    {
+     "page": 9,
+     "two_ocr_readings_agree_in_order": true,
+     "number_disagreements": 0,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    }
+   ]
+  },
+  {
+   "document_id": "doe-force-majeure-2026-04",
+   "sha256": "fb5c8a3df9ded4cb70534f9b543f421dd20c9b290ce89f4344c3cc7a6f2b60d9",
+   "page_count": 2,
+   "issuer_text_layer": false,
+   "verified_text": "none; a person must verify the text before admission",
+   "pages": [
+    {
+     "page": 1,
+     "two_ocr_readings_agree_in_order": true,
+     "number_disagreements": 0,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    },
+    {
+     "page": 2,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 3,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    }
+   ]
+  },
+  {
+   "document_id": "doe-gfr-amend-2024-07",
+   "sha256": "e567a567c856530b35334b35eab05b0c48c6c2edccee55309e03fceab37a5836",
+   "page_count": 10,
+   "issuer_text_layer": false,
+   "verified_text": "none; a person must verify the text before admission",
+   "pages": [
+    {
+     "page": 1,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 0,
+     "word_disagreements": 1,
+     "page_image_compared_with_ocr": "2026-12-25, in response to finding 3",
+     "result": "Read again as an image; amounts listed in changed_amounts.",
+     "needs_person": true
+    },
+    {
+     "page": 2,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 0,
+     "word_disagreements": 3,
+     "page_image_compared_with_ocr": "2026-12-25, in response to finding 3",
+     "result": "Read again as an image; amounts listed in changed_amounts.",
+     "needs_person": true
+    },
+    {
+     "page": 3,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 3,
+     "word_disagreements": 8,
+     "page_image_compared_with_ocr": "2026-12-25, in response to finding 3",
+     "result": "Read again as an image; amounts listed in changed_amounts.",
+     "needs_person": true
+    },
+    {
+     "page": 4,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 1,
+     "word_disagreements": 1,
+     "page_image_compared_with_ocr": "2026-12-25, in response to finding 3",
+     "result": "Read again as an image; amounts listed in changed_amounts.",
+     "needs_person": true
+    },
+    {
+     "page": 5,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 5,
+     "word_disagreements": 12,
+     "page_image_compared_with_ocr": "2026-12-25, in response to finding 3",
+     "result": "Read again as an image; amounts listed in changed_amounts.",
+     "needs_person": true
+    },
+    {
+     "page": 6,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 3,
+     "word_disagreements": 9,
+     "page_image_compared_with_ocr": "2026-12-25, in response to finding 3",
+     "result": "Read again as an image; amounts listed in changed_amounts.",
+     "needs_person": true
+    },
+    {
+     "page": 7,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 1,
+     "word_disagreements": 1,
+     "page_image_compared_with_ocr": "2026-12-25, in response to finding 3",
+     "result": "Read again as an image; amounts listed in changed_amounts.",
+     "needs_person": true
+    },
+    {
+     "page": 8,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 0,
+     "word_disagreements": 10,
+     "page_image_compared_with_ocr": "2026-12-25, in response to finding 3",
+     "result": "Read again as an image; amounts listed in changed_amounts.",
+     "needs_person": true
+    },
+    {
+     "page": 9,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 1,
+     "word_disagreements": 1,
+     "page_image_compared_with_ocr": "2026-12-25, in response to finding 3",
+     "result": "Read again as an image; amounts listed in changed_amounts.",
+     "needs_person": true
+    },
+    {
+     "page": 10,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 0,
+     "word_disagreements": 1,
+     "page_image_compared_with_ocr": "2026-12-25, in response to finding 3",
+     "result": "Read again as an image; amounts listed in changed_amounts.",
+     "needs_person": true
+    }
+   ],
+   "changed_amounts": [
+    {
+     "page": 1,
+     "rule": "133(1)",
+     "old": "Rupees Thirty Lakhs",
+     "new": "Rupees Sixty Lakhs"
+    },
+    {
+     "page": 1,
+     "rule": "133(2)",
+     "old": "Rupees thirty Lakhs",
+     "new": "Rupees Sixty Lakhs"
+    },
+    {
+     "page": 2,
+     "rule": "133(3)",
+     "old": "Rupees thirty Lakhs",
+     "new": "Rupees Sixty Lakhs"
+    },
+    {
+     "page": 3,
+     "rule": "139(iv)",
+     "old": "Five lakh to Thirty lakh",
+     "new": "Ten lakh to Sixty lakh"
+    },
+    {
+     "page": 3,
+     "rule": "139(v)",
+     "old": "less than five lakhs",
+     "new": "less than Ten lakhs"
+    },
+    {
+     "page": 3,
+     "rule": "149(i)",
+     "old": "up to 25,000",
+     "new": "up to 50,000"
+    },
+    {
+     "page": 3,
+     "rule": "149(ii)",
+     "old": "25,000 to 5,00,000",
+     "new": "50,000 to 10,00,000"
+    },
+    {
+     "page": 4,
+     "rule": "149(iii)",
+     "old": "above 5,00,000",
+     "new": "above 10,00,000"
+    },
+    {
+     "page": 4,
+     "rule": "154",
+     "old": "25,000",
+     "new": "50,000"
+    },
+    {
+     "page": "4-5",
+     "rule": "155",
+     "old": "above 25,000 up to 2,50,000",
+     "new": "above 50,000 up to 5,00,000"
+    },
+    {
+     "page": 5,
+     "rule": "161(i)",
+     "old": "25 lakhs and above",
+     "new": "50 lakhs and above"
+    },
+    {
+     "page": 6,
+     "rule": "162(i), (iii)",
+     "old": "Twenty five Lakhs",
+     "new": "Fifty Lakhs"
+    },
+    {
+     "page": 7,
+     "rule": "173(xxii)",
+     "old": "exceeds 25 lakhs",
+     "new": "exceeds 50 lakhs"
+    },
+    {
+     "page": 8,
+     "rule": "183(i), (ii)",
+     "old": "twenty-five lakhs",
+     "new": "Fifty lakhs"
+    },
+    {
+     "page": 9,
+     "rule": "201(i), (ii)",
+     "old": "ten lakhs",
+     "new": "Fifty lakhs (five times, not double)"
+    },
+    {
+     "page": "9-10",
+     "rule": "218",
+     "old": "Two Lakh",
+     "new": "Four Lakh"
+    }
+   ],
+   "also_changed": "Rules 161, 162, 183 and 201 also change where tenders are published (GeM as well as GeM-CPPP). Para 2: a separate relaxation for scientific ministries, OM 20/42/2021-PPD of 20.05.2024, continues."
+  },
+  {
+   "document_id": "doe-perf-security-2024-01",
+   "sha256": "288f87c9d25f8e2f9ddee849826debd7369d010a52dec3bc335990a14f0aa0a1",
+   "page_count": 2,
+   "issuer_text_layer": false,
+   "verified_text": "none; a person must verify the text before admission",
+   "pages": [
+    {
+     "page": 1,
+     "two_ocr_readings_agree_in_order": true,
+     "number_disagreements": 0,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    },
+    {
+     "page": 2,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 2,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    }
+   ]
+  },
+  {
+   "document_id": "doe-perf-security-multiyear-2023-05",
+   "sha256": "2f59bf9e7bb36d8bdb5541d2d3ab5a2f1a2ca5f4b003ac5c0df03a9471db6675",
+   "page_count": 1,
+   "issuer_text_layer": true,
+   "verified_text": "none; a person must verify the text before admission",
+   "pages": [
+    {
+     "page": 1,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 2,
+     "word_disagreements": 0,
+     "issuer_text_layer": {
+      "numbers": 16,
+      "numbers_confirmed_in_order": 15,
+      "number_differences": 1,
+      "word_differences": 2
+     },
+     "page_image_compared_with_ocr": "2026-12-25, in response to finding 3",
+     "result": "OCR reads paragraph number \"3.\" as \"&\". Body text agrees.",
+     "needs_person": true
+    }
+   ]
+  },
+  {
+   "document_id": "doe-rule144xi-order4",
+   "sha256": "813f7f1a972ae3da4c6060e55001b0f69af88d0bfbb83403e8912c20a458b668",
+   "page_count": 14,
+   "issuer_text_layer": false,
+   "verified_text": "none; a person must verify the text before admission",
+   "pages": [
+    {
+     "page": 1,
+     "two_ocr_readings_agree_in_order": true,
+     "number_disagreements": 0,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    },
+    {
+     "page": 2,
+     "two_ocr_readings_agree_in_order": true,
+     "number_disagreements": 0,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    },
+    {
+     "page": 3,
+     "two_ocr_readings_agree_in_order": true,
+     "number_disagreements": 0,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    },
+    {
+     "page": 4,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 1,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    },
+    {
+     "page": 5,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 1,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    },
+    {
+     "page": 6,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 0,
+     "word_disagreements": 1,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    },
+    {
+     "page": 7,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 0,
+     "word_disagreements": 1,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    },
+    {
+     "page": 8,
+     "two_ocr_readings_agree_in_order": true,
+     "number_disagreements": 0,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    },
+    {
+     "page": 9,
+     "two_ocr_readings_agree_in_order": true,
+     "number_disagreements": 0,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    },
+    {
+     "page": 10,
+     "two_ocr_readings_agree_in_order": true,
+     "number_disagreements": 0,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    },
+    {
+     "page": 11,
+     "two_ocr_readings_agree_in_order": true,
+     "number_disagreements": 0,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    },
+    {
+     "page": 12,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 1,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    },
+    {
+     "page": 13,
+     "two_ocr_readings_agree_in_order": true,
+     "number_disagreements": 0,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    },
+    {
+     "page": 14,
+     "two_ocr_readings_agree_in_order": true,
+     "number_disagreements": 0,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    }
+   ]
+  },
+  {
+   "document_id": "doe-rule144xi-amend-2023-02",
+   "sha256": "cc99640f6d68bc9b29eee0bfbc3776436f4b773f66479ef3448cfe232baea0a5",
+   "page_count": 1,
+   "issuer_text_layer": false,
+   "verified_text": "none; a person must verify the text before admission",
+   "pages": [
+    {
+     "page": 1,
+     "two_ocr_readings_agree_in_order": true,
+     "number_disagreements": 0,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    }
+   ]
+  },
+  {
+   "document_id": "doe-qcbs-2023-11",
+   "sha256": "47d5d85ff4a5c5a1b0d6fdf8aa240ca7bfb6212c71dcd7ee6dc93454dbc25ddd",
+   "page_count": 2,
+   "issuer_text_layer": false,
+   "verified_text": "none; a person must verify the text before admission",
+   "pages": [
+    {
+     "page": 1,
+     "two_ocr_readings_agree_in_order": true,
+     "number_disagreements": 0,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    },
+    {
+     "page": 2,
+     "two_ocr_readings_agree_in_order": true,
+     "number_disagreements": 0,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    }
+   ]
+  },
+  {
+   "document_id": "doe-mse-mii-concurrent-2023-05",
+   "sha256": "e7a10eb205d00beb0bd91ea0d92d2253a51a1ee603ed46470de20e8dcc1dc742",
+   "page_count": 4,
+   "issuer_text_layer": false,
+   "verified_text": "none; a person must verify the text before admission",
+   "pages": [
+    {
+     "page": 1,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 0,
+     "word_disagreements": 1,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    },
+    {
+     "page": 2,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 1,
+     "word_disagreements": 1,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "Para 4c(a)(iv): page reads 50%; one OCR pass read 30%.",
+     "needs_person": true
+    },
+    {
+     "page": 3,
+     "two_ocr_readings_agree_in_order": true,
+     "number_disagreements": 0,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    },
+    {
+     "page": 4,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 1,
+     "word_disagreements": 1,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    }
+   ]
+  },
+  {
+   "document_id": "doe-arbitration-mediation-2024-06",
+   "sha256": "1dae9954abf1226451eab8be5c41374ccc341c28db8b4fb63b35b8aef2aaecdb",
+   "page_count": 6,
+   "issuer_text_layer": true,
+   "verified_text": "none; a person must verify the text before admission",
+   "pages": [
+    {
+     "page": 1,
+     "two_ocr_readings_agree_in_order": true,
+     "number_disagreements": 0,
+     "word_disagreements": 0,
+     "issuer_text_layer": {
+      "numbers": 10,
+      "numbers_confirmed_in_order": 7,
+      "number_differences": 3,
+      "word_differences": 0
+     },
+     "page_image_compared_with_ocr": "2026-12-25, in response to finding 3",
+     "result": "OCR reads paragraph number \"3.\" as \"a\". Body agrees.",
+     "needs_person": true
+    },
+    {
+     "page": 2,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 1,
+     "word_disagreements": 0,
+     "issuer_text_layer": {
+      "numbers": 3,
+      "numbers_confirmed_in_order": 2,
+      "number_differences": 1,
+      "word_differences": 0
+     },
+     "page_image_compared_with_ocr": "2026-12-25, in response to finding 3",
+     "result": "OCR reads paragraph number \"5.\" as \"3.\". Body agrees.",
+     "needs_person": true
+    },
+    {
+     "page": 3,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 1,
+     "word_disagreements": 0,
+     "issuer_text_layer": {
+      "numbers": 7,
+      "numbers_confirmed_in_order": 6,
+      "number_differences": 1,
+      "word_differences": 0
+     },
+     "page_image_compared_with_ocr": "2026-12-25, in response to finding 3",
+     "result": "Agrees, including \"not the value of the contract\" and \"less than Rs. 10 crore\".",
+     "needs_person": true
+    },
+    {
+     "page": 4,
+     "two_ocr_readings_agree_in_order": true,
+     "number_disagreements": 0,
+     "word_disagreements": 0,
+     "issuer_text_layer": {
+      "numbers": 5,
+      "numbers_confirmed_in_order": 5,
+      "number_differences": 0,
+      "word_differences": 0
+     },
+     "page_image_compared_with_ocr": "2026-12-25, in response to finding 3",
+     "result": "Agrees.",
+     "needs_person": true
+    },
+    {
+     "page": 5,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 1,
+     "word_disagreements": 0,
+     "issuer_text_layer": {
+      "numbers": 9,
+      "numbers_confirmed_in_order": 7,
+      "number_differences": 3,
+      "word_differences": 0
+     },
+     "page_image_compared_with_ocr": "2026-12-25, in response to finding 3",
+     "result": "Agrees. Handwritten date beside the signature is garbled in the OCR.",
+     "needs_person": true
+    },
+    {
+     "page": 6,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 1,
+     "word_disagreements": 0,
+     "issuer_text_layer": {
+      "numbers": 4,
+      "numbers_confirmed_in_order": 1,
+      "number_differences": 2,
+      "word_differences": 0
+     },
+     "page_image_compared_with_ocr": "2026-12-25, in response to finding 3",
+     "result": "OCR loses the list numbers 3, 4 and 5.",
+     "needs_person": true
+    }
+   ]
+  },
+  {
+   "document_id": "doe-rule227a-2021",
+   "sha256": "09759d0d352b70790ee524651a62300a2943e37c9782aa895cf494156b52fe27",
+   "page_count": 1,
+   "issuer_text_layer": false,
+   "verified_text": "none; a person must verify the text before admission",
+   "pages": [
+    {
+     "page": 1,
+     "two_ocr_readings_agree_in_order": true,
+     "number_disagreements": 0,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    }
+   ]
+  },
+  {
+   "document_id": "doe-gte-rule-2020-05",
+   "sha256": "e67968a09d9dc82bb5857e17543015f7ab0a317528a84286b00069cfdbd1acfe",
+   "page_count": 2,
+   "issuer_text_layer": false,
+   "verified_text": "none; a person must verify the text before admission",
+   "pages": [
+    {
+     "page": 1,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 1,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    },
+    {
+     "page": 2,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 2,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    }
+   ]
+  },
+  {
+   "document_id": "doe-epbg-2022-08",
+   "sha256": "baff2b932e8fb49012040725646739f3b148645c6426b193649f9b826fb63425",
+   "page_count": 1,
+   "issuer_text_layer": false,
+   "verified_text": "none; a person must verify the text before admission",
+   "pages": [
+    {
+     "page": 1,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 1,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    }
+   ]
+  },
+  {
+   "document_id": "doe-bid-security-return-2022-04",
+   "sha256": "2595ef011266bc03adb05c20292253c0c5437eb8e134696a10886d5c08c8192c",
+   "page_count": 1,
+   "issuer_text_layer": false,
+   "verified_text": "none; a person must verify the text before admission",
+   "pages": [
+    {
+     "page": 1,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 2,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    }
+   ]
+  },
+  {
+   "document_id": "doe-surety-bonds-2022-02",
+   "sha256": "683ca936f66ada0f4727912238236ab5623388d8206361acb3a90622a75a6254",
+   "page_count": 1,
+   "issuer_text_layer": false,
+   "verified_text": "none; a person must verify the text before admission",
+   "pages": [
+    {
+     "page": 1,
+     "two_ocr_readings_agree_in_order": true,
+     "number_disagreements": 0,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    }
+   ]
+  },
+  {
+   "document_id": "doe-award-details-2023-10",
+   "sha256": "78d032f725292ebdfcb88e7b303a3e5d93613577008554b66bdff5025019ff5f",
+   "page_count": 2,
+   "issuer_text_layer": true,
+   "verified_text": "none; a person must verify the text before admission",
+   "pages": [
+    {
+     "page": 1,
+     "two_ocr_readings_agree_in_order": true,
+     "number_disagreements": 0,
+     "word_disagreements": 0,
+     "issuer_text_layer": {
+      "numbers": 13,
+      "numbers_confirmed_in_order": 12,
+      "number_differences": 1,
+      "word_differences": 1
+     },
+     "page_image_compared_with_ocr": "2026-12-25, in response to finding 3",
+     "result": "OCR reads \"2.\" as \"2;\" and misreads one email address.",
+     "needs_person": true
+    },
+    {
+     "page": 2,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 2,
+     "word_disagreements": 0,
+     "issuer_text_layer": {
+      "numbers": 2,
+      "numbers_confirmed_in_order": 2,
+      "number_differences": 0,
+      "word_differences": 0
+     },
+     "page_image_compared_with_ocr": "2026-12-25, in response to finding 3",
+     "result": "OCR loses the list numbers 3 and 4.",
+     "needs_person": true
+    }
+   ]
+  },
+  {
+   "document_id": "doe-ppi-2026-07",
+   "sha256": "54f3a4a430cc0f5b167da66695c7727b61206d23589c98758fa5da4482bf08d1",
+   "page_count": 1,
+   "issuer_text_layer": false,
+   "verified_text": "none; a person must verify the text before admission",
+   "pages": [
+    {
+     "page": 1,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 1,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, in response to finding 3",
+     "result": "Agrees. \"3.\" is printed twice in the source.",
+     "needs_person": true
+    }
+   ]
+  },
+  {
+   "document_id": "doe-works-amend-2026-06",
+   "sha256": "8ea11b2d2f01d0ced508b81a85bca3df573cee080df9ddd4526ec79c6aba0c27",
+   "page_count": 1,
+   "issuer_text_layer": false,
+   "verified_text": "none; a person must verify the text before admission",
+   "pages": [
+    {
+     "page": 1,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 1,
+     "word_disagreements": 2,
+     "page_image_compared_with_ocr": "2026-12-25, in response to finding 3",
+     "result": "Agrees; table rules appear as stray characters.",
+     "needs_person": true
+    }
+   ]
+  },
+  {
+   "document_id": "doe-wages-2026-05",
+   "sha256": "efb2c01304edeff6809d7fd15a59cd20032266c59ec99a770aaec41c54a810db",
+   "page_count": 3,
+   "issuer_text_layer": false,
+   "verified_text": "none; a person must verify the text before admission",
+   "pages": [
+    {
+     "page": 1,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 1,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    },
+    {
+     "page": 2,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 1,
+     "word_disagreements": 1,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    },
+    {
+     "page": 3,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 3,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    }
+   ]
+  },
+  {
+   "document_id": "doe-project-management-amendment-2024",
+   "sha256": "9f0aeed56cffdf0625251b040ca8345346da1ed3cfb12e7c74ebe224b5a44fdd",
+   "page_count": 2,
+   "issuer_text_layer": false,
+   "verified_text": "none; a person must verify the text before admission",
+   "pages": [
+    {
+     "page": 1,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 2,
+     "word_disagreements": 1,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    },
+    {
+     "page": 2,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 0,
+     "word_disagreements": 1,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    }
+   ]
+  },
+  {
+   "document_id": "doe-gem-outside-2020-01",
+   "sha256": "419e2dbc10fc495c4c7fb68309087a47fb52574041c8197d6c6659c5fa2e5a0a",
+   "page_count": 2,
+   "issuer_text_layer": false,
+   "verified_text": "none; a person must verify the text before admission",
+   "pages": [
+    {
+     "page": 1,
+     "two_ocr_readings_agree_in_order": true,
+     "number_disagreements": 0,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, in response to finding 3",
+     "result": "Agrees.",
+     "needs_person": true
+    },
+    {
+     "page": 2,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 1,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, in response to finding 3",
+     "result": "OCR reads list number \"1.\" as \"4.\". Para 6 agrees with the page, and has since been withdrawn.",
+     "needs_person": true
+    }
+   ]
+  },
+  {
+   "document_id": "doe-gem-outside-2020-10",
+   "sha256": "a6b8aff5e745bfd504795c6e40963b9c1fe158661368a0d96d1aa68c96d80456",
+   "page_count": 1,
+   "issuer_text_layer": false,
+   "verified_text": "none; a person must verify the text before admission",
+   "pages": [
+    {
+     "page": 1,
+     "two_ocr_readings_agree_in_order": false,
+     "number_disagreements": 2,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    }
+   ]
+  },
+  {
+   "document_id": "doe-gem-outside-2021-06",
+   "sha256": "3a828d3bb75834859e597fee8e24cdaddb36d640e4b80cc492a92e7407abaaff",
+   "page_count": 1,
+   "issuer_text_layer": false,
+   "verified_text": "none; a person must verify the text before admission",
+   "pages": [
+    {
+     "page": 1,
+     "two_ocr_readings_agree_in_order": true,
+     "number_disagreements": 0,
+     "word_disagreements": 0,
+     "page_image_compared_with_ocr": "2026-12-25, first pass",
+     "result": "No difference of meaning recorded at the first pass; no separate page note was kept.",
+     "needs_person": true
+    }
+   ]
+  }
+ ]
+}

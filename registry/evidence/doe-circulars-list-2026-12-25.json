@@ -1,0 +1,2007 @@
+{
+ "schema_version": 1,
+ "source": "https://doe.gov.in/orders-circulars/459",
+ "read_on": "2026-12-25",
+ "entries_read": 207,
+ "summary": {
+  "registered": 118,
+  "not registered": 69,
+  "same bytes as another entry": 10,
+  "same bytes as a registered document": 10
+ },
+ "note": "The opening text of every unregistered entry (text layer, or OCR of its first two pages) was read on 2026-12-25, and each has its own reason. Annexures were not read. \"Not registered\" is an automated decision; the owner can reverse it. Entries 83, 187 and 200 were settled after the independent check.",
+ "entries": [
+  {
+   "entry": 1,
+   "listed_reference": "OM No. 2/22/2026-PPD",
+   "listed_subject": "Amendment to provisions relating to Abnormally Low Bids in the Manuals for Procurement.",
+   "listed_date": "09/11/2026",
+   "url": "https://doe.gov.in/files/circulars_document/OM2222026_09112026.pdf",
+   "result": "registered",
+   "document_id": "doe-alb-2026-11"
+  },
+  {
+   "entry": 2,
+   "listed_reference": "F.1/1/2026-PPD",
+   "listed_subject": "Corrigendum: Advisory regarding prescription of qualification and evaluation criteria in procurement of consultancy services.",
+   "listed_date": "10/09/2026",
+   "url": "https://doe.gov.in/files/circulars_document/Corrigendum_10092026.pdf",
+   "result": "registered",
+   "document_id": "doe-consultancy-criteria-corr-2026-09"
+  },
+  {
+   "entry": 3,
+   "listed_reference": "OM No. 1/3/2026-PPD",
+   "listed_subject": "Advisory regarding prescription of qualification and evaluation criteria in procurement of consultancy services.",
+   "listed_date": "22/07/2026",
+   "url": "https://doe.gov.in/files/circulars_document/OM132026_22072026.pdf",
+   "result": "registered",
+   "document_id": "doe-consultancy-criteria-2026-07"
+  },
+  {
+   "entry": 4,
+   "listed_reference": "OM No. 1/5/2026-PPD",
+   "listed_subject": "Adoption of Producer Price Indices (PPIs) in place of Wholesale Price Index (WPI) in price escalation/ price adjustment clauses of future Government procurement contracts.",
+   "listed_date": "13/07/2026",
+   "url": "https://doe.gov.in/files/circulars_document/OM152026_13072026.pdf",
+   "result": "registered",
+   "document_id": "doe-ppi-2026-07"
+  },
+  {
+   "entry": 5,
+   "listed_reference": "OM No.F.3/9/2026-PPD",
+   "listed_subject": "Amendment to the Manual for Procurement of Works (Second Edition, 2025).",
+   "listed_date": "18/06/2026",
+   "url": "https://doe.gov.in/files/circulars_document/OM392026_18062026.pdf",
+   "result": "registered",
+   "document_id": "doe-works-amend-2026-06"
+  },
+  {
+   "entry": 6,
+   "listed_reference": "OM No. 2/6/2026-PPD",
+   "listed_subject": "Issuing of instructions regarding timely payment of wages/ salary to manpower engaged as per Code of Wages, 2019",
+   "listed_date": "08/05/2026",
+   "url": "https://doe.gov.in/files/circulars_document/OM_262026_08052026.pdf",
+   "result": "registered",
+   "document_id": "doe-wages-2026-05"
+  },
+  {
+   "entry": 7,
+   "listed_reference": "OM No. 2/6/2026-PPD(ii)",
+   "listed_subject": "Guidelines on Debarment of firms from Bidding – amendment reg.",
+   "listed_date": "08/05/2026",
+   "url": "https://doe.gov.in/files/circulars_document/OM_262026ii_08052026.pdf",
+   "result": "registered",
+   "document_id": "doe-debarment-2026-05"
+  },
+  {
+   "entry": 8,
+   "listed_reference": "OM No. 2/6/2026-PPD(i)",
+   "listed_subject": "Amendment in General Financial Rules, 2017 – Rule 151 regarding Debarment from Bidding.",
+   "listed_date": "08/05/2026",
+   "url": "https://doe.gov.in/files/circulars_document/OM_262026i_08052026.pdf",
+   "result": "registered",
+   "document_id": "doe-gfr151-2026-05"
+  },
+  {
+   "entry": 9,
+   "listed_reference": "OM No. 1/3/2026-PPD",
+   "listed_subject": "Force Majeure Clause (FMC)",
+   "listed_date": "29/04/2026",
+   "url": "https://doe.gov.in/files/circulars_document/OM132026_29042026.pdf",
+   "result": "registered",
+   "document_id": "doe-force-majeure-2026-04"
+  },
+  {
+   "entry": 10,
+   "listed_reference": "OM No. 13/1/2025-PPD",
+   "listed_subject": "Training Programs on Public Procurement for Government officers at Arun Jaitley National Institute of Financial Management (AJNIFM), Faridabad.",
+   "listed_date": "20/04/2026",
+   "url": "https://doe.gov.in/files/circulars_document/OM13012025_20042026.pdf",
+   "result": "not registered",
+   "reason": "training notice",
+   "sha256_of_unregistered_file": "86c44c237419ff997017cc69e602497819637006fa463e0d339aaa89ae567dd7"
+  },
+  {
+   "entry": 11,
+   "listed_reference": "OM No. 13/1/2025-PPD",
+   "listed_subject": "Training Programs on Public Procurement at Administrative Staff College of lndia (ASCI), Hyderabad.",
+   "listed_date": "06/04/2026",
+   "url": "https://doe.gov.in/files/circulars_document/OM13012025_06042026.pdf",
+   "result": "not registered",
+   "reason": "training notice",
+   "sha256_of_unregistered_file": "06da2075ad37bcecf13e86f7a9755cf59eeba638e3621a899195d71ff3ca17b0"
+  },
+  {
+   "entry": 12,
+   "listed_reference": "OM No. 13/1/2025-PPD(I)",
+   "listed_subject": "Training Programs on Public Procurement for Government officers at Indian Institute of Corporate Affairs (IICA).",
+   "listed_date": "06/04/2026",
+   "url": "https://doe.gov.in/files/circulars_document/OM13012025I_06042026.pdf",
+   "result": "not registered",
+   "reason": "training notice",
+   "sha256_of_unregistered_file": "cd9cee15d64c8b5f9f516e36973e8a926a0716a6adde8e75102b98b81dddf1c0"
+  },
+  {
+   "entry": 13,
+   "listed_reference": "OM No. 13 1 2025 - PPD",
+   "listed_subject": "Training program on Public Procurement at Indian Institute of Management, Visakhapatnam (IIMV) – change of dates reg.",
+   "listed_date": "16/02/2026",
+   "url": "https://doe.gov.in/files/circulars_document/OM_16022026.pdf",
+   "result": "not registered",
+   "reason": "training notice",
+   "sha256_of_unregistered_file": "291a78a986d069dd24ec354329bb6f970d84beab0cf8b868416c31549c2ed7d7"
+  },
+  {
+   "entry": 14,
+   "listed_reference": "-",
+   "listed_subject": "Manual for Procurement of Works, Second Edition 2025",
+   "listed_date": "05/01/2026",
+   "url": "https://doe.gov.in/files/circulars_document/Works_Manual_SE_2025.pdf",
+   "result": "registered",
+   "document_id": "doe-works-2025"
+  },
+  {
+   "entry": 15,
+   "listed_reference": "OM No. 13/6/2025-PPD",
+   "listed_subject": "Training Programs on Public Procurement for Government officers at Indian Institute of Corporate Affairs (IICA).",
+   "listed_date": "10/12/2025",
+   "url": "https://doe.gov.in/files/circulars_document/IICA_OM_10122025.pdf",
+   "result": "not registered",
+   "reason": "training notice",
+   "sha256_of_unregistered_file": "bbbd60947ac36fb040c73ac8696badc27efc106500a587a2137f112848e5bbf4"
+  },
+  {
+   "entry": 16,
+   "listed_reference": "-",
+   "listed_subject": "Manual for Procurement of Non-Consultancy Services, 2025",
+   "listed_date": "18/08/2025",
+   "url": "https://doe.gov.in/files/circulars_document/MfPoNCS_2025.pdf",
+   "result": "registered",
+   "document_id": "doe-ncs-2025"
+  },
+  {
+   "entry": 17,
+   "listed_reference": "-",
+   "listed_subject": "Manual for Procurement of Consultancy Services (Second Edition, 2025)",
+   "listed_date": "18/08/2025",
+   "url": "https://doe.gov.in/files/circulars_document/MfPoCS_2025.pdf",
+   "result": "registered",
+   "document_id": "doe-consultancy-2025"
+  },
+  {
+   "entry": 18,
+   "listed_reference": "OM No. F.13/1/2025-PPD",
+   "listed_subject": "Training Programs on Public Procurement for Government officers at Arun Jaitley National Institute of Financial Management (AJNIFM), Faridabad.",
+   "listed_date": "25/04/2025",
+   "url": "https://doe.gov.in/files/circulars_document/OM_25042025.pdf",
+   "result": "not registered",
+   "reason": "training notice",
+   "sha256_of_unregistered_file": "720acddd886f1ee8b123bed4ac858d0766554afc3f7a37c6f89dd33456e08ae1"
+  },
+  {
+   "entry": 19,
+   "listed_reference": "OM No. 1/4(3)/2023-PPD",
+   "listed_subject": "Seeking feedback from Stakeholders on Draft Manual for Procurement of Works, 2nd Edition",
+   "listed_date": "07/04/2025",
+   "url": "https://doe.gov.in/files/circulars_document/OM_07042025.pdf",
+   "result": "not registered",
+   "reason": "request for comments on a draft; the final document is what matters",
+   "sha256_of_unregistered_file": "5d905946a6902c997e458b06f0358a07dc6033e68f828f5a939652d20368a00b"
+  },
+  {
+   "entry": 20,
+   "listed_reference": "OM No. F.13/1/2025-PPD(pt.)",
+   "listed_subject": "Training Programs on Public Procurement at Administrative Staff College of lndia (ASCI), Hyderabad",
+   "listed_date": "25/03/2025",
+   "url": "https://doe.gov.in/files/circulars_document/OM_25032025_0.pdf",
+   "result": "not registered",
+   "reason": "training notice",
+   "sha256_of_unregistered_file": "ec437402c43e9a0e4c09de7ee69750a1e96786ac07c8fd0128674c100207281c"
+  },
+  {
+   "entry": 21,
+   "listed_reference": "OM No. F.13/1/2025-PPD(pt.)",
+   "listed_subject": "Training Programs on Public Procurement at Indian Institute of Management Visakhapatnam (IIMV)",
+   "listed_date": "25/03/2025",
+   "url": "https://doe.gov.in/files/circulars_document/OM_25032025_.pdf",
+   "result": "not registered",
+   "reason": "training notice",
+   "sha256_of_unregistered_file": "aa146f67c978176c6229ff5d00dc42a83c5ccfb91e0afd492f992ba9a7d7f1ff"
+  },
+  {
+   "entry": 22,
+   "listed_reference": "OM No. 4/1/2023-PPD",
+   "listed_subject": "Relaxation under Rule 161(iv) of General Financial Rules 2017 for issuance of Global Tender Enquiry (GTE) for procurement of Medical Devices.",
+   "listed_date": "17/02/2025",
+   "url": "https://doe.gov.in/files/circulars_document/OM17_02_2025.pdf",
+   "result": "registered",
+   "document_id": "doe-gte-medical-devices-2025-02"
+  },
+  {
+   "entry": 23,
+   "listed_reference": "OM No. 4/1/2023-PPD(pt.)",
+   "listed_subject": "Relaxation under Rule 161(iv) of General Financial Rules (GFRs) 2017 for issuance of Global Tender Inquiry (GTE) for procurement of Drugs.",
+   "listed_date": "15/01/2025",
+   "url": "https://doe.gov.in/files/circulars_document/OM_15012025.pdf",
+   "result": "registered",
+   "document_id": "doe-gte-drugs-2025-01"
+  },
+  {
+   "entry": 24,
+   "listed_reference": "-",
+   "listed_subject": "Manual for Procurement of Goods - Second Edition, 2024",
+   "listed_date": "16/08/2024",
+   "url": "https://doe.gov.in/files/circulars_document/Manual_Goods_2024.pdf",
+   "result": "registered",
+   "document_id": "doe-goods-2024"
+  },
+  {
+   "entry": 25,
+   "listed_reference": "No.F.4/1/2023-PPD(pt.)",
+   "listed_subject": "Relaxation under Rule 161(iv) of General Financial Rules 2017 for issuance of Global Tender Enquiry (GTE) for procurement of 127 Drugs",
+   "listed_date": "09/08/2024",
+   "url": "https://doe.gov.in/files/circulars_document/OM_09082024.pdf",
+   "result": "registered",
+   "document_id": "doe-gte-drugs-2024-08"
+  },
+  {
+   "entry": 26,
+   "listed_reference": "No.F.1/3/2024-PPD",
+   "listed_subject": "Amendment in General Financial Rules, 2017",
+   "listed_date": "10/07/2024",
+   "url": "https://doe.gov.in/files/circulars_document/OM_1_3_2024_PPD_dated_10_07_2024.pdf",
+   "result": "registered",
+   "document_id": "doe-gfr-amend-2024-07"
+  },
+  {
+   "entry": 27,
+   "listed_reference": "No.F.13/2/2024-PPD",
+   "listed_subject": "Training Programs on Public Procurement for CPSE Officers at Indian Institute of Management Visakhapatnam (IIMV)",
+   "listed_date": "02/07/2024",
+   "url": "https://doe.gov.in/files/circulars_document/OM02_07_2024_0.pdf",
+   "result": "not registered",
+   "reason": "training notice",
+   "sha256_of_unregistered_file": "cb525e1ac13869cf4d993cc5b27c3d9857c6f91141067a1eeee4ccf9515e1f2e"
+  },
+  {
+   "entry": 28,
+   "listed_reference": "No.F.4/1/2023-PPD(pt.)",
+   "listed_subject": "Relaxation under Rule 161(iv) of General Financial Rules 2017 for issuance of Global Tender Enquiry (GTE) for procurement of Medical Devices",
+   "listed_date": "28/06/2024",
+   "url": "https://doe.gov.in/files/circulars_document/OM28_06_2024.pdf",
+   "result": "registered",
+   "document_id": "doe-gte-medical-devices-2024-06"
+  },
+  {
+   "entry": 29,
+   "listed_reference": "No. 4/1/2023-PPD",
+   "listed_subject": "Relaxation under Rule 161(iv) of General Financial Rules 2017 for issuance of Global Tender Enquiry (GTE) for procurement of Drugs",
+   "listed_date": "07/06/2024",
+   "url": "https://doe.gov.in/files/circulars_document/Relaxation_under_Rule_161_iv_of_General_Financial_Rules_2017_for_issuance_of_Global_Tender_Enquiry_GTE_for_procurement_of_Drugs_reg.pdf",
+   "result": "registered",
+   "document_id": "doe-gte-drugs-2024-06"
+  },
+  {
+   "entry": 30,
+   "listed_reference": "No.F. 1/2/2024-PPD",
+   "listed_subject": "Guidelines for Arbitration and Mediation in Contracts of Domestic PublicProcurement - reg.",
+   "listed_date": "03/06/2024",
+   "url": "https://doe.gov.in/files/circulars_document/Guidelines_for_Arbitration_and_Mediation_in_Contracts_of_Domestic_Public_Procurement.pdf",
+   "result": "registered",
+   "document_id": "doe-arbitration-mediation-2024-06"
+  },
+  {
+   "entry": 31,
+   "listed_reference": "No.F.13/1/2023-PPD",
+   "listed_subject": "Training Programs on Public Procurement for Government officers at Administrative Staff College of India (ASCI), Hyderabad.",
+   "listed_date": "02/04/2024",
+   "url": "https://doe.gov.in/files/circulars_document/Training_Programs_on_Public_Procurement_for_Government_officers_at_Administrative_Staff_College_of_India_ASCI_Hyderabad_1.pdf",
+   "result": "not registered",
+   "reason": "training notice",
+   "sha256_of_unregistered_file": "35ed58d208edadfbf709f65e762b6d1fa9e1d2f0d358a065a113cc076a840af1"
+  },
+  {
+   "entry": 32,
+   "listed_reference": "No.F.1/1/2021-PPD",
+   "listed_subject": "Amendment in General Instructions on Procurement and Project Management",
+   "listed_date": "08/03/2024",
+   "url": "https://doe.gov.in/files/circulars_document/Amendment_in_General_Instructions_on_Procurement_and_Project_Management.pdf",
+   "result": "registered",
+   "document_id": "doe-project-management-amendment-2024"
+  },
+  {
+   "entry": 33,
+   "listed_reference": "No.F.1/4(2)/2023-PPD",
+   "listed_subject": "Seeking feedback from Stakeholders on Draft Manuals for Procurement of Consultancy Services & Non - Consultancy Services - 2024.",
+   "listed_date": "27/02/2024",
+   "url": "https://doe.gov.in/files/circulars_document/Seeking_feedback_from_Stakeholders_on_Draft_Manuals_for_Procurement_of_Consultancy_Services_Non_Consultancy_Services_2024.pdf",
+   "result": "not registered",
+   "reason": "request for comments on a draft; the final document is what matters",
+   "sha256_of_unregistered_file": "64a49effaee144784c35c2ea34225c5fdb4bf0a1094d49192b9092224ce7e3b1"
+  },
+  {
+   "entry": 34,
+   "listed_reference": "No.F.1/4(2)/2023-PPD",
+   "listed_subject": "Seeking feedback from Stakeholders on Draft Manual for Procurement of Non-Consultancy Services - 2024",
+   "listed_date": "22/02/2024",
+   "url": "https://doe.gov.in/files/circulars_document/Seeking_feedback_from_Stakeholders_on_Draft_Manual_for_Procurement_of_Non_Consultancy_Services_2024_0.pdf",
+   "result": "not registered",
+   "reason": "request for comments on a draft; the final document is what matters",
+   "sha256_of_unregistered_file": "be452fc738e2458d1e958cb870f3a92a76bdd4593ff320d69c045cd0225036aa"
+  },
+  {
+   "entry": 35,
+   "listed_reference": "No.F.13/1/2022-PPD",
+   "listed_subject": "Training Programs on Public Procurement for Government officers at Arun Jaitley National Institute of Financial Management (AJNIFM), Faridabad",
+   "listed_date": "12/02/2024",
+   "url": "https://doe.gov.in/files/circulars_document/Training_Programs_on_Public_Procurement_for_Government_officers_at_Arun_Jaitley_National_Institute_of_Financial_Management_AJNIFM_Faridabad_0.pdf",
+   "result": "not registered",
+   "reason": "training notice",
+   "sha256_of_unregistered_file": "2d46a9d1f247a68a7017c37fef23816ab03f7f6a29423d67df21678b3ac619cc"
+  },
+  {
+   "entry": 36,
+   "listed_reference": "No.F.1/7/2022-PPD",
+   "listed_subject": "Vivad Se Vishwas II (Contractual Disputes) - Clarification reg.",
+   "listed_date": "17/01/2024",
+   "url": "https://doe.gov.in/files/circulars_document/Vivad_Se_Vishwas_II_Contractual_Disputes_Clarification_reg.pdf",
+   "result": "not registered",
+   "reason": "Vivad se Vishwas dispute or MSME relief scheme; last claim date in the orders read is 31.03.2024",
+   "sha256_of_unregistered_file": "725c114483284a022b2fc7d0594ae5d21efcfb356bd7648cd86d95d6f6572539"
+  },
+  {
+   "entry": 37,
+   "listed_reference": "No.F.6/1/2023-PPD",
+   "listed_subject": "Manpower Outsourcing contracts based on minimum wages - Clarification reg",
+   "listed_date": "17/01/2024",
+   "url": "https://doe.gov.in/files/circulars_document/Manpower_Outsourcing_contracts_based_on_minimum_wages_Clarification_reg.pdf",
+   "result": "registered",
+   "document_id": "doe-manpower-wages-2024-01"
+  },
+  {
+   "entry": 38,
+   "listed_reference": "No.F.1/2/2023-PPD",
+   "listed_subject": "Amendment in General Financial Rules, 2017 Rule 171 (i) - Performance Security Regarding",
+   "listed_date": "01/01/2024",
+   "url": "https://doe.gov.in/files/circulars_document/Amendment_in_General_Financial_Rules_2017_Rule_171_i_Performance_Security_Regarding.pdf",
+   "result": "registered",
+   "document_id": "doe-perf-security-2024-01"
+  },
+  {
+   "entry": 39,
+   "listed_reference": "No.F.11/11/2023-PPD",
+   "listed_subject": "Vivad se Vishwas I Relief for MSMEs - Extension",
+   "listed_date": "01/01/2024",
+   "url": "https://doe.gov.in/files/circulars_document/Vivad_se_Vishwas_I_Relief_for_MSMEs.pdf",
+   "result": "not registered",
+   "reason": "Vivad se Vishwas dispute or MSME relief scheme; last claim date in the orders read is 31.03.2024",
+   "sha256_of_unregistered_file": "73971a686cf0b2bd55f2138522132b1d5e95379de1665af339798ea5c2a058b8"
+  },
+  {
+   "entry": 40,
+   "listed_reference": "No.F.1/7/2022-PPD",
+   "listed_subject": "Vivad se Vishwas II (Contractual Disputes) Extension",
+   "listed_date": "29/12/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Vivad_se_Vishwas_II_Contractual_Disputes_2.pdf",
+   "result": "not registered",
+   "reason": "Vivad se Vishwas dispute or MSME relief scheme; last claim date in the orders read is 31.03.2024",
+   "sha256_of_unregistered_file": "6a612ea12f66a47937cad8504a8b2f894099176572f0b3ca6faea17606ff8c02"
+  },
+  {
+   "entry": 41,
+   "listed_reference": "No.F.4/1/2023-PPD",
+   "listed_subject": "Relaxation for procurement of certain items through Global Tender Enquiry (GTE) - Medical Devices and Drugs reg.",
+   "listed_date": "19/12/2023",
+   "url": "https://doe.gov.in/files/circulars_document/OM_No_4_1_2023_PPD_I_dated_19_12_2023.pdf",
+   "result": "not registered",
+   "reason": "relaxation for 364 devices and 85 drugs; ended 31.03.2024",
+   "sha256_of_unregistered_file": "9ac469f199a98c221c59c54b7d288176f9e2711db2ccaa4d23104b87b77d6cfd"
+  },
+  {
+   "entry": 42,
+   "listed_reference": "No.F.1/4/2023-PPD",
+   "listed_subject": "Seeking feedback from Stakeholders on Draft Manual for Procurement of Goods, 2nd Edition",
+   "listed_date": "17/11/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Seeking_feedback_from_Stakeholders_on_DraftManual_for_Procurement_of_Goods_2nd_Edition.pdf",
+   "result": "not registered",
+   "reason": "request for comments on a draft; the final document is what matters",
+   "sha256_of_unregistered_file": "85cd7a69258409eaab5145efd9961484c0cd182c2c4c32ffd86f267aac02578f"
+  },
+  {
+   "entry": 43,
+   "listed_reference": "No.F .1/7/2022-PPD",
+   "listed_subject": "Vivad se Vishwas II (Contractual Disputes) Extension",
+   "listed_date": "09/11/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Vivad_se_Vishwas_II_Contractual_Disputes_Extension.pdf",
+   "result": "not registered",
+   "reason": "Vivad se Vishwas dispute or MSME relief scheme; last claim date in the orders read is 31.03.2024",
+   "sha256_of_unregistered_file": "f121ce7e1337cb87d8e55bd982d60911f42bd4cf27614fea676b98b0a7fa70f4"
+  },
+  {
+   "entry": 44,
+   "listed_reference": "No.F.3/26/2023-PPD",
+   "listed_subject": "Quality-cum-Cost Based Selection (QCBS) Method in Procurement of Works and Non-Consultancy Services (NCS).",
+   "listed_date": "01/11/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Quality_cum_Cost_Based_Selection_QCBS_Method_in_Procurement_of_Works_and_Non_Consultancy_Services_NCS.pdf",
+   "result": "registered",
+   "document_id": "doe-qcbs-2023-11"
+  },
+  {
+   "entry": 45,
+   "listed_reference": "No.F.6/5/2023-PPD",
+   "listed_subject": "Uploading/Sharing of Contract Award details on electronic Portals",
+   "listed_date": "23/10/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Uploading_Sharing_of_Contract_Award_details_on_electronic_Portals_0.pdf",
+   "result": "registered",
+   "document_id": "doe-award-details-2023-10"
+  },
+  {
+   "entry": 46,
+   "listed_reference": "No.F.8/78/2023-PPD",
+   "listed_subject": "Participation of demerged entities in public procurement opportunities.",
+   "listed_date": "12/10/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Participation_of_demerged_entities_in_public_procurement_opportunities_0.pdf",
+   "result": "registered",
+   "document_id": "doe-demerged-2023-10"
+  },
+  {
+   "entry": 47,
+   "listed_reference": "No.F.7/10/2021-PPD",
+   "listed_subject": "Restrictions on procurement from bidders from a country or countries or class or countries on grounds of defence of India",
+   "listed_date": "11/09/2023",
+   "url": "https://doe.gov.in/files/circulars_document/OM_No_7_10_2021_PPD_dated_11_09_2023.pdf",
+   "result": "registered",
+   "document_id": "doe-rule144xi-exempt-2023-09"
+  },
+  {
+   "entry": 48,
+   "listed_reference": "No.F.1/1/2023-PPD",
+   "listed_subject": "Vivad se Vishwas I (VsV I) Relief for MSMEs",
+   "listed_date": "18/07/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Vivad_se_Vishwas_I_VsV_I_Relief_for_MSMEs_0.pdf",
+   "result": "not registered",
+   "reason": "Vivad se Vishwas dispute or MSME relief scheme; last claim date in the orders read is 31.03.2024",
+   "sha256_of_unregistered_file": "806ea8fa11ba8903db57247d649a05cbb904a02e1620732dbaf1da84c9562f38"
+  },
+  {
+   "entry": 49,
+   "listed_reference": "No.F.1/1/2023-PPD",
+   "listed_subject": "Vivad se Vishwas I (VsV I) Relief for MSMEs",
+   "listed_date": "18/07/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Vivad_se_Vishwas_I_VsV_I_Relief_for_MSMEs.pdf",
+   "result": "same bytes as another entry",
+   "same_as_entry": 48,
+   "sha256_of_unregistered_file": "806ea8fa11ba8903db57247d649a05cbb904a02e1620732dbaf1da84c9562f38"
+  },
+  {
+   "entry": 50,
+   "listed_reference": "No.F.6/1/2023-PPD",
+   "listed_subject": "Minimum Floor price for minimum wage based Manpower Outsourcing Service",
+   "listed_date": "23/06/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Minimum_Floor_price_for_minimum_wage_based_Manpower_Outsourcing_Service_0.pdf",
+   "result": "registered",
+   "document_id": "doe-manpower-floor-2023-06"
+  },
+  {
+   "entry": 51,
+   "listed_reference": "-",
+   "listed_subject": "Minimum Floor price for minimum wage based Manpower Outsourcing Service",
+   "listed_date": "23/06/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Minimum_Floor_price_for_minimum_wage_based_Manpower_Outsourcing_Service.pdf",
+   "sha256": "4c68f443c33101866d9892c71717d6fa0540ae2dac2b06cc20aa01f02f84dfc5",
+   "result": "same bytes as a registered document",
+   "document_id": "doe-manpower-floor-2023-06"
+  },
+  {
+   "entry": 52,
+   "listed_reference": "No.F.1/1/2023-PPD",
+   "listed_subject": "Vivad Se Vishwas I - Relief for MSMES - Inclusion of Earning Contracts",
+   "listed_date": "15/06/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Vivad_Se_Vishwas_I_Relief_for_MSMES_Inclusion_of_Earning_Contracts.pdf",
+   "result": "not registered",
+   "reason": "Vivad se Vishwas dispute or MSME relief scheme; last claim date in the orders read is 31.03.2024",
+   "sha256_of_unregistered_file": "63ce6c6bf946a666832c1322ff915dc0344718e13e08fa4e331227d66154f862"
+  },
+  {
+   "entry": 53,
+   "listed_reference": "-",
+   "listed_subject": "Vivad Se Vishwas I - Relief for MSMES - Inclusion of Earning Contracts",
+   "listed_date": "15/06/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Vivad_Se_VishwasI_Relief_MSMES_Inclusion_Earning_Contracts.pdf",
+   "result": "same bytes as another entry",
+   "same_as_entry": 52,
+   "sha256_of_unregistered_file": "63ce6c6bf946a666832c1322ff915dc0344718e13e08fa4e331227d66154f862"
+  },
+  {
+   "entry": 54,
+   "listed_reference": "No.F.13/1/2022-PPD",
+   "listed_subject": "Model Tender Document for Procurement of Consultancy Services",
+   "listed_date": "08/06/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Training_Programs_on_Public_Procurement_for_Government_officers_at_Arun_Jaitley_National_Institute_of_Financial_Management_AJNIFM_Faridabad_1.pdf",
+   "result": "not registered",
+   "reason": "training notice; the list names a model tender document, but the link opens the training notice",
+   "list_error": "The link opens a training notice, not the model tender document named in the list.",
+   "sha256_of_unregistered_file": "61046e5d249aaae93ee7978c6278d141490e47345db2e9c7f0ef53137c17e689"
+  },
+  {
+   "entry": 55,
+   "listed_reference": "No.F.13/1/2022-PPD",
+   "listed_subject": "Model Tender Document for Procurement of Consultancy Services",
+   "listed_date": "08/06/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Model_Tender_Document_for_Procurement_of_Consultancy_Services_2.pdf",
+   "result": "registered",
+   "document_id": "doe-mtd-consultancy-2023"
+  },
+  {
+   "entry": 56,
+   "listed_reference": "No.F.1/1/2023-PPD",
+   "listed_subject": "Vivad Se Vishwas I - Relief for MSMEs -Amendments",
+   "listed_date": "02/06/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Vivad_Se_Vishwas_I_Relief_for_MSMEs_Amendments_dated_02_06_2023.pdf",
+   "result": "not registered",
+   "reason": "Vivad se Vishwas dispute or MSME relief scheme; last claim date in the orders read is 31.03.2024",
+   "sha256_of_unregistered_file": "a96b827c179d1d0c717f2c1df1657b3b0d2ca3a7b5e078b719cd026bfd25e62c"
+  },
+  {
+   "entry": 57,
+   "listed_reference": "No.F.13/1/2023-PPD",
+   "listed_subject": "Training Programs on Public Procurement for Government officers at Administrative Staff College of India (ASCI), Hyderabad",
+   "listed_date": "02/06/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Training_Programs_on_Public_Procurement_for_Government_officers_at_Administrative_Staff_College_of_India_ASCI_Hyderabad_0.pdf",
+   "result": "not registered",
+   "reason": "training notice",
+   "sha256_of_unregistered_file": "a4b096bae05ec76c675ac7729341684feb4e685d20adabbe9b69c65aac8c592c"
+  },
+  {
+   "entry": 58,
+   "listed_reference": "No.F.13/1/2023-PPD",
+   "listed_subject": "Training Programs on Public Procurement for Government officers at Administrative Staff College of India (ASCI), Hyderabad",
+   "listed_date": "02/06/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Training_Programs_on_Public_Procurement_for_Government_officers_at_ASCI_Hyderabad.pdf",
+   "result": "same bytes as another entry",
+   "same_as_entry": 57,
+   "sha256_of_unregistered_file": "a4b096bae05ec76c675ac7729341684feb4e685d20adabbe9b69c65aac8c592c"
+  },
+  {
+   "entry": 59,
+   "listed_reference": "-",
+   "listed_subject": "Vivad Se Vishwas I - Relief for MSMEs - Amendments",
+   "listed_date": "02/06/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Vivad_Se_Vishwas_I_Relief_for_MSMEs_Amendments_dtd_02_06_2023.pdf",
+   "result": "same bytes as another entry",
+   "same_as_entry": 56,
+   "sha256_of_unregistered_file": "a96b827c179d1d0c717f2c1df1657b3b0d2ca3a7b5e078b719cd026bfd25e62c"
+  },
+  {
+   "entry": 60,
+   "listed_reference": "No.F.1/7/2022-PPD",
+   "listed_subject": "Vivad se Vishwas II (Contractual Disputes)",
+   "listed_date": "29/05/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Vivad_se_Vishwas_II_Contractual_Disputes_0.pdf",
+   "result": "registered",
+   "document_id": "doe-vsv2-2023"
+  },
+  {
+   "entry": 61,
+   "listed_reference": "-",
+   "listed_subject": "Vivad se Vishwas II (Contractual Disputes)",
+   "listed_date": "29/05/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Vivad_se_Vishwas_II_Contractual_Disputes.pdf",
+   "sha256": "eabde7677dc8f156f5860a8eb667b7bd3e8fb704e567b1bdb3e5af3b6857d208",
+   "result": "same bytes as a registered document",
+   "document_id": "doe-vsv2-2023"
+  },
+  {
+   "entry": 62,
+   "listed_reference": "No.F.1/6/2023-PPD",
+   "listed_subject": "Proportionality in Performance Security for multiyear service contracts",
+   "listed_date": "24/05/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Proportionality_in_Performance_Security_for_multiyear_service_contracts.pdf",
+   "result": "registered",
+   "document_id": "doe-perf-security-multiyear-2023-05"
+  },
+  {
+   "entry": 63,
+   "listed_reference": "-",
+   "listed_subject": "Model Tender Document for Procurement of Consultancy Services",
+   "listed_date": "18/05/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Model_Tender_Document_for_Procurement_of_Consultancy_Services_2_2.pdf",
+   "result": "registered",
+   "document_id": "doe-mtd-consultancy-2023"
+  },
+  {
+   "entry": 64,
+   "listed_reference": "No.F.1/4/2021-PPD",
+   "listed_subject": "Concurrent application of Public Procurement Policy for Micro and Small Enterprises Order, 2012 and Public Procurement (Preference to Make in India) Order, 2017",
+   "listed_date": "18/05/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Concurrent_application_of_Public_Procurement_Policy_for_Micro_and_Small_Enterprises_Order_2012_and_Public_Procurement_Preference_to_Make_in_India_Order_2017_0.pdf",
+   "result": "registered",
+   "document_id": "doe-mse-mii-concurrent-2023-05"
+  },
+  {
+   "entry": 65,
+   "listed_reference": "No.F.1/4/2021-PPD",
+   "listed_subject": "Concurrent application of Public Procurement Policy for Micro and Small Enterprises Order, 2012 and Public Procurement (Preference to Make in India) Order, 2017",
+   "listed_date": "18/05/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Concurrent_application_of_PPP_for_Micro_Small_Enterprises_Order_2012.pdf",
+   "sha256": "e7a10eb205d00beb0bd91ea0d92d2253a51a1ee603ed46470de20e8dcc1dc742",
+   "result": "same bytes as a registered document",
+   "document_id": "doe-mse-mii-concurrent-2023-05"
+  },
+  {
+   "entry": 66,
+   "listed_reference": "No.F.1/1/2023-PPD",
+   "listed_subject": "Vivad Se Vishwas I- Relief for MSMEs: Revised Order",
+   "listed_date": "11/04/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Vivad_Se_Vishwa_I_Relief_for_MSMEs_dated_11_04_2023.pdf",
+   "result": "not registered",
+   "reason": "Vivad se Vishwas dispute or MSME relief scheme; last claim date in the orders read is 31.03.2024",
+   "sha256_of_unregistered_file": "076fe5871651b4707ef04c320ef8fdc9a8c61688644bd4fe850b9f255bca324d"
+  },
+  {
+   "entry": 67,
+   "listed_reference": "-",
+   "listed_subject": "Vivad Se Vishwas I- Relief for MSMEs: Revised Order",
+   "listed_date": "11/04/2023",
+   "url": "https://doe.gov.in/files/circulars_document/OMNo_1_1_2023_PPD_dated_11_4_2023.pdf",
+   "result": "same bytes as another entry",
+   "same_as_entry": 66,
+   "sha256_of_unregistered_file": "076fe5871651b4707ef04c320ef8fdc9a8c61688644bd4fe850b9f255bca324d"
+  },
+  {
+   "entry": 68,
+   "listed_reference": "No.F.1/1/2023-PPD",
+   "listed_subject": "Vivad Se Vishwas I- Relief for MSME",
+   "listed_date": "10/04/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Vivad_Se_Vishwas_I_Relief_for_MSMEs_dated_10_04_2023_0.pdf",
+   "result": "not registered",
+   "reason": "Vivad se Vishwas dispute or MSME relief scheme; last claim date in the orders read is 31.03.2024",
+   "sha256_of_unregistered_file": "bf309178946f4afaacbd7abec0526c9722b909cb1f4bca177db09652127b6c8b"
+  },
+  {
+   "entry": 69,
+   "listed_reference": "-",
+   "listed_subject": "Vivad Se Vishwas I-Relief for MSMEs",
+   "listed_date": "10/04/2023",
+   "url": "https://doe.gov.in/files/circulars_document/MX-M452N_20230410_200004.pdf",
+   "result": "not registered",
+   "reason": "Vivad se Vishwas dispute or MSME relief scheme; last claim date in the orders read is 31.03.2024",
+   "sha256_of_unregistered_file": "d248d00ea3855d713b03cc0038ea7284260e9aa6b4f1c42edac25862dd5136e5"
+  },
+  {
+   "entry": 70,
+   "listed_reference": "No.F.1/2/2023-PPD",
+   "listed_subject": "Amendment in General Financial Rules, 2017 Rule 171 (i) Performance Security regarding",
+   "listed_date": "03/04/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Amendment_in_General_Financial_Rules_2017_Rule_171_Performance_Security_regarding_0.pdf",
+   "result": "registered",
+   "document_id": "doe-perf-security-2023-04"
+  },
+  {
+   "entry": 71,
+   "listed_reference": "No.F.4/1/2023-PPD",
+   "listed_subject": "Relaxation for procurement of certain items through Global Tender Enquiry (GTE)",
+   "listed_date": "03/04/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Relaxation_for_procurement_of_certain_items_through_Global_Tender_Enquiry_GTE_0.pdf",
+   "result": "registered",
+   "document_id": "doe-gte-2023-04"
+  },
+  {
+   "entry": 72,
+   "listed_reference": "No.F.4/1/2023-PPD",
+   "listed_subject": "Relaxation for procurement of certain items through Global Tender Enquiry (GTE)",
+   "listed_date": "03/04/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Relaxation_for_procurement_of_certain_items_through_Global_Tender_Enquiry.pdf",
+   "sha256": "631ec8a1a5afe7f0a10c9374ba0ebcff89cfc00ea02e1e9cff696f8ef74e44df",
+   "result": "same bytes as a registered document",
+   "document_id": "doe-gte-2023-04"
+  },
+  {
+   "entry": 73,
+   "listed_reference": "No.F.7/10/2021-PPD",
+   "listed_subject": "Amendment to Rule 144(xi) of the General Financial Rules (GFRs), 2017",
+   "listed_date": "23/02/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Amendment_to_Rule_144_xi_of_the_General_Financial_Rules_GFRs_2017_0.pdf",
+   "result": "registered",
+   "document_id": "doe-rule144xi-amend-2023-02"
+  },
+  {
+   "entry": 74,
+   "listed_reference": "No.F.7/10/2021-PPD(1)",
+   "listed_subject": "Order (Public Procurement No. 4) - Restrictions under Rule 144(xi) of the General Financial Rules (GFRs), 2017",
+   "listed_date": "23/02/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Order_Public_Procurement_No_4_Restrictions_under_Rule_144_xi_of_the_General_Financial_Rules_GFRs_2017_0.pdf",
+   "result": "registered",
+   "document_id": "doe-rule144xi-order4"
+  },
+  {
+   "entry": 75,
+   "listed_reference": "No.F.7/10/2021-PPD",
+   "listed_subject": "Order (Public Procurement No. 4) - Restrictions under Rule 144(xi) of the General Financial Rules (GFRs), 2017",
+   "listed_date": "23/02/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Order_Restrictions_under_Rule_144_xi_of_the_GFRs_2017.pdf",
+   "sha256": "813f7f1a972ae3da4c6060e55001b0f69af88d0bfbb83403e8912c20a458b668",
+   "result": "same bytes as a registered document",
+   "document_id": "doe-rule144xi-order4"
+  },
+  {
+   "entry": 76,
+   "listed_reference": "No.F.7/10/2021-PPD",
+   "listed_subject": "Amendment to Rule 144(xi) of the General Financial Rules (GFRs), 2017",
+   "listed_date": "23/02/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Amendment_to_Rule_144_xi_of_the_GFRs_2017.pdf",
+   "sha256": "cc99640f6d68bc9b29eee0bfbc3776436f4b773f66479ef3448cfe232baea0a5",
+   "result": "same bytes as a registered document",
+   "document_id": "doe-rule144xi-amend-2023-02"
+  },
+  {
+   "entry": 77,
+   "listed_reference": "No.F.1/7/2022-PPD",
+   "listed_subject": "Draft Scheme for stakeholder consultation : Vivad se Vishwas II (Contractual Disputes)",
+   "listed_date": "08/02/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Draft_Scheme_for_stakeholder_consultation_Vivad_se_Vishwas_II_Contractual_Disputes_0.pdf",
+   "result": "not registered",
+   "reason": "Vivad se Vishwas dispute or MSME relief scheme; last claim date in the orders read is 31.03.2024",
+   "sha256_of_unregistered_file": "e5ea247c00be023aef261f560f4fdb5d7326c37a43c0bd2f8e431e7ee4005b48"
+  },
+  {
+   "entry": 78,
+   "listed_reference": "No.F.1/7/2022-PPD",
+   "listed_subject": "Draft Scheme for stakeholder consultation : Vivad se Vishwas II (Contractual Disputes)",
+   "listed_date": "08/02/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Vivad_se_Vishwas_II.pdf",
+   "result": "same bytes as another entry",
+   "same_as_entry": 77,
+   "sha256_of_unregistered_file": "e5ea247c00be023aef261f560f4fdb5d7326c37a43c0bd2f8e431e7ee4005b48"
+  },
+  {
+   "entry": 79,
+   "listed_reference": "No.F.1/1/2023-PPD",
+   "listed_subject": "Vivad Se Vishwas I - Relief for MSMEs",
+   "listed_date": "06/02/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Vivad_Se_Vishwas_I_Relief_for_MSMEs_dated_06_02_2023_0.pdf",
+   "result": "not registered",
+   "reason": "Vivad se Vishwas dispute or MSME relief scheme; last claim date in the orders read is 31.03.2024",
+   "sha256_of_unregistered_file": "aa98a22d15ed2ddfd5cc42b9374c94f1a6e07f8cd729411830962ea5662a9cd0"
+  },
+  {
+   "entry": 80,
+   "listed_reference": "No.F.13/1/2022-PPD",
+   "listed_subject": "Training Programs on Public Procurement for Government officers at Arun Jaitley National Institute of Financial Management (AJNIFM), Faridabad",
+   "listed_date": "06/02/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Training_Programs_on_Public_Procurement_for_Government_officers_at_Arun_Jaitley_National_Institute_of_Financial_Management_AJNIFM_Faridabad.pdf",
+   "result": "same bytes as another entry",
+   "same_as_entry": 54,
+   "sha256_of_unregistered_file": "61046e5d249aaae93ee7978c6278d141490e47345db2e9c7f0ef53137c17e689"
+  },
+  {
+   "entry": 81,
+   "listed_reference": "No.F.13/1/2023-PPD",
+   "listed_subject": "Training Programs on Public Procurement for Government officers at Arun Jaitley National Institute of Financial Management (AJNIFM), Faridabad",
+   "listed_date": "06/02/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Training_Programs_at_NIFM_0.pdf",
+   "result": "same bytes as another entry",
+   "same_as_entry": 54,
+   "sha256_of_unregistered_file": "61046e5d249aaae93ee7978c6278d141490e47345db2e9c7f0ef53137c17e689"
+  },
+  {
+   "entry": 82,
+   "listed_reference": "No.F.1/1/2023-PPD",
+   "listed_subject": "Vivad Se Vishwas I - Relief for MSMEs",
+   "listed_date": "06/02/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Vivad_Se_Vishwas_I_Relief_for_MSMEs.pdf",
+   "result": "same bytes as another entry",
+   "same_as_entry": 79,
+   "sha256_of_unregistered_file": "aa98a22d15ed2ddfd5cc42b9374c94f1a6e07f8cd729411830962ea5662a9cd0"
+  },
+  {
+   "entry": 83,
+   "listed_reference": "No.F.6/7/2022-PPD",
+   "listed_subject": "Push Button Procurement",
+   "listed_date": "11/01/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Push_Button_Procurement_2.pdf",
+   "result": "not registered",
+   "reason": "same order as entry 84 (doe-pbp-2023-01), posted twice; confirmed by the independent check",
+   "sha256_of_unregistered_file": "6eb33443c6717a7d01efdb924c5cb4c5fd9238526b3740f04f6a9d2197139193"
+  },
+  {
+   "entry": 84,
+   "listed_reference": "No.F.6/7/2022-PPD",
+   "listed_subject": "Push Button Procurement",
+   "listed_date": "11/01/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Push_Button_Procurement_0.pdf",
+   "sha256": "c4904be7d169a2fdaa2316b4a76c0f8c50a0ea0424428321b6e15a163f91970b",
+   "result": "registered",
+   "document_id": "doe-pbp-2023-01"
+  },
+  {
+   "entry": 85,
+   "listed_reference": "-",
+   "listed_subject": "Amendment to Rule 144(xi) of the General Financial Rules (GFRs), 2017",
+   "listed_date": "03/01/2023",
+   "url": "https://doe.gov.in/files/circulars_document/Amendment_in_General_Financial_Rules2017_Rule_171_i_Performance_Security_regarding.pdf",
+   "sha256": "3f29e75c20be65975ae134d7e1cb932271966987aa9b5fec9def8a32ec082cb7",
+   "result": "same bytes as a registered document",
+   "document_id": "doe-perf-security-2023-04",
+   "list_error": "Listed as a Rule 144(xi) amendment of 03/01/2023; the file is the performance security OM of 03.04.2023."
+  },
+  {
+   "entry": 86,
+   "listed_reference": "No.F .4/1/2022-PPD(pt.)",
+   "listed_subject": "Relaxation on Global Tender Enquiry (GTE) under Rule 161(iv) of General Financial Rules (GFRs) 2017- relaxation of 90 drug/medicines reg.",
+   "listed_date": "25/11/2022",
+   "url": "https://doe.gov.in/files/circulars_document/Relaxation_on_Global_Tender_Enquiry_GTE_under_Rule_161_iv_of_General_Financial_Rules_GFRs_2017_relaxation_of_90_drugmedicines_reg.pdf",
+   "result": "not registered",
+   "reason": "relaxation for listed drugs; ended 31.03.2023",
+   "sha256_of_unregistered_file": "15cedd7571d5d452934334e57c343b6b3db8e333e224c594530588b37f1fde91"
+  },
+  {
+   "entry": 87,
+   "listed_reference": "No.F .4/1/2022-PPD(pt.)",
+   "listed_subject": "Relaxation on Global Tender Enquiry (GTE) under Rule 161(iv) of General Financial Rules (GFRs) 2017- relaxation of 90 drug/medicines reg.",
+   "listed_date": "25/11/2022",
+   "url": "https://doe.gov.in/files/circulars_document/OM_No_4_1_2022_PPD_Pt_dtd_25_11_2022_relaxation_reg_90_Drugs_Medicines.pdf",
+   "result": "same bytes as another entry",
+   "same_as_entry": 86,
+   "sha256_of_unregistered_file": "15cedd7571d5d452934334e57c343b6b3db8e333e224c594530588b37f1fde91"
+  },
+  {
+   "entry": 88,
+   "listed_reference": "-",
+   "listed_subject": "Relaxation for procurement of certain items through Global Tender Enquiry (GTE) -Exemption of additional 16 medical items reg.",
+   "listed_date": "10/11/2022",
+   "url": "https://doe.gov.in/files/circulars_document/Relaxation_procurement_certain_items_through_GTE_Exemption_additional_16.pdf",
+   "result": "not registered",
+   "reason": "relaxation for 16 more medical items; ended 31.03.2023",
+   "sha256_of_unregistered_file": "8cab5cb1865b85d68e369d70056c6b00d0e5bfc745791f03dd16df845b32a260"
+  },
+  {
+   "entry": 89,
+   "listed_reference": "F.No 1/5/2022- PPD",
+   "listed_subject": "Manual for Procurement of Works - updated 2022 - Amendment to para 7.6.3",
+   "listed_date": "28/09/2022",
+   "url": "https://doe.gov.in/files/circulars_document/Manual_for_Procurement_of_Works_updated_2022_Amendment_to_para_7_6_3_0.pdf",
+   "result": "not registered",
+   "reason": "amends para 7.6.3 of the 2022 Works Manual, since replaced by the 2025 edition",
+   "sha256_of_unregistered_file": "40c492afa485a2d8bcab38714a0d6bee45d0e5a23914d202545a7fb6e626f78c"
+  },
+  {
+   "entry": 90,
+   "listed_reference": "-",
+   "listed_subject": "Manual for Procurement of Works - updated 2022 - Amendment to para 7.6.3",
+   "listed_date": "28/09/2022",
+   "url": "https://doe.gov.in/files/circulars_document/Manual_for_Procurement_of_Works_updated_2022_Amendment.pdf",
+   "result": "not registered",
+   "reason": "amends para 7.6.3 of the 2022 Works Manual (second copy of entry 89), since replaced by the 2025 edition",
+   "sha256_of_unregistered_file": "c1bd2c46446c262d0ff842be5c3027dfc57e0a550c1c52fd89c76626310ca92a"
+  },
+  {
+   "entry": 91,
+   "listed_reference": "No.F.6/7/2022-PPD",
+   "listed_subject": "Push Button Procurement",
+   "listed_date": "06/09/2022",
+   "url": "https://doe.gov.in/files/circulars_document/Push_Button_Procurement.pdf",
+   "sha256": "e796d198bc0f734f93252f0b2a3f83f6ea53031de04658de2324e15c4427108f",
+   "result": "registered",
+   "document_id": "doe-pbp-2022-09"
+  },
+  {
+   "entry": 92,
+   "listed_reference": "F.No.1/4/2022-PPD",
+   "listed_subject": "Amendment in General Financial Rules 2017 - Acceptance of electronic Bank Guarantee",
+   "listed_date": "05/08/2022",
+   "url": "https://doe.gov.in/files/circulars_document/Amendment_in_General_Financial_Rules_2017_Acceptance_of_electronic_Bank_Guarantee.pdf",
+   "result": "registered",
+   "document_id": "doe-epbg-2022-08"
+  },
+  {
+   "entry": 93,
+   "listed_reference": "F.No.1/1/2021-PPD",
+   "listed_subject": "Corrigendum - Updated Manual for Procurement of Works",
+   "listed_date": "04/08/2022",
+   "url": "https://doe.gov.in/files/circulars_document/Corrigendum_Updated_Manual_for_Procurement_of_Works.pdf",
+   "result": "not registered",
+   "reason": "corrects para 3.3.6(iv) of the 2022 Works Manual, since replaced by the 2025 edition",
+   "sha256_of_unregistered_file": "ac4e35f2c9a5428d60670edf090bfbe125de67f173d2b83a3dd5481769bba2ef"
+  },
+  {
+   "entry": 94,
+   "listed_reference": "F.No1/10/2021-PPD",
+   "listed_subject": "Seeking inputs from stakeholders on Draft Model Tender Documents for procurement of Consultancy Services",
+   "listed_date": "01/08/2022",
+   "url": "https://doe.gov.in/files/circulars_document/Seeking_inputs_from_stakeholders_on_Draft_Model_Tender_Documents.pdf",
+   "result": "not registered",
+   "reason": "request for comments on a draft; the final document is what matters",
+   "sha256_of_unregistered_file": "3c7fbdcc4a3519e442842550e260cb5f9ad26700a6e8d40a5f9346c289b0548d"
+  },
+  {
+   "entry": 95,
+   "listed_reference": "-",
+   "listed_subject": "Manual for Procurement of Works",
+   "listed_date": "01/07/2022",
+   "url": "https://doe.gov.in/files/circulars_document/Manual_for_Procurement_of_Works.pdf",
+   "result": "not registered",
+   "reason": "Works Manual 2022; replaced by the 2025 edition",
+   "sha256_of_unregistered_file": "9a965a9d7dfef09653475d257ac40ef629dd64cfa2b4a2d6d84aac0ccf3d80c8"
+  },
+  {
+   "entry": 96,
+   "listed_reference": "-",
+   "listed_subject": "Manual for Procurement of Consultancy & Other Services",
+   "listed_date": "01/07/2022",
+   "url": "https://doe.gov.in/files/circulars_document/Manual_for_Procurement_of_Consultancy_Other_Services.pdf",
+   "result": "registered",
+   "document_id": "doe-consultancy-2022"
+  },
+  {
+   "entry": 97,
+   "listed_reference": "-",
+   "listed_subject": "Manual for Procurement of Goods",
+   "listed_date": "01/07/2022",
+   "url": "https://doe.gov.in/files/circulars_document/Manual_for_Procurement_of_Goods_1.pdf",
+   "result": "registered",
+   "document_id": "doe-goods-2022"
+  },
+  {
+   "entry": 98,
+   "listed_reference": "F.No.4/1/2022-PPD(pt)",
+   "listed_subject": "Relaxation on Global Tender Enquiry under Rule 161 iv of General Financial Rules for procurement of Medical Devices",
+   "listed_date": "21/06/2022",
+   "url": "https://doe.gov.in/files/circulars_document/Relaxation_on_Global_Tender_Enquiry_under_Rule_161_iv_2.pdf",
+   "result": "not registered",
+   "reason": "relaxation for 371 medical devices; ended 31.03.2023",
+   "sha256_of_unregistered_file": "dcc473ee5ddbfd83ed0120d06dbc01f657cb23dc0470550eb584edd63b3027a5"
+  },
+  {
+   "entry": 99,
+   "listed_reference": "F.No.1/1/2021-PPD",
+   "listed_subject": "Withdrawal of offer by L1 - Amendment to Manual for Procurement of Goods, 2017 and Manual for Procurement of Works, 2019",
+   "listed_date": "21/04/2022",
+   "url": "https://doe.gov.in/files/circulars_document/Withdrawal_of_offer_by_L1_Amendment_to_Manual_for_Procurement_of_Goods_2017.pdf",
+   "result": "registered",
+   "document_id": "doe-l1-withdrawal-2022-04"
+  },
+  {
+   "entry": 100,
+   "listed_reference": "F.No.1/2/2022-PPD",
+   "listed_subject": "Amendment to General Financial Rules 2017 to include stagewise return of Bid Security / Earnest Money Deposit to bidders in the tendering process",
+   "listed_date": "01/04/2022",
+   "url": "https://doe.gov.in/files/circulars_document/Amendment_to_General_Financial_Rules_2017_to_include_stagewise_return_of_Bid_SecuritY.pdf",
+   "result": "registered",
+   "document_id": "doe-bid-security-return-2022-04"
+  },
+  {
+   "entry": 101,
+   "listed_reference": "F.No.1/1/2022-PPD",
+   "listed_subject": "Amendment to General Financial Rules 2017 to include Insurance Surety Bonds as Security Instrument",
+   "listed_date": "02/02/2022",
+   "url": "https://doe.gov.in/files/circulars_document/Amendment_to_General_Financial_Rules_2017_0.pdf",
+   "result": "registered",
+   "document_id": "doe-surety-bonds-2022-02"
+  },
+  {
+   "entry": 102,
+   "listed_reference": "F.No.13/1/2022-PPD",
+   "listed_subject": "Training Programs on Public Procurement for Government officers at Arun Jaitley National Institute of Financial Management, Faridabad",
+   "listed_date": "14/01/2022",
+   "url": "https://doe.gov.in/files/circulars_document/Training_Programs_on_Public_Procurement_for_Government_officers_at_Arun_Jaitley.pdf",
+   "result": "not registered",
+   "reason": "training notice",
+   "sha256_of_unregistered_file": "38372d3352818a98a1f8fabce0036dc3e72e376e36bec261c743fc5ee80f659f"
+  },
+  {
+   "entry": 103,
+   "listed_reference": "F.DPE/7(4)/2017-Fin",
+   "listed_subject": "Department of Public Enterprises circular on General Instructions on Procurement and Project Management",
+   "listed_date": "07/01/2022",
+   "url": "https://doe.gov.in/files/circulars_document/Department_of_Public_Enterprises_circular.pdf",
+   "result": "not registered",
+   "reason": "Public Enterprises circular passing the October 2021 general instructions to government companies; not addressed to the Army",
+   "sha256_of_unregistered_file": "b926caf5f7271f488e0d044267fff7a6d6fd0ad22420222c8d9cd52c732763bc"
+  },
+  {
+   "entry": 104,
+   "listed_reference": "F.4/1/2021-PPD",
+   "listed_subject": "Relaxation on Global Tender Enquiry under Rule 161 iv of General Financial Rules 2017 for procurement of Medical Devices",
+   "listed_date": "06/01/2022",
+   "url": "https://doe.gov.in/files/circulars_document/Relaxation_on_Global_Tender_Enquiry_under_Rule_161_iv_of_General_Financial_Rules_2017_for_procurement_of_Medical_Devices_0.pdf",
+   "result": "not registered",
+   "reason": "relaxation for 128 medical devices; replaced by the order of 21.06.2022",
+   "sha256_of_unregistered_file": "4d9605dede2ebf2744b2ae9a74e2db5dc59674c373342f5f00ed12413645995d"
+  },
+  {
+   "entry": 105,
+   "listed_reference": "F.4/1/2021-PPD",
+   "listed_subject": "Relaxation on Global Tender Enquiry under Rule 161 iv of General Financial Rules 2017 for procurement of Medical Devices",
+   "listed_date": "06/01/2022",
+   "url": "https://doe.gov.in/files/circulars_document/Relaxation_on_Global_Tender_Enquiry_under_Rule_161_iv_1.pdf",
+   "result": "not registered",
+   "reason": "relaxation for 128 medical devices (second copy of entry 104); replaced by the order of 21.06.2022",
+   "sha256_of_unregistered_file": "c0c085a664a5632940c2146f19d62a065fc9283063861d5d379f222ca4869046"
+  },
+  {
+   "entry": 106,
+   "listed_reference": "F.9/4/2020-PPD",
+   "listed_subject": "Performance Security",
+   "listed_date": "30/12/2021",
+   "url": "https://doe.gov.in/files/circulars_document/Performance_Security_0.pdf",
+   "result": "registered",
+   "document_id": "doe-perf-security-2021-12"
+  },
+  {
+   "entry": 107,
+   "listed_reference": "F.1/20/2018-PPD",
+   "listed_subject": "Guidelines on Debarment of firms from Bidding",
+   "listed_date": "02/11/2021",
+   "url": "https://doe.gov.in/files/circulars_document/Guidelines_on_Debarment_of_firms_from_Bidding.pdf",
+   "result": "registered",
+   "document_id": "doe-debarment-2021"
+  },
+  {
+   "entry": 108,
+   "listed_reference": "F.1/1/2021-PPD",
+   "listed_subject": "General Instructions on Procurement and Project Management",
+   "listed_date": "29/10/2021",
+   "url": "https://doe.gov.in/files/circulars_document/General_Instructions_on_Procurement_and_Project_Management.pdf",
+   "result": "registered",
+   "document_id": "doe-project-management-2021"
+  },
+  {
+   "entry": 109,
+   "listed_reference": "F.1/9/2021-PPD",
+   "listed_subject": "Insertion of Rule 227A in General Financial Rules 2017-Arbitration Awards",
+   "listed_date": "29/10/2021",
+   "url": "https://doe.gov.in/files/circulars_document/Insertion_of_Rule_227A_in_General_Financial_Rules_2017-Arbitration_Awards.pdf",
+   "result": "registered",
+   "document_id": "doe-rule227a-2021"
+  },
+  {
+   "entry": 110,
+   "listed_reference": "-",
+   "listed_subject": "Model Tender Document for Procurement of Non Consultancy Services",
+   "listed_date": "29/10/2021",
+   "url": "https://doe.gov.in/files/circulars_document/Model_Tender_Document_for_Procurement_of_Non_Consultancy_Services.pdf",
+   "result": "registered",
+   "document_id": "doe-mtd-ncs-2021"
+  },
+  {
+   "entry": 111,
+   "listed_reference": "-",
+   "listed_subject": "Model Tender Document for Procurement of Goods",
+   "listed_date": "29/10/2021",
+   "url": "https://doe.gov.in/files/circulars_document/Model_Tender_Document_for_Procurement_of_Goods.pdf",
+   "result": "registered",
+   "document_id": "doe-mtd-goods-2021"
+  },
+  {
+   "entry": 112,
+   "listed_reference": "F.4/1/2021-PPD",
+   "listed_subject": "Global Tender Enquiry under Rule 161 iv of the General Financial Rules 2017",
+   "listed_date": "01/09/2021",
+   "url": "https://doe.gov.in/files/circulars_document/Global_Tender_Enquiry_under_Rule_161_iv_of_GFR_2017.pdf",
+   "result": "registered",
+   "document_id": "doe-gte-2021-09"
+  },
+  {
+   "entry": 113,
+   "listed_reference": "F.1/26/2018-PPD",
+   "listed_subject": "Amendment in Rule 149 of General Financial Rules 2017 - Procurement of Automobiles through Government e Marketplace",
+   "listed_date": "09/08/2021",
+   "url": "https://doe.gov.in/files/circulars_document/Revised_Consolidated_Instructions_regarding_GTE_under_Rule_161_iv_of_GFR_2017_0.pdf",
+   "result": "registered",
+   "document_id": "doe-gem-automobiles-2021-08"
+  },
+  {
+   "entry": 114,
+   "listed_reference": "F.4/1/2021-PPD",
+   "listed_subject": "Revised Consolidated Instructions regarding Global Tender Enquiry under Rule 161 iv of General Financial Rules 2017 upto Rs 200 crore",
+   "listed_date": "03/08/2021",
+   "url": "https://doe.gov.in/files/circulars_document/Revised_Consolidated_Instructions_regarding_GTE_under_Rule_161_iv_of_GFR_2017.pdf",
+   "result": "registered",
+   "document_id": "doe-gte-consolidated-2021-08"
+  },
+  {
+   "entry": 115,
+   "listed_reference": "F.1/7/2021-PPD2",
+   "listed_subject": "Amendment to Manual for Procurement of Consultancy and Other Services 2017",
+   "listed_date": "02/08/2021",
+   "url": "https://doe.gov.in/files/circulars_document/Amendment_to_Manual_for_Procurement_of_Consultancy_and_Other_Services_2017.pdf",
+   "sha256": "91790c173609d45f339069bf3537f41ce62caf616357876805021d626b7743d3",
+   "result": "registered",
+   "document_id": "doe-consultancy-2017-amend-2021-08"
+  },
+  {
+   "entry": 116,
+   "listed_reference": "F.1/8/2021-PPD",
+   "listed_subject": "Advance payment to recharge pre-paid meters for the electricity usage in Government offices",
+   "listed_date": "29/07/2021",
+   "url": "https://doe.gov.in/files/circulars_document/Advance_payment_to_recharge_pre-paid_meters_for_the_electricity_usage.pdf",
+   "result": "registered",
+   "document_id": "doe-prepaid-electricity-2021-07"
+  },
+  {
+   "entry": 117,
+   "listed_reference": "F.7/12/2021-PPD-I",
+   "listed_subject": "Projects funded by Multilateral Development Banks or Bilateral Funding Agencies : applicability of procurement guidelines",
+   "listed_date": "27/07/2021",
+   "url": "https://doe.gov.in/files/circulars_document/applicability_of_procurement_guidelines.pdf",
+   "result": "registered",
+   "document_id": "doe-mdb-2021-07"
+  },
+  {
+   "entry": 118,
+   "listed_reference": "F.4/1/2021-PPD",
+   "listed_subject": "Consolidated instructions regarding Global Tender Enquiry under Rule 161 iv of General Financial Rules 2017 upto Rs 200 crore",
+   "listed_date": "30/06/2021",
+   "url": "https://doe.gov.in/files/circulars_document/Consolidated_instructions_Global_Tender_Enquiry_under_Rule_161_iv_2017.pdf",
+   "sha256": "707e5f5c078c029e5bc4e580f726643f119148c4de6fe5d1275bdd86d86836a4",
+   "result": "registered",
+   "document_id": "doe-gte-consolidated-2021-06"
+  },
+  {
+   "entry": 119,
+   "listed_reference": "F.6/14/2020-PPD",
+   "listed_subject": "Procurement of Goods and Services through Government e-Marketplace",
+   "listed_date": "11/06/2021",
+   "url": "https://doe.gov.in/files/circulars_document/Procurement_of_Goods_and_Services_through_Government_e-Marketplace.pdf",
+   "result": "registered",
+   "document_id": "doe-gem-outside-2021-06"
+  },
+  {
+   "entry": 120,
+   "listed_reference": "F.4/1/2021-PPD",
+   "listed_subject": "Relaxation on Global Tender Enquiry under Rule 161 iv of General Financial Rules 2017",
+   "listed_date": "11/06/2021",
+   "url": "https://doe.gov.in/files/circulars_document/Relaxation_on_Global_Tender_Enquiry_under_Rule_161_iv.pdf",
+   "sha256": "6e5ea3634ec12652a729072c0cd10d44638e1ae310a1ad6ba840a7a46669b402",
+   "result": "registered",
+   "document_id": "doe-gte-relax-2021-06"
+  },
+  {
+   "entry": 121,
+   "listed_reference": "F.20/34/2021-PPD",
+   "listed_subject": "Restrictions under Rule 144 xi of General Financial Rules 2017 - clarification",
+   "listed_date": "09/06/2021",
+   "url": "https://doe.gov.in/files/circulars_document/Restrictions_under_Rule_144_xi_of_General_Financial_Rules_2017.pdf",
+   "result": "registered",
+   "document_id": "doe-rule144xi-clar-2021-06"
+  },
+  {
+   "entry": 122,
+   "listed_reference": "F.6/18/2019-PPD",
+   "listed_subject": "Relaxation of certain provisions to meet emergency purchases-reg",
+   "listed_date": "07/05/2021",
+   "url": "https://doe.gov.in/files/circulars_document/Relaxation_of_certain_provisions_to_meet_emergency_purchases_reg.pdf",
+   "sha256": "f3322d229ff45cd2fce6e97e76d15aa2f5c146e5bd9fc4f43e42779fa24d9434",
+   "result": "registered",
+   "document_id": "doe-emergency-an-2021-05",
+   "list_error": "Applies to the Andaman and Nicobar Administration only."
+  },
+  {
+   "entry": 123,
+   "listed_reference": "F.6/18/2019-PPD",
+   "listed_subject": "Special Instructions relating to relief operations for COVID-19 Global Pendemic-Procurement by Indian Missions",
+   "listed_date": "27/04/2021",
+   "url": "https://doe.gov.in/files/circulars_document/relief_operations_COVID-19_Global_Pendemic.pdf",
+   "result": "not registered",
+   "reason": "Covid relief buying by missions abroad; emergency has ended",
+   "sha256_of_unregistered_file": "a977fb8cddf422a351d31cbe9f39413553b0974be1b916df586ac4bec863c060"
+  },
+  {
+   "entry": 124,
+   "listed_reference": "F.6/18/2019-PPD",
+   "listed_subject": "Special Instructions relating to relief operations for COVID-19 Global Pendemic",
+   "listed_date": "24/04/2021",
+   "url": "https://doe.gov.in/files/circulars_document/Special_instructions_relating_to_relief_operations_for_COVID-19_0.pdf",
+   "sha256": "522d4fd94ebac935f4acfbb5b8796be8fade390ab9339883de884cf5da920530",
+   "result": "registered",
+   "document_id": "doe-emergency-covid-2021-04"
+  },
+  {
+   "entry": 125,
+   "listed_reference": "F.4/1/2021-PPD",
+   "listed_subject": "Relaxations on Global Tender Enquiry under Rule 161 iv of General Financial Rules 2017",
+   "listed_date": "05/04/2021",
+   "url": "https://doe.gov.in/files/circulars_document/GTE_Rule_161iv_of_GFR_2017.pdf",
+   "sha256": "87c7c6aa2935c3edf330039f5e2d49f4d51ec2926f2eee8429ad6e48805a2a0b",
+   "result": "registered",
+   "document_id": "doe-gte-clar-2021-04"
+  },
+  {
+   "entry": 126,
+   "listed_reference": "F.4/1/2021-PPD",
+   "listed_subject": "Relaxation on Global Tender Enquiry under Rule 161 iv of General Financial Rules 2017",
+   "listed_date": "12/03/2021",
+   "url": "https://doe.gov.in/files/circulars_document/Relaxation_Rule_161iv_GFR_2017.pdf",
+   "sha256": "cbbf5acc0f76c24364d206d972e49f393c22146ad92beafa8db7bb038dc24bcc",
+   "result": "registered",
+   "document_id": "doe-gte-clar-2021-03"
+  },
+  {
+   "entry": 127,
+   "listed_reference": "F.1/11/2019-PPD",
+   "listed_subject": "Seeking inputs from stakeholders on Draft Model Request for Proposals Document for procurement of Non Consultancy Services",
+   "listed_date": "05/03/2021",
+   "url": "https://doe.gov.in/files/circulars_document/Non_Consultancy_Services.pdf",
+   "result": "not registered",
+   "reason": "request for comments on a draft; the final document is what matters",
+   "sha256_of_unregistered_file": "475c05b5df397b96c908f10cafa0fea01f7db55373e1aa0a9f53e1248b3cfb35"
+  },
+  {
+   "entry": 128,
+   "listed_reference": "No.F.12/1/2021-PPD(pt.)",
+   "listed_subject": "Restrictions under Rule 144 xi of the General Financial Rules 2017",
+   "listed_date": "02/03/2021",
+   "url": "https://doe.gov.in/files/circulars_document/144xi_GFR_2017.pdf",
+   "result": "registered",
+   "document_id": "doe-rule144xi-2021-03"
+  },
+  {
+   "entry": 129,
+   "listed_reference": "F.13/10/2019-PPD",
+   "listed_subject": "Online Training Programs on Public Procurement for Government Officers at Arun Jaitley National Institute of Financial Management Faridabad",
+   "listed_date": "01/03/2021",
+   "url": "https://doe.gov.in/files/circulars_document/Arun_Jaitley_National_Institute_Financial_Management_Faridabad.pdf",
+   "result": "not registered",
+   "reason": "training notice",
+   "sha256_of_unregistered_file": "59f12cf86b59cdd4918d835895b68fdd2862150f5fd863acee1cc54a904777d5"
+  },
+  {
+   "entry": 130,
+   "listed_reference": "F.1/16/2020-PPD",
+   "listed_subject": "Manual for Procurement of Goods - 2017",
+   "listed_date": "11/02/2021",
+   "url": "https://doe.gov.in/files/circulars_document/Manual_Procurement_of_Goods_2017.pdf",
+   "sha256": "1567a8be059c94325ae1c0e5766bfc84e5543b5ddc3eee6eda29eb06941a921f",
+   "result": "registered",
+   "document_id": "doe-goods-2017-amend-2021-02"
+  },
+  {
+   "entry": 131,
+   "listed_reference": "No.F.12/1/2021-PPD(pt.)",
+   "listed_subject": "Restrictions under Rule 144 xi of the General Financial Rules 2017",
+   "listed_date": "08/02/2021",
+   "url": "https://doe.gov.in/files/circulars_document/Restrictions_Rule_144xi_GFR_2017.pdf",
+   "result": "registered",
+   "document_id": "doe-rule144xi-2021-02"
+  },
+  {
+   "entry": 132,
+   "listed_reference": "F.1/11/2019-PPD",
+   "listed_subject": "Seeking inputs from Stakeholders on Draft Standard Bidding Documents for procurement of Goods",
+   "listed_date": "07/01/2021",
+   "url": "https://doe.gov.in/files/circulars_document/Seeking_inputs_from_Stakeholders.pdf",
+   "result": "not registered",
+   "reason": "request for comments on a draft; the final document is what matters",
+   "sha256_of_unregistered_file": "dd6dd2fb2130b991e2cefa5fefe509cf6c4652066d18b49a36bdb0c7f7133aeb"
+  },
+  {
+   "entry": 133,
+   "listed_reference": "No.F.6/18/2019-PPD",
+   "listed_subject": "Procedures for payments for Goods Services to Sellers Service Providers in Government eMarketplace through PFMS and by non PFMS Agencies Entities NPAE reg",
+   "listed_date": "29/12/2020",
+   "url": "https://doe.gov.in/files/circulars_document/GeM_through_PFMS_non_PFMS_Agencies_Entities_NPAE_reg_1_0.pdf",
+   "result": "registered",
+   "document_id": "doe-gem-payment-2020-12"
+  },
+  {
+   "entry": 134,
+   "listed_reference": "F.20/38/2020-PPD",
+   "listed_subject": "Global Tender Enquiry",
+   "listed_date": "18/11/2020",
+   "url": "https://doe.gov.in/files/circulars_document/Global_Tender_Enquiry_0.pdf",
+   "sha256": "2b1631635cd28a00e26068bb5ea2c6c331098094a26ed45dab74fb7308f1cc9e",
+   "result": "registered",
+   "document_id": "doe-gte-proposals-2020-11"
+  },
+  {
+   "entry": 135,
+   "listed_reference": "F.9/4/2020-PPD",
+   "listed_subject": "Additional Performance Security in case of Abnormally Low Bids",
+   "listed_date": "12/11/2020",
+   "url": "https://doe.gov.in/files/circulars_document/Additional_Performance_Security_ALBs.pdf",
+   "result": "registered",
+   "document_id": "doe-alb-aps-2020-11"
+  },
+  {
+   "entry": 136,
+   "listed_reference": "F.9/4/2020-PPD",
+   "listed_subject": "Bid Security/ Earnest Money Deposit",
+   "listed_date": "12/11/2020",
+   "url": "https://doe.gov.in/files/circulars_document/Bid_Security_Earnest_Money_Deposit.pdf",
+   "sha256": "a982d5da006936a9536e7b2fb35b925fe35fc9623c157cbbae18320eae0a3e71",
+   "result": "registered",
+   "document_id": "doe-bid-security-2020-11"
+  },
+  {
+   "entry": 137,
+   "listed_reference": "F.9/4/2020-PPD",
+   "listed_subject": "Performance Security",
+   "listed_date": "12/11/2020",
+   "url": "https://doe.gov.in/files/circulars_document/Performance_Security.pdf",
+   "sha256": "7ee80ba1e03a18fed06b9bce29c6445f52dc019850c0c177da14e39572f8ad61",
+   "result": "registered",
+   "document_id": "doe-perf-security-2020-11"
+  },
+  {
+   "entry": 138,
+   "listed_reference": "F.6/14/2020-PPD",
+   "listed_subject": "Procurement of Goods & Services through Government e-Marketplace and outside GeM",
+   "listed_date": "23/10/2020",
+   "url": "https://doe.gov.in/files/circulars_document/Procurement_Goods_Services_through_GeM_outside_GeM.pdf",
+   "result": "registered",
+   "document_id": "doe-gem-outside-2020-10"
+  },
+  {
+   "entry": 139,
+   "listed_reference": "F.20/1/2020-PPD",
+   "listed_subject": "Proposals seeking exemptions under Global Tender Enquiry",
+   "listed_date": "08/10/2020",
+   "url": "https://doe.gov.in/files/circulars_document/Proposals_seeking_exemptions_under_Global_Tender_Enquiry.pdf",
+   "result": "registered",
+   "document_id": "doe-gte-proposals-2020-10"
+  },
+  {
+   "entry": 140,
+   "listed_reference": "F.20/1/2020-PPD",
+   "listed_subject": "Global Tender Enquiry-Forwarding of Proposals",
+   "listed_date": "22/09/2020",
+   "url": "https://doe.gov.in/files/circulars_document/GTE_Forwarding_of_Proposals.pdf",
+   "sha256": "eedc9c45f12633ce84a4229a2cdd2a8c966831a724a671c649bf436c5dcfaec0",
+   "result": "registered",
+   "document_id": "doe-gte-proposals-2020-09"
+  },
+  {
+   "entry": 141,
+   "listed_reference": "F.20/1/2020-PPD",
+   "listed_subject": "Global Tender Enquiry - Clarification",
+   "listed_date": "27/08/2020",
+   "url": "https://doe.gov.in/files/circulars_document/GTE_Clarification.pdf",
+   "result": "registered",
+   "document_id": "doe-gte-clar-2020-08"
+  },
+  {
+   "entry": 142,
+   "listed_reference": "F.6/18/2019-PPD",
+   "listed_subject": "Clarification to order Public Procurement No 1 Dated 23 July 2020",
+   "listed_date": "24/07/2020",
+   "url": "https://doe.gov.in/files/circulars_document/Clarification_to_order_public_Procurement_NO1_dtd_23_July_2020.pdf",
+   "result": "registered",
+   "document_id": "doe-rule144xi-order3-2020-07"
+  },
+  {
+   "entry": 143,
+   "listed_reference": "F.6/18/2019-PPD",
+   "listed_subject": "Exclusion from restriction under Rule 144 xi of the General Financial Rules 2017",
+   "listed_date": "23/07/2020",
+   "url": "https://doe.gov.in/files/circulars_document/Exclusion_from_restrictions_under_Rule_144_xi_of_the_General_Financial_Rules_2017.pdf",
+   "result": "registered",
+   "document_id": "doe-rule144xi-order2-2020-07"
+  },
+  {
+   "entry": 144,
+   "listed_reference": "F.6/18/2019-PPD",
+   "listed_subject": "Insertion of Rule 144 xi in the General Financial Rules 2017",
+   "listed_date": "23/07/2020",
+   "url": "https://doe.gov.in/files/circulars_document/OM_dated_23_07_2020.pdf",
+   "result": "registered",
+   "document_id": "doe-rule144xi-2020-07"
+  },
+  {
+   "entry": 145,
+   "listed_reference": "F.18/13/2020-PPD",
+   "listed_subject": "Advisory regarding turnover criteria in consultancy contracts",
+   "listed_date": "13/07/2020",
+   "url": "https://doe.gov.in/files/circulars_document/Advisory_regarding_turnover_criteria_in_consultancy_contracts.pdf",
+   "sha256": "17bc00a7b3800f83851376404508cf00fba3624e381ee8584ae484f21fe0e933",
+   "result": "registered",
+   "document_id": "doe-turnover-consultancy-2020-07"
+  },
+  {
+   "entry": 146,
+   "listed_reference": "F.18/14/2020-PD",
+   "listed_subject": "Request for clarification on provision for startups and MSMEs",
+   "listed_date": "29/06/2020",
+   "url": "https://doe.gov.in/files/circulars_document/Request_clarification_provision_startups_MSMEs.pdf",
+   "result": "registered",
+   "document_id": "doe-startup-turnover-2020-06"
+  },
+  {
+   "entry": 147,
+   "listed_reference": "F.18/15/2020-PPD",
+   "listed_subject": "Clarification on the applicability of OMs dated 13.05.2020",
+   "listed_date": "25/06/2020",
+   "url": "https://doe.gov.in/files/circulars_document/Clarification_applicability_OMsdtd13_05_2020.pdf",
+   "result": "not registered",
+   "reason": "states that the May 2020 performance-security and force-majeure orders also cover government companies; not addressed to the Army",
+   "sha256_of_unregistered_file": "0e468526340adfa7a552dd473f0e747563c6a5dffb47085fd4997795a2d97348"
+  },
+  {
+   "entry": 148,
+   "listed_reference": "F.12/17/2019-PPD",
+   "listed_subject": "Global Tender Equiry- GTE-clarification regarding applicability",
+   "listed_date": "28/05/2020",
+   "url": "https://doe.gov.in/files/circulars_document/GTE.pdf",
+   "sha256": "0ffa8ad27fba5b410f06b86d69f6dbf16be12bc7d4a5b172d46d297a0f736dca",
+   "result": "same bytes as a registered document",
+   "document_id": "doe-gte"
+  },
+  {
+   "entry": 149,
+   "listed_reference": "F.12/17/2019-PPD",
+   "listed_subject": "Global Tender Equiry-GTE- clarification regarding relaxation",
+   "listed_date": "28/05/2020",
+   "url": "https://doe.gov.in/files/circulars_document/GTE_clarification_regarding_relaxation.pdf",
+   "result": "registered",
+   "document_id": "doe-gte-authority-2020-05"
+  },
+  {
+   "entry": 150,
+   "listed_reference": "F.12/17/2019-PPD",
+   "listed_subject": "Amendment in General Financial Rules -GFRs- 2017 - Global Tender Enquiry",
+   "listed_date": "15/05/2020",
+   "url": "https://doe.gov.in/files/circulars_document/Global_Tender_Enquiry.pdf",
+   "result": "registered",
+   "document_id": "doe-gte-rule-2020-05"
+  },
+  {
+   "entry": 151,
+   "listed_reference": "F.18/4/2020-PPD",
+   "listed_subject": "Force Majeure Clause - FMC",
+   "listed_date": "13/05/2020",
+   "url": "https://doe.gov.in/files/circulars_document/FMC_0.pdf",
+   "result": "registered",
+   "document_id": "doe-force-majeure-2020-05"
+  },
+  {
+   "entry": 152,
+   "listed_reference": "F.18/4/2020-PPD",
+   "listed_subject": "Performance Security in terms of Rule 171 of GFRs 2017- Guidelines regarding",
+   "listed_date": "13/05/2020",
+   "url": "https://doe.gov.in/files/circulars_document/Performance_Security_Rule171_GFRs%202017_Guidelines_regarding.pdf",
+   "sha256": "7a64f08b6b18be9a73259047d0ef97a488efbbc210c1ea4a6b61aeb407ccc42d",
+   "result": "registered",
+   "document_id": "doe-perf-security-covid-2020-05"
+  },
+  {
+   "entry": 153,
+   "listed_reference": "F.12/17/2019-PPD",
+   "listed_subject": "Use of National Regulation or National Standard or Building codes in cases of Public Procurement in terms of Rule 144 -iii of GFR 2017",
+   "listed_date": "12/05/2020",
+   "url": "https://doe.gov.in/files/circulars_document/Use_of_National_Regulation.pdf",
+   "result": "registered",
+   "document_id": "doe-standards-2020-05"
+  },
+  {
+   "entry": 154,
+   "listed_reference": "F.6/18/2019-PPD",
+   "listed_subject": "Special instructions relating to relief operations for COVID-19 Global Pandemic Extension- corrigendum regarding",
+   "listed_date": "10/05/2020",
+   "url": "https://doe.gov.in/files/circulars_document/Special_instructions_relating_to_relief_operations_for_COVID-19.pdf",
+   "result": "not registered",
+   "reason": "Covid special instructions extended to 31.05.2020; ended",
+   "sha256_of_unregistered_file": "4f4ea0bbfa5c9ad4eca02d2be62837924018cbe4ce551d7ce03dac4b63d57d9e"
+  },
+  {
+   "entry": 155,
+   "listed_reference": "F.18/4/2020-PPD",
+   "listed_subject": "Force Majeure Clause-FMC",
+   "listed_date": "19/02/2020",
+   "url": "https://doe.gov.in/files/circulars_document/FMC.pdf",
+   "result": "registered",
+   "document_id": "doe-force-majeure-2020-02"
+  },
+  {
+   "entry": 156,
+   "listed_reference": "F.10/2/2019-PPD(pt)",
+   "listed_subject": "Amendment to Rule 153 of General Finance Rules -GFR- 2017",
+   "listed_date": "17/02/2020",
+   "url": "https://doe.gov.in/files/circulars_document/Amendment_to_Rule153_of_GFR_2017.pdf",
+   "sha256": "5fb9aaed886b0a30fd66b382334d7f205ff59cad29ceb208b4d3c4152c3cdc89",
+   "result": "registered",
+   "document_id": "doe-gfr-rule153-2020-02"
+  },
+  {
+   "entry": 157,
+   "listed_reference": "F.12/17/2019-PPD",
+   "listed_subject": "Predatory pricing / Abnormally Low Bids",
+   "listed_date": "06/02/2020",
+   "url": "https://doe.gov.in/files/circulars_document/Predatory_pricing_Abnormally_Low_Bids.pdf",
+   "result": "registered",
+   "document_id": "doe-alb-2020-02"
+  },
+  {
+   "entry": 158,
+   "listed_reference": "F.12/17/2019-PPD",
+   "listed_subject": "Global Tenders",
+   "listed_date": "06/02/2020",
+   "url": "https://doe.gov.in/files/circulars_document/Global_Tenders.pdf",
+   "sha256": "9de7ab3af233fac5942fcf1852590a0f7bf13dc1e0b8a6723b7c3d4b5bf2b8d0",
+   "result": "registered",
+   "document_id": "doe-gte-2020-02"
+  },
+  {
+   "entry": 159,
+   "listed_reference": "F.6/15/2018-PPD",
+   "listed_subject": "Clarification regarding function of Standing Committee on Government e-marketplace -ScoGeM vis-a-vis Rule 149 of General Financial Rules GFR",
+   "listed_date": "05/02/2020",
+   "url": "https://doe.gov.in/files/circulars_document/Clarification_regarding_function_of_ScoGeM_vis-a-vis_Rule_149_of_GFR.pdf",
+   "result": "registered",
+   "document_id": "doe-gem-scogem-2020-02"
+  },
+  {
+   "entry": 160,
+   "listed_reference": "F.6/18/2019-PPD",
+   "listed_subject": "Procurement of Goods/ Services through Government e-Marketplace",
+   "listed_date": "23/01/2020",
+   "url": "https://doe.gov.in/files/circulars_document/Procurement_of_Goods_Services_through_Government_e-Marketplace.pdf",
+   "result": "registered",
+   "document_id": "doe-gem-outside-2020-01"
+  },
+  {
+   "entry": 161,
+   "listed_reference": "F.6/18/2019-PPD",
+   "listed_subject": "Procedures for payments for Goods-Services to sellers- service providers in GeM through PFMS and by non-PFMS Agencies-Entities",
+   "listed_date": "23/01/2020",
+   "url": "https://doe.gov.in/files/circulars_document/Procedures_Goods_Services_GeM.pdf",
+   "sha256": "8f022de229ccf562068d5161e9502b6d881989670b86d46853f9ba11defe08e7",
+   "result": "registered",
+   "document_id": "doe-gem-payment-2020-01"
+  },
+  {
+   "entry": 162,
+   "listed_reference": "F.13/10/2019-PPD",
+   "listed_subject": "Training programs on Public Procurement for Government Officers at National Institute of Financial Management Faridabad",
+   "listed_date": "01/01/2020",
+   "url": "https://doe.gov.in/files/circulars_document/Training_programs_on_NIFM_Faridabad_0.pdf",
+   "result": "not registered",
+   "reason": "training notice",
+   "sha256_of_unregistered_file": "38f08017fb941186001e375624701f462d640f7c0530d86e4d4471e2b5b880e7"
+  },
+  {
+   "entry": 163,
+   "listed_reference": "F.1/11/2019-PPD",
+   "listed_subject": "Seeking preliminary inputs from stakeholders for the development of Modular and customisable Standard Bidding Documents for procurement of Goods, Works & Services-Reg",
+   "listed_date": "30/09/2019",
+   "url": "https://doe.gov.in/files/circulars_document/Seeking_preliminary_inputs_from_stakeholder.pdf",
+   "result": "not registered",
+   "reason": "request for comments on a draft; the final document is what matters",
+   "sha256_of_unregistered_file": "fc1027636413d1035e34c2cfb8ecfa5d19ee1acf8e299d9ac01fdb34bed62931"
+  },
+  {
+   "entry": 164,
+   "listed_reference": "F.17/6/2020-PPD(pt)",
+   "listed_subject": "Revision of Manual for Procurement of Works 2019",
+   "listed_date": "04/07/2019",
+   "url": "https://doe.gov.in/files/circulars_document/Revision_of_Manual_for_Procurement_of_Works_2019.pdf",
+   "result": "not registered",
+   "reason": "Works Manual 2019; replaced by the 2022 and 2025 editions",
+   "sha256_of_unregistered_file": "77e6d869635a4dfd33fde22b861dfc9425052b021813a4de1a58da5734925be2"
+  },
+  {
+   "entry": 165,
+   "listed_reference": "F.1/26/2018-PPD",
+   "listed_subject": "Amendments in General Financial Rules (GFR) 2017",
+   "listed_date": "02/04/2019",
+   "url": "https://doe.gov.in/files/circulars_document/Amendments_in_GFR_2017.pdf",
+   "result": "registered",
+   "document_id": "doe-gfr-amend-2019-04"
+  },
+  {
+   "entry": 166,
+   "listed_reference": "F.1/37/2018-PPD",
+   "listed_subject": "Adoption of Principles of Life Cycle Cost (LCC) Analysis",
+   "listed_date": "02/01/2019",
+   "url": "https://doe.gov.in/files/circulars_document/Adoption_of_Principles_of_LCC_Analysis.pdf",
+   "result": "registered",
+   "document_id": "doe-lcc-2019-01"
+  },
+  {
+   "entry": 167,
+   "listed_reference": "F.1/36/2018-PPD",
+   "listed_subject": "Manual for procurement of Goods, 2017 and Manual for Procurement of Consultancy other Services, 2017",
+   "listed_date": "28/12/2018",
+   "url": "https://doe.gov.in/files/circulars_document/Manual_for_procurement_of_Goods_2017_0.pdf",
+   "result": "not registered",
+   "reason": "covering note recommending the 2017 Goods and Consultancy Manuals, since replaced",
+   "sha256_of_unregistered_file": "2013a6ff92969e6a07989e7fa7f2447cf6a16b309c41958a185750a0c39c14f5"
+  },
+  {
+   "entry": 168,
+   "listed_reference": "F.13/7/2018-PPD",
+   "listed_subject": "Training Programs on public procurement for government officers at National Institute of Financial Management (NIFM),Faridabad",
+   "listed_date": "06/12/2018",
+   "url": "https://doe.gov.in/files/circulars_document/Training_Programs_at_NIFM_Faridabad.pdf",
+   "result": "not registered",
+   "reason": "training notice",
+   "sha256_of_unregistered_file": "6637190814a82540d35072d16495fe6e496048c25373c48e53563debb02114ab"
+  },
+  {
+   "entry": 169,
+   "listed_reference": "F.13/4/2017-PPD(pt)",
+   "listed_subject": "Government e-Marketplace (GeM)- on Boarding of Non- Public Financial Management System (PFMS) Entities (NAPE) on GeM Portal-Reg.",
+   "listed_date": "14/08/2018",
+   "url": "https://doe.gov.in/files/circulars_document/GeM-on_Boarding.pdf",
+   "sha256": "8cf15bc80246092477d7509e8702f36672da6685b195dec0ec04e3230ad32f44",
+   "result": "registered",
+   "document_id": "doe-gem-npae-2018-08"
+  },
+  {
+   "entry": 170,
+   "listed_reference": "F.18/22/2017-PPD",
+   "listed_subject": "Task Force on Sustainable Public Procurement",
+   "listed_date": "07/05/2018",
+   "url": "https://doe.gov.in/files/circulars_document/Task_Force_on_Sustainable_Public_Procurement.pdf",
+   "result": "not registered",
+   "reason": "sets up a task force on sustainable procurement; no buying rule",
+   "sha256_of_unregistered_file": "57e775abe076844789b11207eeb00b82f6ed9e348c5d3ab8988b5c07d76c7b92"
+  },
+  {
+   "entry": 171,
+   "listed_reference": "F.1/15/2018-PPD",
+   "listed_subject": "Public Procurement (Preference to Make in India) Order, 2017",
+   "listed_date": "24/04/2018",
+   "url": "https://doe.gov.in/files/circulars_document/Public_Procurement_Preference_to_Make_in_India_order_2017.pdf",
+   "sha256": "3ce57819ecece4ffb1184c586ad9503345f994a3cb72296c213579cf52f36918",
+   "result": "registered",
+   "document_id": "doe-mii-eligibility-2018-04"
+  },
+  {
+   "entry": 172,
+   "listed_reference": "F.6/1/2018-PPD",
+   "listed_subject": "Procurement through Government e-Marketplace (GeM)",
+   "listed_date": "06/04/2018",
+   "url": "https://doe.gov.in/files/circulars_document/Procurement_through_Govenment_e-Marketplace.pdf",
+   "sha256": "6eab62e759497dca69ee319e5cbe779f4045155c33d8092ffd30401ee6c0d6d1",
+   "result": "registered",
+   "document_id": "doe-gem-rule149-2018-01",
+   "list_error": "Listed as 06/04/2018; the OM is dated 19 January 2018."
+  },
+  {
+   "entry": 173,
+   "listed_reference": "F.19/6/2017-PPD",
+   "listed_subject": "Training Programs on Public Procurement for Govt. Officers at NIFM, Faridabad",
+   "listed_date": "27/03/2018",
+   "url": "https://doe.gov.in/files/circulars_document/Training_Programs_at_NIFM.pdf",
+   "result": "not registered",
+   "reason": "training notice",
+   "sha256_of_unregistered_file": "43be7d093d6f5346e83abbc62c35f62cbedb356a1796bb629bd000b8e276b5ea"
+  },
+  {
+   "entry": 174,
+   "listed_reference": "F.11/13/2017-PPD",
+   "listed_subject": "Hospitality by suppliers / vendors to the Government Officials",
+   "listed_date": "24/10/2017",
+   "url": "https://doe.gov.in/files/circulars_document/Hospitality_by_Suppliers_to_Government_Officials.pdf",
+   "sha256": "a4c75186bd5d288be553242b8018dad9d91fc7d19ba2dd68f85c5f9c0d9af7ff",
+   "result": "registered",
+   "document_id": "doe-hospitality-2017-10"
+  },
+  {
+   "entry": 175,
+   "listed_reference": "F.17/6/2014-PPD(pt.II)",
+   "listed_subject": "Clarification on Model Request for Qualification (RFQ) and Request for proposal (RFP) for Private Public Partnership (PPP)",
+   "listed_date": "24/10/2017",
+   "url": "https://doe.gov.in/files/circulars_document/Clarification_on_Model_RFQ.pdf",
+   "result": "not registered",
+   "reason": "public-private partnership bid documents; not Army revenue procurement",
+   "sha256_of_unregistered_file": "6e8af85ca2e3352ab7d2c7c4476b9aff2250a7fd8d3abf3122d6418d37d8c8aa"
+  },
+  {
+   "entry": 176,
+   "listed_reference": "F.19/6/2017-PPD",
+   "listed_subject": "Training program on Advanced Public Procurement in NIFM Faridabad",
+   "listed_date": "29/09/2017",
+   "url": "https://doe.gov.in/files/circulars_document/NIFM_Training_on_Advanced_Public_Procurement.pdf",
+   "result": "not registered",
+   "reason": "training notice",
+   "sha256_of_unregistered_file": "4722dda3490e3bdf3bb8309cbb84cd4b2d5e4b08c868af52af79cea5a7b77755"
+  },
+  {
+   "entry": 177,
+   "listed_reference": "F.20/2/2014-PPD(pt)",
+   "listed_subject": "Relaxation of Norms for Statups Medium Enterprises in Public procurement regarding Prior Experience-Prior Turnover Criteria",
+   "listed_date": "27/07/2017",
+   "url": "https://doe.gov.in/files/circulars_document/Relaxation_of_Norms_Startups_Medium_Enterprises_PublicProcurement.pdf",
+   "result": "registered",
+   "document_id": "doe-startup-2017-07"
+  },
+  {
+   "entry": 178,
+   "listed_reference": "F.20/2/2014-PPD(pt)",
+   "listed_subject": "Amendment to the Rule 170(i) of General Financial Rules (GFR), 2017",
+   "listed_date": "26/07/2017",
+   "url": "https://doe.gov.in/files/circulars_document/GFR_Rule_170_amendment.pdf",
+   "result": "registered",
+   "document_id": "doe-rule170-2017-07"
+  },
+  {
+   "entry": 179,
+   "listed_reference": "F.26/2/2016-PPD",
+   "listed_subject": "Amendment to the Rule 152 of General Financial Rules (GFR), 2017",
+   "listed_date": "26/07/2017",
+   "url": "https://doe.gov.in/files/circulars_document/GFR_Rule_152_amendment.pdf",
+   "sha256": "25f96edd11e6bd0c2a6e3c1e3572e2ad322a64898a9618c3b7ca71e06ee475d5",
+   "result": "registered",
+   "document_id": "doe-gfr-rule152-2017-07"
+  },
+  {
+   "entry": 180,
+   "listed_reference": "F.18/3/2017-PPD",
+   "listed_subject": "Public Procurement (preference to Make in India), order 2017",
+   "listed_date": "04/07/2017",
+   "url": "https://doe.gov.in/files/circulars_document/Public_Procurement_order_2017.pdf",
+   "sha256": "b3f9899086f58850bc5773df1b05488e83fc1873145ee788a70f9c0b7d5fdaf9",
+   "result": "registered",
+   "document_id": "doe-mii-debarment-2017-07"
+  },
+  {
+   "entry": 181,
+   "listed_reference": "-",
+   "listed_subject": "Manual for Procurement of Consultancy and Other Services 2017",
+   "listed_date": "16/05/2017",
+   "url": "https://doe.gov.in/files/circulars_document/Manual_Procurement_Consultancy_Other_Services_2017.pdf",
+   "result": "not registered",
+   "reason": "Consultancy and Other Services Manual 2017; replaced by the 2025 manuals",
+   "sha256_of_unregistered_file": "890cf591da80b068874f5ee1cef3fae8f4bd17d6fd5304fb76961d742c16a9f4"
+  },
+  {
+   "entry": 182,
+   "listed_reference": "-",
+   "listed_subject": "Manual for procurement of goods 2017",
+   "listed_date": "16/05/2017",
+   "url": "https://doe.gov.in/files/circulars_document/Manual_for_Procurement_of_Goods_2017.pdf",
+   "result": "not registered",
+   "reason": "Goods Manual 2017; replaced by the 2024 edition",
+   "sha256_of_unregistered_file": "9d4d7179170aea9effcec3d134e98c53785db548cd1b8b18b5e7ce6836621f9f"
+  },
+  {
+   "entry": 183,
+   "listed_reference": "F.19/6/2017-PPD",
+   "listed_subject": "Training Programs on Public Procurement for Government officers at National Institute of Financial Management (NIFM), Faridabad",
+   "listed_date": "08/02/2017",
+   "url": "https://doe.gov.in/files/circulars_document/Training_NIFM08022107.pdf",
+   "result": "not registered",
+   "reason": "training notice",
+   "sha256_of_unregistered_file": "9ac470c68af9d4cef0fd5f6e6efd1d744617a6e7e2da25e68668b210fc9ae5bb"
+  },
+  {
+   "entry": 184,
+   "listed_reference": "F.29/1/2014-PPD",
+   "listed_subject": "Clarification regarding OM about Nil consideration in the bid",
+   "listed_date": "21/11/2016",
+   "url": "https://doe.gov.in/files/circulars_document/Clarification_NilBid23062016.pdf",
+   "result": "registered",
+   "document_id": "doe-nil-bid-2016"
+  },
+  {
+   "entry": 185,
+   "listed_reference": "F.26/4/2016-PPD",
+   "listed_subject": "Procedures for payments to Sellers / Suppliers in Government e-Marketplace (GeM)",
+   "listed_date": "20/09/2016",
+   "url": "https://doe.gov.in/files/circulars_document/GeM_order.pdf",
+   "sha256": "32d755732d39394ba1937967aa08c43763d393f6df9483a45e909bcfc6d53d4e",
+   "result": "registered",
+   "document_id": "doe-gem-payment-2016-09"
+  },
+  {
+   "entry": 186,
+   "listed_reference": "F.20/2/2014-PPD(pt)",
+   "listed_subject": "Relaxation of Norms for Startups Medium Enterprises in Public Procurement regarding Prior Experience - Prior Turnover Criteria",
+   "listed_date": "20/09/2016",
+   "url": "https://doe.gov.in/files/circulars_document/Relax_Starup20092016.pdf",
+   "result": "registered",
+   "document_id": "doe-startup-2016-09"
+  },
+  {
+   "entry": 187,
+   "listed_reference": "F.16/1/2016-PPD",
+   "listed_subject": "Recommendation of Expenditure Management Commission (EMC)",
+   "listed_date": "24/08/2016",
+   "url": "https://doe.gov.in/files/circulars_document/Recommendation_EMC24082016.pdf",
+   "result": "not registered",
+   "reason": "e-procurement systems to be certified by STQC (2016): binds the owners of portals, not a buyer; left out on the advice of the independent check",
+   "sha256_of_unregistered_file": "207af4f9a4548b1828dda5fd95dc83b9d882469fdaf7ec8c38c01f61943b8fe5"
+  },
+  {
+   "entry": 188,
+   "listed_reference": "F.16/1/2016-PPD",
+   "listed_subject": "Recomendations of Expenditure Management Commission (EMC) regarding Procurement",
+   "listed_date": "04/08/2016",
+   "url": "https://doe.gov.in/files/circulars_document/EMC_recomendation_PPD.pdf",
+   "result": "not registered",
+   "reason": "reminds departments of buy-back and leasing under GFR 2005; GFR 2017 now covers buy-back",
+   "sha256_of_unregistered_file": "ab14d7f22d4ca982f763c8b68b5e2c0dbdc4d4776c3e423ebf43a56a96dd0feb"
+  },
+  {
+   "entry": 189,
+   "listed_reference": "F.20/2/2014-PPD(pt)",
+   "listed_subject": "Relaxation of Norms for Startups Medium Enterprises in Public Procurement regarding Prior Experience - Prior Turnover criteria",
+   "listed_date": "25/07/2016",
+   "url": "https://doe.gov.in/files/circulars_document/RelaxNorms_StarupMedEnterprise25072016.pdf",
+   "result": "registered",
+   "document_id": "doe-startup-2016-07"
+  },
+  {
+   "entry": 190,
+   "listed_reference": "F.26/4/2016-PPD",
+   "listed_subject": "Procedure for payments to Sellers/Suppliers in Government e-marketplace (GeM)",
+   "listed_date": "26/05/2016",
+   "url": "https://doe.gov.in/files/circulars_document/PPD_GeM26062016.pdf",
+   "sha256": "a8a754679ed91c1a6576d9c718e748fee36defc16d4220933df4164fa4a194fc",
+   "result": "registered",
+   "document_id": "doe-gem-payment-2016-05"
+  },
+  {
+   "entry": 191,
+   "listed_reference": "F.10/1/2011-PPD",
+   "listed_subject": "Mandatory publication of tender enquires on Central Public Procurement POrtal",
+   "listed_date": "17/05/2016",
+   "url": "https://doe.gov.in/files/circulars_document/PubTenderInqu17052016.pdf",
+   "sha256": "68cde8778827e06b86985eff88b35676e87e328551c5f0837461ccd7d0a2e170",
+   "result": "registered",
+   "document_id": "doe-cppp-2016-05"
+  },
+  {
+   "entry": 192,
+   "listed_reference": "F.26/4/2016-PPD",
+   "listed_subject": "Insertion of Rule 141A after Rule 141 in General Financial Rules(GFR), 2005",
+   "listed_date": "03/05/2016",
+   "url": "https://doe.gov.in/files/circulars_document/Rule141A_03052016.pdf",
+   "result": "not registered",
+   "reason": "inserts Rule 141A (GeM) in GFR 2005; replaced by Rule 149 of GFR 2017",
+   "sha256_of_unregistered_file": "73234a15f97ee5c601c5e5a0f435817cd79578909d531df03c8e7b0f99927ffa"
+  },
+  {
+   "entry": 193,
+   "listed_reference": "F.29/1/2015-PPD",
+   "listed_subject": "Amendment to the Rule 126 of General Financial Rules, 2005",
+   "listed_date": "13/04/2016",
+   "url": "https://doe.gov.in/files/circulars_document/Rule126AmendmentGFR2005_13042016.pdf",
+   "result": "not registered",
+   "reason": "amends Rule 126 of GFR 2005; replaced by GFR 2017",
+   "sha256_of_unregistered_file": "e505cf279bd67ba9d62994c32639e409145fecafbdfce3adaf3321e80a6f96f7"
+  },
+  {
+   "entry": 194,
+   "listed_reference": "F.26/6/2014-PPD",
+   "listed_subject": "Training Programme on Public Procurement for Government officers",
+   "listed_date": "22/12/2015",
+   "url": "https://doe.gov.in/files/circulars_document/NIFM_training22122015.pdf",
+   "result": "not registered",
+   "reason": "training notice",
+   "sha256_of_unregistered_file": "20e906c7deca3276245d3eec5a73927e424cdc4f541b1a410679c062129a5da5"
+  },
+  {
+   "entry": 195,
+   "listed_reference": "No.F.26/6/2014-PPD",
+   "listed_subject": "Training Programme on Public Procurement",
+   "listed_date": "17/06/2015",
+   "url": "https://doe.gov.in/files/circulars_document/Training_PP17062015.pdf",
+   "result": "not registered",
+   "reason": "training notice",
+   "sha256_of_unregistered_file": "1747cac7326489bbfc74298d79703ad05ac1be1cff45f1b5637d4a1927b24678"
+  },
+  {
+   "entry": 196,
+   "listed_reference": "No.26/12/2014-PPD",
+   "listed_subject": "Implementation of comprehensive end-to\u0002end e-procurement, O.M. Dated 21st January, 2015",
+   "listed_date": "21/01/2015",
+   "url": "https://doe.gov.in/files/circulars_document/Implementation_of_comprehensive_end_to_end_e_procurement_OM_dated_21_01_2015_0.pdf",
+   "sha256": "0cf602bac05a68e7a3e5a33a240d6d0a2f50f37a7655cf787563b0413875780b",
+   "result": "registered",
+   "document_id": "doe-eproc-2015-01"
+  },
+  {
+   "entry": 197,
+   "listed_reference": "F.29(1)/2014-PPD",
+   "listed_subject": "Clarification in Rule 160 (xiv) of General Financial Rules, 2005 - regarding award of contract to a firm which has quoted NIL consideration in the bid",
+   "listed_date": "28/01/2014",
+   "url": "https://doe.gov.in/files/circulars_document/ClarifRule160GFR2005_NILbid.pdf",
+   "sha256": "10064d92c0869b0cc3641d41338a47f7dc4783266365010b0bbdb460ebde8312",
+   "result": "registered",
+   "document_id": "doe-nil-bid-2014-01"
+  },
+  {
+   "entry": 198,
+   "listed_reference": "F.10/3/2012-PPC",
+   "listed_subject": "Implementation of comprehensive end-to-end e-procurement",
+   "listed_date": "09/01/2014",
+   "url": "https://doe.gov.in/files/circulars_document/OM_Comp_endtoend_eprocure_0.pdf",
+   "sha256": "10c93105917c0f584d80fe5f185acaee387046699441a7f5048fbacffe63f993",
+   "result": "registered",
+   "document_id": "doe-eproc-2012-03",
+   "list_error": "Listed as 09/01/2014; the file is the OM of 30.03.2012."
+  },
+  {
+   "entry": 199,
+   "listed_reference": "F.26/1/2012-PPD",
+   "listed_subject": "Inclusion of Exchange Rate Variation (ERV) clause in Contracts relating to procurement of IT Products",
+   "listed_date": "01/10/2013",
+   "url": "https://doe.gov.in/files/circulars_document/IncERV01102013.pdf",
+   "result": "registered",
+   "document_id": "doe-erv-it-2013"
+  },
+  {
+   "entry": 200,
+   "listed_reference": "F.26/5/2013-PPD",
+   "listed_subject": "Implementation of Court Order dated 13.4.12, passed by the Hon'ble Delhi High Court in WP(C) No. 2092/2012",
+   "listed_date": "30/04/2013",
+   "url": "https://doe.gov.in/files/circulars_document/court_order.pdf",
+   "result": "registered",
+   "document_id": "doe-court-order-rejection-2013-04",
+   "sha256": "57f546f148c5f0a1d9ae88f6df3e3dd754e953013163254ad1aac6feccaac334"
+  },
+  {
+   "entry": 201,
+   "listed_reference": "No.F.12/1/2021-PPD(pt.)",
+   "listed_subject": "Implementation of Court Order dated 13.4.12, passed by the Hon'ble Delhi High Court in WP(C) No. 2092/2012",
+   "listed_date": "25/04/2013",
+   "url": "https://doe.gov.in/files/circulars_document/144xi_GFR_2017_0.pdf",
+   "sha256": "c35c6123b0708909849e6c18a105f3984837edafcd5f5c6bf95fb8649de93a94",
+   "result": "same bytes as a registered document",
+   "document_id": "doe-rule144xi-2021-03",
+   "list_error": "Listed as a 2013 court order matter; the file is the Rule 144(xi) OM of 02.03.2021."
+  },
+  {
+   "entry": 202,
+   "listed_reference": "F.26/5/2013-PPD",
+   "listed_subject": "Guidelines for conduct of public competitions for design of symbols/logos",
+   "listed_date": "11/04/2013",
+   "url": "https://doe.gov.in/files/circulars_document/guideline_public_comp_symbols_0.pdf",
+   "result": "not registered",
+   "reason": "public competitions for logos and symbols; not Army revenue procurement",
+   "sha256_of_unregistered_file": "99378a4dfe7d58035397dca6ab7d84eb97c48baa1cd8ece9a493aed3eab910db"
+  },
+  {
+   "entry": 203,
+   "listed_reference": "F.26/6/12-PPD",
+   "listed_subject": "Procurement of energy efficient electrical appliances",
+   "listed_date": "21/01/2013",
+   "url": "https://doe.gov.in/files/circulars_document/OM_energy_ElecAppl.pdf",
+   "result": "registered",
+   "document_id": "doe-bee-star-2013-01"
+  },
+  {
+   "entry": 204,
+   "listed_reference": "F.10/3/2012-PPC",
+   "listed_subject": "Implementation of comprehensive end-to-end e-procurement",
+   "listed_date": "30/03/2012",
+   "url": "https://doe.gov.in/files/circulars_document/OM_Comp_endtoend_eprocure.pdf",
+   "sha256": "10c93105917c0f584d80fe5f185acaee387046699441a7f5048fbacffe63f993",
+   "result": "same bytes as a registered document",
+   "document_id": "doe-eproc-2012-03"
+  },
+  {
+   "entry": 205,
+   "listed_reference": "F.10/1/2011-PPC",
+   "listed_subject": "Mandatory publication of Tender Enquires on the Central Public Procurement Portal",
+   "listed_date": "30/11/2011",
+   "url": "https://doe.gov.in/files/circulars_document/Pub_tender_Enq_CPPPortal_0.pdf",
+   "sha256": "6e03ad5daf7f22408830b940e6429652e5af13fac9aa6cd2b439d68618d65ae3",
+   "result": "registered",
+   "document_id": "doe-cppp-2011-11"
+  },
+  {
+   "entry": 206,
+   "listed_reference": "14(12)/2008-E-II(A)",
+   "listed_subject": "Use of Integrity Pact by Public Sector Undertakings (PSUs) – Implementation of ARC Recommendations.",
+   "listed_date": "20/07/2011",
+   "url": "https://doe.gov.in/files/circulars_document/20_07_2011_OM.pdf",
+   "result": "not registered",
+   "reason": "integrity pacts in public sector undertakings; not addressed to the Army",
+   "sha256_of_unregistered_file": "6fe0acb5d84ac0dcad0255d0606ff441515f75787b2660563affe065bf63e53f"
+  },
+  {
+   "entry": 207,
+   "listed_reference": "14(12)/2008-E-II(A)",
+   "listed_subject": "Use of Integrity Pact by Ministries/ Departments – Implementation of ARC Recommendations.",
+   "listed_date": "19/07/2011",
+   "url": "https://doe.gov.in/files/circulars_document/19_07_20211.pdf",
+   "result": "registered",
+   "document_id": "doe-integrity-pact-2011"
+  }
+ ],
+ "correction": "The first version of this file said that every entry had been read. That was not true: most unregistered entries had been sorted by their title alone, and five orders were wrongly left out (finding C-1). The opening text of all 77 was then read. Seven are now registered: entries 25, 28, 29, 116, 139, 149 and 203."
+}

@@ -1,0 +1,205 @@
+{
+ "schema_version": 1,
+ "date": "2026-12-25",
+ "assessor": "automated; not an independent review",
+ "documents": [
+  {
+   "document_id": "dpiit-ppp-mii-2024-07",
+   "sha256": "39cd7b3ea841d0e3c948ca577d860afc402b09c8401f37659798f9ec3b5de114"
+  }
+ ],
+ "finding": "The order of 19.07.2024 is a full restatement and is in force. The 2020 order governs only tenders issued before 19.07.2024. Ministry item lists made under the 2020 order are neither saved nor withdrawn in words by the 2024 order; DPIIT still listed them in May 2025, so treat them as current until replaced. Older lists: the 2024 order asked ministries to review them within two months (p 11, para 19). Compulsory Class-I sourcing inside turnkey and service contracts applies only to items notified with HSN codes (p 4). Purchases below Rs 5 lakh, spares for closed systems and maintenance by the original maker are exempt (paras 4 and 4A).",
+ "parent_chain": [
+  {
+   "instrument": "PPP-MII Order 2017 (first issue), P-45021/2/2017-B.E.-II",
+   "date": "2017-06-15",
+   "supersedes": null,
+   "status": "Replaced. Not obtained; date and number read in later orders",
+   "evidence_page": "dpiit-mii-paper-2021-02 p1"
+  },
+  {
+   "instrument": "Revision, held as dpiit-ppp-mii-2018-05",
+   "date": "2018-05-28",
+   "supersedes": "15.06.2017 text",
+   "status": "Replaced",
+   "evidence_page": "held file"
+  },
+  {
+   "instrument": "Revision, held as dpiit-ppp-mii-2019-05",
+   "date": "2019-05-29",
+   "supersedes": "28.05.2018 text",
+   "status": "Replaced",
+   "evidence_page": "held file"
+  },
+  {
+   "instrument": "Clarification",
+   "date": "2019-06-20",
+   "supersedes": null,
+   "status": "Not found at DPIIT; content and status unknown",
+   "evidence_page": null
+  },
+  {
+   "instrument": "Revision, held as dpiit-ppp-mii-2020-06",
+   "date": "2020-06-04",
+   "supersedes": "29.05.2019 text",
+   "status": "Replaced",
+   "evidence_page": "held file"
+  },
+  {
+   "instrument": "Revision, held as dpiit-ppp-mii-2020-09",
+   "date": "2020-09-16",
+   "supersedes": "04.06.2020 text",
+   "status": "Replaced on 19.07.2024. Still governs tenders issued before that date",
+   "evidence_page": "2024 order p10, para 20"
+  },
+  {
+   "instrument": "Clarification on imported products and services",
+   "date": "2021-03-04",
+   "supersedes": null,
+   "status": "Not withdrawn in words. The notes to para 2 of the 2024 order do not repeat it",
+   "evidence_page": "dpiit-mii-services-value-2021-03 p1"
+  },
+  {
+   "instrument": "Clarification on scope and electronic products",
+   "date": "2022-11-23",
+   "supersedes": null,
+   "status": "In use",
+   "evidence_page": "dpiit-mii-scope-2022-11 p1"
+  },
+  {
+   "instrument": "Revision, held as dpiit-ppp-mii-2024-07",
+   "date": "2024-07-19",
+   "supersedes": "16.09.2020 text",
+   "status": "In force; latest full text found",
+   "evidence_page": "p1 to p10"
+  },
+  {
+   "instrument": "Clarification, held as dpiit-ppp-mii-2025-07",
+   "date": "2025-07-08",
+   "supersedes": null,
+   "status": "In force",
+   "evidence_page": "held file"
+  },
+  {
+   "instrument": "UK suppliers as Class-II for listed entities",
+   "date": "2026-07-07",
+   "supersedes": null,
+   "status": "In force; does not apply to the Ministry of Defence",
+   "evidence_page": "dpiit-uk-class2-2026-07 p1; india-uk-ceta-annex-15a p1 to p4"
+  }
+ ],
+ "ministry_notifications": [
+  {
+   "instrument": "Defence Production: 24 items",
+   "date": "2020-08-25",
+   "supersedes": "all earlier DDP notifications",
+   "status": "On DPIIT list of May 2025; second notification of 05.10.2020 not obtained",
+   "evidence_page": "ddp-mii-notification-2020-08 p1"
+  },
+  {
+   "instrument": "Heavy Industry: automobiles and components",
+   "date": "2020-10",
+   "supersedes": "04.05.2020",
+   "status": "On DPIIT list; day blank on order, list says 29.11.2020; amendment of 29.12.2021 listed, not obtained; the list also shows 29.04.2025 for this ministry",
+   "evidence_page": "mhi-mii-automobile-2020 p1"
+  },
+  {
+   "instrument": "Heavy Industry: boilers",
+   "date": "2025-04-29",
+   "supersedes": null,
+   "status": "In force",
+   "evidence_page": "mhi-mii-boilers-2025-04 p1"
+  },
+  {
+   "instrument": "Textiles: technical textiles",
+   "date": "2019-10-23",
+   "supersedes": null,
+   "status": "On DPIIT list; companion of 01.02.2019 not obtained",
+   "evidence_page": "textiles-mii-technical-textiles-2019-10 p1-2"
+  },
+  {
+   "instrument": "Paper (DPIIT)",
+   "date": "2021-02-04",
+   "supersedes": null,
+   "status": "On DPIIT list",
+   "evidence_page": "dpiit-mii-paper-2021-02 p1"
+  },
+  {
+   "instrument": "Telecom (36 items)",
+   "date": "2024-10-21",
+   "supersedes": "31.08.2021 and 29.08.2018",
+   "status": "In force; review proposed June 2025",
+   "evidence_page": "dot-mii-2024-10 p13"
+  },
+  {
+   "instrument": "Steel (DMI&SP policy)",
+   "date": "2025-12-17",
+   "supersedes": "earlier DMI&SP policy",
+   "status": "In force as amended 07.08.2026 (not opened) and 14.10.2026",
+   "evidence_page": "steel-dmisp-policy-2025-12 p35; steel-dmisp-amend-2026-10 p2"
+  },
+  {
+   "instrument": "MeitY electronic products (13)",
+   "date": "2020-09-07",
+   "supersedes": "14.09.2017",
+   "status": "Current until the new method starts for six products; not obtained",
+   "evidence_page": "dpiit-mii-scope-2022-11 p1"
+  },
+  {
+   "instrument": "MeitY method for six IT products",
+   "date": "2026-11-20",
+   "supersedes": "matching parts of 07.09.2020",
+   "status": "Issued, starts six months after publication (about May 2027); known from PIB release 2339142, notification not opened",
+   "evidence_page": "PIB 2339142"
+  },
+  {
+   "instrument": "MeitY mobile phones",
+   "date": "2021-03-09",
+   "supersedes": "29.04.2020",
+   "status": "Needs checking: the notification of 27.03.2025 may replace it",
+   "evidence_page": "meity-mii-mobile-2021-03 p1"
+  },
+  {
+   "instrument": "MeitY CCTV, S.O. 1119(E)",
+   "date": "2024-03-06",
+   "supersedes": null,
+   "status": "In force from 07.06.2024; gazette copy not obtained",
+   "evidence_page": "meity-cctv-circular-2026-02 p1"
+  },
+  {
+   "instrument": "MeitY cyber security products",
+   "date": "2019-12-06",
+   "supersedes": "02.07.2018",
+   "status": "Current per MeitY annual report 2025-26; not obtained",
+   "evidence_page": "meity-mii-cyber-2018-07 (old order only)"
+  },
+  {
+   "instrument": "Medical devices: 135 and 19 items",
+   "date": "2021-02-16 and 2021-03-25",
+   "supersedes": null,
+   "status": "In force on DPIIT list; Class-II needs more than 25%",
+   "evidence_page": "pharma-mii-guidelines-2021-02 p1; pharma-mii-devices-2021-03 p1"
+  },
+  {
+   "instrument": "Power: 210 items",
+   "date": "2021-11-16",
+   "supersedes": "28.07.2020",
+   "status": "On DPIIT list; not obtained",
+   "evidence_page": "dpiit-mii-notified-items"
+  },
+  {
+   "instrument": "Science equipment (DST 26 items), MoHUA 64 items, Civil Aviation, Shipping, MNRE and others",
+   "date": "various",
+   "supersedes": null,
+   "status": "On DPIIT list; not opened",
+   "evidence_page": "dpiit-mii-notified-items p1-2"
+  },
+  {
+   "instrument": "MeitY: one item with HSN code",
+   "date": "2025-03-27",
+   "supersedes": "not known",
+   "status": "On DPIIT list; looked for and not found",
+   "evidence_page": "dpiit-mii-notified-items p1"
+  }
+ ]
+}
