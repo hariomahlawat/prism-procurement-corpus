@@ -196,7 +196,7 @@ Every document below comes from doe.gov.in. Its [website policy](https://doe.gov
 - SHA-256: `8e9436aa643e93322fd4043ed87e179b0530a9098f8ef1a925010efdade24b88`
 - Checked: All 9 pages
 - Look at: **Date:** typed 08.05.2026, but the date written beside the signature on p 2 appears to read 08/6/26. **Old text inside:** pp 3-9 reprint the 2021 guidelines without the changes; for paras 5b, 5h and 11 use pp 1-2 only. OCR lost one full line on p 3, quoted Rule 151(ii). Paragraph numbers 14-16 repeat in the source on p 8.
-- Linked: amends `doe-debarment-2021`
+- Linked: amends `doe-debarment-2021`; amends `doe-goods-2024`; amends `doe-consultancy-2025`; amends `doe-ncs-2025`; amends `doe-works-2025`
 
 ### QCBS Method in Procurement of Works and Non-Consultancy Services
 

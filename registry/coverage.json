@@ -77,7 +77,8 @@
     "doe-appraisal-2016-08"
    ],
    "conflicts": [
-    "secretary-contract-powers"
+    "secretary-contract-powers",
+    "handloom-share"
    ],
    "gap": null
   },
@@ -98,7 +99,13 @@
     "doe-pbp-2023-01",
     "doe-award-details-2023-10"
    ],
-   "conflicts": [],
+   "conflicts": [
+    "bid-security-exempt-firms-gem",
+    "bid-security-rate-gem",
+    "security-return-time-gem",
+    "bid-submission-time-gem",
+    "single-seller-on-gem"
+   ],
    "gap": "GeM's own site and files cannot be opened from outside India. The terms held are a mirror copy."
   },
   {
@@ -116,7 +123,10 @@
     "doe-scientific-2025-06"
    ],
    "conflicts": [
-    "gem-availability-report-exception"
+    "gem-availability-report-exception",
+    "custom-bid-before-local-purchase",
+    "emergency-small-purchase-item-on-gem",
+    "research-equipment-outside-gem"
    ],
    "gap": null
   },
@@ -144,7 +154,9 @@
    "other": [
     "gem-gtc-4-v129"
    ],
-   "conflicts": [],
+   "conflicts": [
+    "consignee-rejection-time-gem"
+   ],
    "gap": null
   },
   {
@@ -165,7 +177,14 @@
    ],
    "conflicts": [
     "performance-security-rate",
-    "performance-security-waiver"
+    "performance-security-waiver",
+    "emd-registered-firms",
+    "warranty-guarantee-rate",
+    "security-guard-performance-security",
+    "mse-nsic-registration-enough",
+    "bid-security-exempt-firms-gem",
+    "bid-security-rate-gem",
+    "security-return-time-gem"
    ],
    "gap": null
   },
@@ -184,7 +203,11 @@
     "doe-nil-bid-2016",
     "doe-erv-it-2013"
    ],
-   "conflicts": [],
+   "conflicts": [
+    "l1-backs-out-development-contract",
+    "erv-base-date",
+    "debarred-firm-is-l1"
+   ],
    "gap": null
   },
   {
@@ -201,7 +224,12 @@
     "doe-turnover-consultancy-2020-07"
    ],
    "conflicts": [
-    "qcbs-for-non-consultancy"
+    "qcbs-for-non-consultancy",
+    "qcbs-quality-weight",
+    "qop-technical-committee-members",
+    "who-declares-qop",
+    "qcbs-approval-for-consultancy-and-ict",
+    "it-project-qcbs-weight"
    ],
    "gap": null
   },
@@ -220,7 +248,15 @@
    ],
    "conflicts": [
     "debarment-text-in-dpm",
-    "debarment-period"
+    "debarment-period",
+    "debarment-allied-firms",
+    "debarred-firm-is-l1",
+    "contracts-after-debarment",
+    "buying-from-debarred-sole-source",
+    "who-may-debar",
+    "false-local-content-debarment-circulation",
+    "debarment-list-portal",
+    "false-local-content-debarment-minimum"
    ],
    "gap": null
   },
@@ -236,7 +272,8 @@
     "doe-force-majeure-2020-02"
    ],
    "conflicts": [
-    "force-majeure-periods"
+    "force-majeure-periods",
+    "force-majeure-west-asia-extension"
    ],
    "gap": null
   },
@@ -251,7 +288,9 @@
    ],
    "other": [],
    "conflicts": [
-    "arbitration-value-limit"
+    "arbitration-value-limit",
+    "arbitration-seat",
+    "arbitration-timing-and-appointment"
    ],
    "gap": null
   },
@@ -281,7 +320,11 @@
     "doe-gte-spares-2020-10",
     "doe-mdb-2021-07"
    ],
-   "conflicts": [],
+   "conflicts": [
+    "gte-approving-authority",
+    "gte-drugs-exemption",
+    "indian-agent-registration"
+   ],
    "gap": "The order of 29.08.2022 on IT hardware and software was not found."
   },
   {
@@ -296,7 +339,9 @@
     "doe-rule144xi-exempt-2023-09",
     "dpiit-land-border-format-2023-04"
    ],
-   "conflicts": [],
+   "conflicts": [
+    "land-border-who-registers"
+   ],
    "gap": null
   },
   {
@@ -324,7 +369,9 @@
     "doe-mse-mii-concurrent-2023-05"
    ],
    "conflicts": [
-    "mse-and-mii-quantity"
+    "mse-and-mii-quantity",
+    "mse-military-spares-exemption",
+    "mse-nsic-registration-enough"
    ],
    "gap": "The amendments of 2021 and 2022 are links only."
   },
@@ -342,7 +389,10 @@
     "doe-startup-turnover-2020-06",
     "doe-demerged-2023-10"
    ],
-   "conflicts": [],
+   "conflicts": [
+    "startup-relaxation-optional",
+    "startup-sector-limit"
+   ],
    "gap": null
   },
   {
@@ -367,7 +417,11 @@
    "conflicts": [
     "mii-order-version-in-dpm",
     "mii-order-version-in-goods-manual",
-    "mse-and-mii-quantity"
+    "mse-and-mii-quantity",
+    "false-local-content-debarment-circulation",
+    "local-content-certificate-timing",
+    "false-local-content-debarment-minimum",
+    "class1-threshold-who-prescribes"
    ],
    "gap": null
   },
@@ -393,7 +447,12 @@
     "steel-dmisp-policy-2025-12",
     "textiles-mii-technical-textiles-2019-10"
    ],
-   "conflicts": [],
+   "conflicts": [
+    "closed-system-spares-vs-notified-items",
+    "technical-textiles-certificate-threshold",
+    "technical-textiles-class1-only",
+    "steel-foreign-certification-approval"
+   ],
    "gap": "Several ministry lists were not found, among them the DDP list of 05.10.2020 and the MeitY one of 27.03.2025."
   },
   {
@@ -456,7 +515,8 @@
     "cci-diagnostic-toolkit"
    ],
    "conflicts": [
-    "integrity-pact-threshold"
+    "integrity-pact-threshold",
+    "integrity-pact-subcontractors"
    ],
    "gap": "CVC's site cannot be opened from here. A circular of 05.09.2023 on the Integrity Pact was not found."
   },
@@ -475,7 +535,10 @@
     "ewaste-rules-2022",
     "ewaste-amend-2024-03"
    ],
-   "conflicts": [],
+   "conflicts": [
+    "qcbs-approval-for-consultancy-and-ict",
+    "it-project-qcbs-weight"
+   ],
    "gap": "MeitY's model tender documents and its electronics order of 07.09.2020 were not found."
   },
   {
@@ -525,7 +588,11 @@
    ],
    "conflicts": [
     "non-consultancy-open-tender-limit",
-    "limited-tender-number-of-firms"
+    "limited-tender-number-of-firms",
+    "limited-tender-publication",
+    "which-portal-cppp-or-depp",
+    "repeat-exemption-from-publishing",
+    "bid-submission-time-gem"
    ],
    "gap": null
   },
@@ -546,7 +613,12 @@
     "wages-central-rules-2026",
     "labour-codes-faq-2026-10"
    ],
-   "conflicts": [],
+   "conflicts": [
+    "manpower-service-charge-basis",
+    "when-to-pay-security-agency",
+    "unpaid-contract-wages-liability",
+    "security-guard-performance-security"
+   ],
    "gap": null
   },
   {
@@ -561,7 +633,10 @@
     "doe-standards-2020-05",
     "doe-bee-star-2013-01"
    ],
-   "conflicts": [],
+   "conflicts": [
+    "handloom-share",
+    "indian-agent-registration"
+   ],
    "gap": null
   },
   {
@@ -584,7 +659,8 @@
     "services-by-nomination",
     "qcbs-for-non-consultancy",
     "non-consultancy-open-tender-limit",
-    "limited-tender-number-of-firms"
+    "limited-tender-number-of-firms",
+    "consultancy-evaluation-committee-below-50-lakh"
    ],
    "gap": null
   },
@@ -619,7 +695,9 @@
     "qco-helmet-police-2023-10",
     "qco-transition-2026-06"
    ],
-   "conflicts": [],
+   "conflicts": [
+    "bis-mark-preferred-or-compulsory"
+   ],
    "gap": "Not known whether Army purchases are exempt. The main rubber footwear order was not found."
   },
   {

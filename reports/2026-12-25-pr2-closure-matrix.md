@@ -186,3 +186,14 @@ Each finding was checked on its page before anything was changed. All were right
 | E-4 | The CVC Master Circulars file was fetched in batch 8. The validator now refuses `staged` when no file is held, with a negative test | Corrected |
 | E-5 | `release_manifest.py verify` prints what it does not check, and `OFFLINE.md` tells the owner to read `README.md` first | Corrected |
 | WP-D | `coverage.json` maps 32 buying questions to their sources, conflicts and gaps. The check fails if a current rule or an open conflict is left out, or a gap is hidden | New |
+
+## Conflicts and citations, batch 10
+
+| Finding | Correction | Status |
+|---|---|---|
+| (own) | All 156 current rules with a file held were compared with others on the same subject. 54 new conflicts were found, making 86 open. For most, the deciding quotes were checked a second time against the page text; the other quotes rest on the reading of one sub-agent. Large manuals were compared on the topic pages only | New, for check |
+| (own) | [`registry/conflicts.md`](../registry/conflicts.md) lists them for a person to rule on, with 20 to settle first | New |
+| (own) | The same 156 rules have now been searched for dated orders that they cite. 76 cited orders are still not found | New, for check |
+| (own) | A page number could point into an older copy of a document. `conflicts.json` and `questions.json` now name the file by SHA-256, and the validator refuses them if a different file is relied on. Two negative tests | New |
+| (own) | `dpiit-ppp-mii-2024-07` said that no DPIIT copy was found, though one is held and relied on | Corrected |
+| (own) | Passages that mislead when quoted alone: 22 before, 87 now. The new ones were read by sub-agents, and a sample was checked | New, for check |

@@ -11,7 +11,46 @@
   "doe-ncs-2025": "0fa8bf9d0c1e8511df565e6c5f5958b62b842c700f4bc7bac18c43bc5011ecad",
   "dpm-2025-vol1": "a818cf6dbacb6dd2e204de1b0b238540758aab43f901eab4bd54c9aef29500f8",
   "dpm-2025-vol2": "7daf974395a5ddc45b4d24e493b712ee7e97032c60de74d5edb3c5578a9fbe90",
-  "gfr-2017-consolidated-2026-01": "7f9fb511b47360ecd3c08280c885bdfe5113cb9b583b5b74a38ec419f1cccfb6"
+  "gfr-2017-consolidated-2026-01": "7f9fb511b47360ecd3c08280c885bdfe5113cb9b583b5b74a38ec419f1cccfb6",
+  "doe-gte-consolidated-2021-08": "62772f783dc47922046388716f908fe343096c3bf6c11b072a62591c79cc2b31",
+  "doe-project-management-2021": "9874a1e3e2742982e558c4d65cec3a86377461815ebdce5d8157b88b8f28938a",
+  "doe-perf-security-2024-01": "288f87c9d25f8e2f9ddee849826debd7369d010a52dec3bc335990a14f0aa0a1",
+  "doe-gfr-rule310-2026-05": "f151cf79af7161c91d63e6e314535be738ea6c7cf90ec0670e9225bcc5732704",
+  "doe-gfr-amend-2024-07": "e567a567c856530b35334b35eab05b0c48c6c2edccee55309e03fceab37a5836",
+  "dfpr-annexure1-2026-06": "26e230fc316804d88282e4f70e8ce180214fe29c84c2d5ef94c9ea071be5a4e4",
+  "doe-gte-consolidated-2021-06": "707e5f5c078c029e5bc4e580f726643f119148c4de6fe5d1275bdd86d86836a4",
+  "doe-gte-clar-2020-08": "1b1eed900506f0b30dcf72218ffd90574cd3565e5cb7e254a138303504b9cad2",
+  "doe-alb-2020-02": "b8525933ac55568dbf36a2b9a43cbeb26dca4ca8c23773532c4a09a276ad21a9",
+  "doe-alb-aps-2020-11": "967cb732c6f0cba1396fb02d54e1d5254e0e445b9e65b45ac035eb34bc0ba4a7",
+  "doe-force-majeure-2020-02": "138d1b97194139d8edc217cf288fa8c83f54870c78a17d16acb4db2ca5610c31",
+  "doe-mii-debarment-2017-07": "b3f9899086f58850bc5773df1b05488e83fc1873145ee788a70f9c0b7d5fdaf9",
+  "doe-l1-withdrawal-2022-04": "b53d2f915d296435e7ed122d18ae924da43d034d7d29184bf6f4fea77896b1b5",
+  "doe-surety-bonds-2022-02": "683ca936f66ada0f4727912238236ab5623388d8206361acb3a90622a75a6254",
+  "doe-rule170-2017-07": "8e595694531df98c05a3d881df2678321007d0f0a2839dea7e235f91f1b7333e",
+  "doe-turnover-consultancy-2020-07": "17bc00a7b3800f83851376404508cf00fba3624e381ee8584ae484f21fe0e933",
+  "doe-gfr-amend-2019-04": "4ed52186b9291ab3481cba3f472ae06893a0a0a9f25da92a593e987b8c1cb53c",
+  "doe-manpower-floor-2023-06": "4c68f443c33101866d9892c71717d6fa0540ae2dac2b06cc20aa01f02f84dfc5",
+  "doe-works-2025": "bfa6a7b80e253594b638119868cea34a3c7ee1135c5744588cb9655dd5955c87",
+  "meity-cloud-empanelment-2026-07": "ee4457332e7d1e2c7a8127c9a0a946c719090de93b1610b7033cd4c63e312349",
+  "qco-footwear-rubber-2024-08": "388015467b5a9d5bc4eebb55e24b0cb3ca11d58b167e881c4913ceb14476e9b4",
+  "cvc-cte-intensive-exam-2022": "fccdd677445fa998f37456f2ce7d3a71a5006def24bad59af72d2b9fd5d0f7db",
+  "doe-eproc-2015-01": "0cf602bac05a68e7a3e5a33a240d6d0a2f50f37a7655cf787563b0413875780b",
+  "dgr-security-guidelines-2021-05": "b5f659bfbc08c996ebcf12ca022da2330c7523f874326fa2c5baf53746976e42",
+  "doe-cppp-2011-11": "6e03ad5daf7f22408830b940e6429652e5af13fac9aa6cd2b439d68618d65ae3",
+  "qco-footwear-leather-2024-03": "720694f0d2988e2f127c9d7d807d33f1fab55e40d43dc3fc810121d881b7bebd",
+  "doe-mtd-ncs-2021": "d9d5137e5b2c60bc30c3f3fa4d5ad229be97c9b3a9b56933b32780b016b5ad53",
+  "msme-classification-2025-03": "45310e54698781d38330b825f591d6a56611e9f1710fe96cf665631e4f62ad55",
+  "mhi-mii-automobile-2020": "db0d59137647c3619eb39e347da181ca21d373eabdb6fabea75133aad26b8ae1",
+  "ddp-mii-notification-2020-08": "1f8e4fba37ca26023843fead537d7abf2f8ba73c04f4905317d4f9ca1f7b1bd7",
+  "msmed-amendment-act-2026": "b3f0dd79c46e32af3c0e5b497c90d0bfe5d943352b15c664f1b3a40707fde1e2",
+  "doe-gem-automobiles-2022-01": "0fbd2a9d2a366f18fa2965c0770bd2b22a74ad8114461580c4db4e1b04351e62",
+  "doe-gem-outside-2021-06": "3a828d3bb75834859e597fee8e24cdaddb36d640e4b80cc492a92e7407abaaff",
+  "doe-startup-2016-07": "3154b7ea70d240a2656eb0b505f74375c4d2f6b89197e53c204c55474f60abf3",
+  "mse-faq-2022": "d63682d19244b4c27809cd78bcba2d1357c86dd28831e420d39cbe3c74474a99",
+  "dpiit-mii-notified-items": "47ecc03a5ae6cd5ceac6ca6666faa5819b896fece3c86986fb29c56eeec576e6",
+  "doe-mii-eligibility-2018-04": "3ce57819ecece4ffb1184c586ad9503345f994a3cb72296c213579cf52f36918",
+  "dfpds-2026": "4a3dc86f0c06b66c462dde2e3a64c1367e5e5ee09ab2d352608e191508dfeaa6",
+  "doe-mtd-goods-2021": "0ed86df24d2e6350bc850a462d8c301b502e9b1d8f6544331bc0a2b87f2f041c"
  },
  "traps": [
   {
@@ -333,6 +372,786 @@
    "what": "The page footer is printed over the line on the fixed element of the price formula. The 50 per cent figure is broken in the text layer on p 134.",
    "use_instead": "Read the page image.",
    "review": "text of each page read by the automated assessor"
+  },
+  {
+   "kind": "misleading_alone",
+   "places": [
+    {
+     "document_id": "doe-gte-consolidated-2021-08",
+     "pdf_page": 2
+    }
+   ],
+   "what": "Para 3.4(i): a domestic open tender after 15.05.2020 is enough.",
+   "use_instead": "Add doe-gte-recommendations-2023 p 4, item i(b): a proposal lapses if the latest domestic tender closed more than a year ago; and p 19: a fresh domestic tender before each proposal.",
+   "review": "text read"
+  },
+  {
+   "kind": "misleading_alone",
+   "places": [
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 105
+    }
+   ],
+   "what": "Para 4.3.2-3(a): same statement on the domestic tender. The list also omits the published procurement plan.",
+   "use_instead": "doe-gte-recommendations-2023 pp 4 and 19, and doe-gte-consolidated-2021-08 p 2 para 3.4(iii).",
+   "review": "text read"
+  },
+  {
+   "kind": "misleading_alone",
+   "places": [
+    {
+     "document_id": "dpm-2025-vol2",
+     "pdf_page": 92
+    }
+   ],
+   "what": "Model RFP clause 18 on land-border bidders (pp 92-93) does not mention the exemption for spares and maintenance bought from the original maker.",
+   "use_instead": "DPM Volume II p 17 (Annexure II, item D) and doe-rule144xi-order4 p 11.",
+   "review": "text read"
+  },
+  {
+   "kind": "conflict",
+   "places": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 166
+    }
+   ],
+   "what": "Para 6.27.1(a) sets the ERV date but the model clause fixes another.",
+   "use_instead": "Show with DPM Volume II p 117; see the conflict erv-base-date.",
+   "review": "text read"
+  },
+  {
+   "kind": "conflict",
+   "places": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 128
+    }
+   ],
+   "what": "Quality weight up to 80 per cent.",
+   "use_instead": "For consultancy only. For non-consultancy show DPM Volume I p 272 and doe-ncs-2025 p 92; see the conflict qcbs-quality-weight.",
+   "review": "text read"
+  },
+  {
+   "kind": "misleading_alone",
+   "places": [
+    {
+     "document_id": "doe-project-management-2021",
+     "pdf_page": 16
+    }
+   ],
+   "what": "Para 15.2.3(vi): outside members only on the technical committee.",
+   "use_instead": "Deleted by doe-project-management-amendment-2024 pp 1-2.",
+   "review": "text read"
+  },
+  {
+   "kind": "misleading_alone",
+   "places": [
+    {
+     "document_id": "doe-project-management-2021",
+     "pdf_page": 2
+    }
+   ],
+   "what": "Para 5 says that these instructions prevail over the 2017 and 2019 manuals.",
+   "use_instead": "Those manuals have since been replaced. The text does not say that it prevails over later editions or over the DPM.",
+   "review": "text read"
+  },
+  {
+   "kind": "misleading_alone",
+   "places": [
+    {
+     "document_id": "doe-perf-security-2024-01",
+     "pdf_page": 2
+    }
+   ],
+   "what": "Para 2 cites paragraph numbers of the 2017 manuals.",
+   "use_instead": "Goods Manual 2024 p 160 for the current paragraph.",
+   "review": "text read"
+  },
+  {
+   "kind": "misleading_alone",
+   "places": [
+    {
+     "document_id": "doe-gfr-rule310-2026-05",
+     "pdf_page": 1
+    }
+   ],
+   "what": "The left column prints the old Rule 310 and the old Appendix 7 (pp 1-5).",
+   "use_instead": "Quote only the right column and Appendices 7A and 7B (pp 6-13).",
+   "review": "text read"
+  },
+  {
+   "kind": "misleading_alone",
+   "places": [
+    {
+     "document_id": "doe-gfr-amend-2024-07",
+     "pdf_page": 1
+    }
+   ],
+   "what": "The left column prints the old limits throughout.",
+   "use_instead": "Quote only the right column.",
+   "review": "text read"
+  },
+  {
+   "kind": "misleading_alone",
+   "places": [
+    {
+     "document_id": "dfpr-annexure1-2026-06",
+     "pdf_page": 2
+    }
+   ],
+   "what": "New object heads.",
+   "use_instead": "They start in financial year 2027-28 (p 1, para 2).",
+   "review": "text read"
+  },
+  {
+   "kind": "misleading_alone",
+   "places": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 58
+    }
+   ],
+   "what": "Para 3.7.2(g) sends all-ministry cases to the Goods Manual, whose debarment text dates from 2021.",
+   "use_instead": "doe-gfr151-2026-05 and doe-debarment-2026-05.",
+   "review": "text read"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "doe-gte-consolidated-2021-06",
+     "pdf_page": 1
+    }
+   ],
+   "what": "Whole instructions on global tender proposals. The August text is headed as revised and covers the same ground; it has no express replacement sentence.",
+   "use_instead": "doe-gte-consolidated-2021-08, PDF p 1",
+   "review": "text read"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "doe-gte-clar-2020-08",
+     "pdf_page": 1
+    }
+   ],
+   "what": "Monthly submission by e-mail and paper in the old format (pp 1-5).",
+   "use_instead": "doe-gte-consolidated-2021-08, PDF p 1",
+   "review": "text read"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "doe-gte-consolidated-2021-08",
+     "pdf_page": 1
+    }
+   ],
+   "what": "Submission by e-mail with attested pages, and the bar on individual offices applying (paras 3.1 to 3.3). Agencies now file online (also pp 6-8). The conditions in para 3.4 are not replaced.",
+   "use_instead": "cabsec-gte-portal-2022-05, PDF p 3",
+   "review": "text read"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 106
+    }
+   ],
+   "what": "Para 4.3.2-4(e) and Annexure 31: 120 drugs, and the earlier device list (see doe-gte-medical-devices-2025-02 p 1).",
+   "use_instead": "doe-gte-drugs-2024-08, PDF p 1",
+   "review": "text read"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "doe-alb-2020-02",
+     "pdf_page": 1
+    }
+   ],
+   "what": "No fixed percentage as a test of an abnormally low bid. A bid more than 30 per cent below the estimate must now be examined; it is not rejected automatically.",
+   "use_instead": "doe-alb-2026-11, PDF p 1",
+   "review": "text read"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "doe-alb-aps-2020-11",
+     "pdf_page": 1
+    }
+   ],
+   "what": "Para 3 only, on not using a fixed percentage. The rule on additional performance security in paras 4 and 5 is unchanged.",
+   "use_instead": "doe-alb-2026-11, PDF p 1",
+   "review": "text read"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 62
+    }
+   ],
+   "what": "Para 3.7.9(f): list on the MoD website only. The amended guidelines also require the entry on GeM. The amendment does not name the DPM.",
+   "use_instead": "doe-debarment-2026-05, PDF p 1",
+   "review": "text read"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "doe-force-majeure-2020-02",
+     "pdf_page": 1
+    }
+   ],
+   "what": "It quotes the 2017 manual, under which notice was due as soon as possible. The 2024 manual says not later than 14 days.",
+   "use_instead": "doe-goods-2024, PDF p 221",
+   "review": "text read"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "doe-mii-debarment-2017-07",
+     "pdf_page": 2
+    }
+   ],
+   "what": "The attached Make in India order of 2017 (pp 2-7). The covering instruction on p 1 is not shown as withdrawn. The 2024 order is outside this group; its page was not compared here.",
+   "use_instead": "dpiit-ppp-mii-2024-07, PDF p 1",
+   "review": "text read"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "doe-l1-withdrawal-2022-04",
+     "pdf_page": 1
+    }
+   ],
+   "what": "It amends the 2017 goods manual. The same rule is carried into the 2024 manual.",
+   "use_instead": "doe-goods-2024, PDF p 200",
+   "review": "text read"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "doe-surety-bonds-2022-02",
+     "pdf_page": 1
+    }
+   ],
+   "what": "Text of Rules 170(i) and 171(i) on accepted forms of security. The later text keeps surety bonds and adds electronic bank guarantees.",
+   "use_instead": "doe-epbg-2022-08, PDF p 1",
+   "review": "text read"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "doe-rule170-2017-07",
+     "pdf_page": 1
+    }
+   ],
+   "what": "Only the sentence on accepted forms of bid security. The exemption for MSEs, registered firms and startups stands.",
+   "use_instead": "doe-epbg-2022-08, PDF p 1",
+   "review": "text read"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "doe-turnover-consultancy-2020-07",
+     "pdf_page": 1
+    }
+   ],
+   "what": "It refers to para 5.2 of the 2017 manual. The advice on high turnover demands is carried into the 2025 manual (pp 133-134).",
+   "use_instead": "doe-consultancy-2025, PDF p 133",
+   "review": "text read"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "doe-gfr-amend-2019-04",
+     "pdf_page": 2
+    }
+   ],
+   "what": "GeM limits of Rs 25,000 and Rs 5 lakh in Rule 149, now Rs 50,000 and Rs 10 lakh (pp 3-4).",
+   "use_instead": "doe-gfr-amend-2024-07, PDF p 3",
+   "review": "text read"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "doe-gfr-amend-2019-04",
+     "pdf_page": 3
+    }
+   ],
+   "what": "Purchase committee band of Rs 25,000 to Rs 2.5 lakh in Rule 155, now Rs 50,000 to Rs 5 lakh (pp 4-5).",
+   "use_instead": "doe-gfr-amend-2024-07, PDF p 4",
+   "review": "text read"
+  },
+  {
+   "kind": "misleading_alone",
+   "places": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 269
+    }
+   ],
+   "what": "Every manpower or services bidder must hold a labour licence.",
+   "use_instead": "OSH Code section 45 (osh-code-2020 p39) and Central Rules rule 90(4) (osh-central-rules-2026 p200): no licence is needed up to 49 contract workers. The same passage is in dpm-2025-vol2 p66 and doe-ncs-2025 pp 56 and 170.",
+   "review": "text read"
+  },
+  {
+   "kind": "misleading_alone",
+   "places": [
+    {
+     "document_id": "dpm-2025-vol2",
+     "pdf_page": 65
+    }
+   ],
+   "what": "Bidder must show Service Tax registration.",
+   "use_instead": "GST registration, as DPM Vol I p269 says. The same outdated words are in doe-ncs-2025 p56.",
+   "review": "text read"
+  },
+  {
+   "kind": "misleading_alone",
+   "places": [
+    {
+     "document_id": "doe-manpower-floor-2023-06",
+     "pdf_page": 2
+    }
+   ],
+   "what": "Service charge should not exceed 7 per cent in any case.",
+   "use_instead": "doe-manpower-wages-2024-01 p1: the range is for the minimum charge set by the buyer and does not bar a higher quote. For agencies sponsored by DGR, see dgr-security-corrigendum-2021-06 p4 (up to 10 per cent).",
+   "review": "text read"
+  },
+  {
+   "kind": "misleading_alone",
+   "places": [
+    {
+     "document_id": "doe-works-2025",
+     "pdf_page": 141
+    }
+   ],
+   "what": "Calls Rs 50 lakh the limited tender limit.",
+   "use_instead": "For works the limit is Rs 10 lakh: GFR Rule 139(iv) and (v) (gfr-2017-consolidated-2026-01 p32) and doe-works-2025 pp 91 and 103. Rs 50 lakh is only the level below which one officer may evaluate.",
+   "review": "text read"
+  },
+  {
+   "kind": "misleading_alone",
+   "places": [
+    {
+     "document_id": "meity-cloud-empanelment-2026-07",
+     "pdf_page": 120
+    }
+   ],
+   "what": "Log analysis service keeps logs for at least 30 days.",
+   "use_instead": "certin-directions-2022-04 p3 (iv): logs of all ICT systems for a rolling 180 days, kept in India. State this in the contract.",
+   "review": "text read"
+  },
+  {
+   "kind": "misleading_alone",
+   "places": [
+    {
+     "document_id": "qco-footwear-rubber-2024-08",
+     "pdf_page": 2
+    }
+   ],
+   "what": "Unmarked old stock may be sold until 31 July 2026.",
+   "use_instead": "That date has passed. No later extension for rubber and polymer footwear is in the list; the 2026 extension is for leather footwear only.",
+   "review": "text read"
+  },
+  {
+   "kind": "misleading_alone",
+   "places": [
+    {
+     "document_id": "dpm-2025-vol2",
+     "pdf_page": 147
+    }
+   ],
+   "what": "Integrity pact form: bidder declares transgressions in the three years before signing.",
+   "use_instead": "cvc-ip-sop-2023-06 p3 para 2.2: three years counted from bid submission, plus older cases still pending.",
+   "review": "text read"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "cvc-cte-intensive-exam-2022",
+     "pdf_page": 10
+    }
+   ],
+   "what": "Value limits for quarterly reports to CVC. Old: Rs 5 crore for works, stores, PPP and scrap sales; Rs 1 crore for electrical and IT works, consultancy and services; medical equipment Rs 50 lakh; horticulture Rs 10 lakh. New: civil works 15 crore; electrical, mechanical and electronic works 5 crore; goods 10 crore; medical equipment 2 crore; medicines 50 lakh; consultancy and non-consultancy 2 crore each; sales 5 crore; horticulture 20 lakh.",
+   "use_instead": "cvc-vigilance-manual-2026, PDF p 116",
+   "review": "text read"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "doe-eproc-2015-01",
+     "pdf_page": 1
+    }
+   ],
+   "what": "The Rs 2 lakh limit gives way to Rule 160(i), which covers all procurements; DPM Vol I p87 para 5.3.2(a) says the same.",
+   "use_instead": "gfr-2017-consolidated-2026-01, PDF p 37",
+   "review": "text read"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "dgr-security-guidelines-2021-05",
+     "pdf_page": 10
+    }
+   ],
+   "what": "List of labour Acts in para 16(a) (contract labour, minimum wages, payment of wages, bonus, gratuity and others) is replaced by the Labour Codes; see also wages-central-rules-2026 p38 and doe-wages-2026-05 p2.",
+   "use_instead": "osh-central-rules-2026, PDF p 139",
+   "review": "text read"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "dpm-2025-vol2",
+     "pdf_page": 200
+    }
+   ],
+   "what": "Cites the Payment of Wages Act 1936 and Workmen's Compensation Act 1923, replaced by the Labour Codes.",
+   "use_instead": "doe-wages-2026-05, PDF p 2",
+   "review": "text read"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "doe-cppp-2011-11",
+     "pdf_page": 2
+    }
+   ],
+   "what": "Its exemption refers to GFR 2005 Rules 145 and 146; the same exemption now refers to GFR 2017 Rules 154 and 155 in Rule 159(v).",
+   "use_instead": "gfr-2017-consolidated-2026-01, PDF p 37",
+   "review": "text read"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "doe-manpower-floor-2023-06",
+     "pdf_page": 2
+    }
+   ],
+   "what": "The 7 per cent ceiling is clarified: 3.85 to 7 per cent is the range for the minimum charge the buyer sets. A lowest bidder who quotes more may still be given the contract. doe-ncs-2025 p170 paras 3 and 4 carries both texts.",
+   "use_instead": "doe-manpower-wages-2024-01, PDF p 1",
+   "review": "text read"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "qco-footwear-leather-2024-03",
+     "pdf_page": 3
+    }
+   ],
+   "what": "Added route: a licence under Scheme II, for a supplier to a company holding DPIIT permission, besides the Scheme I licence. It covers the two 2024 footwear orders and the 2020 protective footwear order (Schedule on p5). The Indian Standard still applies.",
+   "use_instead": "qco-transition-2026-06, PDF p 4",
+   "review": "text read"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "doe-mtd-ncs-2021",
+     "pdf_page": 82
+    }
+   ],
+   "what": "Refers to the Workmen's Compensation Act; the Labour Codes took effect on 21.11.2025. doe-mtd-consultancy-2023 p116 has the same words.",
+   "use_instead": "doe-wages-2026-05, PDF p 2",
+   "review": "text read"
+  },
+  {
+   "kind": "misleading_alone",
+   "places": [
+    {
+     "document_id": "msme-classification-2025-03",
+     "pdf_page": 7
+    }
+   ],
+   "what": "PDF pp 7-9 reprint the 2020 notification with the old limits and the one-year rule.",
+   "use_instead": "PDF p 2 of the same file for the limits from 01.04.2025; msme-reclassification-2022-10 p 2 for the three-year rule.",
+   "review": "text read"
+  },
+  {
+   "kind": "misleading_alone",
+   "places": [
+    {
+     "document_id": "mhi-mii-automobile-2020",
+     "pdf_page": 1
+    }
+   ],
+   "what": "Class-I only at any purchase value.",
+   "use_instead": "Make in India Order 2024, PDF p 5, para 4: estimates below Rs 5 lakh are exempt, whatever para 3 says.",
+   "review": "text read"
+  },
+  {
+   "kind": "misleading_alone",
+   "places": [
+    {
+     "document_id": "ddp-mii-notification-2020-08",
+     "pdf_page": 2
+    }
+   ],
+   "what": "Para 3.2: Class-I only at any purchase value.",
+   "use_instead": "The same document keeps the small purchase exemption in para 3.1; and Make in India Order 2024, PDF p 5, para 4.",
+   "review": "text read"
+  },
+  {
+   "kind": "misleading_alone",
+   "places": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 37
+    }
+   ],
+   "what": "Sub-paras (aa) and (ab): bidding limited to Class-I, or Class-I and II, whatever the value.",
+   "use_instead": "Next page, PDF p 38, sub-para (af): estimates below Rs 5 lakh are exempt.",
+   "review": "text read"
+  },
+  {
+   "kind": "misleading_alone",
+   "places": [
+    {
+     "document_id": "dpm-2025-vol2",
+     "pdf_page": 31
+    }
+   ],
+   "what": "Appendix C, para 4: payment to an MSE within 45 days after the supplies.",
+   "use_instead": "msmed-act-2006 p 9, section 15: time runs from acceptance or deemed acceptance; an agreed period may not exceed 45 days.",
+   "review": "text read"
+  },
+  {
+   "kind": "misleading_alone",
+   "places": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 101
+    }
+   ],
+   "what": "Para 5.13.7: bid security exemption for firms with Udyam registration. Read alone it takes in traders and medium firms.",
+   "use_instead": "mse-faq-2022-03 pp 4 and 8 and msme-traders-2021-07 p 1: traders get no procurement benefits; the policy covers micro and small firms only.",
+   "review": "text read"
+  },
+  {
+   "kind": "misleading_alone",
+   "places": [
+    {
+     "document_id": "msmed-amendment-act-2026",
+     "pdf_page": 3
+    }
+   ],
+   "what": "Compulsory TReDS payment and the new recovery provisions read as present law.",
+   "use_instead": "PDF p 1, section 1(2): in force only from a date to be notified. No such notification was in the documents held.",
+   "review": "text read"
+  },
+  {
+   "kind": "misleading_alone",
+   "places": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 174
+    }
+   ],
+   "what": "Para 6.31.5: 30 days for payment, if read for a GeM contract.",
+   "use_instead": "Para 6.31.4(c) on the same page sends GeM cases to the GeM procedure: 10 days after the acceptance certificate (gem-gtc-4-v129 pp 32-33; doe-gem-payment-2020-01 p 7).",
+   "review": "text read"
+  },
+  {
+   "kind": "misleading_alone",
+   "places": [
+    {
+     "document_id": "doe-gem-automobiles-2022-01",
+     "pdf_page": 1
+    }
+   ],
+   "what": "Mentions a Rs 30 lakh ceiling for buying vehicles directly on GeM.",
+   "use_instead": "The enclosed OM on PDF p 2 removes the ceiling; so does the note to Rule 149(i), gfr-2017-consolidated-2026-01 p 34.",
+   "review": "text read"
+  },
+  {
+   "kind": "misleading_alone",
+   "places": [
+    {
+     "document_id": "doe-gem-outside-2021-06",
+     "pdf_page": 1
+    }
+   ],
+   "what": "Para 1 repeats the exceptions to the GeM availability report.",
+   "use_instead": "Para 3 on the same page: the report is needed in every case.",
+   "review": "text read"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "doe-startup-2016-07",
+     "pdf_page": 18
+    }
+   ],
+   "what": "The 20 per cent MSE target (also on PDF p 3) is now 25 per cent.",
+   "use_instead": "mse-order-amend-2018, PDF p 2",
+   "review": "text read"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "mse-faq-2022",
+     "pdf_page": 4
+    }
+   ],
+   "what": "Q 8: the share went to the lowest MSE alone. The March edition divides it among eligible MSEs in proportion.",
+   "use_instead": "mse-faq-2022-03, PDF p 3",
+   "review": "text read"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "mse-faq-2022",
+     "pdf_page": 8
+    }
+   ],
+   "what": "Q 29: benefit was limited to the item group registered. The March edition gives it irrespective of product category.",
+   "use_instead": "mse-faq-2022-03, PDF p 5",
+   "review": "text read"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "doe-startup-2016-07",
+     "pdf_page": 18
+    }
+   ],
+   "what": "Relaxation limited to manufacturing startups; now all sectors.",
+   "use_instead": "doe-startup-2017-07, PDF p 1",
+   "review": "text read"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 62
+    }
+   ],
+   "what": "Startup turnover limit of Rs 100 crore; now Rs 200 crore, and Rs 300 crore over 20 years for deep tech. Cooperative societies are added.",
+   "use_instead": "startup-definition-2026-02, PDF p 6",
+   "review": "text read"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "doe-ncs-2025",
+     "pdf_page": 49
+    }
+   ],
+   "what": "Same Rs 100 crore limit.",
+   "use_instead": "startup-definition-2026-02, PDF p 6",
+   "review": "text read"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "doe-consultancy-2025",
+     "pdf_page": 48
+    }
+   ],
+   "what": "Same Rs 100 crore limit.",
+   "use_instead": "startup-definition-2026-02, PDF p 6",
+   "review": "text read"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 62
+    }
+   ],
+   "what": "Para 1.11.6 (PDF pp 62-65) describes the 2019 steel policy, extended to November 2024. Among the changes: the Rs 5 lakh test is now per contract, not per year, and most basic steel must be melted and poured in India.",
+   "use_instead": "steel-dmisp-policy-2025-12, PDF p 32",
+   "review": "text read"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "dpiit-mii-notified-items",
+     "pdf_page": 1
+    }
+   ],
+   "what": "Row 4 cites the steel policy of 31.12.2020 (also mentioned on PDF p 2).",
+   "use_instead": "steel-dmisp-policy-2025-12, PDF p 32",
+   "review": "text read"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "ddp-mii-notification-2020-08",
+     "pdf_page": 2
+    }
+   ],
+   "what": "It adopts the thresholds, margin and preference method of the Make in India Order of 04.06.2020; that Order was revised, last on 19.07.2024. The item list itself stands.",
+   "use_instead": "dpiit-ppp-mii-2024-07, PDF p 1",
+   "review": "text read"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "doe-mii-eligibility-2018-04",
+     "pdf_page": 1
+    }
+   ],
+   "what": "It quotes the 2017 goods manual and the 2017 Make in India Order. The principle stands in para 10(b) of the present Order.",
+   "use_instead": "dpiit-ppp-mii-2024-07, PDF p 7",
+   "review": "text read"
+  },
+  {
+   "kind": "misleading_alone",
+   "places": [
+    {
+     "document_id": "dfpds-2026",
+     "pdf_page": 49
+    }
+   ],
+   "what": "Sub-Schedule 19.1 gives seminar powers with IFA of Rs 50 lakh to Rs 100 crore to senior officers.",
+   "use_instead": "Note 5 on the same page: these powers follow doe-conferences-2018-05. Under it an event above Rs 40 lakh goes to the Department of Expenditure (pp 1-2).",
+   "review": "text read"
+  },
+  {
+   "kind": "old_text_left_in",
+   "places": [
+    {
+     "document_id": "doe-mtd-goods-2021",
+     "pdf_page": 21
+    }
+   ],
+   "what": "Bidders give a declaration in place of bid security, and performance security is 3 per cent.",
+   "use_instead": "These are the 2020 relief terms as filled-in defaults. Decide them afresh: GFR Rules 170 and 171, gfr-2017-consolidated-2026-01 p 42. A declaration is still allowed, but as a choice.",
+   "review": "text read"
   }
  ]
 }

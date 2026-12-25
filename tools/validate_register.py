@@ -222,7 +222,12 @@ def validate_checks(checks, by_id, attempts, people):
 
 def validate_questions(questions, by_id, attempts, conflicts, people):
     """Test questions with cited answers. An answer counts as agreed only when a registered reviewer has agreed it."""
-    pages = {a["document_id"]: a["pdf_pages"] for a in attempts if a["status"] == "staged"}
+    files = {}
+    for a in attempts:
+        if a["status"] == "staged":
+            files.setdefault(a["document_id"], []).append(a)
+    held = {i: current_file(rows) for i, rows in files.items()}
+    pages = {i: a["pdf_pages"] for i, a in held.items()}
     cited = [(f"conflict {c['id']}", p) for c in (conflicts or {}).get("conflicts", []) for p in c["positions"]]
     rows, seen = records_of(questions, "questions", "questions", {1}), set()
     for q in rows:
@@ -245,6 +250,10 @@ def validate_questions(questions, by_id, attempts, conflicts, people):
         if q["status"] == "agreed":
             need(same_name(q.get("agreed_by")) in people, f"{where}: agreed by someone who is not a registered reviewer")
             full_date(q.get("agreed_on"), where)
+    for name, register in (("conflicts", conflicts or {}), ("questions", questions)):
+        used = {p["document_id"] for row in register.get(name, []) for p in row.get("positions", row.get("sources", []))} & set(held)
+        for i in sorted(used):  # a page number means nothing without the file it was read in
+            need((register.get("files") or {}).get(i) == held[i]["sha256"], f"{name}: pages of {i} were not read in the file now relied on; read them again")
     for where, p in cited:
         n, last = p.get("pdf_page"), pages.get(p["document_id"])
         need(type(n) is int and n > 0 and (last is None or n <= last), f"{where}: page {n!r} is not in {p['document_id']}")

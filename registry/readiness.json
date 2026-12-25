@@ -285,8 +285,6 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
-     "never searched for cited orders",
      "no independent human review"
     ]
    }
@@ -321,8 +319,7 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
-     "never searched for cited orders",
+     "open conflict: integrity-pact-subcontractors",
      "no independent human review"
     ]
    }
@@ -387,8 +384,6 @@
      "held from a mirror, not the issuer",
      "text not verified by a person",
      "currency unverified",
-     "never compared with other sources for conflicts",
-     "never searched for cited orders",
      "no independent human review"
     ]
    }
@@ -447,13 +442,13 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
+     "open conflict: closed-system-spares-vs-notified-items",
      "cites an order not held or explained: 59011/8/2015-D(HAL-II) of 2018-08-27",
      "cites an order not held or explained: 59011/8/2015-D(HAL-II) of 2018-11-16",
      "cites an order not held or explained: 59011/8/2015-D(HAL-II) of 2019-05-01",
      "cites an order not held or explained: 18(2)/19/PPO/Notification/DP(Plg-MS) of 2020-02-20",
      "cites an order not held or explained: 18(2)/19/PPO-Notification/DP(Plg-MS) of 2020-05-21",
      "cites an order not held or explained: 18(2)/19/PPO-Notification/DP(Plg-MS) of 2020-07-31",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -580,7 +575,6 @@
      "text not verified by a person",
      "cites an order not held or explained: 231(7)/2025/DFPDS/Budget-II of 2026-06-03",
      "cites an order not held or explained: 63/Fin(Works-II)/2026 of 2026-06-16",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -652,7 +646,6 @@
      "text not verified by a person",
      "currency unverified",
      "open conflict: secretary-contract-powers",
-     "never searched for cited orders",
      "amendments not yet admitted or marked: dfpr-annexure1-2026-06",
      "no independent human review"
     ]
@@ -712,8 +705,8 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
+     "open conflict: when-to-pay-security-agency",
      "cites an order not held or explained: 28(75)/2020-D(Res-I) of 2024-05-13",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -743,7 +736,7 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
-     "never compared with other sources for conflicts",
+     "open conflict: security-guard-performance-security",
      "amendments not yet admitted or marked: dgr-security-corrigendum-2021-06",
      "no independent human review"
     ]
@@ -775,7 +768,6 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -807,7 +799,6 @@
      "text not verified by a person",
      "start date to be confirmed by a person",
      "open conflict: arbitration-value-limit",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -865,6 +856,11 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "start date to be confirmed by a person",
+     "open conflict: consultancy-evaluation-committee-below-50-lakh",
+     "open conflict: integrity-pact-subcontractors",
+     "open conflict: it-project-qcbs-weight",
+     "open conflict: qcbs-approval-for-consultancy-and-ict",
+     "open conflict: startup-sector-limit",
      "cites an order not held or explained: F.6/2/2023-PPD of 2023-01-13",
      "cites an order not held or explained: F.20/2/2014-PPD(Pt.) of 2016-09-29",
      "cites an order not held or explained: DoE OM on e-publishing of 2012-03-05",
@@ -876,7 +872,6 @@
      "cites an order not held or explained: W-43/6/2020-IPHW of 2024-02-24",
      "cites an order not held or explained: 21(6)/2016-MA of 2016-05-26",
      "cites an order not held or explained: Minutes of the 14th Standing Committee of 2022-09-20",
-     "never compared with other sources for conflicts",
      "amendments not yet admitted or marked: doe-alb-2026-11, doe-debarment-2026-05, doe-force-majeure-2026-04, doe-gfr151-2026-05",
      "no independent human review"
     ]
@@ -966,7 +961,9 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "currency unverified",
-     "never compared with other sources for conflicts",
+     "open conflict: limited-tender-publication",
+     "open conflict: repeat-exemption-from-publishing",
+     "open conflict: which-portal-cppp-or-depp",
      "no independent human review"
     ]
    }
@@ -997,7 +994,13 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
+     "open conflict: buying-from-debarred-sole-source",
+     "open conflict: contracts-after-debarment",
+     "open conflict: debarment-allied-firms",
+     "open conflict: debarment-list-portal",
+     "open conflict: debarred-firm-is-l1",
+     "open conflict: false-local-content-debarment-circulation",
+     "open conflict: who-may-debar",
      "amendments not yet admitted or marked: doe-debarment-2026-05",
      "no independent human review"
     ]
@@ -1031,7 +1034,6 @@
      "on hold: The date written beside the signature on p 2 appears to read 08/6/26, while the OM is typed 08.05.2026. Confirm the issue date with DoE.",
      "start date to be confirmed by a person",
      "open conflict: debarment-text-in-dpm",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -1062,7 +1064,7 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
+     "open conflict: force-majeure-west-asia-extension",
      "no independent human review"
     ]
    }
@@ -1097,7 +1099,6 @@
      "text not verified by a person",
      "on hold: Found on the MHA site, not on the DoE list.",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -1189,7 +1190,6 @@
      "text not verified by a person",
      "start date to be confirmed by a person",
      "open conflict: gem-availability-report-exception",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -1219,7 +1219,7 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
-     "never compared with other sources for conflicts",
+     "open conflict: consignee-rejection-time-gem",
      "amendments not yet admitted or marked: doe-gem-payment-2020-12",
      "no independent human review"
     ]
@@ -1252,7 +1252,7 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
+     "open conflict: custom-bid-before-local-purchase",
      "no independent human review"
     ]
    }
@@ -1283,7 +1283,6 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -1314,7 +1313,7 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
+     "open conflict: debarment-list-portal",
      "no independent human review"
     ]
    }
@@ -1345,13 +1344,30 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
+     "open conflict: arbitration-seat",
+     "open conflict: arbitration-timing-and-appointment",
      "open conflict: arbitration-value-limit",
+     "open conflict: custom-bid-before-local-purchase",
+     "open conflict: debarment-list-portal",
+     "open conflict: emd-registered-firms",
+     "open conflict: emergency-small-purchase-item-on-gem",
+     "open conflict: erv-base-date",
+     "open conflict: gte-drugs-exemption",
+     "open conflict: handloom-share",
+     "open conflict: indian-agent-registration",
+     "open conflict: l1-backs-out-development-contract",
+     "open conflict: land-border-who-registers",
      "open conflict: liquidated-damages-ceiling",
      "open conflict: mii-order-version-in-goods-manual",
+     "open conflict: mse-military-spares-exemption",
+     "open conflict: mse-nsic-registration-enough",
      "open conflict: performance-security-waiver",
      "open conflict: price-variation-minimum-period",
      "open conflict: secretary-contract-powers",
      "open conflict: single-valid-offer-powers",
+     "open conflict: startup-relaxation-optional",
+     "open conflict: startup-sector-limit",
+     "open conflict: warranty-guarantee-rate",
      "cites an order not held or explained: 50(9)/2010-PI-IV of 2013-12-10",
      "cites an order not held or explained: 21(6)/2016-MA of 2016-05-26",
      "cites an order not held or explained: F.20/2/2014-PPD(Pt.) of 2016-09-29",
@@ -1392,7 +1408,6 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "currency unverified",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -1424,7 +1439,7 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
+     "open conflict: gte-approving-authority",
      "no independent human review"
     ]
    }
@@ -1456,7 +1471,6 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "contains a provision that has ended: Para 4.2 (2021-10-31)",
      "no independent human review"
     ]
@@ -1488,7 +1502,7 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
+     "open conflict: gte-drugs-exemption",
      "amendments not yet admitted or marked: doe-gte-drugs-2025-01",
      "no independent human review"
     ]
@@ -1520,7 +1534,6 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "amendments not yet admitted or marked: doe-gte-medical-devices-2025-02",
      "no independent human review"
     ]
@@ -1553,7 +1566,6 @@
      "text not verified by a person",
      "on hold: Read the later exemptions and consolidated instructions with it; which of them still apply has not been settled.",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "amendments not yet admitted or marked: doe-gte",
      "no independent human review"
     ]
@@ -1589,7 +1601,6 @@
      "text not verified by a person",
      "on hold: Copy on the CSIR site, not on the DoE list.",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -1621,7 +1632,6 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -1652,7 +1662,7 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
+     "open conflict: manpower-service-charge-basis",
      "no independent human review"
     ]
    }
@@ -1683,7 +1693,6 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -1716,7 +1725,6 @@
      "on hold: Body and worked example can lead to different quantities, and both parent orders have since been amended. Needs a finance ruling.",
      "start date to be confirmed by a person",
      "open conflict: mse-and-mii-quantity",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -1748,8 +1756,6 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
-     "never searched for cited orders",
      "no independent human review"
     ]
    }
@@ -1778,8 +1784,17 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "start date to be confirmed by a person",
+     "open conflict: indian-agent-registration",
+     "open conflict: it-project-qcbs-weight",
      "open conflict: limited-tender-number-of-firms",
+     "open conflict: manpower-service-charge-basis",
+     "open conflict: qcbs-quality-weight",
+     "open conflict: qop-technical-committee-members",
      "open conflict: services-by-nomination",
+     "open conflict: startup-relaxation-optional",
+     "open conflict: startup-sector-limit",
+     "open conflict: unpaid-contract-wages-liability",
+     "open conflict: who-declares-qop",
      "cites an order not held or explained: F.6/2/2023-PPD of 2023-01-13",
      "cites an order not held or explained: F.20/2/2014-PPD(Pt.) of 2016-09-29",
      "cites an order not held or explained: DoE OM on e-publishing of 2012-03-05",
@@ -1788,7 +1803,6 @@
      "cites an order not held or explained: F.6/1/2023-PPD of 2023-01-06",
      "cites an order not held or explained: 21(6)/2016-MA of 2016-05-26",
      "cites an order not held or explained: Minutes of the 14th Standing Committee of 2022-09-20",
-     "never compared with other sources for conflicts",
      "amendments not yet admitted or marked: doe-alb-2026-11, doe-debarment-2026-05, doe-force-majeure-2026-04, doe-gfr151-2026-05",
      "no independent human review"
     ]
@@ -1820,7 +1834,6 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "amendments not yet admitted or marked: doe-pbp-2023-01",
      "no independent human review"
     ]
@@ -1853,7 +1866,6 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -1885,7 +1897,6 @@
      "text not verified by a person",
      "start date to be confirmed by a person",
      "open conflict: performance-security-rate",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -1916,7 +1927,6 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -1976,7 +1986,7 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
+     "open conflict: qcbs-quality-weight",
      "amendments not yet admitted or marked: doe-project-management-amendment-2024, doe-qcbs-2023-11",
      "no independent human review"
     ]
@@ -2008,7 +2018,7 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
+     "open conflict: qop-technical-committee-members",
      "no independent human review"
     ]
    }
@@ -2041,7 +2051,6 @@
      "on hold: Currency: confirm whether the OM still adds anything to the 2025 manuals.",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -2072,7 +2081,6 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -2102,8 +2110,8 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
+     "open conflict: land-border-who-registers",
      "cites an order not held or explained: F.7/10/2021-PPD of 2021-06-08",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -2134,7 +2142,6 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -2166,8 +2173,6 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
-     "never searched for cited orders",
      "amendments not yet admitted or marked: doe-startup-2016-09",
      "no independent human review"
     ]
@@ -2200,7 +2205,7 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
+     "open conflict: startup-relaxation-optional",
      "amendments not yet admitted or marked: doe-startup-turnover-2020-06",
      "no independent human review"
     ]
@@ -2233,7 +2238,6 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -2265,7 +2269,6 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -2297,7 +2300,6 @@
      "text not verified by a person",
      "on hold: Later MoRTH procedure and amendments were not checked.",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -2325,7 +2327,7 @@
     "R3_assured": [
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
-     "never compared with other sources for conflicts",
+     "open conflict: class1-threshold-who-prescribes",
      "no independent human review"
     ]
    }
@@ -2353,6 +2355,7 @@
     "R3_assured": [
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
+     "open conflict: technical-textiles-class1-only",
      "cites an order not held or explained: MeitY notification of 2025-03-27 (one item, with HSN code)",
      "no independent human review"
     ]
@@ -2384,7 +2387,6 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -2477,8 +2479,14 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
+     "open conflict: class1-threshold-who-prescribes",
+     "open conflict: closed-system-spares-vs-notified-items",
+     "open conflict: false-local-content-debarment-minimum",
+     "open conflict: local-content-certificate-timing",
      "open conflict: mii-order-version-in-dpm",
      "open conflict: mii-order-version-in-goods-manual",
+     "open conflict: steel-foreign-certification-approval",
+     "open conflict: technical-textiles-certificate-threshold",
      "amendments not yet admitted or marked: dpiit-ppp-mii-2025-07",
      "no independent human review"
     ]
@@ -2509,7 +2517,6 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -2537,6 +2544,7 @@
     "R3_assured": [
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
+     "open conflict: local-content-certificate-timing",
      "no independent human review"
     ]
    }
@@ -2655,29 +2663,73 @@
      "text not verified by a person",
      "currency unverified",
      "open conflict: amc-period",
+     "open conflict: arbitration-seat",
+     "open conflict: arbitration-timing-and-appointment",
      "open conflict: arbitration-value-limit",
+     "open conflict: bid-security-exempt-firms-gem",
+     "open conflict: bid-security-rate-gem",
+     "open conflict: bid-submission-time-gem",
+     "open conflict: bis-mark-preferred-or-compulsory",
+     "open conflict: buying-from-debarred-sole-source",
+     "open conflict: class1-threshold-who-prescribes",
+     "open conflict: consignee-rejection-time-gem",
      "open conflict: consultancy-eoi-limit",
+     "open conflict: consultancy-evaluation-committee-below-50-lakh",
+     "open conflict: contracts-after-debarment",
+     "open conflict: custom-bid-before-local-purchase",
+     "open conflict: debarment-allied-firms",
+     "open conflict: debarment-list-portal",
      "open conflict: debarment-period",
      "open conflict: debarment-text-in-dpm",
+     "open conflict: debarred-firm-is-l1",
      "open conflict: deviation-from-standard-conditions",
+     "open conflict: emd-registered-firms",
+     "open conflict: emergency-small-purchase-item-on-gem",
+     "open conflict: erv-base-date",
      "open conflict: exchange-rate-date",
+     "open conflict: false-local-content-debarment-minimum",
      "open conflict: force-majeure-periods",
+     "open conflict: force-majeure-west-asia-extension",
      "open conflict: gem-availability-report-exception",
+     "open conflict: gte-approving-authority",
+     "open conflict: gte-drugs-exemption",
+     "open conflict: handloom-share",
+     "open conflict: integrity-pact-subcontractors",
      "open conflict: integrity-pact-threshold",
+     "open conflict: it-project-qcbs-weight",
+     "open conflict: l1-backs-out-development-contract",
      "open conflict: limited-tender-form-limit",
      "open conflict: limited-tender-number-of-firms",
+     "open conflict: limited-tender-publication",
      "open conflict: liquidated-damages-base",
      "open conflict: liquidated-damages-ceiling",
      "open conflict: mii-order-version-in-dpm",
+     "open conflict: mse-military-spares-exemption",
+     "open conflict: mse-nsic-registration-enough",
      "open conflict: non-consultancy-open-tender-limit",
      "open conflict: option-and-repeat-order-cap",
      "open conflict: performance-security-rate",
      "open conflict: performance-security-waiver",
      "open conflict: price-variation-minimum-period",
+     "open conflict: qcbs-approval-for-consultancy-and-ict",
      "open conflict: qcbs-for-non-consultancy",
+     "open conflict: qcbs-quality-weight",
+     "open conflict: qop-technical-committee-members",
+     "open conflict: repeat-exemption-from-publishing",
+     "open conflict: research-equipment-outside-gem",
+     "open conflict: security-guard-performance-security",
+     "open conflict: security-return-time-gem",
      "open conflict: services-by-nomination",
+     "open conflict: single-seller-on-gem",
      "open conflict: single-source-consultancy-approval",
      "open conflict: single-valid-offer-powers",
+     "open conflict: startup-relaxation-optional",
+     "open conflict: startup-sector-limit",
+     "open conflict: technical-textiles-certificate-threshold",
+     "open conflict: warranty-guarantee-rate",
+     "open conflict: which-portal-cppp-or-depp",
+     "open conflict: who-declares-qop",
+     "open conflict: who-may-debar",
      "cites an order not held or explained: 50(9)/2010-PI-IV of 2013-12-10",
      "cites an order not held or explained: MoD SOP on Emergency Procurement (undated)",
      "no independent human review"
@@ -2710,15 +2762,28 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "currency unverified",
+     "open conflict: arbitration-seat",
+     "open conflict: arbitration-timing-and-appointment",
      "open conflict: denial-clause-in-contract-form",
      "open conflict: deviation-from-standard-conditions",
+     "open conflict: erv-base-date",
      "open conflict: exchange-rate-date",
+     "open conflict: false-local-content-debarment-circulation",
+     "open conflict: false-local-content-debarment-minimum",
      "open conflict: force-majeure-periods",
+     "open conflict: gte-approving-authority",
      "open conflict: integrity-pact-threshold",
+     "open conflict: land-border-who-registers",
      "open conflict: limited-tender-form-limit",
      "open conflict: liquidated-damages-base",
+     "open conflict: local-content-certificate-timing",
      "open conflict: mii-order-version-in-dpm",
+     "open conflict: mse-military-spares-exemption",
+     "open conflict: mse-nsic-registration-enough",
      "open conflict: option-and-repeat-order-cap",
+     "open conflict: startup-relaxation-optional",
+     "open conflict: steel-foreign-certification-approval",
+     "open conflict: unpaid-contract-wages-liability",
      "cites an order not held or explained: F.7/10/2021-PPD of 2021-06-08",
      "cites an order not held or explained: 231(9)/2016/B.II of 2017-07-05",
      "cites an order not held or explained: Addendum of 2017-07-26 to MoD (Finance) ID 231(9)/2016/B.II",
@@ -2756,8 +2821,6 @@
     "R3_assured": [
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
-     "never compared with other sources for conflicts",
-     "never searched for cited orders",
      "amendments not yet admitted or marked: ewaste-amend-2024-03",
      "no independent human review"
     ]
@@ -2791,8 +2854,14 @@
      "held from a mirror, not the issuer",
      "currency unverified",
      "start date to be confirmed by a person",
+     "open conflict: bid-security-exempt-firms-gem",
+     "open conflict: bid-security-rate-gem",
+     "open conflict: bid-submission-time-gem",
+     "open conflict: consignee-rejection-time-gem",
+     "open conflict: local-content-certificate-timing",
+     "open conflict: security-return-time-gem",
+     "open conflict: single-seller-on-gem",
      "cites an order not held or explained: W-43/4/2019-IPHW of 2020-09-07",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -2938,12 +3007,30 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "start date to be confirmed by a person",
+     "open conflict: bid-security-exempt-firms-gem",
+     "open conflict: bid-security-rate-gem",
+     "open conflict: bid-submission-time-gem",
      "open conflict: consultancy-eoi-limit",
+     "open conflict: consultancy-evaluation-committee-below-50-lakh",
+     "open conflict: custom-bid-before-local-purchase",
      "open conflict: debarment-period",
+     "open conflict: emd-registered-firms",
+     "open conflict: gte-approving-authority",
+     "open conflict: handloom-share",
+     "open conflict: indian-agent-registration",
+     "open conflict: limited-tender-publication",
      "open conflict: non-consultancy-open-tender-limit",
      "open conflict: performance-security-rate",
      "open conflict: purchase-order-without-contract-limit",
+     "open conflict: qcbs-approval-for-consultancy-and-ict",
+     "open conflict: repeat-exemption-from-publishing",
+     "open conflict: research-equipment-outside-gem",
+     "open conflict: security-guard-performance-security",
      "open conflict: services-by-nomination",
+     "open conflict: single-seller-on-gem",
+     "open conflict: startup-relaxation-optional",
+     "open conflict: warranty-guarantee-rate",
+     "open conflict: which-portal-cppp-or-depp",
      "cites an order not held or explained: 14(37)/2015-E.II.A of 2024-07-12",
      "contains a provision that has ended: Note to Rule 133(3) (2025-03-31)",
      "amendments not yet admitted or marked: doe-gfr-rule310-2026-05, doe-gfr151-2026-05",
@@ -3181,7 +3268,6 @@
      "no approved rights and personal-details review for this file",
      "start date to be confirmed by a person",
      "cites an order not held or explained: MeitY notification of 2024-03-06 on video surveillance systems",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -3212,7 +3298,8 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
+     "open conflict: class1-threshold-who-prescribes",
+     "open conflict: closed-system-spares-vs-notified-items",
      "no independent human review"
     ]
    }
@@ -3278,6 +3365,7 @@
      "no approved rights and personal-details review for this file",
      "held from a mirror, not the issuer",
      "text not verified by a person",
+     "open conflict: mse-nsic-registration-enough",
      "no independent human review"
     ]
    }
@@ -3310,7 +3398,7 @@
      "no approved rights and personal-details review for this file",
      "held from a mirror, not the issuer",
      "text not verified by a person",
-     "never compared with other sources for conflicts",
+     "open conflict: mse-military-spares-exemption",
      "amendments not yet admitted or marked: mse-order-amend-2018, mse-order-amend-2021, mse-order-amend-2022",
      "no independent human review"
     ]
@@ -3342,7 +3430,6 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "held from a mirror, not the issuer",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -3432,7 +3519,6 @@
     "R3_assured": [
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
-     "never compared with other sources for conflicts",
      "amendments not yet admitted or marked: msme-classification-2025-03, msme-reclassification-2022-10",
      "no independent human review"
     ]
@@ -3461,7 +3547,6 @@
     "R3_assured": [
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -3521,7 +3606,6 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -3552,7 +3636,6 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -3583,7 +3666,6 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "held from a mirror, not the issuer",
-     "never compared with other sources for conflicts",
      "amendments not yet admitted or marked: msmed-amendment-act-2026",
      "no independent human review"
     ]
@@ -3613,7 +3695,6 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -3641,8 +3722,8 @@
     "R3_assured": [
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
-     "never compared with other sources for conflicts",
-     "never searched for cited orders",
+     "open conflict: unpaid-contract-wages-liability",
+     "open conflict: when-to-pay-security-agency",
      "no independent human review"
     ]
    }
@@ -3671,8 +3752,7 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
-     "never searched for cited orders",
+     "open conflict: unpaid-contract-wages-liability",
      "no independent human review"
     ]
    }
@@ -3757,7 +3837,7 @@
     "R3_assured": [
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
-     "never compared with other sources for conflicts",
+     "open conflict: bis-mark-preferred-or-compulsory",
      "amendments not yet admitted or marked: qco-footwear-leather-2024-08, qco-footwear-leather-2026-06",
      "no independent human review"
     ]
@@ -3786,7 +3866,7 @@
     "R3_assured": [
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
-     "never compared with other sources for conflicts",
+     "open conflict: bis-mark-preferred-or-compulsory",
      "amendments not yet admitted or marked: qco-protective-textiles-2024-09",
      "no independent human review"
     ]
@@ -3815,7 +3895,6 @@
     "R3_assured": [
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -3844,7 +3923,6 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -3873,8 +3951,8 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
-     "never searched for cited orders",
+     "open conflict: closed-system-spares-vs-notified-items",
+     "open conflict: steel-foreign-certification-approval",
      "amendments not yet admitted or marked: steel-dmisp-amend-2026-10",
      "no independent human review"
     ]
@@ -3903,8 +3981,6 @@
     "R3_assured": [
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
-     "never compared with other sources for conflicts",
-     "never searched for cited orders",
      "no independent human review"
     ]
    }
@@ -3938,8 +4014,7 @@
      "held from a mirror, not the issuer",
      "text not verified by a person",
      "on hold: CSIR copy; not confirmed whether the portal or address has changed since. Contains names of officials, and a telephone number that may be a personal one (p 3).",
-     "never compared with other sources for conflicts",
-     "never searched for cited orders",
+     "open conflict: gte-approving-authority",
      "no independent human review"
     ]
    }
@@ -4159,8 +4234,6 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
-     "never searched for cited orders",
      "no independent human review"
     ]
    }
@@ -4188,7 +4261,6 @@
     "R3_assured": [
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -4317,7 +4389,6 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -4564,7 +4635,6 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "not in force until 2027-04-01",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -4652,7 +4722,6 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -4684,7 +4753,6 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -4715,7 +4783,6 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -4747,7 +4814,6 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -4807,7 +4873,6 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -4841,7 +4906,6 @@
      "held from a mirror, not the issuer",
      "text not verified by a person",
      "currency unverified",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -4873,7 +4937,6 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -4904,7 +4967,6 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -4935,7 +4997,6 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -4966,7 +5027,6 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "amendments not yet admitted or marked: doe-eproc-2015-01",
      "no independent human review"
     ]
@@ -4999,7 +5059,6 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -5031,7 +5090,6 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -5125,7 +5183,6 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -5158,7 +5215,6 @@
      "currency unverified",
      "start date to be confirmed by a person",
      "cites an order not held or explained: MeitY OM of 2020-01-21",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -5219,7 +5275,6 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -5251,7 +5306,7 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
+     "open conflict: indian-agent-registration",
      "no independent human review"
     ]
    }
@@ -5283,7 +5338,7 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
+     "open conflict: handloom-share",
      "no independent human review"
     ]
    }
@@ -5315,7 +5370,6 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -5376,7 +5430,6 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -5408,7 +5461,6 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -5440,7 +5492,6 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -5472,7 +5523,6 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "contains a provision that has ended: Para 4.2 (2021-10-31)",
      "no independent human review"
     ]
@@ -5504,7 +5554,6 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "amendments not yet admitted or marked: doe-gte-drugs-2024-08",
      "no independent human review"
     ]
@@ -5540,8 +5589,6 @@
      "text not verified by a person",
      "on hold: CSIR copy; not on the DoE list. Contains officials' names, telephone numbers and email addresses. Some scans carry eOffice file marks. The register may prefer one record per OM.",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
-     "never searched for cited orders",
      "no independent human review"
     ]
    }
@@ -5573,7 +5620,6 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -5635,7 +5681,7 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
+     "open conflict: false-local-content-debarment-circulation",
      "no independent human review"
     ]
    }
@@ -5667,7 +5713,6 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -5699,8 +5744,6 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
-     "never searched for cited orders",
      "no independent human review"
     ]
    }
@@ -5732,8 +5775,6 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
-     "never searched for cited orders",
      "no independent human review"
     ]
    }
@@ -5854,7 +5895,6 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -5972,7 +6012,6 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -6007,7 +6046,6 @@
      "text not verified by a person",
      "on hold: Copy on another public body's website, not the issuer's own file. The DoE circulars list read on 25.12.2026 does not show it.",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "contains a provision that has ended: Note to Rule 133(3) (2025-03-31)",
      "amendments not yet admitted or marked: doe-scientific-2024-07, doe-scientific-2025-06",
      "no independent human review"
@@ -6045,8 +6083,6 @@
      "on hold: Copy on another public body's website, not the issuer's own file. The DoE circulars list read on 25.12.2026 does not show it.",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
-     "never searched for cited orders",
      "no independent human review"
     ]
    }
@@ -6082,8 +6118,8 @@
      "on hold: Copy on another public body's website, not the issuer's own file. The DoE circulars list read on 25.12.2026 does not show it.",
      "currency unverified",
      "start date to be confirmed by a person",
+     "open conflict: research-equipment-outside-gem",
      "cites an order not held or explained: 13/4/2017-PPD(Pt.) of 2018-05-04",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -6114,7 +6150,6 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -6145,7 +6180,6 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -6176,7 +6210,8 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
+     "open conflict: unpaid-contract-wages-liability",
+     "open conflict: when-to-pay-security-agency",
      "no independent human review"
     ]
    }
@@ -6207,13 +6242,14 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
+     "open conflict: limited-tender-publication",
+     "open conflict: repeat-exemption-from-publishing",
      "cites an order not held or explained: F.6/2/2023-PPD of 2023-01-13",
      "cites an order not held or explained: F.20/2/2014-PPD(Pt.) of 2016-09-29",
      "cites an order not held or explained: F.1(26)-E.II(A)/66 of 1967-01-04",
      "cites an order not held or explained: 24(35)/PF-II/2012 of 2016-08-05",
      "cites an order not held or explained: CVC Circular 04/06/23 of 2023-06-14",
      "cites an order not held or explained: Minutes of the 14th Standing Committee of 2022-09-20",
-     "never compared with other sources for conflicts",
      "amendments not yet admitted or marked: doe-alb-2026-11, doe-debarment-2026-05, doe-force-majeure-2026-04, doe-gfr151-2026-05, doe-works-amend-2026-06",
      "no independent human review"
     ]
@@ -6245,7 +6281,6 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -6275,7 +6310,7 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
-     "never compared with other sources for conflicts",
+     "open conflict: class1-threshold-who-prescribes",
      "no independent human review"
     ]
    }
@@ -6307,7 +6342,6 @@
      "text not verified by a person",
      "start date to be confirmed by a person",
      "cites an order not held or explained: W-43/4/2019-IPHW-MeitY of 2020-09-07",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -6567,7 +6601,6 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -6626,7 +6659,6 @@
      "no approved rights and personal-details review for this file",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -6656,7 +6688,6 @@
      "no approved rights and personal-details review for this file",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -6688,7 +6719,6 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -6812,8 +6842,8 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
-     "never searched for cited orders",
+     "cites an order not held or explained: MoD letter 24(10)/03/US(WE)/D(Res) of 2003-11-25",
+     "cites an order not held or explained: ECHS letter B/49762/AG/ECHS/Medical Policy of 2017-08-29",
      "no independent human review"
     ]
    }
@@ -6875,7 +6905,6 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -6907,8 +6936,6 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
-     "never searched for cited orders",
      "no independent human review"
     ]
    }
@@ -6939,7 +6966,6 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -6970,7 +6996,6 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -6998,7 +7023,6 @@
     "R3_assured": [
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -7026,7 +7050,7 @@
     "R3_assured": [
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
-     "never compared with other sources for conflicts",
+     "open conflict: bis-mark-preferred-or-compulsory",
      "no independent human review"
     ]
    }
@@ -7054,7 +7078,6 @@
     "R3_assured": [
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -7082,7 +7105,6 @@
     "R3_assured": [
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -7112,7 +7134,8 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
-     "never compared with other sources for conflicts",
+     "open conflict: technical-textiles-certificate-threshold",
+     "open conflict: technical-textiles-class1-only",
      "no independent human review"
     ]
    }
@@ -7432,7 +7455,6 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -7517,8 +7539,6 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "currency unverified",
-     "never compared with other sources for conflicts",
-     "never searched for cited orders",
      "no independent human review"
     ]
    }
@@ -7670,7 +7690,6 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -7817,7 +7836,6 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -7848,7 +7866,6 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -7967,7 +7984,7 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
+     "open conflict: gte-drugs-exemption",
      "no independent human review"
     ]
    }
@@ -7999,7 +8016,6 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -8212,7 +8228,7 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
+     "open conflict: l1-backs-out-development-contract",
      "no independent human review"
     ]
    }
@@ -8244,7 +8260,6 @@
      "text not verified by a person",
      "currency unverified",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -8654,8 +8669,6 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
-     "never searched for cited orders",
      "no independent human review"
     ]
    }
@@ -8744,8 +8757,6 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
-     "never searched for cited orders",
      "no independent human review"
     ]
    }
@@ -8921,7 +8932,6 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "currency unverified",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -9205,8 +9215,7 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
-     "never searched for cited orders",
+     "cites an order not held or explained: MeitY circular W-43/11/2021-IPHW of 2025-11-26",
      "no independent human review"
     ]
    }
@@ -9235,8 +9244,6 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
-     "never searched for cited orders",
      "no independent human review"
     ]
    }
@@ -9325,7 +9332,6 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -9416,7 +9422,6 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "amendments not yet admitted or marked: msme-traders-2021-07",
      "no independent human review"
     ]
@@ -9531,7 +9536,6 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "currency unverified",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }

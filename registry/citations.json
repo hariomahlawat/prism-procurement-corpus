@@ -2506,6 +2506,215 @@
    ],
    "status": "missing",
    "reason": "Looked for on 2026-12-25 by this lane and by the independent check. It may replace the mobile phone order of 09.03.2021."
+  },
+  {
+   "document_id": "meity-cctv-components-2026-12",
+   "cited": "MeitY circular W-43/11/2021-IPHW of 2025-11-26",
+   "subject": "CCTV: software updates on certified IP cameras",
+   "pdf_pages": [
+    2
+   ],
+   "status": "missing",
+   "reason": "Looked for on 2026-12-25. Trade sites describe it, and a later change of 02.02.2026, but no official copy was found"
+  },
+  {
+   "document_id": "cvc-cte-intensive-exam-2022",
+   "cited": "CVC circular 21/8/09 of 2009-08-06",
+   "subject": "How a CVO reports on an intensive examination",
+   "pdf_pages": [
+    27
+   ],
+   "status": "out_of_scope",
+   "reason": "Tells vigilance officers how to report. Sets no buying rule"
+  },
+  {
+   "document_id": "cvc-cte-intensive-exam-2022",
+   "cited": "CVC circular 31/12/08 of 2008-12-01",
+   "subject": "How a CVO reports on an intensive examination",
+   "pdf_pages": [
+    27
+   ],
+   "status": "out_of_scope",
+   "reason": "Tells vigilance officers how to report. Sets no buying rule"
+  },
+  {
+   "document_id": "cvc-cte-intensive-exam-2022",
+   "cited": "CVC OM 3(v)/99/12 of 2000-08-14",
+   "subject": "How a CVO reports on an intensive examination",
+   "pdf_pages": [
+    27,
+    56
+   ],
+   "status": "out_of_scope",
+   "reason": "Tells vigilance officers how to report. Sets no buying rule"
+  },
+  {
+   "document_id": "cvc-ip-sop-2023-06",
+   "cited": "CVC circular 05/01/22 of 2022-01-25",
+   "subject": "Integrity Pact: earlier procedure",
+   "pdf_pages": [
+    1,
+    2
+   ],
+   "status": "obsolete",
+   "reason": "Replaced by this procedure (PDF p 1, para 2)"
+  },
+  {
+   "document_id": "cvc-ip-sop-2023-06",
+   "cited": "CVC circular 02/02/2015 of 2015-02-25",
+   "subject": "Integrity Pact in banks and insurers",
+   "pdf_pages": [
+    2
+   ],
+   "status": "out_of_scope",
+   "reason": "For public sector banks and insurers"
+  },
+  {
+   "document_id": "cvc-ip-sop-2023-06",
+   "cited": "DoE OM of 2011-07-20",
+   "subject": "Integrity Pact in public sector companies",
+   "pdf_pages": [
+    2
+   ],
+   "status": "out_of_scope",
+   "reason": "For public sector enterprises; the OM for ministries is registered"
+  },
+  {
+   "document_id": "cvc-ip-sop-2023-06",
+   "cited": "DoE OM of 2011-07-19",
+   "subject": "Integrity Pact in ministries",
+   "pdf_pages": [
+    2,
+    6
+   ],
+   "status": "registered",
+   "reason": "Registered",
+   "registered_id": "doe-integrity-pact-2011"
+  },
+  {
+   "document_id": "mod-echs-alc-drugs-2025-04",
+   "cited": "MoD letter 24(10)/03/US(WE)/D(Res) of 2003-11-25",
+   "subject": "ECHS polyclinics: medical policy",
+   "pdf_pages": [
+    38
+   ],
+   "status": "missing",
+   "reason": "No public copy found from this environment. Later letters in the same file give the present ceilings"
+  },
+  {
+   "document_id": "mod-echs-alc-drugs-2025-04",
+   "cited": "ECHS letter B/49762/AG/ECHS/Medical Policy of 2017-08-29",
+   "subject": "ECHS polyclinics: medical policy",
+   "pdf_pages": [
+    36
+   ],
+   "status": "missing",
+   "reason": "No public copy found from this environment. Later letters in the same file give the present ceilings"
+  },
+  {
+   "document_id": "doe-mtd-goods-2021",
+   "cited": "DoE clarification dated 27.07.2019 in the text",
+   "subject": "Startup relaxation",
+   "pdf_pages": [
+    202
+   ],
+   "status": "registered",
+   "reason": "The text prints 27.07.2019. DoE lists no such OM, but the third OM of this series is dated 27.07.2017 and is registered, so 2019 looks like a misprint. A person should confirm",
+   "registered_id": "doe-startup-2017-07"
+  },
+  {
+   "document_id": "doe-mtd-ncs-2021",
+   "cited": "DoE clarification dated 27.07.2019 in the text",
+   "subject": "Startup relaxation",
+   "pdf_pages": [
+    227
+   ],
+   "status": "registered",
+   "reason": "The text prints 27.07.2019. DoE lists no such OM, but the third OM of this series is dated 27.07.2017 and is registered, so 2019 looks like a misprint. A person should confirm",
+   "registered_id": "doe-startup-2017-07"
+  },
+  {
+   "document_id": "doe-mtd-consultancy-2023",
+   "cited": "DoE clarification dated 27.07.2019 in the text",
+   "subject": "Startup relaxation",
+   "pdf_pages": [
+    225
+   ],
+   "status": "registered",
+   "reason": "The text prints 27.07.2019. DoE lists no such OM, but the third OM of this series is dated 27.07.2017 and is registered, so 2019 looks like a misprint. A person should confirm",
+   "registered_id": "doe-startup-2017-07"
+  },
+  {
+   "document_id": "dfpr-2024",
+   "cited": "35 dated orders in the annexures, such as those on posts, foreign visits, economy, vehicles and project appraisal",
+   "subject": "Civil administration of ministries",
+   "pdf_pages": [
+    16,
+    24,
+    25,
+    48,
+    53,
+    54,
+    66,
+    68,
+    69,
+    75,
+    90,
+    94
+   ],
+   "status": "out_of_scope",
+   "reason": "The Rules do not apply to spending from Defence Services Estimates (Rule 21(2)(b)). The orders were read in context and none sets a rule for an Army purchase"
+  },
+  {
+   "document_id": "cvc-master-circulars-2026",
+   "cited": "47 dated orders, mainly DoPT memoranda, judgments and departmental letters",
+   "subject": "Discipline and vigilance administration",
+   "pdf_pages": [
+    1,
+    27,
+    31,
+    32,
+    33,
+    34,
+    59,
+    62,
+    72,
+    77,
+    79,
+    80
+   ],
+   "status": "out_of_scope",
+   "reason": "Personnel and vigilance matters. The orders were read in context and none is on tendering"
+  },
+  {
+   "document_id": "certin-audit-policy-2025-07",
+   "cited": "Notification of 2009-10-27 appointing CERT-In",
+   "subject": "Background",
+   "pdf_pages": [
+    4
+   ],
+   "status": "out_of_scope",
+   "reason": "Background only; it sets no rule for a buyer"
+  },
+  {
+   "document_id": "ewaste-rules-2022",
+   "cited": "Draft rules S.O. 360(E) of 2022-05-19",
+   "subject": "Background",
+   "pdf_pages": [
+    21
+   ],
+   "status": "out_of_scope",
+   "reason": "Background only; it sets no rule for a buyer"
+  },
+  {
+   "document_id": "wages-central-rules-2026",
+   "cited": "Draft rules published on 2025-12-30",
+   "subject": "Background",
+   "pdf_pages": [
+    38
+   ],
+   "status": "out_of_scope",
+   "reason": "Background only; it sets no rule for a buyer"
   }
  ],
  "note": "Orders that the core documents cite, found by searching their whole text for dated orders. Two things are not captured: orders cited without a date, and citations whose date is misread in a scan. Where several registered orders share a date and the text does not settle which is meant, the citation is left out."

@@ -70,7 +70,7 @@ def registers(origin="digital", **admission):
     people = {"schema_version": 1, "reviewers": [{"name": "Priya Talbot", "role": "reviewer", "named_by": "Project Owner", "named_on": "2026-01-01"}]}
     rights = {"schema_version": 1, "documents": [{"document_id": "doc-a", "sha256": sha, "decision": "approved", "decided_by": "Priya Talbot",
               "decided_on": "2026-02-01", "acknowledgement": "Source: Example", "personal_details_decision": "publish as issued"}]}
-    return d, a, m, people, rights, {"schema_version": 1, "conflicts": []}, {"schema_version": 1, "citations": []}, {"schema_version": 1, "questions": []}, \
+    return d, a, m, people, rights, {"schema_version": 1, "files": {"doc-a": sha}, "conflicts": []}, {"schema_version": 1, "citations": []}, {"schema_version": 1, "questions": []}, \
         {"schema_version": 1, "checks": [{"document_id": "doc-a", "sha256": sha, "subject": s, "checked_by": "Priya Talbot", "checked_on": "2026-02-01",
                                           "scope": "read in full"} for s in validate_register.CHECK_SUBJECTS]}
 
@@ -220,6 +220,7 @@ class RegisterRules(unittest.TestCase):
         self.refused("open conflicts not acknowledged", add())
         self.refused("only a registered reviewer can resolve", add(status="resolved", resolved_by="Claude", resolution="x", resolved_on="2026-02-01"))
         self.refused("registered document, a page", add(positions=[{"document_id": "doc-a", "says": "x"}]))
+        self.refused("read them again", lambda d, a, m, p, r, c, *x: (add()(d, a, m, p, r, c, *x), c.update(files={"doc-a": "b" * 64})))
         self.refused("neither registered nor explained", cite())
         self.refused("unknown registered_id", cite(status="registered", registered_id="nope"))
         self.refused("reason required", cite(status="obsolete", reason=""))
@@ -529,18 +530,23 @@ class PowerSchedules(unittest.TestCase):
 
 
 class Questions(unittest.TestCase):
-    def check(self, **change):
+    def check(self, files=None, **change):
         parts = registers()
         linked(parts[0], kind="companion")
         side = lambda i, page=1: {"document_id": i, "pdf_page": page, "says": "x"}
         parts[5]["conflicts"].append({"id": "rate", "question": "Which?", "refer_to": "MoD", "status": "open", "positions": [side("doc-a"), side("doc-b")]})
         q = {"id": "q1", "question": "?", "draft_answer": "a", "must": ["b"], "sources": [side("doc-a", 2)], "status": "draft", **change}
-        validate_register.validate_questions({"schema_version": 1, "questions": [q]}, {d["id"]: d for d in parts[0]["documents"]},
+        validate_register.validate_questions({"schema_version": 1, "files": {"doc-a": "a" * 64} if files is None else files, "questions": [q]}, {d["id"]: d for d in parts[0]["documents"]},
                                              parts[1]["candidates"], parts[5], validate_register.validate_reviewers(parts[3]))
 
     def test_draft_with_a_real_page_is_accepted(self):
         self.check()
         self.check(sources=[{"document_id": "doc-a", "pdf_page": 1}, {"document_id": "doc-b", "pdf_page": 1}], conflicts=["rate"])
+
+    def test_page_numbers_belong_to_the_file_now_relied_on(self):
+        for files in ({}, {"doc-a": "b" * 64}):
+            with self.subTest(files), self.assertRaisesRegex(RegisterError, "read them again"):
+                self.check(files=files)
 
     def test_only_a_refusal_question_may_leave_out_its_sources(self):
         self.check(sources=[], no_source_reason="tests that the system refuses")
@@ -572,6 +578,16 @@ class Questions(unittest.TestCase):
 
 
 class Readiness(unittest.TestCase):
+    def test_conflict_list_shows_every_conflict_once(self):
+        c = lambda i: {"id": i, "question": f"Q {i}?", "positions": [{"document_id": "a", "pdf_page": 2, "says": "x"}], "effect": "e", "refer_to": "MoD", "status": "open"}
+        docs = [{"id": "a", "title": "Manual"}]
+        text = readiness.conflict_list({"rule_first": ["y"], "conflicts": [c("x"), c("y")]}, docs)
+        self.assertLess(text.index("Q y?"), text.index("Q x?"))
+        self.assertEqual((text.count("Q x?"), text.count("Q y?")), (1, 1))
+        for first in (["nope"], ["x", "x"]):
+            with self.assertRaisesRegex(RegisterError, "rule_first"):
+                readiness.conflict_list({"rule_first": first, "conflicts": [c("x")]}, docs)
+
     def test_topic_map_cannot_hide_a_gap_a_rule_or_a_conflict(self):
         def check(change=lambda t, d, c: None, held=True):
             topic = {"id": "t", "priority": 0, "topic": "Who?", "main": ["a"], "other": ["b"], "conflicts": ["x"], "gap": None}

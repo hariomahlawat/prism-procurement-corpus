@@ -8,6 +8,7 @@ For independent review. Updated the same day after [independent assurance](https
 - **19 documents are proposed for human review**, and 6 more wait until a named point is settled. Another 8 large ones need a fuller review. See the [dossier](../registry/dossier.md). None is ready to admit: each still needs verified text, a rights decision and a registered human reviewer.
 - **Nothing is admitted.**
 - **[Coverage by buying question](../registry/readiness.md)** lists 32 topics with their main rules, recorded conflicts and gaps.
+- **86 conflicts between current rules** need a ruling. See the [list](../registry/conflicts.md); 20 are marked to settle first.
 - **The core Army manuals are held and checked, but not uploaded.** The project owner states that government agencies may use DPM 2025, DFPDS 2026 and DFPM 2026. They are for use only and will not be redistributed.
 - **The largest gap is still CGDA**: the current audit and accounts codes, the financial advice circulars, and whatever replaced the IFA Manual 2020, which CGDA lists as withdrawn. cgda.nic.in refused every connection from here.
 
@@ -66,8 +67,8 @@ There is no estimate of how many relevant documents exist in total. MoD's lists 
 
 | Check | Result |
 |---|---|
-| `python3 -m unittest discover -s tests` | `Ran 66 tests ... OK` |
-| `python3 tools/validate_register.py` | `PASS: 312 discoveries; 352 candidate assessments; 0 admissions; 0 registered reviewers; 25 on hold; 32 open conflicts` |
+| `python3 -m unittest discover -s tests` | `Ran 68 tests ... OK` |
+| `python3 tools/validate_register.py` | `PASS: 312 discoveries; 352 candidate assessments; 0 admissions; 0 registered reviewers; 25 on hold; 86 open conflicts` |
 | Earlier assessment rows unchanged | Yes, checked against `main` (13 rows) and the last pushed commit (352 rows) |
 | Original files downloaded again | Every file that could be fetched has the same SHA-256 as before |
 
@@ -117,7 +118,7 @@ DFPR is low mainly because 12 pages are printed sideways and boxed page numbers 
 2. **Project owner or a colleague in India:** download the CGDA and GeM documents in a browser. The [gap register](../registry/gaps.md) lists them.
 3. **Project owner:** name a human reviewer, and decide on reuse and on officials' personal details. The reviewer then starts with part A of the dossier.
 4. Finish page-by-page review of the GFR, Goods Manual and DFPR tables.
-5. Get a finance ruling on performance security, abnormally low bids, and MSE with Make in India for defence cases.
+5. Get rulings on the [recorded conflicts](../registry/conflicts.md), the 20 marked first before the rest, and on abnormally low bids in defence cases.
 6. **After this PR is merged:** build the release manifest from the merged commit with `python3 tools/release_manifest.py build --commit <commit>` and update the Hugging Face registers to match. They still show the 35-document version, and stay so until the owner approves an upload.
 
 No application work was started.

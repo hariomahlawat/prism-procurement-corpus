@@ -1,5 +1,85 @@
 {
  "schema_version": 1,
+ "files": {
+  "cabsec-gte-portal-2022-05": "e88959520d34b391a01fe758102eb1e58254974e96c8e28df3ced85965c6f139",
+  "cvc-ip-sop-2023-06": "d1266021d3bce199286831f7454765070e56619b67d578acceffc7807ff316ce",
+  "ddp-mii-notification-2020-08": "1f8e4fba37ca26023843fead537d7abf2f8ba73c04f4905317d4f9ca1f7b1bd7",
+  "dfpds-2026": "4a3dc86f0c06b66c462dde2e3a64c1367e5e5ee09ab2d352608e191508dfeaa6",
+  "dfpm-2026": "ca29811d5896b86b94811f0b4b9481d146d40214759e1ee75ada67a93bf931f9",
+  "dfpr-2024": "7fcbe7283f66175422d79cf005e49e6007ad6ae156bbf217d66a36f3d47c0fad",
+  "dgr-security-corrigendum-2021-06": "2e603b3f3c4e6108109de538b8f033d25e1908ab6001038e16dbebb5f9e218ec",
+  "dgr-security-guidelines-2021-05": "b5f659bfbc08c996ebcf12ca022da2330c7523f874326fa2c5baf53746976e42",
+  "doe-arbitration-mediation-2024-06": "1dae9954abf1226451eab8be5c41374ccc341c28db8b4fb63b35b8aef2aaecdb",
+  "doe-consultancy-2025": "31caec8d7ae51762a61a408f4393d717ebe55a98140214d0e42fcf04f30b0bf0",
+  "doe-cppp-2011-11": "6e03ad5daf7f22408830b940e6429652e5af13fac9aa6cd2b439d68618d65ae3",
+  "doe-debarment-2021": "eadb393b0aed5279c344a95c2987948695376eb1adfd42c2e3918c0e7f8f14fc",
+  "doe-debarment-2026-05": "8e9436aa643e93322fd4043ed87e179b0530a9098f8ef1a925010efdade24b88",
+  "doe-force-majeure-2026-04": "fb5c8a3df9ded4cb70534f9b543f421dd20c9b290ce89f4344c3cc7a6f2b60d9",
+  "doe-gem-outside-2021-06": "3a828d3bb75834859e597fee8e24cdaddb36d640e4b80cc492a92e7407abaaff",
+  "doe-gem-payment-2020-01": "8f022de229ccf562068d5161e9502b6d881989670b86d46853f9ba11defe08e7",
+  "doe-gem-rule149-2018-01": "6eab62e759497dca69ee319e5cbe779f4045155c33d8092ffd30401ee6c0d6d1",
+  "doe-gfr-rule152-2017-07": "25f96edd11e6bd0c2a6e3c1e3572e2ad322a64898a9618c3b7ca71e06ee475d5",
+  "doe-gfr-rule153-2020-02": "5fb9aaed886b0a30fd66b382334d7f205ff59cad29ceb208b4d3c4152c3cdc89",
+  "doe-gfr151-2026-05": "0d47250b36432be4a3982159bf852e7f1c44f85b4abd7c36cabbb2099396fa4b",
+  "doe-goods-2024": "351b1f6f4cde096e5be83a9e331ca0fa25c0ceda91596c2b4db6a028aaef3b4c",
+  "doe-gte-authority-2020-05": "92fe709fd5cbac7db48dfd45dafdfd435032e827c64b56f48b3ba3f88afdd306",
+  "doe-gte-drugs-2024-08": "f56890a5b55a092907b49b862856630d099561df813b2d8a79213072083a410a",
+  "doe-gte-drugs-2025-01": "e4ef16f51ac7959d34ad638384aa2d600cafd7deea924c45456df2687b92bb2b",
+  "doe-l1-withdrawal-2022-04": "b53d2f915d296435e7ed122d18ae924da43d034d7d29184bf6f4fea77896b1b5",
+  "doe-manpower-floor-2023-06": "4c68f443c33101866d9892c71717d6fa0540ae2dac2b06cc20aa01f02f84dfc5",
+  "doe-mii-debarment-2017-07": "b3f9899086f58850bc5773df1b05488e83fc1873145ee788a70f9c0b7d5fdaf9",
+  "doe-mse-mii-concurrent-2023-05": "e7a10eb205d00beb0bd91ea0d92d2253a51a1ee603ed46470de20e8dcc1dc742",
+  "doe-ncs-2025": "0fa8bf9d0c1e8511df565e6c5f5958b62b842c700f4bc7bac18c43bc5011ecad",
+  "doe-perf-security-2024-01": "288f87c9d25f8e2f9ddee849826debd7369d010a52dec3bc335990a14f0aa0a1",
+  "doe-project-management-2021": "9874a1e3e2742982e558c4d65cec3a86377461815ebdce5d8157b88b8f28938a",
+  "doe-project-management-amendment-2024": "9f0aeed56cffdf0625251b040ca8345346da1ed3cfb12e7c74ebe224b5a44fdd",
+  "doe-rule144xi-order4": "813f7f1a972ae3da4c6060e55001b0f69af88d0bfbb83403e8912c20a458b668",
+  "doe-scientific-2025-06": "c0bafdde1095f6dca3887ed6c7c88889c306994309a22757cdce2dd542401fa1",
+  "doe-startup-2016-09": "f8ae5115bbc317c9ee2b990e54954f37b0761d965000040c0706245e13cf1fd7",
+  "doe-wages-2026-05": "efb2c01304edeff6809d7fd15a59cd20032266c59ec99a770aaec41c54a810db",
+  "doe-works-2025": "bfa6a7b80e253594b638119868cea34a3c7ee1135c5744588cb9655dd5955c87",
+  "dot-mii-2024-10": "0d797b6cc301091035eef9a4e08d3e439f98d6449ccfe0c16147a5c1c06b958c",
+  "dpiit-mii-notified-items": "47ecc03a5ae6cd5ceac6ca6666faa5819b896fece3c86986fb29c56eeec576e6",
+  "dpiit-mii-paper-2021-02": "e77e08e6e89e431e35d7deeba3d05b2c81389765d79731908412a8a734ae242d",
+  "dpiit-ppp-mii-2024-07": "39cd7b3ea841d0e3c948ca577d860afc402b09c8401f37659798f9ec3b5de114",
+  "dpiit-ppp-mii-faq": "97debeb80ec149e9d31e9d923492834bb87966193edf736f7ebf07333e38c426",
+  "dpm-2025-vol1": "a818cf6dbacb6dd2e204de1b0b238540758aab43f901eab4bd54c9aef29500f8",
+  "dpm-2025-vol2": "7daf974395a5ddc45b4d24e493b712ee7e97032c60de74d5edb3c5578a9fbe90",
+  "gem-gtc-4-v129": "6e1e97a8f9baf8f5a4b993ba3a422fc17d5ddd8ca193b92609b84678fae8edf8",
+  "gfr-2017-consolidated-2026-01": "7f9fb511b47360ecd3c08280c885bdfe5113cb9b583b5b74a38ec419f1cccfb6",
+  "mhi-mii-automobile-2020": "db0d59137647c3619eb39e347da181ca21d373eabdb6fabea75133aad26b8ae1",
+  "mse-faq-2022-03": "76578b83ce855218e77d9bfee645483d54eddd08c4d9d29ce4d0428c30aa2ae7",
+  "mse-order-2012": "0224a8b620132bbf951aac1ffbe02aa6be900c25a252b0ff03210d65c15bf5b4",
+  "osh-central-rules-2026": "e70b1398caedc1f28f0e135bbed9fd942d5435669eeffdef04ef2050b3665fae",
+  "osh-code-2020": "9ce8f68b88f725fbce4fadfb45d9ddc3ed7a5f59d92a2ebd3d5bd7ebb1c83891",
+  "qco-footwear-leather-2024-03": "720694f0d2988e2f127c9d7d807d33f1fab55e40d43dc3fc810121d881b7bebd",
+  "qco-helmet-police-2023-10": "3a0abdaa91b05b1c563706bbaa56f06d9c9b953a59f8c0f8454e99c1b92f4ce3",
+  "qco-protective-textiles-2022": "468fec962a71a0b354ace42d060642069a10d69efd89ac95f2623e884a652875",
+  "steel-dmisp-policy-2025-12": "c56993f83440898d5a74dda8a6d69e18d43ff2ab8a66983d261fe7c60c65875e",
+  "textiles-mii-technical-textiles-2019-10": "ee199c0ae2860d0dcecfd87451def445f1042b2261d1f0fd49093cfd2c479f6b"
+ },
+ "rule_first": [
+  "performance-security-rate",
+  "gte-approving-authority",
+  "custom-bid-before-local-purchase",
+  "gem-availability-report-exception",
+  "consignee-rejection-time-gem",
+  "single-valid-offer-powers",
+  "unpaid-contract-wages-liability",
+  "class1-threshold-who-prescribes",
+  "mii-order-version-in-dpm",
+  "mse-nsic-registration-enough",
+  "startup-relaxation-optional",
+  "l1-backs-out-development-contract",
+  "debarment-text-in-dpm",
+  "debarment-allied-firms",
+  "debarred-firm-is-l1",
+  "contracts-after-debarment",
+  "buying-from-debarred-sole-source",
+  "bid-security-exempt-firms-gem",
+  "local-content-certificate-timing",
+  "qcbs-quality-weight"
+ ],
  "conflicts": [
   {
    "id": "mii-order-version-in-dpm",
@@ -641,6 +721,1462 @@
     }
    ],
    "effect": "Three is enough under the manual, but not under the DPM.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "gte-approving-authority",
+   "question": "Who must permit a global tender of up to Rs 200 crore?",
+   "positions": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 89,
+     "says": "Para 5.4.2(b): Prior permission of the competent authority in MoD, by a procedure laid down by MoD."
+    },
+    {
+     "document_id": "dpm-2025-vol2",
+     "pdf_page": 23,
+     "says": "Appendix B para 3(b): Approval of the authority designated by the Department of Expenditure."
+    },
+    {
+     "document_id": "gfr-2017-consolidated-2026-01",
+     "pdf_page": 38,
+     "says": "Rule 161(iv)(b): Prior approval of the authority specified by the Department of Expenditure."
+    },
+    {
+     "document_id": "doe-gte-authority-2020-05",
+     "pdf_page": 1,
+     "says": "Para 2: That authority is the Secretary (Coordination), Cabinet Secretariat."
+    },
+    {
+     "document_id": "cabsec-gte-portal-2022-05",
+     "pdf_page": 3,
+     "says": "Para 4; steps on pp 6-8: Proposals go to the Cabinet Secretariat through its online portal."
+    }
+   ],
+   "effect": "A buyer who stops at an MoD approval may issue a global tender without the approval that the GFR requires.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "gte-drugs-exemption",
+   "question": "Are listed medicines free of the bar on global tenders up to Rs 200 crore?",
+   "positions": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 89,
+     "says": "Para 5.4.2(b)(iii): The health exemption names medical devices only."
+    },
+    {
+     "document_id": "doe-gte-drugs-2024-08",
+     "pdf_page": 1,
+     "says": "Para 3: 127 listed drugs are exempt until 31.03.2027 or further orders."
+    },
+    {
+     "document_id": "doe-gte-drugs-2025-01",
+     "pdf_page": 1,
+     "says": "Para 3: One more drug, a vaccine, is added to that list."
+    },
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 106,
+     "says": "Para 4.3.2-4(e): Both listed medical devices and listed drugs are exempt."
+    }
+   ],
+   "effect": "Reading the DPM alone, a medical stores buyer would seek a relaxation that the listed drugs do not need.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "land-border-who-registers",
+   "question": "An Indian firm resells finished goods made by a firm in a land-border country. Who must be registered?",
+   "positions": [
+    {
+     "document_id": "doe-rule144xi-order4",
+     "pdf_page": 2,
+     "says": "Para 12(e); note to para 14 on p 3: Whoever supplies such finished goods is treated as an agent, so the bidder itself needs registration."
+    },
+    {
+     "document_id": "dpm-2025-vol2",
+     "pdf_page": 9,
+     "says": "Appendix A para 11(e); note to para 13 on p 10: Same rule as the order."
+    },
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 61,
+     "says": "Para 1.11.4-13(a)(ix): The foreign maker must be registered, and not necessarily the Indian agent."
+    },
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 61,
+     "says": "Para 1.11.4-13(b)(i): For IT goods, both the maker and the agent must be registered."
+    },
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 59,
+     "says": "Paras 11(d) and 12(c): The vendor in the land-border country must be registered."
+    }
+   ],
+   "effect": "A bid may be accepted with only the maker registered, although the order requires the bidder to be registered; or the reverse.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "l1-backs-out-development-contract",
+   "question": "The lowest bidder backs out. May the next bidder be asked to match the price?",
+   "positions": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 229,
+     "says": "Para 10.11.1(e), development contracts: Yes, for recorded reasons, if there is no cartel and the price is reasonable."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 114,
+     "says": "Para 5.19.9, general rule: Cancel the process. The case may be re-tendered, without the firm that backed out."
+    },
+    {
+     "document_id": "doe-l1-withdrawal-2022-04",
+     "pdf_page": 1,
+     "says": "Amended para: The option to let the next bidder match was removed. The case shall be re-tendered."
+    },
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 200,
+     "says": "Para 7.6.11-1(f): The case shall be re-tendered."
+    }
+   ],
+   "effect": "In a development case one text allows award to the second bidder. The Finance Ministry withdrew that same option in 2022.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "erv-base-date",
+   "question": "From which date is exchange rate variation counted?",
+   "positions": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 166,
+     "says": "Para 6.27.1(a): The due date of opening of tenders, or seven days before it, as chosen in the RFP."
+    },
+    {
+     "document_id": "dpm-2025-vol2",
+     "pdf_page": 117,
+     "says": "Model clause 10(b) and (c): The last date for submission of commercial bids. The clause offers no choice."
+    },
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 174,
+     "says": "Para 6.7-2: The deadline for bid submission, or seven days before it, as chosen."
+    }
+   ],
+   "effect": "The model clause may fix a date different from the one decided under Volume I, and so change the amount payable.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "debarment-allied-firms",
+   "question": "When a firm is debarred, are its allied firms debarred too?",
+   "positions": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 61,
+     "says": "Para 3.7.7(d); same for suspension in 3.7.5(d) on p 60: Only if the competent authority extends the ban by a specific order."
+    },
+    {
+     "document_id": "doe-debarment-2021",
+     "pdf_page": 6,
+     "says": "Para 19: The debarment extends to all allied firms automatically."
+    }
+   ],
+   "effect": "An allied firm may be let into a tender under one text and kept out under the other.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "debarred-firm-is-l1",
+   "question": "What happens to a running tender when the lowest bidder is debarred?",
+   "positions": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 61,
+     "says": "Para 3.7.7(c); suspension in 3.7.5(c) on p 59: The process is terminated and started afresh if needed. For a suspension it is held in abeyance."
+    },
+    {
+     "document_id": "doe-debarment-2021",
+     "pdf_page": 6,
+     "says": "Para 17: The bid is ignored and the next lowest firm becomes L1."
+    }
+   ],
+   "effect": "One text ends the tender and the other awards it to the next firm.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "contracts-after-debarment",
+   "question": "What happens to contracts already signed with a firm that is then debarred?",
+   "positions": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 62,
+     "says": "Para 3.7.9(c): Contracts linked to the tainted procurement are cancelled, or held in abeyance during suspension. Others go on unless decided otherwise."
+    },
+    {
+     "document_id": "doe-debarment-2021",
+     "pdf_page": 6,
+     "says": "Para 18: Contracts signed before the order are not affected."
+    }
+   ],
+   "effect": "One text requires cancellation and the other leaves the contract running.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "buying-from-debarred-sole-source",
+   "question": "May a debarred firm still be given a contract when it is the only source?",
+   "positions": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 61,
+     "says": "Para 3.7.9(a) and (b): With the competent authority's approval it may bid for proprietary spares, upgrades and maintenance, and for licensed production items."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 62,
+     "says": "Para 3.7.9(d): A sole source may be used for national security and operational need, with certificates and approval."
+    },
+    {
+     "document_id": "doe-debarment-2021",
+     "pdf_page": 6,
+     "says": "Para 16 (p 6, common provisions) and para 15: No contract of any kind after the order, not even as risk purchase. No sole-source exception is given."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 64,
+     "says": "Para 3.7.11(f): For debarment across all ministries, no contract of any kind."
+    }
+   ],
+   "effect": "A unit that needs spares from a debarred maker finds a route in one text and a bar in the other.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "who-may-debar",
+   "question": "Who in the defence set-up may debar a firm, and for how short a time?",
+   "positions": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 58,
+     "says": "Para 3.7.2(e): The Raksha Mantri is the competent authority."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 62,
+     "says": "Para 3.7.10.1: A CFA not below Brigadier may bar a firm from bidding to that unit for up to six months."
+    },
+    {
+     "document_id": "doe-debarment-2021",
+     "pdf_page": 4,
+     "says": "Para 5(f); para 23 on p 7: The Secretary may name an officer of Joint or Additional Secretary rank. The period should ordinarily not be less than six months."
+    }
+   ],
+   "effect": "A unit-level tender holiday of a few months fits the DPM, but not the rank or the usual minimum period in the Finance Ministry guidelines.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "false-local-content-debarment-circulation",
+   "question": "A firm is debarred for a false local content claim. Does the ban reach other ministries?",
+   "positions": [
+    {
+     "document_id": "doe-mii-debarment-2017-07",
+     "pdf_page": 1,
+     "says": "Points (i) and (ii): The name goes to DIPP, GeM and the CPP Portal. For other buyers the ban starts from upload on that portal."
+    },
+    {
+     "document_id": "dpm-2025-vol2",
+     "pdf_page": 26,
+     "says": "Appendix B para 9(g) and (h): A firm debarred by one buyer gets no preference from others while the ban runs."
+    },
+    {
+     "document_id": "doe-debarment-2021",
+     "pdf_page": 4,
+     "says": "Para 5(d): A ministry's own debarment is not circulated to others and binds only that ministry and its offices."
+    }
+   ],
+   "effect": "A buyer may not know whether to report the firm, or whether to act on a ban made by another ministry.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "debarment-list-portal",
+   "question": "Where must a buyer look for the list of firms debarred across all ministries?",
+   "positions": [
+    {
+     "document_id": "doe-gfr151-2026-05",
+     "pdf_page": 2,
+     "says": "Rule 151(ii) as amended: The list is shown on GeM."
+    },
+    {
+     "document_id": "doe-debarment-2021",
+     "pdf_page": 6,
+     "says": "Para 16 (first of that number): The list is shown on the Central Public Procurement Portal. The May 2026 amendment does not change this paragraph."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 64,
+     "says": "Para 3.7.11(g): The list is shown on the Central Public Procurement Portal."
+    },
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 95,
+     "says": "Para on debarment by DoE, item (g): The list is on the CPP Portal and applies to all ministries."
+    }
+   ],
+   "effect": "A check on one portal only may miss a debarred firm.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "force-majeure-west-asia-extension",
+   "question": "How long an extension is due for force majeure caused by the West Asia situation?",
+   "positions": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 161,
+     "says": "Para 6.20.4: The period is extended for as long as the event and its effects last."
+    },
+    {
+     "document_id": "doe-force-majeure-2026-04",
+     "pdf_page": 2,
+     "says": "Paras 4 and 5: For obligations due on or after 28.02.2026: at least two and at most four months, and only if the parties were not in default on 27.02.2026."
+    }
+   ],
+   "effect": "A long disruption gets more than four months under one text and is capped under the other.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "arbitration-seat",
+   "question": "Where is an arbitration with an Indian private supplier held?",
+   "positions": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 159,
+     "says": "Para 6.19.1: At the place from which the contract was issued."
+    },
+    {
+     "document_id": "dpm-2025-vol2",
+     "pdf_page": 42,
+     "says": "Appendix H para 4: In New Delhi, or another place in India that both sides agree on."
+    },
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 251,
+     "says": "Para 9.9.5-2: At the place from which the contract was issued."
+    }
+   ],
+   "effect": "A command or station buyer who attaches the standard clause fixes New Delhi, not his own station.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "arbitration-timing-and-appointment",
+   "question": "How soon may a dispute go to arbitration, and who appoints the arbitrator?",
+   "positions": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 159,
+     "says": "Para 6.19.1: After 21 days of discussion. Service HQs appoint within their delegated powers."
+    },
+    {
+     "document_id": "dpm-2025-vol2",
+     "pdf_page": 42,
+     "says": "Appendix H paras 2 and 3: Referred within 21 days of notice. The arbitrator is named within 60 days by an authority that the parties agree on."
+    },
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 252,
+     "says": "Para 9.9.7: Only after adjudication or mediation fails, between 60 and 120 days from the notice. The head of the procuring organisation appoints."
+    }
+   ],
+   "effect": "The DPM sends the buyer to the Goods Manual for dispute resolution, whose steps and time limits differ from the DPM clause.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "emd-registered-firms",
+   "question": "Must a firm registered with an Army or MoD agency pay bid security?",
+   "positions": [
+    {
+     "document_id": "gfr-2017-consolidated-2026-01",
+     "pdf_page": 42,
+     "says": "Rule 170(i): Not required from firms registered with the Central Purchase Organisation or with the ministry or department concerned."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 53,
+     "says": "Para 3.2.3(j): A registered firm may be exempted within its category and monetary limit."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 101,
+     "says": "Para 5.13.7: The list of exempt bidders names firms registered with Central Purchase Organisations. It does not name firms registered with the Services."
+    },
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 159,
+     "says": "Para 6.1.1-3: Currently registered firms may be exempted with the competent authority's approval, within trade group and value."
+    }
+   ],
+   "effect": "A bid from a Service-registered firm without bid security may be rejected under one text and accepted under another.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "warranty-guarantee-rate",
+   "question": "How large should a separate guarantee for the warranty period be?",
+   "positions": [
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 162,
+     "says": "Para 6.1.5: For works and capital equipment, a fresh warranty guarantee of 10 per cent of the value of the goods."
+    },
+    {
+     "document_id": "gfr-2017-consolidated-2026-01",
+     "pdf_page": 42,
+     "says": "Rule 171(i) and (ii), pp 42-43: Performance security for goods is 3 to 5 per cent and stays valid until 60 days after warranty."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 168,
+     "says": "Para 6.28.2: A fresh warranty guarantee may replace the first one. No separate rate is given."
+    }
+   ],
+   "effect": "A buyer who takes a separate warranty guarantee could ask for 10 per cent when the rule for performance security stops at 5.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "qcbs-quality-weight",
+   "question": "In a non-consultancy service bought on quality and cost, how much weight may quality carry?",
+   "positions": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 128,
+     "says": "Para 5.31.6(b); (b)(ii)(aa) on p 129: Up to 80 per cent, with 70:30 as the example. Para 12.14.5(b) on p 271 sends non-consultancy cases to this paragraph."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 272,
+     "says": "Para 12.14.5(d): Never above 30 per cent, in a sub-paragraph about cases that use a Technical Committee."
+    },
+    {
+     "document_id": "doe-project-management-2021",
+     "pdf_page": 15,
+     "says": "Para 15.2.1; para 15.2.5 on p 16: Never above 30 per cent for works and non-consultancy services."
+    },
+    {
+     "document_id": "doe-ncs-2025",
+     "pdf_page": 92,
+     "says": "Para 4.3.2-4; also p 94: Never above 30 per cent."
+    }
+   ],
+   "effect": "A declared quality-oriented service above Rs 10 crore could be tendered at 70 or 80 per cent for quality under one reading.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "qop-technical-committee-members",
+   "question": "May officers who work under the approving Secretary sit on the Special Technical Committee?",
+   "positions": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 129,
+     "says": "Para 5.31.6(b)(i)(ae): No. The expert and finance members must not work under the competent authority."
+    },
+    {
+     "document_id": "doe-project-management-amendment-2024",
+     "pdf_page": 1,
+     "says": "Para 15.2.3(vi), pp 1-2: That condition was deleted on 08.03.2024."
+    },
+    {
+     "document_id": "doe-ncs-2025",
+     "pdf_page": 94,
+     "says": "Para 4.3.2-6(a): The composition is given without that condition."
+    }
+   ],
+   "effect": "Under the DPM the committee needs outside members. Under the amended instructions MoD or Service officers can fill it.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "who-declares-qop",
+   "question": "Who may declare a purchase to be a Quality Oriented Procurement?",
+   "positions": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 128,
+     "says": "Para 5.31.6(b); para 12.14.5(c)(i) on p 271: The Secretary of the ministry or department."
+    },
+    {
+     "document_id": "doe-ncs-2025",
+     "pdf_page": 93,
+     "says": "Para 4.3.2-5(a)(iii): Also a lower authority, if it is the one that may approve purchase by nomination."
+    }
+   ],
+   "effect": "A Service HQ authority with nomination powers may think that it can declare the case itself.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "handloom-share",
+   "question": "What must make up the 20 per cent handloom share of textile purchases?",
+   "positions": [
+    {
+     "document_id": "doe-gfr-rule153-2020-02",
+     "pdf_page": 1,
+     "says": "Rule 153(i) as amended: At least 20 per cent of all textiles bought must be of handloom origin. All khadi stays reserved for KVIC."
+    },
+    {
+     "document_id": "gfr-2017-consolidated-2026-01",
+     "pdf_page": 36,
+     "says": "Rule 153(i): Same text."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 40,
+     "says": "Para on khadi and handloom, pp 40-41: Same 20 per cent of all textiles. Handloom items are first bought from KVIC to its capacity."
+    },
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 39,
+     "says": "Para 1.11.1-1: 20 per cent is counted only on textiles that are already of handloom origin. The khadi reservation is not stated."
+    }
+   ],
+   "effect": "A buyer of clothing who follows the Goods Manual could buy no handloom at all and believe that the rule is met.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "indian-agent-registration",
+   "question": "Must the Indian agent of a foreign supplier be registered with the buyer?",
+   "positions": [
+    {
+     "document_id": "gfr-2017-consolidated-2026-01",
+     "pdf_page": 36,
+     "says": "Rule 152: Optional: ministries may enlist agents if they so require."
+    },
+    {
+     "document_id": "doe-gfr-rule152-2017-07",
+     "pdf_page": 1,
+     "says": "Revised Rule 152: The compulsory scheme was replaced by an optional one."
+    },
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 97,
+     "says": "Para 3.8: Optional."
+    },
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 317,
+     "says": "Annexure 30, Annex-1, para 1.1: Registration of agents is compulsory for all global and limited tenders."
+    },
+    {
+     "document_id": "doe-ncs-2025",
+     "pdf_page": 244,
+     "says": "Annexure 12, Annex-1, para 1.1: Registration of agents is compulsory for all global and limited tenders."
+    }
+   ],
+   "effect": "An agent's bid may be refused for want of registration that the rule itself does not demand.",
+   "refer_to": "Integrated Financial Adviser, and the Department of Expenditure if still in doubt",
+   "status": "open"
+  },
+  {
+   "id": "limited-tender-publication",
+   "question": "Must a limited tender enquiry be published on the central portal?",
+   "positions": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 85,
+     "says": "DPM 2025 para 5.3.1(a), note (runs to p86): Limited tender enquiries may be uploaded on the portal, marked as for information only."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 86,
+     "says": "DPM 2025 para 5.3.1(e): The publishing instructions also apply to limited and single tenders."
+    },
+    {
+     "document_id": "gfr-2017-consolidated-2026-01",
+     "pdf_page": 39,
+     "says": "GFR Rule 162(i): Limited tender enquiries should be published on GeM and GeM-CPPP."
+    },
+    {
+     "document_id": "gfr-2017-consolidated-2026-01",
+     "pdf_page": 37,
+     "says": "GFR Rule 159(i) and (iii): Publishing is mandatory, including for limited and single tenders."
+    },
+    {
+     "document_id": "doe-works-2025",
+     "pdf_page": 103,
+     "says": "Works manual para 3.10.1(3): For works, limited tenders must also be published on GeM-CPPP."
+    },
+    {
+     "document_id": "doe-cppp-2011-11",
+     "pdf_page": 2,
+     "says": "OM of 30.11.2011: Publishing is mandatory, including for limited and single tenders."
+    }
+   ],
+   "effect": "A buyer reading only the DPM note may treat publication of a limited tender as optional.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "which-portal-cppp-or-depp",
+   "question": "Is publishing on the Defence e-procurement portal alone enough, or must the tender also be on CPPP?",
+   "positions": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 28,
+     "says": "DPM 2025 para 2.1.2: Either CPPP or the Defence portal is named as the place to publish."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 85,
+     "says": "DPM 2025 para 5.3.1(a): Names CPPP and the Defence portal together, and the organisation's own site."
+    },
+    {
+     "document_id": "gfr-2017-consolidated-2026-01",
+     "pdf_page": 37,
+     "says": "GFR Rule 159(i): Publishing on GeM-CPPP is mandatory."
+    },
+    {
+     "document_id": "gfr-2017-consolidated-2026-01",
+     "pdf_page": 38,
+     "says": "GFR Rule 161(i): Advertised tenders go on GeM and GeM-CPPP."
+    },
+    {
+     "document_id": "doe-cppp-2011-11",
+     "pdf_page": 2,
+     "says": "OM of 30.11.2011: Those using their own portal must still have the details on CPPP."
+    }
+   ],
+   "effect": "A tender put only on the Defence portal may meet one text and not the other. Whether the Defence portal feeds CPPP automatically is not stated on these pages.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "repeat-exemption-from-publishing",
+   "question": "Who may exempt a repeat purchase from online publishing on grounds of confidentiality?",
+   "positions": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 86,
+     "says": "DPM 2025 para 5.3.1(c): After a first approval by the Secretary, the CFA at Service HQ, with IFA advice, may extend the exemption for up to the next two occasions."
+    },
+    {
+     "document_id": "gfr-2017-consolidated-2026-01",
+     "pdf_page": 37,
+     "says": "GFR Rule 159(ii): Each individual case needs the Secretary's approval with the Financial Adviser's concurrence."
+    },
+    {
+     "document_id": "doe-cppp-2011-11",
+     "pdf_page": 2,
+     "says": "OM of 30.11.2011: Individual cases need the Secretary's approval with the Financial Adviser's concurrence."
+    },
+    {
+     "document_id": "doe-works-2025",
+     "pdf_page": 115,
+     "says": "Works manual para 4.3(2): Each case needs the Secretary's approval with the Financial Adviser's concurrence."
+    }
+   ],
+   "effect": "A repeat confidential purchase could be exempted at the wrong level.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "consultancy-evaluation-committee-below-50-lakh",
+   "question": "Is a consultancy evaluation committee needed for a proposal below Rs 50 lakh?",
+   "positions": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 256,
+     "says": "DPM 2025 para 12.5.2(d): The CFA constitutes an evaluation committee for consultancy proposals; no value floor is given."
+    },
+    {
+     "document_id": "gfr-2017-consolidated-2026-01",
+     "pdf_page": 49,
+     "says": "GFR Rule 189: Provides for an evaluation committee; no value floor is given."
+    },
+    {
+     "document_id": "doe-consultancy-2025",
+     "pdf_page": 137,
+     "says": "Consultancy manual para 8.2.1: Below Rs 50 lakh the competent authority may evaluate alone, without a committee."
+    }
+   ],
+   "effect": "A small consultancy evaluated by one officer fits the Finance Ministry manual but not the DPM text.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "integrity-pact-subcontractors",
+   "question": "Which sub-contractors must sign the integrity pact?",
+   "positions": [
+    {
+     "document_id": "cvc-ip-sop-2023-06",
+     "pdf_page": 7,
+     "says": "CVC SOP para 4.6: Where there are sub-contractors, all of them must sign."
+    },
+    {
+     "document_id": "doe-consultancy-2025",
+     "pdf_page": 69,
+     "says": "Consultancy manual para 3.4: Same: sub-contractors must also sign."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 102,
+     "says": "DPM 2025 para 5.13.12: The only sub-vendor clause found: a DPSU given a nomination contract signs with each sub-vendor whose sub-contract exceeds Rs 5 crore."
+    }
+   ],
+   "effect": "Sub-contractors below Rs 5 crore, or of private bidders, may be left without a pact.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "manpower-service-charge-basis",
+   "question": "Do the 3.85 and 7 per cent service-charge limits include GST or GeM charges?",
+   "positions": [
+    {
+     "document_id": "doe-manpower-floor-2023-06",
+     "pdf_page": 2,
+     "says": "DoE OM of June 2023: The limits include GeM transaction charges; GST is not mentioned."
+    },
+    {
+     "document_id": "doe-ncs-2025",
+     "pdf_page": 170,
+     "says": "Non-consultancy manual para 8.9: The limits are inclusive of GST."
+    }
+   ],
+   "effect": "The same bid can fall inside the limit on one reading and outside it on the other.",
+   "refer_to": "Integrated Financial Adviser, and the Department of Expenditure if still in doubt",
+   "status": "open"
+  },
+  {
+   "id": "when-to-pay-security-agency",
+   "question": "Does the buyer pay the security agency before or after the agency pays the guards?",
+   "positions": [
+    {
+     "document_id": "dgr-security-corrigendum-2021-06",
+     "pdf_page": 4,
+     "says": "Corrigendum para 14 (runs to p5): The principal employer pays the agency by the 1st; the agency pays the guards by the 7th."
+    },
+    {
+     "document_id": "doe-wages-2026-05",
+     "pdf_page": 3,
+     "says": "DoE OM of May 2026 para 8: The contractor pays the workers first, by the 7th, submits the bill by the 10th, and it is cleared by the 15th."
+    },
+    {
+     "document_id": "osh-central-rules-2026",
+     "pdf_page": 202,
+     "says": "Rule 98(3): Payment to the contractor follows the contract terms."
+    }
+   ],
+   "effect": "The order of payment is reversed, so the contract clause must choose one.",
+   "refer_to": "Integrated Financial Adviser, and the Department of Expenditure if still in doubt",
+   "status": "open"
+  },
+  {
+   "id": "unpaid-contract-wages-liability",
+   "question": "Is the buyer liable if the contractor does not pay the workers?",
+   "positions": [
+    {
+     "document_id": "dpm-2025-vol2",
+     "pdf_page": 67,
+     "says": "DPM 2025 Appendix O para 2(e): The provider is liable; the procuring entity is not liable for any dues."
+    },
+    {
+     "document_id": "doe-ncs-2025",
+     "pdf_page": 111,
+     "says": "Non-consultancy manual para 5.1.10: Same: the procuring entity is not liable."
+    },
+    {
+     "document_id": "osh-code-2020",
+     "pdf_page": 42,
+     "says": "Section 55(3): If the contractor fails to pay, the principal employer must pay and recover from the contractor."
+    },
+    {
+     "document_id": "osh-central-rules-2026",
+     "pdf_page": 203,
+     "says": "Rule 98(8): The principal employer pays within fifteen days and recovers the amount."
+    },
+    {
+     "document_id": "doe-wages-2026-05",
+     "pdf_page": 3,
+     "says": "DoE OM of May 2026 para 9: The principal employer must pay if the contractor does not."
+    }
+   ],
+   "effect": "The contract clause may not protect the buyer. The Code's contract-labour part applies from fifty contract workers (osh-code-2020 p39, section 45).",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "security-guard-performance-security",
+   "question": "What performance security is taken from a DGR-sponsored security agency?",
+   "positions": [
+    {
+     "document_id": "dgr-security-guidelines-2021-05",
+     "pdf_page": 7,
+     "says": "Guidelines para 11(d): At most 10 per cent of one month's wage bill, taken in instalments from the service charge; no earnest money as a rule."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 167,
+     "says": "DPM 2025 para 6.28.1 (time limit on p168): Every successful bidder gives 3 to 10 per cent of the contract value within the stated time."
+    },
+    {
+     "document_id": "gfr-2017-consolidated-2026-01",
+     "pdf_page": 42,
+     "says": "GFR Rule 171: 3 to 5 per cent of the contract value."
+    }
+   ],
+   "effect": "For a year-long contract the two methods give very different sums and dates.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "qcbs-approval-for-consultancy-and-ict",
+   "question": "Does quality-and-cost based selection for consultancy or IT need the Secretary's declaration?",
+   "positions": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 128,
+     "says": "DPM 2025 para 5.31.6(b): Links the method, for ICT, consultancy and refit, to a quality-oriented procurement, which the Secretary declares; a special technical committee then fixes the weights."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 260,
+     "says": "DPM 2025 para 12.5 (evaluation of consultancy bids): Allows the method for consultancy with weights stated in the RFP; names no such declaration."
+    },
+    {
+     "document_id": "gfr-2017-consolidated-2026-01",
+     "pdf_page": 49,
+     "says": "GFR Rule 192: May be used for consultancy where quality is of prime concern; no declaration is mentioned."
+    },
+    {
+     "document_id": "doe-consultancy-2025",
+     "pdf_page": 90,
+     "says": "Consultancy manual para 4.2.2: The choice must be justified; no declaration by the Secretary is mentioned."
+    }
+   ],
+   "effect": "An IT or consultancy case may be sent up to the Secretary without need, or go ahead without an approval that the DPM expects. The DPM wording can be read either way.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "it-project-qcbs-weight",
+   "question": "What quality and price weights apply to an integrated IT project?",
+   "positions": [
+    {
+     "document_id": "doe-ncs-2025",
+     "pdf_page": 172,
+     "says": "Non-consultancy manual para 8.12.1: Says such projects are bought with 80 per cent for quality and 20 per cent for price."
+    },
+    {
+     "document_id": "doe-consultancy-2025",
+     "pdf_page": 169,
+     "says": "Consultancy manual para 9.9(3): Quality weight may go up to 80 per cent, depending on the need."
+    },
+    {
+     "document_id": "doe-consultancy-2025",
+     "pdf_page": 90,
+     "says": "Consultancy manual para 4.2.2(5): Any weight other than 70 to 30 must be examined and justified."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 128,
+     "says": "DPM 2025 para 5.31.6(b): 70 to 30, or another suitable ratio; quality never above 80 per cent."
+    }
+   ],
+   "effect": "One text reads as a fixed 80 to 20; the others treat 80 as a ceiling that needs reasons.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "bis-mark-preferred-or-compulsory",
+   "question": "Is the BIS mark only preferred, or compulsory, for protective clothing, footwear and helmets?",
+   "positions": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 66,
+     "says": "DPM 2025 specifications para, clause (e): Preference should be given to marked goods; deviation from an Indian Standard is possible with recorded reasons and CFA approval."
+    },
+    {
+     "document_id": "qco-protective-textiles-2022",
+     "pdf_page": 3,
+     "says": "Order para 3 and Schedule (list ends on p4; includes bullet resistant jackets and ammunition pouches): Listed goods must conform to the Indian Standard and bear the mark."
+    },
+    {
+     "document_id": "qco-footwear-leather-2024-03",
+     "pdf_page": 3,
+     "says": "Order para 2 and Table: Listed footwear, including tactical boots, must conform and bear the mark; micro and small makers are outside the order."
+    },
+    {
+     "document_id": "qco-helmet-police-2023-10",
+     "pdf_page": 2,
+     "says": "Order para 2 (Table on p3): Listed helmets must conform and bear the mark."
+    }
+   ],
+   "effect": "A CFA approval under the DPM cannot be assumed to excuse goods that a control order covers. None of the orders read mentions a defence exemption.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "mse-military-spares-exemption",
+   "question": "Are military equipment spares outside the purchase preference for micro and small enterprises?",
+   "positions": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 40,
+     "says": "Para 2.1.10(c)(ii)(ad): Lists military equipment spares, with weapon systems and missiles, as outside the MSE policy."
+    },
+    {
+     "document_id": "mse-order-2012",
+     "pdf_page": 7,
+     "says": "Para 14 (starts on PDF p 6): Takes out weapon systems, missiles and the like. Spares are not named."
+    },
+    {
+     "document_id": "dpm-2025-vol2",
+     "pdf_page": 32,
+     "says": "Appendix C, exemptions: The policy as printed in the same manual does not name spares."
+    },
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 41,
+     "says": "Para 1.11.2, exemptions: Same as the MSE Order: spares are not named."
+    }
+   ],
+   "effect": "A unit buying spares by the DPM would deny an MSE the 25 per cent share that the Order may give it. The Order ends its list with \"etc.\", so its reach is open.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "mse-nsic-registration-enough",
+   "question": "Can a firm get MSE benefits on an NSIC or similar registration, or only on Udyam registration?",
+   "positions": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 56,
+     "says": "Para 3.6.1: Units under the NSIC single point registration scheme are eligible for the policy benefits; Udyam is named in addition."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 101,
+     "says": "Para 5.13.7: Bid security is not taken from MSEs registered with NSIC, as well as from firms with Udyam registration."
+    },
+    {
+     "document_id": "dpm-2025-vol2",
+     "pdf_page": 100,
+     "says": "Para 25(a)(iii): The bid form accepts registration with NSIC, DIC, KVIC, KVIB and similar bodies."
+    },
+    {
+     "document_id": "dpm-2025-vol2",
+     "pdf_page": 97,
+     "says": "Para 21(c): For purchase preference the bidder has to give proof of Udyam registration."
+    },
+    {
+     "document_id": "mse-faq-2022-03",
+     "pdf_page": 2,
+     "says": "Q 3; also Q 19 on PDF p 4: Since 01.07.2020 a unit registered with another body has to register on Udyam; benefits go to Udyam registered units."
+    },
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 41,
+     "says": "Para 1.11.2, sub-para 2(a): Eligibility is through Udyam registration."
+    }
+   ],
+   "effect": "A bid with only an NSIC certificate is let off bid security under one text and rejected for want of it under the other.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "bid-security-exempt-firms-gem",
+   "question": "On a GeM bid, which sellers need not give bid security?",
+   "positions": [
+    {
+     "document_id": "gem-gtc-4-v129",
+     "pdf_page": 21,
+     "says": "Clause 4(xiii)(m), items i to vii; note on PDF p 22: Exempts Udyam MSEs only if they make the offered product or give the service. Also exempts vendor-assessed sellers, BIS licence holders and all Central and State PSUs. A buyer may not ask an exempt seller for it."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 101,
+     "says": "Para 5.13.7: Exempts MSEs, any firm with Udyam registration, startups and firms registered with central purchase organisations. DPSUs are exempt only in single vendor cases. BIS licence and vendor assessment are not grounds."
+    },
+    {
+     "document_id": "gfr-2017-consolidated-2026-01",
+     "pdf_page": 42,
+     "says": "Rule 170(i): Exempts MSEs, startups and firms registered with the central purchase organisation or the ministry concerned."
+    }
+   ],
+   "effect": "A buyer who applies the DPM list on GeM may reject a PSU or BIS licensee that GeM exempts, or let in a trader that GeM does not exempt.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "bid-security-rate-gem",
+   "question": "What bid security should be asked for on GeM?",
+   "positions": [
+    {
+     "document_id": "gem-gtc-4-v129",
+     "pdf_page": 21,
+     "says": "Clause 4(xiii)(m): Recommends 1 per cent; the buyer may choose from 0.5 to 5 per cent."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 100,
+     "says": "Para 5.13.3: 2 to 5 per cent of the estimated value."
+    },
+    {
+     "document_id": "gfr-2017-consolidated-2026-01",
+     "pdf_page": 42,
+     "says": "Rule 170(i): Ordinarily 2 to 5 per cent of the estimated value."
+    }
+   ],
+   "effect": "The rate GeM recommends is below the lower limit of the DPM and the GFR.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "security-return-time-gem",
+   "question": "How soon must bid security and performance security be given back?",
+   "positions": [
+    {
+     "document_id": "gem-gtc-4-v129",
+     "pdf_page": 22,
+     "says": "Clause 4(xiii)(p): Bid security of unsuccessful bidders within 15 days."
+    },
+    {
+     "document_id": "gem-gtc-4-v129",
+     "pdf_page": 28,
+     "says": "Clause 7(ii): Performance security within 30 days of completion of all obligations."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 101,
+     "says": "Para 5.13.6: Bid security of unsuccessful bidders by the 30th day after award."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 169,
+     "says": "Para 6.28.7: Performance security within 60 days of completion of all obligations."
+    }
+   ],
+   "effect": "A unit that works to the DPM periods will be late under the terms that form part of a GeM contract.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "startup-relaxation-optional",
+   "question": "May a buyer choose whether to relax prior turnover and experience for startups?",
+   "positions": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 103,
+     "says": "Para 5.14.3; also para 2.1.10(c)(iii) on PDF p 40: The conditions may be relaxed. No duty to relax and no need for reasons is stated."
+    },
+    {
+     "document_id": "dpm-2025-vol2",
+     "pdf_page": 98,
+     "says": "Para 22(b): The conditions may be relaxed, and the decision of the procuring entity is final."
+    },
+    {
+     "document_id": "gfr-2017-consolidated-2026-01",
+     "pdf_page": 43,
+     "says": "Rule 173(i): The condition may be relaxed for startups."
+    },
+    {
+     "document_id": "doe-startup-2016-09",
+     "pdf_page": 1,
+     "says": "Paras 2 and 3: Relaxation is the normal rule. It may be refused for items such as public safety, health and critical security, where there is justification."
+    },
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 62,
+     "says": "Para 1.11.5, sub-para 2(b): Not optional; normally to be ensured, with the same exceptions."
+    },
+    {
+     "document_id": "doe-ncs-2025",
+     "pdf_page": 49,
+     "says": "Para 1.10.4, sub-para 2(b): Not optional; normally to be ensured, with the same exceptions."
+    }
+   ],
+   "effect": "A tender that keeps full experience criteria without recorded reasons is in order by the DPM wording but open to complaint under the Finance Ministry texts.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "startup-sector-limit",
+   "question": "Do startup benefits apply only in the sector for which the startup is recognised?",
+   "positions": [
+    {
+     "document_id": "doe-ncs-2025",
+     "pdf_page": 49,
+     "says": "Para 1.10.4, sub-para 2(b): Only for the industry or sector registered with DPIIT; a certificate is to be taken from the bidder."
+    },
+    {
+     "document_id": "doe-consultancy-2025",
+     "pdf_page": 49,
+     "says": "Para 1.10.4, sub-para 2(b), continued from PDF p 48: Same limit."
+    },
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 62,
+     "says": "Para 1.11.5, sub-para 2(b): Gives the relaxation without a sector limit."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 40,
+     "says": "Para 2.1.10(c)(iii): Gives the relaxation to recognised startups without a sector limit."
+    }
+   ],
+   "effect": "For services the bidder has to prove its sector; for goods and in the DPM no such check is mentioned, so the same firm can be treated differently.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "local-content-certificate-timing",
+   "question": "Above Rs 10 crore, must the auditor or accountant certificate of local content come with the bid?",
+   "positions": [
+    {
+     "document_id": "dpm-2025-vol2",
+     "pdf_page": 99,
+     "says": "Para 24(b): The bid form asks for the certificate along with the bid."
+    },
+    {
+     "document_id": "dpiit-ppp-mii-2024-07",
+     "pdf_page": 6,
+     "says": "Para 9(b) and (c): Self-certification at the time of tender. The accountant certificate comes at execution, or after completion if that is not possible."
+    },
+    {
+     "document_id": "dpiit-ppp-mii-faq",
+     "pdf_page": 2,
+     "says": "Q 3: Repeats that the bidder self-certifies and the accountant certificate follows during or after execution."
+    },
+    {
+     "document_id": "gem-gtc-4-v129",
+     "pdf_page": 9,
+     "says": "Clause 3(A)(xix): Self-certification at bidding; accountant certificate at execution or after completion."
+    }
+   ],
+   "effect": "A bidder without the certificate may be rejected under the DPM form though the Order lets it give the certificate later.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "false-local-content-debarment-minimum",
+   "question": "Is there a minimum debarment for a false local content declaration?",
+   "positions": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 38,
+     "says": "Para 2.1.10(c)(i)(aj): Not less than six months and up to two years."
+    },
+    {
+     "document_id": "dpiit-ppp-mii-2024-07",
+     "pdf_page": 6,
+     "says": "Para 9(g): Up to two years; no minimum."
+    },
+    {
+     "document_id": "dpm-2025-vol2",
+     "pdf_page": 97,
+     "says": "Para 20(d)(iv): Up to two years; no minimum."
+    }
+   ],
+   "effect": "The tender condition in Volume II promises less than the rule in Volume I, so an order may be challenged on the period. The non-consultancy manual (PDF p 80) says six months is only ordinarily the minimum.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "class1-threshold-who-prescribes",
+   "question": "For a Class-I supplier, is a higher local content set by the Ministry of Defence or by the ministry responsible for the item?",
+   "positions": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 37,
+     "says": "Para 2.1.10(c)(i)(aa) and (ab): 50 and 20 per cent apply unless the Ministry of Defence has set a higher figure."
+    },
+    {
+     "document_id": "dpiit-ppp-mii-2024-07",
+     "pdf_page": 5,
+     "says": "Para 5: The nodal ministry for the item may set a higher figure."
+    },
+    {
+     "document_id": "mhi-mii-automobile-2020",
+     "pdf_page": 1,
+     "says": "Para 2: 65 per cent for petrol and diesel vehicles, 60 per cent for their components."
+    },
+    {
+     "document_id": "dot-mii-2024-10",
+     "pdf_page": 14,
+     "says": "Item table, PDF pp 14-17: 50 to 65 per cent, by telecom item."
+    },
+    {
+     "document_id": "dpiit-mii-paper-2021-02",
+     "pdf_page": 1,
+     "says": "Item table: 50 to 80 per cent, by paper item."
+    }
+   ],
+   "effect": "A buyer of vehicles, spares or telecom items who looks only for a Ministry of Defence figure may accept a 50 per cent bidder as Class-I.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "closed-system-spares-vs-notified-items",
+   "question": "Are spares bought from the original maker for a closed system free of the domestic supplier rules when the item is on a notified list?",
+   "positions": [
+    {
+     "document_id": "dpiit-ppp-mii-2024-07",
+     "pdf_page": 5,
+     "says": "Para 4A: Spares and consumables for closed systems, and maintenance contracts with the original maker, are exempt from the Order."
+    },
+    {
+     "document_id": "mhi-mii-automobile-2020",
+     "pdf_page": 1,
+     "says": "Paras 2.2 and 3: Components and spares for vehicle maintenance only from Class-I suppliers, at any value."
+    },
+    {
+     "document_id": "ddp-mii-notification-2020-08",
+     "pdf_page": 2,
+     "says": "Para 3.2, list on PDF p 4: Listed defence items only from Class-I suppliers, at any value. No exception for closed systems."
+    },
+    {
+     "document_id": "steel-dmisp-policy-2025-12",
+     "pdf_page": 33,
+     "says": "Para 3; list on PDF pp 37-39: Listed steel articles, springs and fasteners among them, need a waiver from the Ministry of Steel. No exception for original maker spares."
+    }
+   ],
+   "effect": "A workshop buying maker spares for an imported system may treat the case as exempt or may have to seek a waiver. The 2020 lists are older than para 4A, and the automobile order says later amendments apply.",
+   "refer_to": "Integrated Financial Adviser, and the Department of Expenditure if still in doubt",
+   "status": "open"
+  },
+  {
+   "id": "technical-textiles-certificate-threshold",
+   "question": "For technical textiles, above what value is an auditor or accountant certificate needed?",
+   "positions": [
+    {
+     "document_id": "textiles-mii-technical-textiles-2019-10",
+     "pdf_page": 2,
+     "says": "Para 6(b): Above Rs 1 crore."
+    },
+    {
+     "document_id": "dpiit-ppp-mii-2024-07",
+     "pdf_page": 6,
+     "says": "Para 9(b): Above Rs 10 crore."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 38,
+     "says": "Para 2.1.10(c)(i)(ai): Above Rs 10 crore."
+    }
+   ],
+   "effect": "For tentage, protective clothing or packing buys between Rs 1 crore and Rs 10 crore the certificate is needed under one text only.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "technical-textiles-class1-only",
+   "question": "May Class-II suppliers bid for the notified technical textiles?",
+   "positions": [
+    {
+     "document_id": "dpiit-mii-notified-items",
+     "pdf_page": 1,
+     "says": "Row 8: Lists the textile orders of 01.02.2019 and 23.10.2019 among items with sufficient capacity under para 3(a), which means Class-I suppliers only."
+    },
+    {
+     "document_id": "textiles-mii-technical-textiles-2019-10",
+     "pdf_page": 1,
+     "says": "Paras 1 to 3: Only sets a minimum local content for ten groups. It does not say that capacity is sufficient or that others are barred."
+    }
+   ],
+   "effect": "One reading shuts out Class-II bidders; the other lets them in. The 01.02.2019 order was not held.",
+   "refer_to": "Integrated Financial Adviser, and the Department of Expenditure if still in doubt",
+   "status": "open"
+  },
+  {
+   "id": "steel-foreign-certification-approval",
+   "question": "Who approves a foreign certification in a tender for iron and steel products?",
+   "positions": [
+    {
+     "document_id": "steel-dmisp-policy-2025-12",
+     "pdf_page": 34,
+     "says": "Para 4.4: Written approval of the standing committee under the Ministry of Steel."
+    },
+    {
+     "document_id": "dpiit-ppp-mii-2024-07",
+     "pdf_page": 8,
+     "says": "Para 10(e), starts on PDF p 7: Written approval of the Secretary of the buying department, or an authority named by the Secretary."
+    },
+    {
+     "document_id": "dpm-2025-vol2",
+     "pdf_page": 27,
+     "says": "Appendix B, para 10(e): Same as the Make in India Order."
+    }
+   ],
+   "effect": "Approval inside the Ministry of Defence would not meet the steel policy.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "custom-bid-before-local-purchase",
+   "question": "If an item is not listed on GeM, may a unit go straight to local purchase or outside tender?",
+   "positions": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 84,
+     "says": "Para 5.2.1(b); also PDF p 83: The other GeM bidding modules, such as custom or BoQ bids, come first. Outside buying only if these are not feasible."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 45,
+     "says": "Para 2.4.2: Local purchase committee only if the item is not on GeM and the custom or BoQ modules are not feasible."
+    },
+    {
+     "document_id": "gfr-2017-consolidated-2026-01",
+     "pdf_page": 36,
+     "says": "Rules 154 and 155: Purchase without quotation or by committee is open once the item is not available on GeM. Custom bids are not mentioned."
+    },
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 132,
+     "says": "Para 4.13; also PDF p 140, para 4.17.2, sub-paras 9 and 10: Non-availability on GeM and the GeM availability report are the only GeM conditions."
+    },
+    {
+     "document_id": "doe-gem-rule149-2018-01",
+     "pdf_page": 1,
+     "says": "Para 1: If the goods are not available on GeM as specified or in time, Rules 154 and 155 may be used."
+    }
+   ],
+   "effect": "With only the availability report on file, a local purchase satisfies the GFR but not the DPM, which also needs a reason why a custom bid was not feasible.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "emergency-small-purchase-item-on-gem",
+   "question": "In a crisis, who may allow a small purchase outside GeM of an item that is on GeM?",
+   "positions": [
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 210,
+     "says": "Para 8.1.2, sub-para 14: Below Rs 50,000, local purchase is allowed if GeM delivery does not suit. Sanction of the Secretary may be taken before or after."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 85,
+     "says": "Para 5.2.1(g): Approval of the standing committee on GeM and of the Defence Secretary. No small-value or after-the-event exception."
+    },
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 139,
+     "says": "Para 4.17.2, sub-para 6(a), note 2: If the item is on GeM, purchase under Rule 154 is not permitted."
+    }
+   ],
+   "effect": "Applies to declared crises and disasters. A formation may act first under one text; under the other it needs two approvals first.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "research-equipment-outside-gem",
+   "question": "May a teaching or research institute buy research equipment outside GeM when it is available on GeM?",
+   "positions": [
+    {
+     "document_id": "doe-scientific-2025-06",
+     "pdf_page": 2,
+     "says": "OM of 05.06.2025, paras 2(x) and 3(i): Heads of institutes that run postgraduate or doctoral courses, under any ministry, may buy scientific equipment and consumables outside GeM."
+    },
+    {
+     "document_id": "gfr-2017-consolidated-2026-01",
+     "pdf_page": 36,
+     "says": "Rules 154 and 155, footnotes 16 and 19: The higher limits of the same OM may be used only when the goods are not available on GeM."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 85,
+     "says": "Para 5.2.1(g): Buying outside GeM an item that is on GeM needs the standing committee and the Defence Secretary."
+    }
+   ],
+   "effect": "Matters only to Army establishments that offer such courses. DFPDS 2026 (PDF p 35, note 7) recognises Category A establishments with doctoral programmes. Whether they fall under para 2(x) needs a ruling; field units do not.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "bid-submission-time-gem",
+   "question": "How long must a tender stay open for bids on GeM?",
+   "positions": [
+    {
+     "document_id": "gem-gtc-4-v129",
+     "pdf_page": 18,
+     "says": "Clause 4(xiii)(e): At least 10 clear days."
+    },
+    {
+     "document_id": "gfr-2017-consolidated-2026-01",
+     "pdf_page": 38,
+     "says": "Rule 161(vi): Ordinarily three weeks for an advertised tender; the text does not set GeM bids apart."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 90,
+     "says": "Para 5.4.4: Ordinarily three weeks; the CFA or purchase committee may cut it for stated reasons."
+    }
+   ],
+   "effect": "A 10 day GeM bid without recorded reasons is within the GeM terms but short of the ordinary period. The DPM text sits in the part on advertised tenders, so its reach to GeM is open.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "consignee-rejection-time-gem",
+   "question": "How many days does the consignee have to report poor quality in goods bought on GeM?",
+   "positions": [
+    {
+     "document_id": "gem-gtc-4-v129",
+     "pdf_page": 32,
+     "says": "Clause 11(i): Accept or reject within 10 days of receipt, unless the bid terms say otherwise."
+    },
+    {
+     "document_id": "doe-gem-payment-2020-01",
+     "pdf_page": 6,
+     "says": "Para 7A(xi); 72 hour correction on PDF p 7: Acceptance certificate within 10 days. On the 11th day the system creates one, which can be changed for 72 hours only."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 175,
+     "says": "Para 6.32.3: Discrepancy report within 3 days for quantity and 15 days for quality."
+    }
+   ],
+   "effect": "By day 15 the goods may be deemed accepted and payment started. A buyer who needs longer has to say so in the bid.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "single-seller-on-gem",
+   "question": "May a buyer place a direct order up to Rs 50,000 on GeM when only one seller offers the item?",
+   "positions": [
+    {
+     "document_id": "gem-gtc-4-v129",
+     "pdf_page": 18,
+     "says": "Clause 4(xii): The buyer should not choose an item that has a single offer or seller, except for proprietary purchases."
+    },
+    {
+     "document_id": "gfr-2017-consolidated-2026-01",
+     "pdf_page": 34,
+     "says": "Rule 149(i): Any available supplier that meets quality, specification and delivery may be used up to Rs 50,000."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 83,
+     "says": "Para 5.2.1(a)(i): Same as the GFR."
+    }
+   ],
+   "effect": "The GFR makes GeM compulsory for listed items, while the GeM terms advise against the only offer. The GeM wording is advice, not a bar.",
    "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
    "status": "open"
   }

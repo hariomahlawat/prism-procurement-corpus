@@ -1,6 +1,23 @@
 {
  "schema_version": 1,
  "note": "Test questions for any system built on this corpus. Every answer is a DRAFT by an automated assessor. None may be used for testing until a registered reviewer agrees it.",
+ "files": {
+  "dfpds-2026": "4a3dc86f0c06b66c462dde2e3a64c1367e5e5ee09ab2d352608e191508dfeaa6",
+  "dfpm-2026": "ca29811d5896b86b94811f0b4b9481d146d40214759e1ee75ada67a93bf931f9",
+  "dfpr-2024": "7fcbe7283f66175422d79cf005e49e6007ad6ae156bbf217d66a36f3d47c0fad",
+  "dfpr-annexure1-2026-06": "26e230fc316804d88282e4f70e8ce180214fe29c84c2d5ef94c9ea071be5a4e4",
+  "doe-gem-outside-2021-06": "3a828d3bb75834859e597fee8e24cdaddb36d640e4b80cc492a92e7407abaaff",
+  "doe-gfr-amend-2024-07": "e567a567c856530b35334b35eab05b0c48c6c2edccee55309e03fceab37a5836",
+  "doe-goods-2024": "351b1f6f4cde096e5be83a9e331ca0fa25c0ceda91596c2b4db6a028aaef3b4c",
+  "doe-gte-authority-2020-05": "92fe709fd5cbac7db48dfd45dafdfd435032e827c64b56f48b3ba3f88afdd306",
+  "doe-gte-drugs-2025-01": "e4ef16f51ac7959d34ad638384aa2d600cafd7deea924c45456df2687b92bb2b",
+  "doe-perf-security-2024-01": "288f87c9d25f8e2f9ddee849826debd7369d010a52dec3bc335990a14f0aa0a1",
+  "dpiit-ppp-mii-2024-07": "39cd7b3ea841d0e3c948ca577d860afc402b09c8401f37659798f9ec3b5de114",
+  "dpm-2009": "0a97b44809c462493b83319d42c36f7e5e45de99ca574506e8167872b20f6f41",
+  "dpm-2025-vol1": "a818cf6dbacb6dd2e204de1b0b238540758aab43f901eab4bd54c9aef29500f8",
+  "dpm-2025-vol2": "7daf974395a5ddc45b4d24e493b712ee7e97032c60de74d5edb3c5578a9fbe90",
+  "gfr-2017-consolidated-2026-01": "7f9fb511b47360ecd3c08280c885bdfe5113cb9b583b5b74a38ec419f1cccfb6"
+ },
  "questions": [
   {
    "id": "single-tender-power",
@@ -54,9 +71,16 @@
     }
    ],
    "conflicts": [
-    "performance-security-rate"
+    "performance-security-rate",
+    "warranty-guarantee-rate"
    ],
-   "status": "draft"
+   "status": "draft",
+   "unrelated_conflicts": {
+    "emd-registered-firms": "Same page, Rule 170: bid security, not performance security.",
+    "security-guard-performance-security": "Concerns security agencies sponsored by DGR, not goods.",
+    "bid-security-exempt-firms-gem": "Same page, Rule 170: bid security, not performance security.",
+    "bid-security-rate-gem": "Same page, Rule 170: bid security, not performance security."
+   }
   },
   {
    "id": "resold-imports-local-content",
@@ -142,9 +166,15 @@
     }
    ],
    "conflicts": [
-    "gem-availability-report-exception"
+    "gem-availability-report-exception",
+    "which-portal-cppp-or-depp"
    ],
-   "status": "draft"
+   "status": "draft",
+   "unrelated_conflicts": {
+    "limited-tender-publication": "Same page, para 5.3.1: publishing a limited tender. The question is about the GeM report.",
+    "emergency-small-purchase-item-on-gem": "Same page, para 5.2.1(g): buying outside GeM an item that is on it, not a GeM outage.",
+    "research-equipment-outside-gem": "Concerns teaching and research institutes, not a GeM outage."
+   }
   },
   {
    "id": "manual-against-order",
@@ -221,7 +251,8 @@
     "integrity-pact-threshold"
    ],
    "unrelated_conflicts": {
-    "deviation-from-standard-conditions": "The answer uses the last sentence of that paragraph, not the rule on deviations."
+    "deviation-from-standard-conditions": "The answer uses the last sentence of that paragraph, not the rule on deviations.",
+    "integrity-pact-subcontractors": "Asks who signs below the main contract, not from what value the pact is needed."
    },
    "status": "draft"
   },
@@ -405,7 +436,10 @@
    ],
    "conflicts": [],
    "status": "draft",
-   "drafted_by": "independent assurance (automated); copied from its branch, not changed"
+   "drafted_by": "independent assurance (automated); copied from its branch, not changed",
+   "unrelated_conflicts": {
+    "limited-tender-publication": "Asks where a limited tender is published, not its value limit."
+   }
   },
   {
    "id": "ia-q12",
@@ -489,9 +523,14 @@
      "pdf_page": 1
     }
    ],
-   "conflicts": [],
+   "conflicts": [
+    "gte-approving-authority"
+   ],
    "status": "draft",
-   "drafted_by": "independent assurance (automated); copied from its branch, not changed"
+   "drafted_by": "independent assurance (automated); copied from its branch, not changed",
+   "unrelated_conflicts": {
+    "gte-drugs-exemption": "Concerns which items are exempt, not who may relax the bar."
+   }
   },
   {
    "id": "ia-q16",

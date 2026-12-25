@@ -17,7 +17,7 @@ import sys
 from validate_register import REGISTERS, ROOT, RegisterError, need, validate
 
 FILES = {**{f"registry/{n}.json": f"manifests/{n}.json" for n in REGISTERS}, "registry/review_notes.md": "registry/review_notes.md",
-         **{f"registry/{n}": f"registry/{n}" for n in ("gaps.md", "readiness.md", "readiness.json", "preservation.json")}}
+         **{f"registry/{n}": f"registry/{n}" for n in ("gaps.md", "conflicts.md", "readiness.md", "readiness.json", "preservation.json")}}
 DESTINATION = "https://huggingface.co/datasets/hariomahlawat/prism-procurement-corpus"
 LEVELS = {False: "R1 link: details and source links only; no document file or text", True: "admitted originals, with details and source links"}
 ALLOWED_EXTRA = {"release.json", "README.md", ".gitattributes"}  # the manifest, and the page and settings of the dataset site
