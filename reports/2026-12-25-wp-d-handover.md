@@ -6,12 +6,12 @@
 
 | | Documents |
 |---|---:|
-| Registered | 312 |
-| With a file held privately | 271 |
-| Details only, no file | 41 |
+| Registered | 313 |
+| With a file held privately | 273 |
+| Details only, no file | 40 |
 | Admitted | 0 |
 
-The files (277, because some documents have several copies) were handed to the owner in private bundles. **The machine that fetched them is temporary**, so the owner's copies are the lasting ones. Check them as [`OFFLINE.md`](../OFFLINE.md) section 2 shows.
+The files (279, because some documents have several copies) were handed to the owner in private bundles. **The machine that fetched them is temporary**, so the owner's copies are the lasting ones. Check them as [`OFFLINE.md`](../OFFLINE.md) section 2 shows.
 
 ## Release levels
 
@@ -76,7 +76,6 @@ Ask the issuer. Do not take these from an internal network for this public regis
 | 1 | IFA Manual 2020 (`ifa-manual-2020`) | historical |
 | 2 | Delegation of Financial Powers to Defence Services 2021 (`dfpds-2021`) | historical |
 | 2 | MoD order F.No 1(15)/2021/DMA/MOLTI/D(GS.II) (`mod-dma-gsii-2022-10`) | governing |
-| 2 | MoD letter 25(01)/2018/WE/D(Res-I) (ECHS) (`mod-echs-2019-07`) | governing |
 | 2 | MoD letter 25(02)/2019-D(WE)/Res-I (ECHS) (`mod-echs-2024-07`) | governing |
 | 2 | MoD letter 64056/Q/ST-4/3304/D(QS)/2018 (`mod-qs-2018-07`) | governing |
 | 3 | Delegation of Financial Powers to Ministry of Defence 2015 (`dfpm-2015`) | historical |

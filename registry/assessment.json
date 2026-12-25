@@ -14202,6 +14202,84 @@
       ],
       "status": "staged",
       "staged_name": "cvc-master-circulars-2026-1.pdf"
+    },
+    {
+      "document_id": "mod-echs-na-medicines-2022-03",
+      "candidate_url": "https://desw.gov.in/sites/default/files/WE-25.03.2022.pdf",
+      "source_type": "issuer",
+      "retrieved_at_utc": "2026-12-25T07:22:32.975906+00:00",
+      "review_status": "machine_triage_only",
+      "attempts": 1,
+      "final_url": "https://desw.gov.in/sites/default/files/WE-25.03.2022.pdf",
+      "http_status": 200,
+      "declared_type": "application/pdf",
+      "declared_length": "888294",
+      "last_modified": "Tue, 20 Oct 2026 14:50:12 GMT",
+      "sha256": "4d06d5903f4bceb7bbdc154761d7f83287fbc6c3d304995807fdb50fff17abf2",
+      "bytes": 888294,
+      "pdf_pages": 1,
+      "extracted_pages": 1,
+      "pages_with_80_or_more_alnum": 1,
+      "pages_below_80_alnum": [],
+      "text_characters": 2398,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "glyph_defect_pages": {},
+      "page_origin": "scanned",
+      "scanned_page_count": 1,
+      "scanned_pages": "all",
+      "duplicate_text_pages": [],
+      "has_eof_marker": true,
+      "pdf_metadata": {
+        "creator": "OmniPage CSDK 19",
+        "producer": "ControlCenter4",
+        "creationdate": "Wed Mar 30 09:19:11 2022 UTC",
+        "moddate": "Wed Mar 30 09:19:11 2022 UTC"
+      },
+      "machine_flags": [
+        "scanned_pages_text_layer_is_ocr"
+      ],
+      "status": "staged",
+      "staged_name": "mod-echs-na-medicines-2022-03-1.pdf"
+    },
+    {
+      "document_id": "mod-echs-2019-07",
+      "candidate_url": "https://desw.gov.in/sites/default/files/DESW-WE-July-2019.pdf",
+      "source_type": "issuer",
+      "retrieved_at_utc": "2026-12-25T07:22:32.974732+00:00",
+      "review_status": "machine_triage_only",
+      "attempts": 1,
+      "final_url": "https://desw.gov.in/sites/default/files/DESW-WE-July-2019.pdf",
+      "http_status": 200,
+      "declared_type": "application/pdf",
+      "declared_length": "509285",
+      "last_modified": "Tue, 20 Oct 2026 14:50:00 GMT",
+      "sha256": "381c6f6d77d7c8eed93f8c36613b18f68037aeeb51da354cf73f8e000f563c62",
+      "bytes": 509285,
+      "pdf_pages": 1,
+      "extracted_pages": 1,
+      "pages_with_80_or_more_alnum": 0,
+      "pages_below_80_alnum": [
+        1
+      ],
+      "text_characters": 0,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "glyph_defect_pages": {},
+      "page_origin": "scanned",
+      "scanned_page_count": 1,
+      "scanned_pages": "all",
+      "duplicate_text_pages": [],
+      "has_eof_marker": true,
+      "pdf_metadata": {
+        "producer": "Custom Metadata: no"
+      },
+      "machine_flags": [
+        "many_low_text_pages",
+        "scanned_pages_no_text"
+      ],
+      "status": "staged",
+      "staged_name": "mod-echs-2019-07-1.pdf"
     }
   ]
 }

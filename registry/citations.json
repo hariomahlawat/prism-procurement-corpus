@@ -2715,6 +2715,36 @@
    ],
    "status": "out_of_scope",
    "reason": "Background only; it sets no rule for a buyer"
+  },
+  {
+   "document_id": "mod-echs-2019-07",
+   "cited": "MoD letter 22A(10)/2010/US(WE)/D(Res)-Vol-V of 2014-07-10",
+   "subject": "ECHS bill payment powers",
+   "pdf_pages": [
+    1
+   ],
+   "status": "obsolete",
+   "reason": "Only its limits are cited, and this letter replaces them"
+  },
+  {
+   "document_id": "mod-echs-na-medicines-2022-03",
+   "cited": "MoD letter 22D(01)/2016/WE/D(Res-1) of 2019-01-30",
+   "subject": "Medicines not available at the polyclinic",
+   "pdf_pages": [
+    1
+   ],
+   "status": "obsolete",
+   "reason": "This letter supersedes it"
+  },
+  {
+   "document_id": "mod-echs-na-medicines-2022-03",
+   "cited": "MoD letter 24(8)/03/US(WE)/D(Res) of 2003-12-19",
+   "subject": "ECHS: special conditions for reimbursement",
+   "pdf_pages": [
+    1
+   ],
+   "status": "missing",
+   "reason": "Para 6 of its appendix defines the special conditions for the Rs 75,000 limit. No public copy was looked for beyond the DESW lists"
   }
  ],
  "note": "Orders that the core documents cite, found by searching their whole text for dated orders. Two things are not captured: orders cited without a date, and citations whose date is misread in a scan. Where several registered orders share a date and the text does not settle which is meant, the citation is left out."

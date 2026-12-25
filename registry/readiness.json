@@ -6758,28 +6758,27 @@
    "document_id": "mod-echs-2019-07",
    "priority": 2,
    "classification": "governing",
-   "currency_status": "unverified",
+   "currency_status": "latest_located",
    "applicability": "army_direct",
    "category": "defence",
-   "sha256": null,
-   "pages": null,
-   "page_origin": null,
+   "sha256": "381c6f6d77d7c8eed93f8c36613b18f68037aeeb51da354cf73f8e000f563c62",
+   "pages": 1,
+   "page_origin": "scanned",
    "blockers": {
-    "R1_link": [
-     "no source address"
-    ],
+    "R1_link": [],
     "R1_copy": [
-     "no file held",
-     "reuse not confirmed"
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
     ],
     "R2_search": [
-     "no file held",
-     "reuse not confirmed"
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
     ],
     "R3_assured": [
-     "no file held",
      "reuse not confirmed",
-     "currency unverified",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
      "start date to be confirmed by a person",
      "no independent human review"
     ]
@@ -6844,6 +6843,37 @@
      "start date to be confirmed by a person",
      "cites an order not held or explained: MoD letter 24(10)/03/US(WE)/D(Res) of 2003-11-25",
      "cites an order not held or explained: ECHS letter B/49762/AG/ECHS/Medical Policy of 2017-08-29",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "mod-echs-na-medicines-2022-03",
+   "priority": 2,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "army_direct",
+   "category": "defence",
+   "sha256": "4d06d5903f4bceb7bbdc154761d7f83287fbc6c3d304995807fdb50fff17abf2",
+   "pages": 1,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "start date to be confirmed by a person",
+     "cites an order not held or explained: MoD letter 24(8)/03/US(WE)/D(Res) of 2003-12-19",
      "no independent human review"
     ]
    }

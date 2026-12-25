@@ -4478,7 +4478,7 @@
       "status": "not_located",
       "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
       "candidates": [],
-      "notes": "Full report PDF not located on the issuer listing; press brief registered separately.",
+      "notes": "The full report was not found. CAG's own list of defence reports, checked on 25.12.2026, shows nothing later than 2017. The press brief is registered separately.",
       "applicability": "army_direct",
       "priority": 1,
       "rights_evidence_url": "https://cag.gov.in/en/page-copyright",
@@ -5019,18 +5019,23 @@
     },
     {
       "id": "mod-echs-2019-07",
-      "title": "MoD letter 25(01)/2018/WE/D(Res-I) (ECHS)",
-      "issuer": "Ministry of Defence",
+      "title": "Payment and re-imbursement of medical expenses under ECHS: processing of online bills by the Bill Processing Agency (powers)",
+      "issuer": "Ministry of Defence, Department of Ex-Servicemen Welfare",
       "category": "defence",
       "classification": "governing",
       "version": null,
       "issue_date": "2019-07-09",
       "effective_date": null,
-      "currency_status": "unverified",
-      "status": "not_located",
+      "currency_status": "latest_located",
+      "status": "discovered",
       "rights_status": "pending_document_specific_review",
-      "candidates": [],
-      "notes": "Cited in DFPDS 2026; no public copy found.",
+      "candidates": [
+        {
+          "url": "https://desw.gov.in/sites/default/files/DESW-WE-July-2019.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Powers to pay online medical bills: Director Regional Centre Rs 4 lakh, Dy MD Rs 8 lakh, MD ECHS Rs 15 lakh, Joint Secretary ESW Rs 40 lakh, Secretary ESW above that. Bills above Rs 15 lakh need MoD (Finance/Pension). DFPDS 2026 Schedule 24 note 7 (PDF p 63) keeps this letter in use 'as amended from time to time'; no amendment was found on DESW's list. Trap: the page prints the old, lower limits first, under 'For'. The file is a scan; the day, 9 July, is handwritten and agrees with DFPDS 2026. These are powers to pay bills, not to buy.",
       "applicability": "army_direct",
       "priority": 2,
       "reference_number": "25(01)/2018/WE/D(Res-I)",
@@ -5040,7 +5045,7 @@
           "id": "dfpds-2026"
         }
       ],
-      "effective_basis": "not_checked"
+      "effective_basis": "not_stated"
     },
     {
       "id": "dgads-manual-vol1b",
@@ -7241,10 +7246,48 @@
         {
           "type": "companion",
           "id": "dfpds-2026"
+        },
+        {
+          "type": "companion",
+          "id": "mod-echs-na-medicines-2022-03"
         }
       ],
       "effective_basis": "not_stated",
       "reference_number": "22D(01)/2016/US(WE)/D(Res)"
+    },
+    {
+      "id": "mod-echs-na-medicines-2022-03",
+      "title": "Re-imbursement of cost of Not Available (NA) medicines and consumables under ECHS",
+      "issuer": "Ministry of Defence, Department of Ex-Servicemen Welfare",
+      "category": "defence",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2022-03-25",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "discovered",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://desw.gov.in/sites/default/files/WE-25.03.2022.pdf",
+          "source_type": "issuer"
+        },
+        {
+          "url": "https://desw.gov.in/en/echs--circulars?page=5",
+          "source_type": "issuer_landing"
+        }
+      ],
+      "notes": "Limits for repaying a patient who buys a medicine that the polyclinic and the Authorised Local Chemist do not have: 30 days at a time, up to Rs 25,000, or Rs 75,000 in special conditions, or Rs 5 lakh for cancer medicine. A Non Availability Certificate from the polyclinic is needed. It replaces the letter of 30.01.2019. This is repayment to a patient, not a buying power. The file is a scan; the day, 25 March, is handwritten and agrees with DESW's list.",
+      "applicability": "army_direct",
+      "priority": 2,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "mod-echs-alc-drugs-2025-04"
+        }
+      ],
+      "effective_basis": "not_stated",
+      "reference_number": "22D(01)/2016/WE/D(Res-1)"
     },
     {
       "id": "mod-echs-hiring-2021-08",

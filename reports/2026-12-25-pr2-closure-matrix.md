@@ -197,3 +197,11 @@ Each finding was checked on its page before anything was changed. All were right
 | (own) | A page number could point into an older copy of a document. `conflicts.json` and `questions.json` now name the file by SHA-256, and the validator refuses them if a different file is relied on. Two negative tests | New |
 | (own) | `dpiit-ppp-mii-2024-07` said that no DPIIT copy was found, though one is held and relied on | Corrected |
 | (own) | Passages that mislead when quoted alone: 22 before, 87 now. The new ones were read by sub-agents, and a sample was checked | New, for check |
+
+## New files, batch 11
+
+| Finding | Correction | Status |
+|---|---|---|
+| (own) | `mod-echs-2019-07`, cited by DFPDS 2026, was recorded as not public. It is on the DESW website, and its file is now held | Corrected |
+| (own) | New: `mod-echs-na-medicines-2022-03`, limits for repaying patients who buy medicines themselves | New, for check |
+| (own) | CAG's list of defence reports shows nothing later than 2017, so `cag-army-28-2025` stays without a file | Open |

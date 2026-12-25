@@ -4,7 +4,7 @@ For independent review. Updated the same day after [independent assurance](https
 
 ## Result
 
-- The register has grown from 35 to **312 documents**. A PDF is held and checked by machine for **271** of them.
+- The register has grown from 35 to **313 documents**. A PDF is held and checked by machine for **273** of them.
 - **19 documents are proposed for human review**, and 6 more wait until a named point is settled. Another 8 large ones need a fuller review. See the [dossier](../registry/dossier.md). None is ready to admit: each still needs verified text, a rights decision and a registered human reviewer.
 - **Nothing is admitted.**
 - **[Coverage by buying question](../registry/readiness.md)** lists 32 topics with their main rules, recorded conflicts and gaps.
@@ -33,14 +33,14 @@ All figures are actual, produced by `python3 tools/summarise.py` from the regist
 
 | Measure | Count |
 |---|---:|
-| Documents registered | 312 (35 before) |
-| Documents with a PDF held | 271 |
+| Documents registered | 313 (35 before) |
+| Documents with a PDF held | 273 |
 | Documents without a PDF | 41 |
 | Candidate addresses registered, all tried | 327 |
-| Download attempts, including retries | 352 |
+| Download attempts, including retries | 354 |
 | Successful / failed attempts | 303 / 49 |
 | Addresses that never worked | 41 |
-| Different files held | 277 (12,633 pages) |
+| Different files held | 279 (12,635 pages) |
 | Files found identical at more than one address | 9 |
 | Proposed for review | 27 (19 page-checked, 8 large) |
 | On hold | 25 |
@@ -68,8 +68,8 @@ There is no estimate of how many relevant documents exist in total. MoD's lists 
 | Check | Result |
 |---|---|
 | `python3 -m unittest discover -s tests` | `Ran 68 tests ... OK` |
-| `python3 tools/validate_register.py` | `PASS: 312 discoveries; 352 candidate assessments; 0 admissions; 0 registered reviewers; 25 on hold; 86 open conflicts` |
-| Earlier assessment rows unchanged | Yes, checked against `main` (13 rows) and the last pushed commit (352 rows) |
+| `python3 tools/validate_register.py` | `PASS: 313 discoveries; 354 candidate assessments; 0 admissions; 0 registered reviewers; 25 on hold; 86 open conflicts` |
+| Earlier assessment rows unchanged | Yes, checked against `main` (13 rows) and the last pushed commit (352 rows, 2 added) |
 | Original files downloaded again | Every file that could be fetched has the same SHA-256 as before |
 
 Numbers and meaning-bearing words (not, except, shall, lakh and similar) in the PDF text were compared, in order, with a separate OCR reading. This is stricter than the first run, which ignored order. An unconfirmed item means "look", not "wrong".

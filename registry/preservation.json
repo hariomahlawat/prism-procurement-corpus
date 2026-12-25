@@ -3,8 +3,8 @@
  "date": "2026-12-25",
  "storage": "not yet designated. The bundles were handed to the project owner privately in the working session. Nothing was uploaded to GitHub, Hugging Face or any cloud drive.",
  "rule": "Bundles are for keeping, not for publication. The mod-use-only bundle may be used but never redistributed. Files in the rights-pending bundles still have undecided reuse rights.",
- "files": 277,
- "total_bytes": 663448054,
+ "files": 279,
+ "total_bytes": 664845633,
  "bundles": [
   {
    "bundle": "prism-mod-use-only-1.zip",
@@ -95,6 +95,11 @@
    "bundle": "prism-rights-pending-17.zip",
    "bytes": 1189101,
    "sha256": "aa830ec7c2cb95f0eda04bda2d2403fed39414d2d76836b1bcf653308e3bf2a9"
+  },
+  {
+   "bundle": "prism-rights-pending-18.zip",
+   "bytes": 1397915,
+   "sha256": "98f7062d371f3424ea116eaa0c41d2f8f18131a5024574b7ef89c9a2df93bf30"
   }
  ],
  "entries": [
@@ -2250,6 +2255,15 @@
    "rights_status": "pending_document_specific_review"
   },
   {
+   "document_id": "mod-echs-2019-07",
+   "sha256": "381c6f6d77d7c8eed93f8c36613b18f68037aeeb51da354cf73f8e000f563c62",
+   "bytes": 509285,
+   "pages": 1,
+   "file": "mod-echs-2019-07--381c6f6d77d7.pdf",
+   "bundle": "prism-rights-pending-18.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
    "document_id": "mod-echs-alc-drugs-2025-04",
    "sha256": "4f686102b8506398a6c6bf499b45cf39e0257f2408ee4ca6161324ca0656769d",
    "bytes": 5904719,
@@ -2265,6 +2279,15 @@
    "pages": 2,
    "file": "mod-echs-hiring-2021-08--2c28d075e10a.pdf",
    "bundle": "prism-rights-pending-14.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "mod-echs-na-medicines-2022-03",
+   "sha256": "4d06d5903f4bceb7bbdc154761d7f83287fbc6c3d304995807fdb50fff17abf2",
+   "bytes": 888294,
+   "pages": 1,
+   "file": "mod-echs-na-medicines-2022-03--4d06d5903f4b.pdf",
+   "bundle": "prism-rights-pending-18.zip",
    "rights_status": "pending_document_specific_review"
   },
   {

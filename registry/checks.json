@@ -2721,6 +2721,38 @@
    "checked_by": "automated",
    "checked_on": "2026-12-25",
    "scope": "Read in full; compared by word search with DPM, and with DFPDS Sub-Schedules 22.8 and 22.9 (PDF p 59)."
+  },
+  {
+   "document_id": "mod-echs-2019-07",
+   "sha256": "381c6f6d77d7c8eed93f8c36613b18f68037aeeb51da354cf73f8e000f563c62",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Read in full from unverified OCR."
+  },
+  {
+   "document_id": "mod-echs-2019-07",
+   "sha256": "381c6f6d77d7c8eed93f8c36613b18f68037aeeb51da354cf73f8e000f563c62",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Read in full from unverified OCR; compared with DFPDS 2026 Schedule 24 (PDF p 63) and the ECHS medicine letters."
+  },
+  {
+   "document_id": "mod-echs-na-medicines-2022-03",
+   "sha256": "4d06d5903f4bceb7bbdc154761d7f83287fbc6c3d304995807fdb50fff17abf2",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Read in full from unverified OCR."
+  },
+  {
+   "document_id": "mod-echs-na-medicines-2022-03",
+   "sha256": "4d06d5903f4bceb7bbdc154761d7f83287fbc6c3d304995807fdb50fff17abf2",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Read in full from unverified OCR; compared with DFPDS 2026 Schedule 24 (PDF p 63) and the ECHS medicine letters."
   }
  ]
 }
