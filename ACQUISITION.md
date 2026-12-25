@@ -36,3 +36,24 @@ No auto-promotion. A separate reviewer signs each decision. Unresolved records r
 HF paths: originals/<category>/<document_id>.pdf, derived/<document_id>/ (if independently verified), manifests/admitted.json. No staged candidate PDFs on GitHub. Source records and review evidence are kept under registry/. Every public release pins Git and HF commit IDs, checks manifest hashes against uploaded files and distinguishes active, transitional and historical versions. Archive superseded documents; never overwrite past revisions. No model training or generated advice is part of acquisition.
 
 Re-run discovery periodically for amendments and changing GeM conditions. Store only public material eligible for redistribution. Do not apply any single licensing label to the source corpus; source-specific terms govern.
+
+## 6. Register rules (schema version 2)
+
+- **Army first.** `applicability` says how a document reaches an Army case: `army_direct`, `army_via_mod`, `all_central_ministries_including_mod`, or a comparative value. Navy, Air Force, DRDO and other material is comparative only.
+- **History is kept.** `registry/assessment.json` is append-only. A retry adds a row; it never replaces an earlier success or failure.
+- **Links between documents** go in `relations` (`amends`, `amended_by`, `supersedes`, `superseded_by`, `companion`, `consolidates`, `consolidated_in`, `index_of`, `referenced_by`). A target must be a registered ID.
+- **Currency** is stated as evidence, not as a promise. `listed_no_later_amendment_found` means only that the issuer's list, on the date checked, showed nothing later.
+- **Rights.** `permission_required_from_publisher_source_link_only` blocks admission. Publish the link only.
+- The validator rejects an admission whose reviewer is automated or is the proposer, whose rights or currency are open, or whose hash or page count does not match a staged file.
+
+## 7. Scans and OCR
+
+- `tools/inspect_pdf.py` reports `page_origin`: digital, mixed or scanned. A scan that carries a text layer is still a scan, and that text is OCR.
+- `tools/ocr_scan.py` reads each page twice and lists the differences. Its output is marked UNVERIFIED and stays out of Git.
+- `tools/crosscheck_ocr.py` compares a digital text layer with a fresh OCR reading, for numbers and for words such as "not", "except" and "lakh". A difference means "look at the page", not "the document is wrong".
+- Never correct a source silently. Record the page, what the image shows and what the text says. If a word cannot be read, say so.
+- For financial tables, check the unit (rupees, lakh, crore, per cent, years), merged cells, tables that continue without a header, and multipliers stated only in notes.
+
+## 8. Release check
+
+`tools/release_manifest.py build` pins every register file to a Git commit with its SHA-256. `verify` checks a downloaded copy against that manifest and fails on any change.

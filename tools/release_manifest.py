@@ -1,0 +1,85 @@
+"""Build a release manifest pinned to a Git commit, and verify files against one.
+
+build:  python tools/release_manifest.py build --commit <40-hex> --previous <old.json> > release.json
+verify: python tools/release_manifest.py verify release.json --dir <downloaded copy> [--expect-commit <40-hex>]
+
+The manifest covers registry metadata and approved originals only. Reads committed bytes with
+`git show`, so uncommitted edits can never enter a release.
+"""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import re
+import subprocess
+import sys
+
+from validate_register import ROOT, RegisterError, need, validate
+
+FILES = {"registry/discovery.json": "manifests/discovery.json", "registry/assessment.json": "manifests/assessment.json",
+         "registry/admitted.json": "manifests/admitted.json", "registry/review_notes.md": "registry/review_notes.md"}
+COMMIT = re.compile(r"[0-9a-f]{40}")
+
+
+def committed(commit, path, root=ROOT):
+    done = subprocess.run(["git", "-C", str(root), "show", f"{commit}:{path}"], capture_output=True)
+    need(done.returncode == 0, f"{path} is not in commit {commit}")
+    return done.stdout
+
+
+def build(commit, previous=None, root=ROOT):
+    need(COMMIT.fullmatch(commit or ""), "full 40-character commit ID required")
+    blobs = {path: committed(commit, path, root) for path in FILES}
+    d, a, m = (json.loads(blobs[f"registry/{n}.json"]) for n in ("discovery", "assessment", "admitted"))
+    validate(d, a, m)
+    if previous:
+        check_history(previous, a)
+    return {"schema_version": 1, "source_commit": commit,
+            "files": [{"path": FILES[p], "source_path": p, "bytes": len(b), "sha256": hashlib.sha256(b).hexdigest()} for p, b in blobs.items()],
+            "originals": [{"path": x["publication_path"], "sha256": x["sha256"]} for x in m["documents"]],
+            "counts": {"discoveries": len(d["documents"]), "assessments": len(a["candidates"]), "admissions": len(m["documents"])}}
+
+
+def check_history(old_assessment, new_assessment):
+    """Every earlier attempt must still be present, unchanged and in order."""
+    old, new = old_assessment["candidates"], new_assessment["candidates"]
+    need(new[:len(old)] == old, "earlier assessment rows were removed, changed or reordered")
+
+
+def verify(manifest, folder, expect_commit=None):
+    need(isinstance(manifest, dict) and manifest.get("schema_version") == 1, "unsupported release manifest")
+    need(COMMIT.fullmatch(str(manifest.get("source_commit"))), "source_commit missing")
+    need(expect_commit is None or manifest["source_commit"] == expect_commit, "stale release: source_commit is not the expected commit")
+    entries = manifest.get("files", []) + manifest.get("originals", [])
+    need(manifest.get("files") and len({e["path"] for e in entries}) == len(entries), "file list empty or repeated")
+    base = Path(folder).resolve()
+    for e in entries:
+        target = (base / e["path"]).resolve()
+        need(target.is_relative_to(base), f"{e['path']}: path leaves the release folder")
+        need(target.is_file(), f"{e['path']}: missing")
+        need(hashlib.sha256(target.read_bytes()).hexdigest() == e["sha256"], f"{e['path']}: sha256 mismatch")
+    return len(entries)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = parser.add_subparsers(dest="command", required=True)
+    b = sub.add_parser("build")
+    b.add_argument("--commit", required=True)
+    b.add_argument("--previous", type=Path, help="previously released assessment.json")
+    v = sub.add_parser("verify")
+    v.add_argument("manifest", type=Path)
+    v.add_argument("--dir", type=Path, required=True)
+    v.add_argument("--expect-commit")
+    args = parser.parse_args()
+    try:
+        if args.command == "build":
+            print(json.dumps(build(args.commit, json.loads(args.previous.read_text()) if args.previous else None), indent=2))
+        else:
+            print(f"PASS: {verify(json.loads(args.manifest.read_text()), args.dir, args.expect_commit)} files match")
+    except RegisterError as e:
+        sys.exit(f"FAIL: {e}")
+
+
+if __name__ == "__main__":
+    main()

@@ -19,3 +19,28 @@ GeM training materials may contain copying restrictions; no logged-in training f
 
 ## Next checks
 Retry plausible official endpoints, verify the currently published versions and the amendment chains, inspect low-text and flagged pages, systematically validate tables and add reviewer sign-off before admission. Source-link-only records remain available even when rights do not permit mirroring.
+
+# Phase 1 acquisition run - 25 December 2026
+
+**Disposition:** still no admissions. An automated assessor did this work, so none of it counts as independent review. The section above is kept as first written; where this run found something different, the correction is stated here.
+
+## Changes to the earlier findings
+- DPM 2025 Volume I: the MoD original has been found at a new address (295 pages). It replaces the IIT Ropar copy as the best candidate.
+- GeM GTC v1.29 remains a mirror copy only.
+- DoE ALB OM: the page image was read again in full. The issuer's text layer does lose "not" on page 2. All three pages are scans, so the text layer is OCR.
+
+## Pages seen as images
+The full list, with what to look for on each page, is in `registry/dossier.md`. Other pages seen in this run:
+- DPM 2025 Vol. I pp 4, 106, 130, 226, 256, 271, 279. Pages 106, 226, 271 and 279 showed OCR misses, not faults in the text layer. Pages 4 and 130 have real omissions.
+- DPM 2025 Vol. II pp 40, 52, 133, 134, 165.
+- DFPDS 2026, all 44 Army schedule pages (PDF pp 20-63).
+- GFR consolidation pp 35, 43, 50, 125, 126, 139, 143. The text layer agrees with the image; on p 35 the rule itself is out of date.
+
+## Corrections to document identity
+- `doe-rule170-2017-07` is dated 25.07.2017; the DoE list says 26.07.2017.
+- `doe-rule144xi-exempt-2023-09` is a letter to State Governments. It grants no exemption, and has been retitled.
+- `cag-army-19-2015` is a one-page notice, not the report.
+- `doe-gem-automobiles-2021-08` and the Rule 171 OM are listed by DoE under other titles.
+
+## How OCR was used
+Scans were read twice with different settings. Where the two readings differ, the page is flagged. The combined text stays outside Git, is marked UNVERIFIED on every page, and has not been silently corrected. Two readings by one engine can agree and both be wrong, so agreement is not proof.
