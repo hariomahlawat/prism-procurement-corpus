@@ -67,7 +67,7 @@ There is no estimate of how many relevant documents exist in total. MoD's lists 
 
 | Check | Result |
 |---|---|
-| `python3 -m unittest discover -s tests` | `Ran 68 tests ... OK` |
+| `python3 -m unittest discover -s tests` | `Ran 76 tests ... OK` |
 | `python3 tools/validate_register.py` | `PASS: 313 discoveries; 354 candidate assessments; 0 admissions; 0 registered reviewers; 25 on hold; 86 open conflicts` |
 | Earlier assessment rows unchanged | Yes, checked against `main` (13 rows) and the last pushed commit (352 rows, 2 added) |
 | Original files downloaded again | Every file that could be fetched has the same SHA-256 as before |

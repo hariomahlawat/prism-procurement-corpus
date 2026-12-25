@@ -430,7 +430,7 @@
     }
    ],
    "what": "Quality weight up to 80 per cent.",
-   "use_instead": "For consultancy only. For non-consultancy show DPM Volume I p 272 and doe-ncs-2025 p 92; see the conflict qcbs-quality-weight.",
+   "use_instead": "The 80 per cent limit is for IT, consultancy, and refit or repair cases, as the same page says. It is not for other services. For non-consultancy services show DPM Volume I p 272 (not more than 30 per cent) and doe-ncs-2025 p 92; see the conflict qcbs-quality-weight.",
    "review": "text read"
   },
   {
@@ -442,7 +442,7 @@
     }
    ],
    "what": "Para 15.2.3(vi): outside members only on the technical committee.",
-   "use_instead": "Deleted by doe-project-management-amendment-2024 pp 1-2.",
+   "use_instead": "Deleted by doe-project-management-amendment-2024 pp 1-2. But DPM Volume I p 129, sub-para (ae), still says the expert and finance members must be persons not working under the Competent Authority. So a defence buyer must follow that bar in consultancy cases. DPM Volume I p 272 does not apply it to non-consultancy cases that use a Technical Committee.",
    "review": "text read"
   },
   {
@@ -466,7 +466,7 @@
     }
    ],
    "what": "Para 2 cites paragraph numbers of the 2017 manuals.",
-   "use_instead": "Goods Manual 2024 p 160 for the current paragraph.",
+   "use_instead": "For the current paragraphs: Goods Manual 2024 p 160, doe-consultancy-2025 p 119 and doe-ncs-2025 p 124.",
    "review": "text read"
   },
   {
@@ -478,7 +478,7 @@
     }
    ],
    "what": "The left column prints the old Rule 310 and the old Appendix 7 (pp 1-5).",
-   "use_instead": "Quote only the right column and Appendices 7A and 7B (pp 6-13).",
+   "use_instead": "Quote only the right column and Appendices 7A and 7B (pp 6-13). Exception on p 11, para 9: for land of central public sector enterprises the earlier GFR 2017 provisions continue until the Department of Public Enterprises frames a policy. Enterprises under the Ministry of Steel follow that Ministry.",
    "review": "text read"
   },
   {
@@ -538,7 +538,7 @@
     }
    ],
    "what": "Monthly submission by e-mail and paper in the old format (pp 1-5).",
-   "use_instead": "doe-gte-consolidated-2021-08, PDF p 1",
+   "use_instead": "cabsec-gte-portal-2022-05, PDF p 3: from 05.05.2022 proposals go only through the GTE portal, not on paper. For the conditions still in force see doe-gte-consolidated-2021-08, PDF p 1, para 3.4.",
    "review": "text read"
   },
   {
@@ -549,8 +549,8 @@
      "pdf_page": 1
     }
    ],
-   "what": "Submission by e-mail with attested pages, and the bar on individual offices applying (paras 3.1 to 3.3). Agencies now file online (also pp 6-8). The conditions in para 3.4 are not replaced.",
-   "use_instead": "cabsec-gte-portal-2022-05, PDF p 3",
+   "what": "Submission by e-mail with attested pages (paras 3.1 to 3.3). Proposals now go through the online portal. The approval of the Ministry's Secretary is still needed, and the conditions in para 3.4 are not replaced.",
+   "use_instead": "cabsec-gte-portal-2022-05, PDF p 3. An agency may file online, but only to its own Ministry. The Ministry must still certify its Secretary's approval before the proposal goes further (pp 6-7). The Cabinet Secretariat decides (p 8).",
    "review": "text read"
   },
   {
@@ -561,8 +561,8 @@
      "pdf_page": 106
     }
    ],
-   "what": "Para 4.3.2-4(e) and Annexure 31: 120 drugs, and the earlier device list (see doe-gte-medical-devices-2025-02 p 1).",
-   "use_instead": "doe-gte-drugs-2024-08, PDF p 1",
+   "what": "Para 4.3.2-4(e) and Annexure 31: 120 drugs, and the earlier device list (see doe-gte-medical-devices-2025-02 p 1). The drug list was raised to 127 on 09.08.2024, and one vaccine was added on 15.01.2025.",
+   "use_instead": "doe-gte-drugs-2025-01, PDF p 1, read with the list of 127 drugs in doe-gte-drugs-2024-08, PDF p 1. That makes 128 drugs, until 31.03.2027.",
    "review": "text read"
   },
   {
@@ -609,8 +609,8 @@
      "pdf_page": 1
     }
    ],
-   "what": "It quotes the 2017 manual, under which notice was due as soon as possible. The 2024 manual says not later than 14 days.",
-   "use_instead": "doe-goods-2024, PDF p 221",
+   "what": "It quotes the 2017 manual, under which notice was due as soon as possible. The 2024 Goods Manual asks for notice within a reasonable time and gives 14 days as an example. The DPM makes 14 days a firm limit.",
+   "use_instead": "dpm-2025-vol1, PDF p 161, para 6.20.2, for defence contracts: at once, and in any case not later than 14 days. For the Goods Manual see doe-goods-2024, PDF p 221.",
    "review": "text read"
   },
   {
@@ -621,8 +621,8 @@
      "pdf_page": 2
     }
    ],
-   "what": "The attached Make in India order of 2017 (pp 2-7). The covering instruction on p 1 is not shown as withdrawn. The 2024 order is outside this group; its page was not compared here.",
-   "use_instead": "dpiit-ppp-mii-2024-07, PDF p 1",
+   "what": "The attached Make in India order of 2017 (pp 2-7) is replaced. The covering instruction on p 1 is not shown as withdrawn.",
+   "use_instead": "dpiit-ppp-mii-2024-07, PDF p 1. Its debarment paragraphs 9(g) to 9(i) are on pp 6-7.",
    "review": "text read"
   },
   {
@@ -633,8 +633,8 @@
      "pdf_page": 1
     }
    ],
-   "what": "It amends the 2017 goods manual. The same rule is carried into the 2024 manual.",
-   "use_instead": "doe-goods-2024, PDF p 200",
+   "what": "It amends the 2017 goods manual and the 2019 works manual. The rule, that the case goes to a fresh tender when the lowest bidder withdraws, is carried into the present manuals.",
+   "use_instead": "doe-goods-2024, PDF p 200; doe-works-2025, PDF p 160; doe-consultancy-2025, PDF p 155. For non-consultancy services see doe-ncs-2025, PDF pp 139-140, para 7.2.6-3: a fresh tender is also the rule, but may not be necessary when several bidders share the lowest price.",
    "review": "text read"
   },
   {
@@ -682,7 +682,7 @@
     }
    ],
    "what": "GeM limits of Rs 25,000 and Rs 5 lakh in Rule 149, now Rs 50,000 and Rs 10 lakh (pp 3-4).",
-   "use_instead": "doe-gfr-amend-2024-07, PDF p 3",
+   "use_instead": "doe-gfr-amend-2024-07, PDF p 3. Scientific departments named by order have higher limits: direct purchase up to Rs 1 lakh, and comparison on GeM above Rs 1 lakh and up to Rs 10 lakh (gfr-2017-consolidated-2026-01, PDF p 34, footnotes 5 and 7). The list names DRDO, not the Army.",
    "review": "text read"
   },
   {
@@ -694,7 +694,7 @@
     }
    ],
    "what": "Purchase committee band of Rs 25,000 to Rs 2.5 lakh in Rule 155, now Rs 50,000 to Rs 5 lakh (pp 4-5).",
-   "use_instead": "doe-gfr-amend-2024-07, PDF p 4",
+   "use_instead": "doe-gfr-amend-2024-07, PDF p 4. For scientific departments named by order the band is above Rs 2 lakh and up to Rs 25 lakh, for research equipment and consumables only (gfr-2017-consolidated-2026-01, PDF p 36; doe-scientific-2025-06, PDF p 3). The order names DRDO, not the Army.",
    "review": "text read"
   },
   {
@@ -706,7 +706,7 @@
     }
    ],
    "what": "Every manpower or services bidder must hold a labour licence.",
-   "use_instead": "OSH Code section 45 (osh-code-2020 p39) and Central Rules rule 90(4) (osh-central-rules-2026 p200): no licence is needed up to 49 contract workers. The same passage is in dpm-2025-vol2 p66 and doe-ncs-2025 pp 56 and 170.",
+   "use_instead": "OSH Code section 45(1) (osh-code-2020 p39) and Central Rules rule 90(4) (osh-central-rules-2026 p200). No licence is needed up to 49 contract workers. But for a manpower supplier the count is the contractor's own total, on any day of the last 12 months, not only the workers at your unit. So a contractor who sends you 10 guards may still need a licence if it employs 50 or more in all. Ask each bidder for its total. The licence part does not apply to an establishment where only casual or intermittent work is done (p40). Using a contractor who needs a licence and has none breaks section 54 (p42). The same passage is in dpm-2025-vol2 p66 and doe-ncs-2025 pp 56 and 170. For private security agencies, p170 also asks for the licence under the private security agencies law.",
    "review": "text read"
   },
   {
@@ -715,10 +715,14 @@
     {
      "document_id": "dpm-2025-vol2",
      "pdf_page": 65
+    },
+    {
+     "document_id": "dpm-2025-vol2",
+     "pdf_page": 66
     }
    ],
    "what": "Bidder must show Service Tax registration.",
-   "use_instead": "GST registration, as DPM Vol I p269 says. The same outdated words are in doe-ncs-2025 p56.",
+   "use_instead": "GST registration, as DPM Vol I p269 says. The same outdated words are on the next page (p66) and in doe-ncs-2025 p56.",
    "review": "text read"
   },
   {
@@ -778,7 +782,7 @@
     }
    ],
    "what": "Integrity pact form: bidder declares transgressions in the three years before signing.",
-   "use_instead": "cvc-ip-sop-2023-06 p3 para 2.2: three years counted from bid submission, plus older cases still pending.",
+   "use_instead": "cvc-ip-sop-2023-06 p3, in the unnumbered list just above para 2.2: three years counted from bid submission, plus older cases still pending.",
    "review": "text read"
   },
   {
@@ -922,7 +926,7 @@
     }
    ],
    "what": "Sub-paras (aa) and (ab): bidding limited to Class-I, or Class-I and II, whatever the value.",
-   "use_instead": "Next page, PDF p 38, sub-para (af): estimates below Rs 5 lakh are exempt.",
+   "use_instead": "Next page, PDF p 38, sub-para (af): estimates below Rs 5 lakh are exempt. For scientific equipment and consumables bought by scientific and research institutes the limit is Rs 50 lakh (dpiit-ppp-mii-2025-07, PDF p 1).",
    "review": "text read"
   },
   {
@@ -934,7 +938,7 @@
     }
    ],
    "what": "Appendix C, para 4: payment to an MSE within 45 days after the supplies.",
-   "use_instead": "msmed-act-2006 p 9, section 15: time runs from acceptance or deemed acceptance; an agreed period may not exceed 45 days.",
+   "use_instead": "msmed-act-2006 p 9, section 15: pay by the date agreed in writing. That period may not be more than 45 days from acceptance or deemed acceptance. If there is no written agreement, payment is due before the day that follows 15 days from acceptance (p 3, section 2(b)). If no written objection is made within 15 days of delivery, the day of delivery counts as acceptance (p 3).",
    "review": "text read"
   },
   {
@@ -946,7 +950,7 @@
     }
    ],
    "what": "Para 5.13.7: bid security exemption for firms with Udyam registration. Read alone it takes in traders and medium firms.",
-   "use_instead": "mse-faq-2022-03 pp 4 and 8 and msme-traders-2021-07 p 1: traders get no procurement benefits; the policy covers micro and small firms only.",
+   "use_instead": "mse-faq-2022-03 pp 4 and 8 and msme-traders-2021-07 p 1: the policy for micro and small enterprises does not cover traders, and it covers micro and small firms only. So Udyam registration alone does not exempt a trader or a medium firm. Such a firm may still be exempt on another ground in the same para: as a startup recognised by DPIIT, or as a firm registered with a Central Purchase Organisation for the same item or service.",
    "review": "text read"
   },
   {
@@ -957,7 +961,7 @@
      "pdf_page": 3
     }
    ],
-   "what": "Compulsory TReDS payment and the new recovery provisions read as present law.",
+   "what": "Compulsory TReDS payment for central public sector enterprises (p 3) and the new recovery provisions (p 4) read as present law. Other buyers are covered by the TReDS rule only if they are notified.",
    "use_instead": "PDF p 1, section 1(2): in force only from a date to be notified. No such notification was in the documents held.",
    "review": "text read"
   },
@@ -1065,7 +1069,7 @@
      "pdf_page": 49
     }
    ],
-   "what": "Same Rs 100 crore limit.",
+   "what": "Startup turnover limit of Rs 100 crore. The limit is now Rs 200 crore, and Rs 300 crore for a deep tech startup.",
    "use_instead": "startup-definition-2026-02, PDF p 6",
    "review": "text read"
   },
@@ -1077,7 +1081,7 @@
      "pdf_page": 48
     }
    ],
-   "what": "Same Rs 100 crore limit.",
+   "what": "Startup turnover limit of Rs 100 crore. The limit is now Rs 200 crore, and Rs 300 crore for a deep tech startup.",
    "use_instead": "startup-definition-2026-02, PDF p 6",
    "review": "text read"
   },
@@ -1089,8 +1093,8 @@
      "pdf_page": 62
     }
    ],
-   "what": "Para 1.11.6 (PDF pp 62-65) describes the 2019 steel policy, extended to November 2024. Among the changes: the Rs 5 lakh test is now per contract, not per year, and most basic steel must be melted and poured in India.",
-   "use_instead": "steel-dmisp-policy-2025-12, PDF p 32",
+   "what": "Para 1.11.6 (PDF pp 62-65) describes the 2019 steel policy, extended to November 2024. Among the changes: the Rs 5 lakh test is now on the total value in a contract, on itemized basis, not on the year's purchases, and most basic steel must be melted and poured in India.",
+   "use_instead": "steel-dmisp-policy-2025-12, PDF p 35, para 5.6 (Rs 5 lakh test) and Appendix A, PDF pp 37-39 (which items must be melted and poured in India). Read it with steel-dmisp-amend-2026-10, PDF p 2, which moved tubes, pipes and fittings (HS 7304 to 7307) to the melt-and-pour condition.",
    "review": "text read"
   },
   {
@@ -1113,7 +1117,7 @@
      "pdf_page": 2
     }
    ],
-   "what": "It adopts the thresholds, margin and preference method of the Make in India Order of 04.06.2020; that Order was revised, last on 19.07.2024. The item list itself stands.",
+   "what": "It adopts the thresholds, margin and preference method of the Make in India Order of 04.06.2020. Two later issues of that Order exist, dated 16.09.2020 (dpiit-ppp-mii-2020-09) and 19.07.2024. The item list itself stands.",
    "use_instead": "dpiit-ppp-mii-2024-07, PDF p 1",
    "review": "text read"
   },
@@ -1126,7 +1130,7 @@
     }
    ],
    "what": "It quotes the 2017 goods manual and the 2017 Make in India Order. The principle stands in para 10(b) of the present Order.",
-   "use_instead": "dpiit-ppp-mii-2024-07, PDF p 7",
+   "use_instead": "dpiit-ppp-mii-2024-07, PDF p 7. In the present goods manual see doe-goods-2024, PDF pp 120 and 146.",
    "review": "text read"
   },
   {
@@ -1138,7 +1142,7 @@
     }
    ],
    "what": "Sub-Schedule 19.1 gives seminar powers with IFA of Rs 50 lakh to Rs 100 crore to senior officers.",
-   "use_instead": "Note 5 on the same page: these powers follow doe-conferences-2018-05. Under it an event above Rs 40 lakh goes to the Department of Expenditure (pp 1-2).",
+   "use_instead": "Note 5 on the same page: these powers follow doe-conferences-2018-05. Under it an event above Rs 40 lakh goes to the Department of Expenditure (pp 1-2). An event with foreign delegates needs the approval of the Minister in charge whatever it costs, even below Rs 40 lakh, and political and security clearance where required (p 1).",
    "review": "text read"
   },
   {
@@ -1150,7 +1154,7 @@
     }
    ],
    "what": "Bidders give a declaration in place of bid security, and performance security is 3 per cent.",
-   "use_instead": "These are the 2020 relief terms as filled-in defaults. Decide them afresh: GFR Rules 170 and 171, gfr-2017-consolidated-2026-01 p 42. A declaration is still allowed, but as a choice.",
+   "use_instead": "These are the 2020 relief terms as filled-in defaults. Decide them afresh: GFR Rules 170 and 171, gfr-2017-consolidated-2026-01 p 42. For defence, a declaration may be taken only in exceptional cases, with CFA approval, in consultation with the IFA where required (dpm-2025-vol1 p 102, para 5.13.9).",
    "review": "text read"
   }
  ]

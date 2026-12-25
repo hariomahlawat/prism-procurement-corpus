@@ -51,7 +51,7 @@ The list is itself incomplete. Three OMs for scientific ministries (F.20/42/2021
 - **GFR 2017 changes without a footnote.** 17 places where the consolidation differs from the original without explanation are in [this list](evidence/gfr-2017-unmarked-changes-2026-12-25.json). Rules 158 and 206 matter most.
 - **BIS product orders** for bullet resistant jackets, pouches and tactical boots contain no defence exemption. Whether Army purchases are exempt by another order was not established.
 - **Files left out for a marking.** Two files found on public sites hold a page headed "Confidential": an old collection of CVC circulars, and a Standing Committee report whose minutes carry the word. They were not kept or registered. The owner can reverse this for the report, which Parliament published.
-- **Misleading passages.** 22 passages in the manuals and rules would give a wrong answer if quoted alone: replaced text, sample forms, printing errors and powers that exclude the Army. See [`misleading-passages-2026-12-25.json`](evidence/misleading-passages-2026-12-25.json).
+- **Misleading passages.** 87 passages in the manuals and rules would give a wrong answer if quoted alone: replaced text, sample forms, printing errors and powers that exclude the Army. See [`misleading-passages-2026-12-25.json`](evidence/misleading-passages-2026-12-25.json).
 - **Labour codes.** In force from 21.11.2025. A works form in DPM Volume II (PDF p 200) still names the Payment of Wages Act, which they replaced.
 
 ## 3. Reuse rights not settled

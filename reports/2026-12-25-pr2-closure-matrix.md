@@ -205,3 +205,20 @@ Each finding was checked on its page before anything was changed. All were right
 | (own) | `mod-echs-2019-07`, cited by DFPDS 2026, was recorded as not public. It is on the DESW website, and its file is now held | Corrected |
 | (own) | New: `mod-echs-na-medicines-2022-03`, limits for repaying patients who buy medicines themselves | New, for check |
 | (own) | CAG's list of defence reports shows nothing later than 2017, so `cag-army-28-2025` stays without a file | Open |
+
+## Private storage and corrections, batch 12
+
+Answers the recheck at `f0a307a`. Each correction was compared with its page by a sub-agent. The assessor read all the new text and compared the high-severity items with their pages. No person has checked them.
+
+| Finding | Correction | Status |
+|---|---|---|
+| F-1, high | `conflicts.md` and each DPM referral say what a buyer may do once a conflict is referred (DPM Vol. I, p 27) | Closed by the independent check |
+| F-2 to F-7, high | Allied firms, land border exemptions, scope of QCBS, global tender route, imported goods and the 50-worker limit corrected in notes, conflicts and passages | Closed, for recheck |
+| F-8 | Three missing orders are held and now linked. The fourth was a misread date and is corrected, with a reason. A full search also found two CVC circulars held, cited in eight places. 69 cited orders are still not found. The startup order "of 29.09.2016" stays missing until a person confirms the misprint | Closed, for recheck |
+| F-9 | `single-seller-on-gem` leaves the point open | Closed, for recheck |
+| F-10 | Both corrupted notes rewritten. All 313 notes were searched for the same fault; two had a doubled full stop | Closed, for recheck |
+| F-11, F-12 | The history check refuses a conflict, a conflict's source or a cited order that vanishes without a reason. The validator refuses `discovered` for a held file | Closed by the independent check |
+| Annex | 42 notes, 40 conflicts and 26 passages corrected. None was rejected | Closed, for recheck |
+| S-1, high | The dataset is the private master store. The release tool refuses it as a destination, with a test | Closed by the independent check |
+| (own) | 152 files stored privately and read back. `storage.json` records each publisher's policy | Closed by the independent check |
+| (own) | The working page reader mixed up scans when agents ran in parallel, and opened a mirror copy of three orders. Fixed. Scanned pages were read again, and three new page numbers for the 2024 Make in India order were put right before publication | New, for check |
