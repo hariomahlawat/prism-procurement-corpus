@@ -713,6 +713,7 @@
      "text not verified by a person",
      "on hold: The date written beside the signature on p 2 appears to read 08/6/26, while the OM is typed 08.05.2026. Confirm the issue date with DoE.",
      "start date to be confirmed by a person",
+     "open conflict: debarment-text-in-dpm",
      "no independent human review"
     ]
    }
@@ -833,6 +834,7 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
+     "open conflict: gem-availability-report-exception",
      "no independent human review"
     ]
    }
@@ -985,6 +987,7 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
+     "open conflict: mii-order-version-in-goods-manual",
      "amendments not yet admitted or marked: doe-alb-2026-11, doe-gfr151-2026-05",
      "no independent human review"
     ]
@@ -1293,6 +1296,7 @@
      "text not verified by a person",
      "on hold: Body and worked example can lead to different quantities, and both parent orders have since been amended. Needs a finance ruling.",
      "start date to be confirmed by a person",
+     "open conflict: mse-and-mii-quantity",
      "no independent human review"
     ]
    }
@@ -1445,6 +1449,7 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
+     "open conflict: performance-security-rate",
      "no independent human review"
     ]
    }
@@ -1907,6 +1912,8 @@
      "no approved rights and personal-details review for this file",
      "held from a mirror, not the issuer",
      "text not verified by a person",
+     "open conflict: mii-order-version-in-dpm",
+     "open conflict: mii-order-version-in-goods-manual",
      "amendments not yet admitted or marked: dpiit-ppp-mii-2025-07",
      "no independent human review"
     ]
@@ -2055,6 +2062,10 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "currency unverified",
+     "open conflict: debarment-text-in-dpm",
+     "open conflict: gem-availability-report-exception",
+     "open conflict: mii-order-version-in-dpm",
+     "open conflict: performance-security-rate",
      "no independent human review"
     ]
    }
@@ -2085,6 +2096,7 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "currency unverified",
+     "open conflict: mii-order-version-in-dpm",
      "no independent human review"
     ]
    }
@@ -2296,6 +2308,7 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "start date to be confirmed by a person",
+     "open conflict: performance-security-rate",
      "amendments not yet admitted or marked: doe-gfr-rule310-2026-05, doe-gfr151-2026-05",
      "no independent human review"
     ]

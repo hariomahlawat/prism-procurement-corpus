@@ -190,6 +190,32 @@ def validate_citations(citations, by_id):
     return missing
 
 
+def validate_questions(questions, by_id, attempts, conflicts, people):
+    """Test questions with cited answers. An answer counts as agreed only when a registered reviewer has agreed it."""
+    pages = {a["document_id"]: a["pdf_pages"] for a in attempts if a["status"] == "staged"}
+    cited = [(f"conflict {c['id']}", p) for c in (conflicts or {}).get("conflicts", []) for p in c["positions"]]
+    rows, seen = records_of(questions, "questions", "questions", {1}), set()
+    for q in rows:
+        where = f"question {q.get('id')!r}"
+        need(isinstance(q.get("id"), str) and q["id"] not in seen, f"{where}: missing or repeated id")
+        seen.add(q["id"])
+        need(q.get("question") and q.get("draft_answer") and q.get("must") and q.get("sources"), f"{where}: question, answer, 'must' points and sources required")
+        need(all(p.get("document_id") in by_id for p in q["sources"]), f"{where}: unregistered source")
+        cited += [(where, p) for p in q["sources"]]
+        used = {p["document_id"] for p in q["sources"]}
+        for c in (conflicts or {}).get("conflicts", []):
+            both = len(used & {p["document_id"] for p in c["positions"]}) > 1
+            need(c["status"] != "open" or not both or c["id"] in q.get("conflicts", []), f"{where}: relies on both sides of open conflict {c['id']!r} without naming it")
+        need(set(q.get("conflicts", [])) <= {c["id"] for c in (conflicts or {}).get("conflicts", [])}, f"{where}: unknown conflict")
+        need(q.get("status") in {"draft", "agreed"}, f"{where}: status")
+        if q["status"] == "agreed":
+            need(same_name(q.get("agreed_by")) in people, f"{where}: agreed by someone who is not a registered reviewer")
+            full_date(q.get("agreed_on"), where)
+    for where, p in cited:
+        n, last = p.get("pdf_page"), pages.get(p["document_id"])
+        need(type(n) is int and n > 0 and (last is None or n <= last), f"{where}: page {n!r} is not in {p['document_id']}")
+
+
 def validate_discovery(discovery, today=None):
     records = records_of(discovery, "documents", "discovery", {1, 2})
     by_id = {}
@@ -331,7 +357,7 @@ def validate_admitted(admitted, by_id, attempts, people, rights, today, conflict
     need(seen == {i for i, d in by_id.items() if d["status"] == "admitted"}, "Admission manifest and register disagree")
 
 
-def validate(discovery, assessment, admitted, reviewers=None, rights_review=None, conflicts=None, citations=None, today=None):
+def validate(discovery, assessment, admitted, reviewers=None, rights_review=None, conflicts=None, citations=None, questions=None, today=None):
     """Any register left out blocks admission; it never relaxes a check."""
     today = today or datetime.datetime.now(datetime.timezone.utc).date()
     by_id = validate_discovery(discovery, today)
@@ -340,6 +366,8 @@ def validate(discovery, assessment, admitted, reviewers=None, rights_review=None
     rights = validate_rights_review(rights_review or {"schema_version": 1, "documents": []}, by_id, people)
     open_conflicts = validate_conflicts(conflicts, by_id, people) if conflicts is not None else None
     missing = validate_citations(citations, by_id) if citations is not None else None
+    if questions is not None:
+        validate_questions(questions, by_id, attempts, conflicts, people)
     validate_admitted(admitted, by_id, attempts, people, rights, today, open_conflicts, missing)
 
 
@@ -354,7 +382,7 @@ def load(name, root=ROOT):
         raise RegisterError(f"{name}: unreadable manifest ({e})") from None
 
 
-REGISTERS = ("discovery", "assessment", "admitted", "reviewers", "rights_review", "conflicts", "citations")
+REGISTERS = ("discovery", "assessment", "admitted", "reviewers", "rights_review", "conflicts", "citations", "questions")
 
 
 def main():
@@ -367,7 +395,8 @@ def main():
     print(f"PASS: {len(documents)} discoveries; {len(r['assessment']['candidates'])} candidate assessments; {len(r['admitted']['documents'])} admissions; "
           f"{len(r['reviewers']['reviewers'])} registered reviewers; {sum('hold' in d for d in documents)} on hold; "
           f"{sum(c['status'] == 'open' for c in r['conflicts']['conflicts'])} open conflicts; "
-          f"{sum(c['status'] == 'missing' for c in r['citations']['citations'])} cited orders missing")
+          f"{sum(c['status'] == 'missing' for c in r['citations']['citations'])} cited orders missing; "
+          f"{sum(q['status'] == 'agreed' for q in r['questions']['questions'])} of {len(r['questions']['questions'])} test questions agreed")
 
 
 if __name__ == "__main__":

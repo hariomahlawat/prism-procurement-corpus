@@ -463,6 +463,36 @@ class PowerSchedules(unittest.TestCase):
         self.assertEqual(rows[0]["units"]["without_ifa"], "unparsed")
 
 
+class Questions(unittest.TestCase):
+    def check(self, **change):
+        parts = registers()
+        linked(parts[0], kind="companion")
+        side = lambda i, page=1: {"document_id": i, "pdf_page": page, "says": "x"}
+        parts[5]["conflicts"].append({"id": "rate", "question": "Which?", "refer_to": "MoD", "status": "open", "positions": [side("doc-a"), side("doc-b")]})
+        q = {"id": "q1", "question": "?", "draft_answer": "a", "must": ["b"], "sources": [side("doc-a")], "status": "draft", **change}
+        validate_register.validate_questions({"schema_version": 1, "questions": [q]}, {d["id"]: d for d in parts[0]["documents"]},
+                                             parts[1]["candidates"], parts[5], validate_register.validate_reviewers(parts[3]))
+
+    def test_draft_with_a_real_page_is_accepted(self):
+        self.check()
+        self.check(sources=[{"document_id": "doc-a", "pdf_page": 1}, {"document_id": "doc-b", "pdf_page": 1}], conflicts=["rate"])
+
+    def test_defects_are_refused(self):
+        for reason, change in (("page 4 is not in", {"sources": [{"document_id": "doc-a", "pdf_page": 4}]}),
+                               ("unregistered source", {"sources": [{"document_id": "nope", "pdf_page": 1}]}),
+                               ("without naming it", {"sources": [{"document_id": "doc-a", "pdf_page": 1}, {"document_id": "doc-b", "pdf_page": 1}]}),
+                               ("unknown conflict", {"conflicts": ["other"]}),
+                               ("not a registered reviewer", {"status": "agreed", "agreed_by": "Claude", "agreed_on": "2026-02-01"}),
+                               ("required", {"must": []})):
+            with self.subTest(reason), self.assertRaisesRegex(RegisterError, reason):
+                self.check(**change)
+
+    def test_single_tender_rule_stays_beside_the_power_tables(self):
+        evidence = json.loads((ROOT / "registry/evidence/dfpds-2026-army-extraction.json").read_text())
+        self.assertIn("50 per cent", next(r["rule"] for r in evidence["general_rules"] if r["reference"] == "para 3.8"))
+        self.assertIn("SINGLE TENDER", evidence["read_before_using_a_row"][0])
+
+
 class Readiness(unittest.TestCase):
     def blockers(self, change=lambda *parts: None):
         parts = registers()

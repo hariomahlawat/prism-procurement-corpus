@@ -63,7 +63,7 @@ def assess(d, files, rights, conflicts, missing, by_id):
 
 
 def inventory(registers):
-    discovery, assessment, admitted, _, review, conflicts, citations = registers
+    discovery, assessment, admitted, _, review, conflicts, citations = registers[:7]
     by_id = {d["id"]: d for d in discovery["documents"]}
     files, open_conflicts, missing = collections.defaultdict(list), collections.defaultdict(set), collections.defaultdict(list)
     for c in assessment["candidates"]:

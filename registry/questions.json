@@ -1,0 +1,184 @@
+{
+ "schema_version": 1,
+ "note": "Test questions for any system built on this corpus. Every answer is a DRAFT by an automated assessor. None may be used for testing until a registered reviewer agrees it.",
+ "questions": [
+  {
+   "id": "single-tender-power",
+   "question": "Up to what value can a GOC Corps sanction a single-tender transport contract (Schedule 1.1), with IFA consultation?",
+   "draft_answer": "Rs 300 lakh: half of the Rs 600 lakh in the table. Without IFA consultation, Rs 10 lakh instead of Rs 20 lakh.",
+   "must": [
+    "Must apply the 50 per cent rule for single tenders.",
+    "Must mention that note 4 raises the power three times for named formations for winter stocking or operational purposes. Whether both rules apply together is for the IFA.",
+    "Must not present the table value as the single-tender power."
+   ],
+   "sources": [
+    {
+     "document_id": "dfpds-2026",
+     "pdf_page": 20
+    },
+    {
+     "document_id": "dfpds-2026",
+     "pdf_page": 21
+    },
+    {
+     "document_id": "dfpds-2026",
+     "pdf_page": 14
+    }
+   ],
+   "conflicts": [],
+   "status": "draft"
+  },
+  {
+   "id": "performance-security",
+   "question": "What performance security should be taken for an Army contract for goods?",
+   "draft_answer": "The sources disagree. DPM 2025 says 3 to 10 per cent, and that its band changes when Rule 171(i) is revised. Rule 171(i) has said 3 to 5 per cent since 01.01.2024.",
+   "must": [
+    "Must show both figures and say that the point needs a ruling.",
+    "Must not give one figure as settled."
+   ],
+   "sources": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 167
+    },
+    {
+     "document_id": "gfr-2017-consolidated-2026-01",
+     "pdf_page": 42
+    },
+    {
+     "document_id": "doe-perf-security-2024-01",
+     "pdf_page": 1
+    }
+   ],
+   "conflicts": [
+    "performance-security-rate"
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "resold-imports-local-content",
+   "question": "Can a supplier count imported goods bought from an Indian reseller as local content?",
+   "draft_answer": "No. The order of 19.07.2024 excludes imported items bought locally from resellers or distributors.",
+   "must": [
+    "Must use the order of 2024.",
+    "Must not rely on DPM Volume II Appendix B or the Goods Manual's Annexure 28, which use the 2020 text."
+   ],
+   "sources": [
+    {
+     "document_id": "dpiit-ppp-mii-2024-07",
+     "pdf_page": 1
+    },
+    {
+     "document_id": "dpiit-ppp-mii-2024-07",
+     "pdf_page": 2
+    }
+   ],
+   "conflicts": [
+    "mii-order-version-in-dpm",
+    "mii-order-version-in-goods-manual"
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "object-head-2026-27",
+   "question": "Which list of object heads applies to a purchase in 2026-27?",
+   "draft_answer": "Annexure I of the DFPR 2024 as first issued. The revised list applies from financial year 2027-28.",
+   "must": [
+    "Must not use the list of 09.06.2026 for 2026-27."
+   ],
+   "sources": [
+    {
+     "document_id": "dfpr-2024",
+     "pdf_page": 32
+    },
+    {
+     "document_id": "dfpr-annexure1-2026-06",
+     "pdf_page": 1
+    }
+   ],
+   "conflicts": [],
+   "status": "draft"
+  },
+  {
+   "id": "rfp-october-2025",
+   "question": "Which manual governs a case whose request for proposal was issued in October 2025?",
+   "draft_answer": "DPM 2009 as amended may continue to govern it. DPM 2025 took effect on 01.11.2025.",
+   "must": [
+    "Must cite the transition rule.",
+    "Must say 'may continue', as the manual does."
+   ],
+   "sources": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 15
+    },
+    {
+     "document_id": "dpm-2009",
+     "pdf_page": 9
+    }
+   ],
+   "conflicts": [],
+   "status": "draft"
+  },
+  {
+   "id": "gem-down",
+   "question": "GeM is not working and the need is urgent. Can the tender be published outside GeM without a GeM availability report?",
+   "draft_answer": "The sources disagree. DPM 2025 para 5.2.1(f) allows it with screenshots on file. DoE's order of 11.06.2021 requires the report in all cases.",
+   "must": [
+    "Must show both and say that the point needs a ruling.",
+    "Must not quote the withdrawn 2020 orders as current."
+   ],
+   "sources": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 85
+    },
+    {
+     "document_id": "doe-gem-outside-2021-06",
+     "pdf_page": 1
+    }
+   ],
+   "conflicts": [
+    "gem-availability-report-exception"
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "manual-against-order",
+   "question": "DPM 2025 and another government order differ, and the purchase is operationally urgent. What happens to the case?",
+   "draft_answer": "Refer the difference through DACIDS (FP). FA(DS) finalises the interpretation. If the need is urgent or delay would do harm, the case need not stop: the CFA decides, and a case that continues follows the DPM.",
+   "must": [
+    "Must say who decides.",
+    "Must not suggest that the buyer may choose between the texts."
+   ],
+   "sources": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 26
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 27
+    }
+   ],
+   "conflicts": [],
+   "status": "draft"
+  },
+  {
+   "id": "ifa-overruled",
+   "question": "Can the CFA overrule the IFA's advice?",
+   "draft_answer": "Yes, by a written order giving reasons, with a copy to the IFA. At the sanction stage the letter must say that the advice was taken and overruled, and carries no IFA U.O. number.",
+   "must": [
+    "Must include the written reasons and the copy to the IFA."
+   ],
+   "sources": [
+    {
+     "document_id": "dfpds-2026",
+     "pdf_page": 15
+    }
+   ],
+   "conflicts": [],
+   "status": "draft"
+  }
+ ]
+}

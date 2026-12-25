@@ -1,4 +1,129 @@
 {
  "schema_version": 1,
- "conflicts": []
+ "conflicts": [
+  {
+   "id": "mii-order-version-in-dpm",
+   "question": "Which text of the Make in India order applies to an Army tender issued now?",
+   "positions": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 36,
+     "says": "Applies the order of 19.07.2024 and says a copy is at Appendix B."
+    },
+    {
+     "document_id": "dpm-2025-vol2",
+     "pdf_page": 21,
+     "says": "Appendix B actually prints the older order of 16.09.2020."
+    },
+    {
+     "document_id": "dpiit-ppp-mii-2024-07",
+     "pdf_page": 1,
+     "says": "The order of 19.07.2024. It adds paras 2A, 3.1, 4A and 9(c) and tightens the local content definition."
+    }
+   ],
+   "effect": "Appendix B lacks the 2024 exemption for closed-system spares and maintenance (para 4A) and the penalty in para 9(c). Do not quote Appendix B as current text.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "mii-order-version-in-goods-manual",
+   "question": "Is the local content formula in Annexure 28 of the Goods Manual still complete?",
+   "positions": [
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 309,
+     "says": "Answers questions from the order as amended on 16.09.2020."
+    },
+    {
+     "document_id": "dpiit-ppp-mii-2024-07",
+     "pdf_page": 1,
+     "says": "Adds exclusions for locally bought imports, payments abroad for licences and royalties, and repackaged goods (pp 1-2)."
+    }
+   ],
+   "effect": "The manual's formula alone can overstate local content.",
+   "refer_to": "Department of Expenditure, Procurement Policy Division",
+   "status": "open"
+  },
+  {
+   "id": "performance-security-rate",
+   "question": "Is performance security for Army goods and services 3 to 10 per cent, or 3 to 5 per cent?",
+   "positions": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 167,
+     "says": "Para 6.28.1: 3 to 10 per cent. The band changes 'as and when' Rule 171(i) of the GFR is revised."
+    },
+    {
+     "document_id": "gfr-2017-consolidated-2026-01",
+     "pdf_page": 42,
+     "says": "Rule 171(i): 3 to 5 per cent for goods, consultancy and non-consultancy services."
+    },
+    {
+     "document_id": "doe-perf-security-2024-01",
+     "pdf_page": 1,
+     "says": "Set the 3 to 5 per cent band on 01.01.2024, before DPM 2025 was issued. Works stay at 3 to 10 per cent."
+    }
+   ],
+   "effect": "The DPM's own words point to the GFR band, but the revision came before the manual. The registers do not decide this.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "debarment-text-in-dpm",
+   "question": "Which debarment text applies when a firm is to be debarred across all ministries?",
+   "positions": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 63,
+     "says": "Para 3.7.11 reprints paras 11 to 16 of the guidelines of 02.11.2021, 'as amended from time to time'."
+    },
+    {
+     "document_id": "doe-debarment-2026-05",
+     "pdf_page": 1,
+     "says": "Amends those guidelines: new grounds for unpaid wages and social security, a GeM database, and a route through the Ministry of Labour."
+    }
+   ],
+   "effect": "The text printed in the DPM is no longer the full rule. The date of the 2026 order must also be confirmed.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27); Department of Expenditure for the date",
+   "status": "open"
+  },
+  {
+   "id": "mse-and-mii-quantity",
+   "question": "When the lowest bidder is neither an MSE nor a Class-I local supplier, how much goes to the Class-I supplier?",
+   "positions": [
+    {
+     "document_id": "doe-mse-mii-concurrent-2023-05",
+     "pdf_page": 2,
+     "says": "Para 4(c)(a)(iv) can be read as 50 per cent of the tendered quantity including the MSE share: 12 of 50."
+    },
+    {
+     "document_id": "doe-mse-mii-concurrent-2023-05",
+     "pdf_page": 4,
+     "says": "The worked example gives the MSE 13, then 50 per cent of the remaining 37: 19 of 50."
+    }
+   ],
+   "effect": "Seven units differ in the order's own example.",
+   "refer_to": "Integrated Financial Adviser, and the Department of Expenditure if still in doubt",
+   "status": "open"
+  },
+  {
+   "id": "gem-availability-report-exception",
+   "question": "Can an Army tender outside GeM go ahead without a GeM availability report (GeMAR and PTS) when GeM is down?",
+   "positions": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 85,
+     "says": "Para 5.2.1(f) (starts on PDF p 84): normally mandatory, but in urgency with GeM not working the portal may proceed without it, with screenshots on file."
+    },
+    {
+     "document_id": "doe-gem-outside-2021-06",
+     "pdf_page": 1,
+     "says": "The ID is needed in all cases of procurement outside GeM; the earlier exceptions are ended."
+    }
+   ],
+   "effect": "The DPM of 2025 prints an exception that DoE had ended in 2021. A buyer who relies on it may be questioned in audit.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  }
+ ]
 }

@@ -85,4 +85,17 @@ Answers the [recheck of batch 1](https://github.com/hariomahlawat/prism-procurem
 | C-7 | GFR 2017 as first issued | Being acquired in lane B2 | Open |
 | C-8 | History check compared only with `main` | CI also compares with the previous push of the pull request | Done |
 
-From the extended report: E3, E10, E11 and E12 are done, and the gates asked for in E17 and E18 are in the validator with a test for each. E1, E2, E4 to E9, E13 to E16, E19 and E20 follow as their evidence is checked.
+From the extended report: E3, E10, E11 and E12 are done, and the gates asked for in E17 and E18 are in the validator with a test for each. The rest follow below or as their evidence is checked.
+
+# Extended report (E1 to E20), batch 3
+
+| # | What changed | State |
+|---|---|---|
+| E1 | `general_rules` in the DFPDS evidence file holds nine rules from PDF pp 14-16, with the single-tender halving first in the warnings. A test fails if either is removed. The rest of pp 10-19 and DFPM pp 8-9 are with lane B1 | Partly done |
+| E2, E4, E6, E7 | Recorded in `registry/conflicts.json` with pages and who decides. Each blocks admission of the documents it names | Recorded; **needs a ruling** |
+| (own) | **New conflict.** DPM 2025 para 5.2.1(f) (PDF p 85) still allows a tender outside GeM without the availability report when the need is urgent and GeM is down. DoE ended that exception on 11.06.2021 | Recorded; **needs a ruling** |
+| E8 | The old reference is in the gap register and `precedence-2026-12-25.json` gives the referral route | Done, except the annexes of Volume II |
+| E19 | Order of precedence recorded from DFPDS para 5 and DPM paras 1.5 to 1.7: `registry/evidence/precedence-2026-12-25.json` | Done |
+| E20 | Eight test questions with draft answers, pages and pass conditions in `registry/questions.json`. The validator checks each page and refuses a question that uses both sides of a conflict without naming it | Drafted; **a named officer must agree the answers** |
+| E3, E10, E11, E12, E17, E18 | See batch 2 | Done |
+| E5, E9, E13 to E16 | In lanes B1 to B3 | Open |

@@ -710,6 +710,7 @@
   ]
  },
  "read_before_using_a_row": [
+  "THE TABLE IS NOT THE POWER FOR A SINGLE TENDER: halve it (general_rules, para 3.8, PDF p 14).",
   "The rows are not the whole rule. notes_that_condition_the_rows lists every note and table-less page beside them; read those first.",
   "Schedule 20, page 52: the officer (GOC-in-C, all Commands except ARTRAC) is printed only in a heading row. The rest is only in the notes; no row carries it: the powers of the VCOAS (up to Rs 200 crore, with IFA consultation); the annual ceilings for 20.1 and 20.2 of Rs 800 crore each for Northern and Eastern Command and Rs 400 crore for Western, Southern, Central and South Western Command (note 1); a further Rs 300 crore a year for Northern Command from the RR budget (note 2); and a limit on 20.3 of 7.5 per cent of the annual ceiling (note 3).",
   "Schedule 20, page 53, note 7: vehicles are limited to 7.5 per cent of the annual ceiling. Drones may be bought under this Schedule only up to 100 km range, six hours endurance and Rs 5 crore; anything more goes to central procurement.",
@@ -717,5 +718,52 @@
   "Sub-schedule 22.1: seven rows need the heading row above them to be understood; see authority_context.",
   "Some notes multiply the powers in a row for particular officers or cases. A row alone can therefore understate or overstate a power.",
   "Units differ between schedules. Rows in 22.5 are periods in years and rows in 22.11 are percentages, not rupees."
+ ],
+ "general_rules": [
+  {
+   "pdf_page": 14,
+   "reference": "para 3.8",
+   "rule": "Table powers are for open, limited and PAC tendering. For single tendering the power is 50 per cent of the table value, unless the sub-schedule says otherwise. A resultant single vendor follows DPM 2025."
+  },
+  {
+   "pdf_page": 14,
+   "reference": "para 3.9",
+   "rule": "A maintenance or service contract is valued for its whole period. An extension is valued together with the original contract."
+  },
+  {
+   "pdf_page": 14,
+   "reference": "para 3.10",
+   "rule": "Combined procurement: 1.5 times the lead Service's power for two Services, 2 times for more than two."
+  },
+  {
+   "pdf_page": 14,
+   "reference": "para 4.1",
+   "rule": "A demand may not be split to avoid a higher CFA or open tendering."
+  },
+  {
+   "pdf_page": 15,
+   "reference": "para 5",
+   "rule": "Government rules and orders, DPM and MoD orders prevail over SOPs, Service instructions and IFA manuals."
+  },
+  {
+   "pdf_page": 15,
+   "reference": "para 7",
+   "rule": "The CFA may overrule the IFA by a written, reasoned order."
+  },
+  {
+   "pdf_page": 16,
+   "reference": "para 8",
+   "rule": "Powers depend on funds being available under the budget head."
+  },
+  {
+   "pdf_page": 16,
+   "reference": "para 10",
+   "rule": "Powers may not be sub-delegated. They go with the post, including an officiating holder."
+  },
+  {
+   "pdf_page": 16,
+   "reference": "para 12",
+   "rule": "Questions of interpretation go through the Administrative Wing to MoD (Finance/Budget)."
+  }
  ]
 }
