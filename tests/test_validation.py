@@ -13,9 +13,10 @@ import tempfile
 class ValidationTests(unittest.TestCase):
     def setUp(self):
         self.d, self.a, self.m = [json.loads((ROOT / "registry" / f"{n}.json").read_text()) for n in ("discovery","assessment","admitted")]
+        self.extra = [json.loads((ROOT / "registry" / f"{n}.json").read_text()) for n in ("reviewers","rights_review")]
 
     def test_current_register(self):
-        validate(self.d,self.a,self.m)
+        validate(self.d,self.a,self.m,*self.extra)
 
     def test_duplicate_documents_rejected(self):
         self.d["documents"].append(copy.deepcopy(self.d["documents"][0]))

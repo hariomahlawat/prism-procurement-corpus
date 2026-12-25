@@ -1,10 +1,12 @@
 """Failure-path tests for the acquisition tools. No network; PDFs and images are generated on the fly."""
 import copy
+import datetime
 import hashlib
 import http.client
 import io
 import json
 from pathlib import Path
+import re
 import subprocess
 import sys
 import tempfile
@@ -14,6 +16,7 @@ import urllib.error
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
+import check_history
 import crosscheck_ocr
 import extract_power_schedules as schedules
 import inspect_pdf
@@ -40,69 +43,126 @@ def pdf_bytes(content=b"BT /F1 12 Tf 50 700 Td (Hello) Tj ET", extra=b"", resour
 
 def document(**changes):
     return {"id": "doc-a", "title": "T", "issuer": "I", "category": "c", "classification": "governing", "issue_date": "2026-01-02",
-            "effective_date": None, "currency_status": "latest_located", "status": "staged", "rights_status": "conditional_reuse_located",
+            "effective_date": None, "currency_status": "latest_located", "status": "staged", "rights_status": "conditional_reuse_confirmed",
+            "rights_evidence_url": "https://example.gov.in/policy",
             "candidates": [{"url": "https://example.gov.in/a.pdf", "source_type": "issuer"}],
             "applicability": "army_direct", "priority": 1, **changes}
 
 
-def registers():
+TODAY = datetime.date(2026, 3, 1)
+
+
+def registers(origin="digital", **admission):
+    """A complete, acceptable admission: discovery, assessment, admitted, reviewers, rights review."""
     sha = "a" * 64
     d = {"schema_version": 2, "documents": [document(status="admitted")]}
     a = {"schema_version": 1, "candidates": [{"document_id": "doc-a", "candidate_url": "https://example.gov.in/a.pdf", "status": "staged",
+         "source_type": "issuer", "retrieved_at_utc": "2026-01-20T10:00:00+00:00", "page_origin": origin, "bytes": 10,
          "review_status": "machine_triage_only", "sha256": sha, "pdf_pages": 3, "final_url": "https://example.gov.in/a.pdf"}]}
     m = {"schema_version": 1, "documents": [{"document_id": "doc-a", "sha256": sha, "publication_path": "originals/finance/doc-a.pdf",
-         "quality_grade": "A", "reviewer": "A. Human", "proposed_by": "someone-else", "review_date": "2026-02-01",
-         "rights_evidence_url": "https://example.gov.in/policy", "gates": dict.fromkeys(validate_register.GATES, "pass")}]}
-    return d, a, m
+         "quality_grade": "A", "pdf_pages": 3, "reviewer": "Priya Talbot", "proposed_by": "someone-else", "review_date": "2026-02-01",
+         "rights_evidence_url": "https://example.gov.in/policy", "gates": dict.fromkeys(validate_register.GATES, "pass"), **admission}]}
+    people = {"schema_version": 1, "reviewers": [{"name": "Priya Talbot", "role": "reviewer", "named_by": "Project Owner", "named_on": "2026-01-01"}]}
+    rights = {"schema_version": 1, "documents": [{"document_id": "doc-a", "sha256": sha, "decision": "approved", "decided_by": "Priya Talbot",
+              "decided_on": "2026-02-01", "acknowledgement": "Source: Example", "personal_details_decision": "publish as issued"}]}
+    return d, a, m, people, rights
 
 
 class RegisterRules(unittest.TestCase):
-    def rejects(self, change):
-        d, a, m = registers()
-        change(d, a, m)
-        with self.assertRaises(RegisterError):
-            validate(d, a, m)
+    """Every defect is checked for the reason it is refused, so one rule cannot hide the absence of another."""
+
+    def refused(self, reason, change, **kind):
+        parts = registers(**kind)
+        change(*parts)
+        with self.assertRaisesRegex(RegisterError, reason):
+            validate(*parts, today=TODAY)
 
     def test_complete_admission_is_accepted(self):
-        validate(*registers())
+        validate(*registers(), today=TODAY)  # "Talbot" contains "bot": a person's name must not be taken for a tool
+
+    def test_verified_scan_is_accepted_at_grade_b(self):
+        validate(*registers("scanned", quality_grade="B", verified_text={"sha256": "c" * 64, "verified_by": "priya  talbot"}), today=TODAY)
 
     def test_each_defect_is_rejected(self):
         doc = lambda d: d["documents"][0]
+        put = lambda **k: lambda d, a, m, p, r: m["documents"][0].update(k)
+        drop = lambda key: lambda d, a, m, p, r: m["documents"][0].pop(key)
+        record = lambda **k: lambda d, a, m, p, r: doc(d).update(k)
+        source = lambda url, kind="issuer": lambda d, a, m, p, r: doc(d)["candidates"].append({"url": url, "source_type": kind})
         cases = {
-            "malformed manifest": lambda d, a, m: d.update(documents={}),
-            "unknown schema": lambda d, a, m: d.update(schema_version=9),
-            "http source": lambda d, a, m: doc(d)["candidates"].append({"url": "http://example.gov.in/b.pdf", "source_type": "issuer"}),
-            "credentials in URL": lambda d, a, m: doc(d)["candidates"].append({"url": "https://u:p@example.gov.in/b.pdf", "source_type": "issuer"}),
-            "impossible date": lambda d, a, m: doc(d).update(issue_date="2026-02-30"),
-            "unknown relation target": lambda d, a, m: doc(d).update(relations=[{"type": "amends", "id": "nope"}]),
-            "superseded but governing": lambda d, a, m: doc(d).update(currency_status="superseded"),
-            "missing applicability": lambda d, a, m: doc(d).pop("applicability"),
-            "assessed URL not registered": lambda d, a, m: a["candidates"][0].update(candidate_url="https://example.gov.in/z.pdf"),
-            "bad hash": lambda d, a, m: a["candidates"][0].update(sha256="xyz"),
-            "failure without reason": lambda d, a, m: a["candidates"].append({**a["candidates"][0], "status": "failed"}),
-            "self-graded assessment": lambda d, a, m: a["candidates"][0].update(review_status="approved"),
-            "admitted hash never staged": lambda d, a, m: m["documents"][0].update(sha256="b" * 64),
-            "gate not passed": lambda d, a, m: m["documents"][0]["gates"].update(currency="fail"),
-            "gate missing": lambda d, a, m: m["documents"][0]["gates"].pop("public_rights"),
-            "no reviewer": lambda d, a, m: m["documents"][0].update(reviewer=" "),
-            "proposer reviews own work": lambda d, a, m: m["documents"][0].update(reviewer="someone-else"),
-            "automated reviewer": lambda d, a, m: m["documents"][0].update(reviewer="Claude"),
-            "use only, no redistribution": lambda d, a, m: doc(d).update(rights_status="use_only_no_redistribution_per_project_owner"),
-            "rights unresolved": lambda d, a, m: doc(d).update(rights_status="permission_required_from_publisher_source_link_only"),
-            "currency unverified": lambda d, a, m: doc(d).update(currency_status="unverified"),
-            "path traversal": lambda d, a, m: m["documents"][0].update(publication_path="originals/../doc-a.pdf"),
-            "repeated admission": lambda d, a, m: m["documents"].append(copy.deepcopy(m["documents"][0])),
-            "register admits, manifest does not": lambda d, a, m: m["documents"].clear(),
-            "manifest admits, register does not": lambda d, a, m: doc(d).update(status="staged"),
+            "malformed manifest": ("must be a list", lambda d, a, m, p, r: d.update(documents={})),
+            "unknown schema": ("schema_version", lambda d, a, m, p, r: d.update(schema_version=9)),
+            "http source": ("HTTPS", source("http://example.gov.in/b.pdf")),
+            "credentials in URL": ("HTTPS", source("https://u:p@example.gov.in/b.pdf")),
+            "unknown source type": ("source_type", source("https://example.gov.in/b.pdf", "sharing_site")),
+            "impossible date": ("impossible date", record(issue_date="2026-02-30")),
+            "unknown relation target": ("bad relation", record(relations=[{"type": "amends", "id": "nope"}])),
+            "superseded but governing": ("classified as governing", record(currency_status="superseded")),
+            "expired but governing": ("classified as governing", record(currency_status="expired")),
+            "validity ended": ("validity ended", record(valid_until="2026-02-28")),
+            "missing applicability": ("applicability", lambda d, a, m, p, r: doc(d).pop("applicability")),
+            "empty hold": ("hold needs a reason", record(hold=" ")),
+            "on hold": ("on hold", record(hold="date unclear")),
+            "assessed URL not registered": ("not registered", lambda d, a, m, p, r: a["candidates"][0].update(candidate_url="https://example.gov.in/z.pdf")),
+            "bad hash": ("valid sha256", lambda d, a, m, p, r: a["candidates"][0].update(sha256="xyz")),
+            "same hash, other page count": ("different page", lambda d, a, m, p, r: a["candidates"].append({**a["candidates"][0], "pdf_pages": 4})),
+            "failure without reason": ("without reason", lambda d, a, m, p, r: a["candidates"].append({**a["candidates"][0], "status": "failed"})),
+            "self-graded assessment": ("machine triage only", lambda d, a, m, p, r: a["candidates"][0].update(review_status="approved")),
+            "admitted hash never staged": ("byte-level", put(sha256="b" * 64)),
+            "wrong page count": ("page count", put(pdf_pages=999)),
+            "page count missing": ("page count", drop("pdf_pages")),
+            "gate not passed": ("gates", lambda d, a, m, p, r: m["documents"][0]["gates"].update(currency="fail")),
+            "gate missing": ("gates", lambda d, a, m, p, r: m["documents"][0]["gates"].pop("public_rights")),
+            "no reviewer": ("reviewer missing", put(reviewer=" ")),
+            "no proposer": ("proposed_by missing", drop("proposed_by")),
+            "proposer reviews own work": ("is the proposer", put(proposed_by="Priya Talbot")),
+            "same person, other case": ("is the proposer", put(proposed_by="priya  TALBOT")),
+            "Claude": ("not in registry", put(reviewer="Claude")),
+            "Gemini": ("not in registry", put(reviewer="Gemini")),
+            "Copilot": ("not in registry", put(reviewer="Copilot")),
+            "AI assistant": ("not in registry", put(reviewer="AI assistant")),
+            "tool registered as a person": ("looks like a tool", lambda d, a, m, p, r: p["reviewers"][0].update(name="Gemini Pro")),
+            "no reviewer register": ("not a registered reviewer", lambda d, a, m, p, r: p["reviewers"].clear()),
+            "year only": ("full date", put(review_date="2001")),
+            "review before retrieval": ("before retrieval", put(review_date="2026-01-19")),
+            "review in the future": ("in the future", put(review_date="2099-01-01")),
+            "unrelated rights page": ("rights evidence is not", put(rights_evidence_url="https://example.com/x")),
+            "use only, no redistribution": ("rights unresolved", record(rights_status="use_only_no_redistribution_per_project_owner")),
+            "permission needed": ("rights unresolved", record(rights_status="permission_required_from_publisher_source_link_only")),
+            "rights unknown": ("unknown rights_status", record(rights_status="unknown")),
+            "rights denied": ("unknown rights_status", record(rights_status="denied_by_publisher")),
+            "rights review pending": ("per-file rights review", lambda d, a, m, p, r: r["documents"][0].update(decision="pending")),
+            "rights review of other bytes": ("per-file rights review", lambda d, a, m, p, r: r["documents"][0].update(sha256="d" * 64)),
+            "rights approved by a tool": ("not a registered reviewer", lambda d, a, m, p, r: r["documents"][0].update(decided_by="Claude")),
+            "no decision on personal details": ("personal-details", lambda d, a, m, p, r: r["documents"][0].pop("personal_details_decision")),
+            "currency unverified": ("currency unverified", record(currency_status="unverified")),
+            "path traversal": ("publication_path", put(publication_path="originals/../doc-a.pdf")),
+            "repeated admission": ("repeated document", lambda d, a, m, p, r: m["documents"].append(copy.deepcopy(m["documents"][0]))),
+            "register admits, manifest does not": ("disagree", lambda d, a, m, p, r: m["documents"].clear()),
+            "manifest admits, register does not": ("does not say admitted", record(status="staged")),
         }
-        for name, change in cases.items():
+        for name, (reason, change) in cases.items():
             with self.subTest(name):
-                self.rejects(change)
+                self.refused(reason, change)
+
+    def test_scans_and_mirrors_cannot_take_digital_grades(self):
+        nothing = lambda *parts: None
+        for grade in ("A+", "A"):
+            self.refused("not available for a scanned", nothing, origin="scanned", quality_grade=grade)
+        self.refused("needs text verified", nothing, origin="scanned", quality_grade="C")
+        self.refused("needs text verified", nothing, origin="mixed", quality_grade="B",
+                     verified_text={"sha256": "c" * 64, "verified_by": "Claude"})
+        self.refused("issuer-hosted", lambda d, a, *rest: a["candidates"][0].update(source_type="government_mirror"), quality_grade="A+")
+        self.refused("never assessed", lambda d, a, *rest: a["candidates"][0].pop("page_origin"))
+
+    def test_nothing_can_be_admitted_without_the_new_registers(self):
+        with self.assertRaises(RegisterError):
+            validate(*registers()[:3], today=TODAY)
 
     def test_checks_survive_python_optimised_mode(self):
         code = ("import sys;sys.path[:0]=['tools','tests'];from test_tools import registers;from validate_register import *\n"
-                "d,a,m=registers();m['documents'][0]['gates']={}\n"
-                "try: validate(d,a,m)\nexcept RegisterError: sys.exit(0)\nsys.exit(1)")
+                "r=registers();r[2]['documents'][0]['gates']={}\n"
+                "try: validate(*r)\nexcept RegisterError as e: sys.exit(0 if 'gates' in str(e) else 2)\nsys.exit(1)")
         self.assertEqual(subprocess.run([sys.executable, "-O", "-c", code], cwd=ROOT).returncode, 0)
 
     def test_unreadable_or_duplicate_key_json_is_rejected(self):
@@ -192,10 +252,27 @@ class Staging(unittest.TestCase):
 
 
 class OcrComparison(unittest.TestCase):
+    def differs(self, left, right):
+        a, b = crosscheck_ocr.tokens(left), crosscheck_ocr.tokens(right)
+        return [bool(crosscheck_ocr.difference(x, y)) for x, y in zip(a, b)]  # numbers, words
+
     def test_lost_negation_and_changed_percentage_are_reported(self):
         (an, aw), (bn, bw) = map(crosscheck_ocr.tokens, ("not more than 50% of Rs 5,00,000", "more than 30% of Rs 500000"))
-        self.assertEqual(crosscheck_ocr.difference(an, bn), {"30%": [0, 1], "50%": [1, 0]})
-        self.assertEqual(crosscheck_ocr.difference(aw, bw), {"not": [1, 0]})
+        self.assertEqual(crosscheck_ocr.difference(an, bn), {"0": [["50%"], ["30%"]]})
+        self.assertEqual(crosscheck_ocr.difference(aw, bw), {"0": [["not"], []]})
+
+    def test_changes_that_leave_every_count_the_same(self):
+        self.assertEqual(self.differs("Officer A 10 50\nOfficer B 2 5", "Officer A 2 5\nOfficer B 10 50"), [True, False])
+        self.assertEqual(self.differs("shall not pay A; shall pay B", "shall pay A; shall not pay B"), [False, True])
+
+    def test_changes_of_meaning_without_digits(self):
+        for left, right in (("Rupees Sixty Lakhs", "Rupees Thirty Lakhs"), ("suppliers cannot bid", "suppliers can bid"), ("A or B", "A and B"),
+                            ("neither debarred nor suspended", "either debarred or suspended"), ("may be paid", "must be paid")):
+            with self.subTest(left):
+                self.assertEqual(self.differs(left, right), [False, True])
+
+    def test_same_meaning_is_not_reported(self):
+        self.assertEqual(self.differs("Suppliers can\u2019t bid above Rs 5,00,000", "suppliers can not bid\nabove Rs 500000"), [False, False])
 
     def test_page_list(self):
         self.assertEqual(crosscheck_ocr.parse_pages("1-3,7"), [1, 2, 3, 7])
@@ -216,7 +293,77 @@ class PowerSchedules(unittest.TestCase):
         rows, _ = self.parse([["", "Bde Cdr", "2", "10"]], text="SCHEDULE \u2013 9 (Contd.)", state=state)
         self.assertEqual((rows[0]["sub_schedule"], rows[0]["units"]["with_ifa"]), ("9.1", "INR_lakh"))
         rows, _ = self.parse([["", "Bde Cdr", "2", "10"]], text="SCHEDULE \u2013 10", state=state)
-        self.assertEqual((rows[0]["schedule"], rows[0]["sub_schedule"], rows[0]["units"]["with_ifa"]), (10, None, None))
+        self.assertEqual((rows[0]["schedule"], rows[0]["sub_schedule"], rows[0]["units"]["with_ifa"]), (10, None, "undeclared"))
+        self.assertIn("no_schedule_or_sub_schedule", rows[0]["anomalies"])
+        self.assertIn("with_ifa_undeclared", rows[0]["anomalies"])
+
+    FIRST = [["9.1", "Repairs", None, None], ["", "Officer A", "10", "50"]]
+    MORE = [["", "Officer B", "2", "10"]]
+
+    def test_changed_unit_is_used_and_flagged_never_silently_kept(self):
+        _, state = self.parse(self.FIRST)
+        for text in ("SCHEDULE \u2013 9 (Contd.) (Rs in Crores)", "(\u20b9 in crore)"):
+            rows, _ = self.parse(self.MORE, text=text, state=dict(state))
+            self.assertEqual(rows[0]["units"]["with_ifa"], "INR_crore")
+            self.assertIn("unit_changed_within_schedule", rows[0]["anomalies"])
+
+    def test_two_units_on_one_page_are_ambiguous(self):
+        rows, _ = self.parse(self.FIRST, text="SCHEDULE \u2013 9 (in Lakhs)\nPart B (in Crores)")
+        self.assertEqual(rows[0]["units"]["with_ifa"], "ambiguous")
+        self.assertIn("several_units_on_page", rows[0]["anomalies"])
+
+    def test_heading_styles(self):
+        for text, schedule, unit in (("Schedule \u2013 9 (in lakhs)", 9, "INR_lakh"), ("ASP - 2026 SCHEDULE -9\n(\u20b9in Lakhs)", 9, "INR_lakh"),
+                                     ("SCHEDULE \u2013 9 (Rs in Crores)", 9, "INR_crore")):
+            rows, _ = self.parse(self.FIRST, text=text)
+            self.assertEqual((rows[0]["schedule"], rows[0]["units"]["with_ifa"], rows[0]["anomalies"]), (schedule, unit, []))
+
+    def test_schedule_with_a_letter_is_a_different_schedule(self):
+        _, state = self.parse(self.FIRST)
+        rows, _ = self.parse(self.MORE, text="SCHEDULE \u2013 9A", state=state)
+        self.assertEqual((rows[0]["schedule"], rows[0]["sub_schedule"], rows[0]["units"]["with_ifa"]), ("9A", None, "undeclared"))
+        rows, _ = self.parse([["9A.1", "Hire", None, None], ["", "Officer C", "1", "5"]], text="SCHEDULE \u2013 9A (in Lakhs)")
+        self.assertEqual((rows[0]["sub_schedule"], rows[0]["anomalies"]), ("9A.1", []))
+
+    def test_schedule_starting_part_way_down_a_page(self):
+        _, state = self.parse(self.FIRST)
+        rows, _ = self.parse(self.MORE + [["10.1", "Hire", None, None], ["", "Officer A", "1", "5"]],
+                             text="end of schedule 9\nSCHEDULE \u2013 10 (in Lakhs)", state=state)
+        self.assertEqual([(r["schedule"], r["sub_schedule"]) for r in rows], [(9, "9.1"), (10, "10.1")])
+        self.assertTrue(all("schedule_starts_part_way_down_page" in r["anomalies"] for r in rows))
+
+    def test_cross_reference_does_not_change_the_schedule(self):
+        _, state = self.parse(self.FIRST)
+        rows, _ = self.parse(self.MORE, text="Read with SCHEDULE \u2013 12", state=state)
+        self.assertEqual((rows[0]["schedule"], rows[0]["sub_schedule"]), (9, "9.1"))
+        self.assertIn("schedule_mentioned_but_not_as_heading", rows[0]["anomalies"])
+
+    def test_missed_heading_is_caught_by_the_sub_schedule_number(self):
+        _, state = self.parse(self.FIRST)
+        rows, _ = self.parse([["10.1", "Hire", None, None], ["", "Officer A", "1", "5"]], text="", state=state)
+        self.assertIn("sub_schedule_outside_schedule", rows[0]["anomalies"])
+
+    def test_subject_is_never_reported_as_the_officer(self):
+        table = [["Special Fin Powers of Officer A", None, None, None], ["9.1", "Major Head 1, stores", "-", "75"]]
+        rows, _ = self.parse(table)
+        self.assertEqual((rows[0]["authority"], rows[0]["sub_schedule_title"]), ("Officer A", "Major Head 1, stores"))
+        self.assertIn("authority_from_group_heading", rows[0]["anomalies"])
+        rows, _ = self.parse(table[1:])
+        self.assertIsNone(rows[0]["authority"])
+        self.assertIn("authority_not_printed_in_row", rows[0]["anomalies"])
+
+    def test_rows_under_a_shared_heading_keep_it(self):
+        rows, _ = self.parse([["9.1", "Losses", None, None], ["", "Heads of units headed by-", "", ""], ["", "Brig", "1", "2"]])
+        self.assertEqual(rows[1]["authority_context"], "Heads of units headed by-")
+
+    def test_notes_with_powers_reach_the_summary_without_their_text(self):
+        state = {"schedule": None, "sub": None, "title": None, "unit": None}
+        rows, notes = schedules.parse_page([self.FIRST + [["Annual ceiling \u20b9 800 crore applies", None, None, None]]], "SCHEDULE \u2013 9 (in Lakhs)", 20, state)
+        more = schedules.parse_page([], "Powers without a table: Rs 5 crore", 21, state)[1]
+        made = schedules.summary({"source_sha256": "x", "pdf_pages": [20, 21], "pages_without_ruled_table": [21], "rows": rows, "table_notes": notes + more})
+        self.assertEqual([(n["pdf_page"], n["kind"], n["amounts_mentioned"] > 0) for n in made["notes_that_condition_the_rows"]],
+                         [(20, "table_note", True), (21, "page_without_ruled_table", True)])
+        self.assertNotIn("ceiling", json.dumps(made))
 
     def test_years_and_percentages_are_not_read_as_lakh(self):
         rows, _ = self.parse([["", "VCOAS", "5 years", "10%"]])
@@ -263,6 +410,17 @@ class Releases(unittest.TestCase):
         for rows in ([{"n": 1}], [{"n": 2}, {"n": 1}], [{"n": 1}, {"n": 9}]):
             with self.assertRaises(RegisterError):
                 release_manifest.check_history(old, {"candidates": rows})
+
+    def test_private_files_are_recognised(self):
+        names = ["README.md", "registry/assessment.json", "staging/a.json", "x/a.PDF", "a.ocr.txt", ".env"]
+        self.assertEqual(check_history.private_files(names), names[2:])
+
+    def test_every_evidence_file_names_registered_bytes(self):
+        known = {c.get("sha256") for c in validate_register.load("assessment")["candidates"]}
+        for path in (ROOT / "registry/evidence").glob("*.json"):
+            text = path.read_text()
+            for sha in re.findall(r'"(?:source_)?sha256": "([0-9a-f]{64})"', text):
+                self.assertIn(sha, known, path.name)
 
 
 if __name__ == "__main__":

@@ -1,4 +1,9 @@
 {
+ "schema_version": 1,
+ "date": "2026-12-25",
+ "document_id": "dfpds-2026",
+ "assessor": "automated; not an independent review",
+ "method": "tools/extract_power_schedules.py reads ruled tables. tools/check_rows_ocr.py then reads each table cell again from the page image. An automated assessor looked at the cells the second reading did not confirm.",
  "source_sha256": "4a3dc86f0c06b66c462dde2e3a64c1367e5e5ee09ab2d352608e191508dfeaa6",
  "pdf_pages": [
   20,
@@ -40,13 +45,445 @@
   54,
   63
  ],
- "rows_sha256": "e19018c75ea23691aef25055ac5db41f5173707d3958f489bc36591c78b4e9ba",
+ "rows_sha256": "d6a81d3b616c67b96df2bdafaf67f4ef930367a2ab6bff2778791b270ec3dcc4",
+ "anomaly_counts": {
+  "authority_depends_on_heading_row": 7,
+  "authority_from_group_heading": 3,
+  "heading_row_without_values": 1,
+  "ifa_columns_merged_in_source": 2,
+  "with_ifa_percent": 4,
+  "with_ifa_years": 4,
+  "without_ifa_unparsed": 1
+ },
+ "notes_that_condition_the_rows": [
+  {
+   "pdf_page": 20,
+   "schedule": 1,
+   "after_sub_schedule": "1.1",
+   "kind": "table_note",
+   "amounts_mentioned": 0,
+   "text_sha256": "957556af43e0df3511e4f7431504263d9a04845ab44ebdda32d0657aefbded90"
+  },
+  {
+   "pdf_page": 21,
+   "schedule": 1,
+   "after_sub_schedule": "1.1",
+   "kind": "page_without_ruled_table",
+   "amounts_mentioned": 0,
+   "text_sha256": "e45cee2f3a4a6d4e1139dd154987fe16a22bee9167ec236efe43c716dc58014d"
+  },
+  {
+   "pdf_page": 22,
+   "schedule": 2,
+   "after_sub_schedule": "2.1",
+   "kind": "table_note",
+   "amounts_mentioned": 0,
+   "text_sha256": "45d35362f9b49981aa959d09f90cfe19406a6c063a694bb857e91bf3b4f4ca13"
+  },
+  {
+   "pdf_page": 23,
+   "schedule": 2,
+   "after_sub_schedule": "2.4",
+   "kind": "table_note",
+   "amounts_mentioned": 0,
+   "text_sha256": "787f491d9faa76ad83146cc84a52770493a2818ab08aa9dabc9bb5eb9125b686"
+  },
+  {
+   "pdf_page": 23,
+   "schedule": 2,
+   "after_sub_schedule": "2.5",
+   "kind": "table_note",
+   "amounts_mentioned": 0,
+   "text_sha256": "55fb447620c4e8631a9c4b50e5e8d6d175f0490c9f672239b1470a06fdad7fc1"
+  },
+  {
+   "pdf_page": 24,
+   "schedule": 3,
+   "after_sub_schedule": "3.1",
+   "kind": "table_note",
+   "amounts_mentioned": 0,
+   "text_sha256": "9a2b655832e2f411074c2bb66e34152961ab7ecdb212a5d770c73b035958aee5"
+  },
+  {
+   "pdf_page": 26,
+   "schedule": 4,
+   "after_sub_schedule": "4.4",
+   "kind": "table_note",
+   "amounts_mentioned": 3,
+   "text_sha256": "31469cc0989e9f113c96b3c7723b8f37027ff888a2e8d603023085289c772abf"
+  },
+  {
+   "pdf_page": 27,
+   "schedule": 4,
+   "after_sub_schedule": "4.4",
+   "kind": "table_note",
+   "amounts_mentioned": 0,
+   "text_sha256": "46d4dd77311b84a039278d4eee2bffb430ffef9337092124166e36c08baa3844"
+  },
+  {
+   "pdf_page": 27,
+   "schedule": 4,
+   "after_sub_schedule": "4.5",
+   "kind": "table_note",
+   "amounts_mentioned": 0,
+   "text_sha256": "b4a72954de3a96e083bfc645801bc2a0c9f81c2ea8bb01d1ac7790e02f204d4c"
+  },
+  {
+   "pdf_page": 27,
+   "schedule": 4,
+   "after_sub_schedule": "4.7",
+   "kind": "table_note",
+   "amounts_mentioned": 0,
+   "text_sha256": "cd0d8f9dca49cedabdc659396acaca94b442e4b92e18688c609a6a4737163205"
+  },
+  {
+   "pdf_page": 28,
+   "schedule": 5,
+   "after_sub_schedule": "5.1",
+   "kind": "table_note",
+   "amounts_mentioned": 0,
+   "text_sha256": "6e0eea71eac961644fff66bbaf3434e189b98205a07af1d7811dddc6b2353e92"
+  },
+  {
+   "pdf_page": 30,
+   "schedule": 7,
+   "after_sub_schedule": "7.4",
+   "kind": "table_note",
+   "amounts_mentioned": 0,
+   "text_sha256": "5e570ad740262b8c10d1830728a6ba42d3c7e6f2db2c5c8d9dceab55df175ee6"
+  },
+  {
+   "pdf_page": 31,
+   "schedule": 8,
+   "after_sub_schedule": "8.1",
+   "kind": "table_note",
+   "amounts_mentioned": 0,
+   "text_sha256": "d6032ef0081c9ea6d530ec34e079468bc67852807bbf5674fb64c13b74d57976"
+  },
+  {
+   "pdf_page": 32,
+   "schedule": 8,
+   "after_sub_schedule": "8.1",
+   "kind": "table_note",
+   "amounts_mentioned": 4,
+   "text_sha256": "7db3b409f9e2c71d024aae6f91d60d933d2e870b369bd6e7b365f393c33633ec"
+  },
+  {
+   "pdf_page": 34,
+   "schedule": 9,
+   "after_sub_schedule": "9.3",
+   "kind": "table_note",
+   "amounts_mentioned": 0,
+   "text_sha256": "2b963b866be0529b6d968a39d9b0069e354bfce9601a68b10228b3d052814b0e"
+  },
+  {
+   "pdf_page": 35,
+   "schedule": 9,
+   "after_sub_schedule": "9.3",
+   "kind": "page_without_ruled_table",
+   "amounts_mentioned": 1,
+   "text_sha256": "6c28286cdfb2d2bae8746e373eb8f3eee4d72a46a0803357f9dbe9ce8d634229"
+  },
+  {
+   "pdf_page": 36,
+   "schedule": 10,
+   "after_sub_schedule": "10.4",
+   "kind": "table_note",
+   "amounts_mentioned": 0,
+   "text_sha256": "aafb810446a77b3263b300506c144b8c462c2de009e87ea599433f73c7709b70"
+  },
+  {
+   "pdf_page": 37,
+   "schedule": 11,
+   "after_sub_schedule": "11.1",
+   "kind": "table_note",
+   "amounts_mentioned": 0,
+   "text_sha256": "ea66914723134194902a17eb96a057abb085ed96194ccac09f016e34e5fdb018"
+  },
+  {
+   "pdf_page": 38,
+   "schedule": 12,
+   "after_sub_schedule": null,
+   "kind": "page_without_ruled_table",
+   "amounts_mentioned": 0,
+   "text_sha256": "11a8414d4dad3b8d612ac0eb28dd80230ce519c420ad8eab0ab04a1b2b0270e0"
+  },
+  {
+   "pdf_page": 40,
+   "schedule": 13,
+   "after_sub_schedule": "13.8",
+   "kind": "table_note",
+   "amounts_mentioned": 0,
+   "text_sha256": "19b0733a318b730fdc91dd48e7c4cbbd8bdc81a7559959567f36570c5df538d6"
+  },
+  {
+   "pdf_page": 42,
+   "schedule": 14,
+   "after_sub_schedule": "14.1",
+   "kind": "table_note",
+   "amounts_mentioned": 7,
+   "text_sha256": "6e989efbb904899a6044e4c2e7fbcec8eedcc9da40802eb9d0813da66e75ce24"
+  },
+  {
+   "pdf_page": 43,
+   "schedule": 14,
+   "after_sub_schedule": "14.1",
+   "kind": "table_note",
+   "amounts_mentioned": 4,
+   "text_sha256": "f718b49062017467ed5cd9c32eafaa90b5107a15d2e6f8f56400fb719210ca32"
+  },
+  {
+   "pdf_page": 43,
+   "schedule": 14,
+   "after_sub_schedule": "14.2",
+   "kind": "table_note",
+   "amounts_mentioned": 0,
+   "text_sha256": "5f182bdddbd1cf8174483ed2bf367c099f56a228dad048aff32d5011efe73b71"
+  },
+  {
+   "pdf_page": 43,
+   "schedule": 14,
+   "after_sub_schedule": "14.3",
+   "kind": "table_note",
+   "amounts_mentioned": 2,
+   "text_sha256": "c77604f10e60685322188d5f71a6f3a2f8f2ad93007e8b0452f7fc1eab253c87"
+  },
+  {
+   "pdf_page": 44,
+   "schedule": 15,
+   "after_sub_schedule": "15.1",
+   "kind": "table_note",
+   "amounts_mentioned": 0,
+   "text_sha256": "5d8bb37af7f7b8a1f9c5baaac1f6f42af3f75301e9a34e196def6bdbb1034fbd"
+  },
+  {
+   "pdf_page": 45,
+   "schedule": 16,
+   "after_sub_schedule": "16.1",
+   "kind": "table_note",
+   "amounts_mentioned": 0,
+   "text_sha256": "793e1e7a54f6de763d5150545115a15460f3ac9a282aa6465e0d7a2d21e66448"
+  },
+  {
+   "pdf_page": 45,
+   "schedule": 16,
+   "after_sub_schedule": "16.2",
+   "kind": "table_note",
+   "amounts_mentioned": 0,
+   "text_sha256": "7e966880665db3a3ab7c711d5c0b0d3d12e2fd551f760626e890180f795a27b8"
+  },
+  {
+   "pdf_page": 46,
+   "schedule": 16,
+   "after_sub_schedule": "16.2",
+   "kind": "page_without_ruled_table",
+   "amounts_mentioned": 0,
+   "text_sha256": "8b5eb321684252bc0ddfb7d8df48acab027ae3571a4050a99e11efd08301fec3"
+  },
+  {
+   "pdf_page": 47,
+   "schedule": 17,
+   "after_sub_schedule": "17.1",
+   "kind": "table_note",
+   "amounts_mentioned": 0,
+   "text_sha256": "53659b75c210d7a351a3d7602308be440c88042ced04992526a1fba0b7704db5"
+  },
+  {
+   "pdf_page": 48,
+   "schedule": 18,
+   "after_sub_schedule": "18.1",
+   "kind": "table_note",
+   "amounts_mentioned": 0,
+   "text_sha256": "282153f7bc6a9a7d150dc135e0d1d4824e24b9ff0423b1b55a53efe5e4a86b84"
+  },
+  {
+   "pdf_page": 49,
+   "schedule": 19,
+   "after_sub_schedule": "19.1",
+   "kind": "table_note",
+   "amounts_mentioned": 0,
+   "text_sha256": "2003eee3161f201b0525fe637f8fa4189a7456bb66a268ff81de7eac65764419"
+  },
+  {
+   "pdf_page": 50,
+   "schedule": 19,
+   "after_sub_schedule": "19.3",
+   "kind": "table_note",
+   "amounts_mentioned": 0,
+   "text_sha256": "32365331d162276557dbcc855c342f0880819522f3eeef8bc41c7d340a5b7414"
+  },
+  {
+   "pdf_page": 51,
+   "schedule": 19,
+   "after_sub_schedule": "19.3",
+   "kind": "table_note",
+   "amounts_mentioned": 0,
+   "text_sha256": "1225653074f1d6799f7584e64d2b99742153056d310536160f5331d9da86103e"
+  },
+  {
+   "pdf_page": 51,
+   "schedule": 19,
+   "after_sub_schedule": "19.4",
+   "kind": "table_note",
+   "amounts_mentioned": 0,
+   "text_sha256": "18baa5589db47741c1a65c9cd4df48839f18a2f9735be4b623c5e0b75194bda4"
+  },
+  {
+   "pdf_page": 52,
+   "schedule": 20,
+   "after_sub_schedule": null,
+   "kind": "table_note",
+   "amounts_mentioned": 1,
+   "text_sha256": "e6d409670046695d38261d48221bb5e7c82c2263eef27f3af4b991e92a21ee66"
+  },
+  {
+   "pdf_page": 52,
+   "schedule": 20,
+   "after_sub_schedule": null,
+   "kind": "table_note",
+   "amounts_mentioned": 0,
+   "text_sha256": "8e1bbbcd4cd17be76f28aae868077ea452639c131db20766ef9f362866deaedc"
+  },
+  {
+   "pdf_page": 52,
+   "schedule": 20,
+   "after_sub_schedule": "20.3",
+   "kind": "table_note",
+   "amounts_mentioned": 9,
+   "text_sha256": "a9820ab9763739415aee4228467bd7c3e176f368812319f5308b4fd66b6b4835"
+  },
+  {
+   "pdf_page": 53,
+   "schedule": 20,
+   "after_sub_schedule": "20.3",
+   "kind": "page_without_ruled_table",
+   "amounts_mentioned": 4,
+   "text_sha256": "3a39e649e3376e3375309065d12802530e73d2a2f960b513eb84578ed49979f6"
+  },
+  {
+   "pdf_page": 54,
+   "schedule": 20,
+   "after_sub_schedule": "20.3",
+   "kind": "page_without_ruled_table",
+   "amounts_mentioned": 0,
+   "text_sha256": "881b37e54e0f0248fdf5d29ddae4fecf10f3ebded4ef40d6cafb05c0ec2f80bc"
+  },
+  {
+   "pdf_page": 55,
+   "schedule": 21,
+   "after_sub_schedule": "21.1",
+   "kind": "table_note",
+   "amounts_mentioned": 0,
+   "text_sha256": "eb96dd22581835a77816acb689f64ebee9a1cdcda7fefe770fb8924be7c7f097"
+  },
+  {
+   "pdf_page": 57,
+   "schedule": 22,
+   "after_sub_schedule": "22.3",
+   "kind": "table_note",
+   "amounts_mentioned": 0,
+   "text_sha256": "ee57e6daf45943d508fb0249a6324fc60cd4b4a9738b25f0f774980a07de30da"
+  },
+  {
+   "pdf_page": 57,
+   "schedule": 22,
+   "after_sub_schedule": "22.4",
+   "kind": "table_note",
+   "amounts_mentioned": 0,
+   "text_sha256": "f5068e30cd6e2474eef9d0c65d9c32c637fba67b88029bc26b360613f632bb4b"
+  },
+  {
+   "pdf_page": 58,
+   "schedule": 22,
+   "after_sub_schedule": "22.4",
+   "kind": "table_note",
+   "amounts_mentioned": 0,
+   "text_sha256": "8ce4f28fa0dca592a9357532b2e6cfa46ed01cfdea83e6180b1761cb5f4b0a9d"
+  },
+  {
+   "pdf_page": 58,
+   "schedule": 22,
+   "after_sub_schedule": "22.5",
+   "kind": "table_note",
+   "amounts_mentioned": 0,
+   "text_sha256": "e80b18a5c4b42ff4f469a91f5d03f8a603a74102278b561c3d24a72d21d821ae"
+  },
+  {
+   "pdf_page": 58,
+   "schedule": 22,
+   "after_sub_schedule": "22.7",
+   "kind": "table_note",
+   "amounts_mentioned": 0,
+   "text_sha256": "78b7ddc4b33d9fd5f369acffb40c73b64fcf083b5df14f420f256d500decabcb"
+  },
+  {
+   "pdf_page": 59,
+   "schedule": 22,
+   "after_sub_schedule": "22.11",
+   "kind": "table_note",
+   "amounts_mentioned": 4,
+   "text_sha256": "0b271690d86b22c97be3fd914455e8f79a488597cf4ad3a34f4aa8d7043b28d1"
+  },
+  {
+   "pdf_page": 60,
+   "schedule": 22,
+   "after_sub_schedule": "22.15",
+   "kind": "table_note",
+   "amounts_mentioned": 0,
+   "text_sha256": "dcc772394118bb443db16c61da2d40a0c16e18f576a36ced3847f54c76b6f427"
+  },
+  {
+   "pdf_page": 60,
+   "schedule": 22,
+   "after_sub_schedule": "22.16",
+   "kind": "table_note",
+   "amounts_mentioned": 0,
+   "text_sha256": "784debfcfd21ec5855012df203931c85fc84837bb94e93aac68268f135faaa4b"
+  },
+  {
+   "pdf_page": 61,
+   "schedule": 23,
+   "after_sub_schedule": "23.1",
+   "kind": "table_note",
+   "amounts_mentioned": 2,
+   "text_sha256": "d9a3358d2fb08fdfe2bba3452124cb4925a3a41e3678e64b7d861ed970018e24"
+  },
+  {
+   "pdf_page": 63,
+   "schedule": 24,
+   "after_sub_schedule": "24.6",
+   "kind": "page_without_ruled_table",
+   "amounts_mentioned": 0,
+   "text_sha256": "00dda5b752c3aa7e7b4fbadde0652ee52c281bc44de70cb3ec60a219bc58f2bc"
+  }
+ ],
  "anomalies": [
   {
    "pdf_page": 25,
    "sub_schedule": "4.4",
    "kinds": [
     "without_ifa_unparsed"
+   ]
+  },
+  {
+   "pdf_page": 52,
+   "sub_schedule": "20.1",
+   "kinds": [
+    "authority_from_group_heading"
+   ]
+  },
+  {
+   "pdf_page": 52,
+   "sub_schedule": "20.2",
+   "kinds": [
+    "authority_from_group_heading"
+   ]
+  },
+  {
+   "pdf_page": 52,
+   "sub_schedule": "20.3",
+   "kinds": [
+    "authority_from_group_heading"
    ]
   },
   {
@@ -61,6 +498,55 @@
    "sub_schedule": "22.1",
    "kinds": [
     "heading_row_without_values"
+   ]
+  },
+  {
+   "pdf_page": 56,
+   "sub_schedule": "22.1",
+   "kinds": [
+    "authority_depends_on_heading_row"
+   ]
+  },
+  {
+   "pdf_page": 56,
+   "sub_schedule": "22.1",
+   "kinds": [
+    "authority_depends_on_heading_row"
+   ]
+  },
+  {
+   "pdf_page": 56,
+   "sub_schedule": "22.1",
+   "kinds": [
+    "authority_depends_on_heading_row"
+   ]
+  },
+  {
+   "pdf_page": 56,
+   "sub_schedule": "22.1",
+   "kinds": [
+    "authority_depends_on_heading_row"
+   ]
+  },
+  {
+   "pdf_page": 56,
+   "sub_schedule": "22.1",
+   "kinds": [
+    "authority_depends_on_heading_row"
+   ]
+  },
+  {
+   "pdf_page": 56,
+   "sub_schedule": "22.1",
+   "kinds": [
+    "authority_depends_on_heading_row"
+   ]
+  },
+  {
+   "pdf_page": 56,
+   "sub_schedule": "22.1",
+   "kinds": [
+    "authority_depends_on_heading_row"
    ]
   },
   {
@@ -126,5 +612,110 @@
     "ifa_columns_merged_in_source"
    ]
   }
+ ],
+ "second_reading_of_every_row": {
+  "rows_checked": 435,
+  "without_ifa_confirmed": 432,
+  "with_ifa_confirmed": 434,
+  "officer_confirmed": 428,
+  "rows_not_confirmed_by_ocr": [
+   {
+    "pdf_page": 22,
+    "row_top": 418,
+    "without_ifa_confirmed": true,
+    "with_ifa_confirmed": true,
+    "officer_similarity": 0.833,
+    "image_checked": "2026-12-25: the image agrees with the extracted row"
+   },
+   {
+    "pdf_page": 29,
+    "row_top": 494,
+    "without_ifa_confirmed": true,
+    "with_ifa_confirmed": true,
+    "officer_similarity": 0.947,
+    "image_checked": "2026-12-25: the image agrees with the extracted row"
+   },
+   {
+    "pdf_page": 41,
+    "row_top": 579,
+    "without_ifa_confirmed": false,
+    "with_ifa_confirmed": true,
+    "officer_similarity": 1.0,
+    "image_checked": "2026-12-25: the image agrees with the extracted row"
+   },
+   {
+    "pdf_page": 44,
+    "row_top": 312,
+    "without_ifa_confirmed": false,
+    "with_ifa_confirmed": true,
+    "officer_similarity": 1.0,
+    "image_checked": "2026-12-25: the image agrees with the extracted row"
+   },
+   {
+    "pdf_page": 44,
+    "row_top": 452,
+    "without_ifa_confirmed": true,
+    "with_ifa_confirmed": true,
+    "officer_similarity": 0.941,
+    "image_checked": "2026-12-25: the image agrees with the extracted row"
+   },
+   {
+    "pdf_page": 48,
+    "row_top": 387,
+    "without_ifa_confirmed": false,
+    "with_ifa_confirmed": true,
+    "officer_similarity": 1.0,
+    "image_checked": "2026-12-25: the image agrees with the extracted row"
+   },
+   {
+    "pdf_page": 50,
+    "row_top": 263,
+    "without_ifa_confirmed": true,
+    "with_ifa_confirmed": false,
+    "officer_similarity": 0.977,
+    "image_checked": "2026-12-25: the image agrees with the extracted row"
+   },
+   {
+    "pdf_page": 56,
+    "row_top": 498,
+    "without_ifa_confirmed": true,
+    "with_ifa_confirmed": true,
+    "officer_similarity": 0.941,
+    "image_checked": "2026-12-25: the image agrees with the extracted row"
+   },
+   {
+    "pdf_page": 58,
+    "row_top": 636,
+    "without_ifa_confirmed": true,
+    "with_ifa_confirmed": true,
+    "officer_similarity": 0.938,
+    "image_checked": "2026-12-25: the image agrees with the extracted row"
+   },
+   {
+    "pdf_page": 59,
+    "row_top": 148,
+    "without_ifa_confirmed": true,
+    "with_ifa_confirmed": true,
+    "officer_similarity": 0.909,
+    "image_checked": "2026-12-25: the image agrees with the extracted row"
+   },
+   {
+    "pdf_page": 59,
+    "row_top": 279,
+    "without_ifa_confirmed": true,
+    "with_ifa_confirmed": true,
+    "officer_similarity": 0.909,
+    "image_checked": "2026-12-25: the image agrees with the extracted row"
+   }
+  ]
+ },
+ "read_before_using_a_row": [
+  "The rows are not the whole rule. notes_that_condition_the_rows lists every note and table-less page beside them; read those first.",
+  "Schedule 20, page 52: the officer (GOC-in-C, all Commands except ARTRAC) is printed only in a heading row. The powers of the VCOAS (up to Rs 200 crore, with IFA consultation), the annual ceilings of Rs 800, 800 and 400 crore, and the extra Rs 300 crore for Northern Command are only in the notes. No row carries them.",
+  "Schedule 20, page 53, note 7: vehicles are limited to 7.5 per cent of the annual ceiling. Drones may be bought under this Schedule only up to 100 km range, six hours endurance and Rs 5 crore; anything more goes to central procurement.",
+  "Schedule 12, page 38, has no ruled table, so no row exists for it.",
+  "Sub-schedule 22.1: seven rows need the heading row above them to be understood; see authority_context.",
+  "Some notes multiply the powers in a row for particular officers or cases. A row alone can therefore understate or overstate a power.",
+  "Units differ between schedules. Rows in 22.5 are periods in years and rows in 22.11 are percentages, not rupees."
  ]
 }

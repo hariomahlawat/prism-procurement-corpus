@@ -4,7 +4,9 @@
 
 Every document below comes from doe.gov.in. Its [website policy](https://doe.gov.in/website-policies) allows free reproduction if it is accurate, not misleading and prominently acknowledged, and excludes third-party material. The reviewer must confirm that this covers each file.
 
-"Pages" are PDF pages. "Compared" means an automated assessor looked at the rendered page beside the OCR output. "Read from the image only" means no OCR was compared.
+**None of these can be admitted yet.** Each still needs: (1) text verified by a person, because every Part A file is a scan and OCR is not evidence of wording; (2) a decision for that file in `registry/rights_review.json`, including what to do about officials' names, signatures, telephone numbers and email addresses; (3) a named person in `registry/reviewers.json`, which only the project owner can add. Per-page results are in `registry/evidence/part-a-pages-2026-12-25.json`.
+
+"Pages" are PDF pages. "Compared" means the automated assessor looked at the rendered page beside the OCR output. That is not verification.
 
 ## How to review one document
 
@@ -12,9 +14,11 @@ Every document below comes from doe.gov.in. Its [website policy](https://doe.gov
 2. Check the title, number, date and signature on the page image.
 3. Check every location listed here, then all numbers, tables, provisos and footnotes.
 4. Recheck the DoE circulars list for a later amendment.
-5. Confirm the reuse position. Then add the admission entry, naming yourself as reviewer, and run `python3 tools/validate_register.py`.
+5. Correct and sign the verified text, and record its SHA-256.
+6. Decide the reuse and personal-details questions in `registry/rights_review.json`.
+7. Add the admission entry, naming yourself as reviewer, and run `python3 tools/validate_register.py`. It refuses an incomplete entry.
 
-## A. Ready for independent review: every page was compared with the OCR
+## A. Proposed for human review: every page image was compared with the OCR by the automated assessor
 
 ### Amendment relating to Abnormally Low Bids in procurement manuals
 
@@ -22,7 +26,7 @@ Every document below comes from doe.gov.in. Its [website policy](https://doe.gov
 - Source: <https://doe.gov.in/files/circulars_document/OM2222026_09112026.pdf>
 - SHA-256: `45fb0167d5a3d7a3c78b987ef7987c634a75c33b9c429308bfec0949422d08ee`
 - Checked: All 3 pages
-- Look at: p 2, table, amended column: page image reads "not more than 30 per cent below"; the issuer's own text layer drops "not". Use the page image, not the text layer. p 2 also has the source typo "forautomatic".
+- Look at: p 2, table, amended column: page image reads "not more than 30 per cent below". The issuer's own text layer drops "not", loses the "30" elsewhere in the column and clips words. Use the page image. p 2 also has the source typo "forautomatic". **Defence use:** the OM amends the four DoE manuals; DPM 2025 has no matching provision, so its use in a DPM case needs a finance ruling.
 - Linked: amends `doe-goods-2024`; amends `doe-consultancy-2025`; amends `doe-ncs-2025`; amends `doe-works-2025`
 
 ### Amendment in GFR Rule 151 regarding debarment
@@ -34,31 +38,22 @@ Every document below comes from doe.gov.in. Its [website policy](https://doe.gov
 - Look at: Replaces Rule 151. The GFR consolidation still prints the old rule.
 - Linked: amends `gfr-2017`; amends `gfr-2017-consolidated-2026-01`; amends `doe-goods-2024`; amends `doe-consultancy-2025`; amends `doe-ncs-2025`; amends `doe-works-2025`
 
-### Guidelines on Debarment of Firms from Bidding - amendment
-
-- ID: `doe-debarment-2026-05`; dated 2026-05-08; 9 pages, scanned; currency: `listed_no_later_amendment_found`
-- Source: <https://doe.gov.in/files/circulars_document/OM_262026ii_08052026.pdf>
-- SHA-256: `8e9436aa643e93322fd4043ed87e179b0530a9098f8ef1a925010efdade24b88`
-- Checked: All 9 pages
-- Look at: pp 1-2 amend; pp 3-9 reproduce the 02.11.2021 guidelines. OCR lost one full line on p 3, quoted Rule 151(ii), about the DGS&D list. Paragraph numbers 14-16 repeat in the source on p 8.
-- Linked: amends `doe-debarment-2021`
-
 ### Force Majeure Clause
 
 - ID: `doe-force-majeure-2026-04`; dated 2026-04-29; 2 pages, scanned; currency: `listed_no_later_amendment_found`
 - Source: <https://doe.gov.in/files/circulars_document/OM132026_29042026.pdf>
 - SHA-256: `fb5c8a3df9ded4cb70534f9b543f421dd20c9b290ce89f4344c3cc7a6f2b60d9`
 - Checked: Both pages
-- Look at: Extension of 2 to 4 months; obligations due on or after 28 Feb 2026; contractor not in default on 27 Feb 2026.
+- Look at: Extension of not less than 2 and not more than 4 months; obligations due on or after 28 Feb 2026; valid only if "the parties to the contract" were not in default on 27 Feb 2026 (not the contractor alone).
 
 ### Amendment in General Financial Rules, 2017 (procurement thresholds)
 
 - ID: `doe-gfr-amend-2024-07`; dated 2024-07-10; 10 pages, scanned; currency: `listed_no_later_amendment_found`
 - Source: <https://doe.gov.in/files/circulars_document/OM_1_3_2024_PPD_dated_10_07_2024.pdf>
 - SHA-256: `e567a567c856530b35334b35eab05b0c48c6c2edccee55309e03fceab37a5836`
-- Checked: All 10 pages
-- Look at: Existing and amended columns sit side by side and differ mainly by amount. Check every pair: Rules 133, 139, 154, 155, 161, 162, 173(xxii), 183, 201, 218.
-- Linked: amends `gfr-2017`; consolidated_in `gfr-2017-consolidated-2026-01`
+- Checked: All 10 pages, read twice
+- Look at: All 13 entries change an amount: Rules 133(1), 133(2), 133(3), 139, **149 (GeM)**, 154, 155, 161, 162, 173(xxii), 183, 201, 218. Rule 149, pp 3-4: direct purchase Rs 25,000 to 50,000; comparison of three sellers up to Rs 5,00,000 becomes 10,00,000; bidding above that. Many amounts are in words. Rule 201 rises five times (10 to 50 lakh); the others double. All pairs are listed in `registry/evidence/part-a-pages-2026-12-25.json`. Rules 161, 162, 183 and 201 also change where tenders are published. p 10 para 2: separate relaxation for scientific ministries continues.
+- Linked: amends `gfr-2017`; consolidated_in `gfr-2017-consolidated-2026-01`; companion `doe-scientific-2024-05`
 
 ### Amendment in GFR 2017 Rule 171(i) - Performance Security
 
@@ -66,15 +61,15 @@ Every document below comes from doe.gov.in. Its [website policy](https://doe.gov
 - Source: <https://doe.gov.in/files/circulars_document/Amendment_in_General_Financial_Rules_2017_Rule_171_i_Performance_Security_Regarding.pdf>
 - SHA-256: `288f87c9d25f8e2f9ddee849826debd7369d010a52dec3bc335990a14f0aa0a1`
 - Checked: Both pages
-- Look at: Rule 171: 3 to 5 per cent. DPM 2025 Vol. I para 6.28.1 uses 3 to 10 per cent for defence, so the two must not be merged.
-- Linked: amends `gfr-2017`; supersedes `doe-perf-security-2023-04`; consolidated_in `gfr-2017-consolidated-2026-01`
+- Look at: Rule 171: 3 to 5 per cent, **only** for goods, consultancy and non-consultancy services. Para 4: for works, performance security plus security deposit or retention stays at 3 to 10 per cent. Expressly supersedes an OM of 29.12.2023, not found. DPM 2025 Vol. I para 6.28.1 uses 3 to 10 per cent for defence, so the two must not be merged.
+- Linked: amends `gfr-2017`; supersedes `doe-perf-security-2023-04`; consolidated_in `gfr-2017-consolidated-2026-01`; supersedes `doe-perf-security-2023-12`
 
 ### Proportionality in Performance Security for multiyear service contracts
 
 - ID: `doe-perf-security-multiyear-2023-05`; dated 2023-05-24; 1 pages, scanned; currency: `listed_no_later_amendment_found`
 - Source: <https://doe.gov.in/files/circulars_document/Proportionality_in_Performance_Security_for_multiyear_service_contracts.pdf>
 - SHA-256: `2f59bf9e7bb36d8bdb5541d2d3ab5a2f1a2ca5f4b003ac5c0df03a9471db6675`
-- Checked: 1 page, read from the image only
+- Checked: 1 page, compared with the OCR on 25 December
 - Look at: Paras 4 and 5: performance security may be reduced in proportion to the remaining service period.
 
 ### Restrictions under Rule 144(xi) of GFR 2017 - Order (Public Procurement No. 4)
@@ -95,29 +90,13 @@ Every document below comes from doe.gov.in. Its [website policy](https://doe.gov
 - Look at: Amended Rule 144(xi) text.
 - Linked: amends `gfr-2017`; companion `doe-rule144xi-order4`; consolidated_in `gfr-2017-consolidated-2026-01`
 
-### QCBS Method in Procurement of Works and Non-Consultancy Services
-
-- ID: `doe-qcbs-2023-11`; dated 2023-11-01; 2 pages, scanned; currency: `unverified`
-- Source: <https://doe.gov.in/files/circulars_document/Quality_cum_Cost_Based_Selection_QCBS_Method_in_Procurement_of_Works_and_Non_Consultancy_Services_NCS.pdf>
-- SHA-256: `47d5d85ff4a5c5a1b0d6fdf8aa240ca7bfb6212c71dcd7ee6dc93454dbc25ddd`
-- Checked: Both pages
-- Look at: Weights and value limits.
-
-### Concurrent application of PPP-MSE Order 2012 and PPP-MII Order 2017
-
-- ID: `doe-mse-mii-concurrent-2023-05`; dated 2023-05-18; 4 pages, scanned; currency: `listed_no_later_amendment_found`
-- Source: <https://doe.gov.in/files/circulars_document/Concurrent_application_of_Public_Procurement_Policy_for_Micro_and_Small_Enterprises_Order_2012_and_Public_Procurement_Preference_to_Make_in_India_Order_2017_0.pdf>
-- SHA-256: `e7a10eb205d00beb0bd91ea0d92d2253a51a1ee603ed46470de20e8dcc1dc742`
-- Checked: All 4 pages
-- Look at: p 2 para 4c(a)(iv): image reads "50%"; one OCR pass read "30%". The worked example on p 4 applies 50 per cent to the balance (37); the reviewer should confirm that reading.
-
 ### Guidelines for Arbitration and Mediation in Contracts of Domestic Public Procurement
 
 - ID: `doe-arbitration-mediation-2024-06`; dated 2024-06-03; 6 pages, scanned; currency: `listed_no_later_amendment_found`
 - Source: <https://doe.gov.in/files/circulars_document/Guidelines_for_Arbitration_and_Mediation_in_Contracts_of_Domestic_Public_Procurement.pdf>
 - SHA-256: `1dae9954abf1226451eab8be5c41374ccc341c28db8b4fb63b35b8aef2aaecdb`
-- Checked: All 6 pages, read from the image only
-- Look at: p 3 para 7(ii): the Rs. 10 crore limit refers to the value of the dispute, not of the contract.
+- Checked: All 6 pages, compared with the OCR on 25 December
+- Look at: p 3 para 7(ii): the Rs. 10 crore limit is the value of the dispute, not of the contract. Para 7(iii), pp 3-4: a wider clause needs recorded reasons and approval by the Secretary, or an officer not below Joint Secretary with delegated authority. p 5 para 8: the same level may authorise general or case-specific changes. OCR misnumbers paras 3 and 5.
 
 ### Insertion of Rule 227A in GFR 2017 - Arbitration Awards
 
@@ -126,15 +105,6 @@ Every document below comes from doe.gov.in. Its [website policy](https://doe.gov
 - SHA-256: `09759d0d352b70790ee524651a62300a2943e37c9782aa895cf494156b52fe27`
 - Checked: 1 page
 - Look at: 75 per cent of the award against a bank guarantee; the guarantee does not cover later interest.
-- Linked: amends `gfr-2017`; consolidated_in `gfr-2017-consolidated-2026-01`
-
-### Amendment in GFR 2017 - Global Tender Enquiry (Rule 161(iv))
-
-- ID: `doe-gte-rule-2020-05`; dated 2020-05-15; 2 pages, scanned; currency: `listed_no_later_amendment_found`
-- Source: <https://doe.gov.in/files/circulars_document/Global_Tender_Enquiry.pdf>
-- SHA-256: `e67968a09d9dc82bb5857e17543015f7ab0a317528a84286b00069cfdbd1acfe`
-- Checked: Both pages
-- Look at: Rule 161(iv)(b): Rs 200 crore. The proviso on p 2 continues a table cell from p 1.
 - Linked: amends `gfr-2017`; consolidated_in `gfr-2017-consolidated-2026-01`
 
 ### Amendment in GFR 2017 - Acceptance of electronic Bank Guarantee
@@ -169,7 +139,7 @@ Every document below comes from doe.gov.in. Its [website policy](https://doe.gov
 - ID: `doe-award-details-2023-10`; dated 2023-10-23; 2 pages, scanned; currency: `listed_no_later_amendment_found`
 - Source: <https://doe.gov.in/files/circulars_document/Uploading_Sharing_of_Contract_Award_details_on_electronic_Portals_0.pdf>
 - SHA-256: `78d032f725292ebdfcb88e7b303a3e5d93613577008554b66bdff5025019ff5f`
-- Checked: Both pages, read from the image only
+- Checked: Both pages, compared with the OCR on 25 December
 - Look at: Six-month delay applies to declared commercial re-sale cases only.
 
 ### Adoption of Producer Price Indices in place of WPI in price escalation clauses
@@ -177,7 +147,7 @@ Every document below comes from doe.gov.in. Its [website policy](https://doe.gov
 - ID: `doe-ppi-2026-07`; dated 2026-07-13; 1 pages, scanned; currency: `listed_no_later_amendment_found`
 - Source: <https://doe.gov.in/files/circulars_document/OM152026_13072026.pdf>
 - SHA-256: `54f3a4a430cc0f5b167da66695c7727b61206d23589c98758fa5da4482bf08d1`
-- Checked: 1 page, read from the image only
+- Checked: 1 page, compared with the OCR on 25 December
 - Look at: Encourages PPI in place of WPI "once PPI becomes available". Paragraph number 3 appears twice in the source.
 
 ### Amendment to the Manual for Procurement of Works (Second Edition, 2025)
@@ -185,7 +155,7 @@ Every document below comes from doe.gov.in. Its [website policy](https://doe.gov
 - ID: `doe-works-amend-2026-06`; dated 2026-06-18; 1 pages, scanned; currency: `listed_no_later_amendment_found`
 - Source: <https://doe.gov.in/files/circulars_document/OM392026_18062026.pdf>
 - SHA-256: `8ea11b2d2f01d0ced508b81a85bca3df573cee080df9ddd4526ec79c6aba0c27`
-- Checked: 1 page, read from the image only
+- Checked: 1 page, compared with the OCR on 25 December
 - Look at: Corrects two cross-references: 4.16.2 to 4.5 and 2.9-1 to 2.9-2.
 - Linked: amends `doe-works-2025`
 
@@ -195,7 +165,7 @@ Every document below comes from doe.gov.in. Its [website policy](https://doe.gov
 - Source: <https://doe.gov.in/files/circulars_document/OM_262026_08052026.pdf>
 - SHA-256: `efb2c01304edeff6809d7fd15a59cd20032266c59ec99a770aaec41c54a810db`
 - Checked: All 3 pages
-- Look at: p 2 table of wage payment time limits.
+- Look at: p 2 table of wage payment time limits. p 3: contractor's bills by the 10th, payment by the 15th of the month; direct payment to workers by the principal employer if payment is badly delayed; blacklisting under Rule 151.
 
 ### Amendment in General Instructions on Procurement and Project Management
 
@@ -203,26 +173,8 @@ Every document below comes from doe.gov.in. Its [website policy](https://doe.gov
 - Source: <https://doe.gov.in/files/circulars_document/Amendment_in_General_Instructions_on_Procurement_and_Project_Management.pdf>
 - SHA-256: `9f0aeed56cffdf0625251b040ca8345346da1ed3cfb12e7c74ebe224b5a44fdd`
 - Checked: Both pages
-- Look at: p 1 "Para 5(vi)" was read by OCR as "(vi)".
+- Look at: IIT and IISc directors may declare Quality Oriented Procurement only on or before **31.03.2027**, then review. Para 15.2.3(vi), on who may sit on the Special Technical Committee, is **deleted**. p 1 "Para 5(vi)" was read by OCR as "(vi)".
 - Linked: amends `doe-project-management-2021`
-
-### Procurement of Goods/Services through GeM - GeM availability report (GeMAR&PTS)
-
-- ID: `doe-gem-outside-2020-01`; dated 2020-01-23; 2 pages, scanned; currency: `listed_amended_later`
-- Source: <https://doe.gov.in/files/circulars_document/Procurement_of_Goods_Services_through_Government_e-Marketplace.pdf>
-- SHA-256: `419e2dbc10fc495c4c7fb68309087a47fb52574041c8197d6c6659c5fa2e5a0a`
-- Checked: Both pages, read from the image only
-- Look at: GeM Availability Report and Past Transaction Summary, with effect from 01.07.2020. Later OMs amend it.
-- Linked: amended_by `doe-gem-outside-2020-10`; amended_by `doe-gem-outside-2021-06`
-
-### Procurement of Goods & Services through GeM and outside GeM
-
-- ID: `doe-gem-outside-2020-10`; dated 2020-10-23; 1 pages, scanned; currency: `listed_amended_later`
-- Source: <https://doe.gov.in/files/circulars_document/Procurement_Goods_Services_through_GeM_outside_GeM.pdf>
-- SHA-256: `a6b8aff5e745bfd504795c6e40963b9c1fe158661368a0d96d1aa68c96d80456`
-- Checked: 1 page
-- Look at: Read with the 23.01.2020 and 11.06.2021 OMs.
-- Linked: amended_by `doe-gem-outside-2021-06`
 
 ### Procurement of Goods and Services through GeM
 
@@ -230,7 +182,76 @@ Every document below comes from doe.gov.in. Its [website policy](https://doe.gov
 - Source: <https://doe.gov.in/files/circulars_document/Procurement_of_Goods_and_Services_through_Government_e-Marketplace.pdf>
 - SHA-256: `3a828d3bb75834859e597fee8e24cdaddb36d640e4b80cc492a92e7407abaaff`
 - Checked: 1 page
-- Look at: As above.
+- Look at: The rule in force: a GeMAR&PTS ID "in all cases of procurement outside GeM". It ends every earlier exception.
+- Linked: amends `doe-gem-outside-2020-01`; supersedes `doe-gem-outside-2020-10`; supersedes `doe-gem-outside-2020-08`
+
+## A (on hold). Not proposed until the point named is settled
+
+### Guidelines on Debarment of Firms from Bidding - amendment
+
+**On hold:** The date written beside the signature on p 2 appears to read 08/6/26, while the OM is typed 08.05.2026. Confirm the issue date with DoE.
+
+- ID: `doe-debarment-2026-05`; dated 2026-05-08; 9 pages, scanned; currency: `listed_no_later_amendment_found`
+- Source: <https://doe.gov.in/files/circulars_document/OM_262026ii_08052026.pdf>
+- SHA-256: `8e9436aa643e93322fd4043ed87e179b0530a9098f8ef1a925010efdade24b88`
+- Checked: All 9 pages
+- Look at: **Date:** typed 08.05.2026, but the date written beside the signature on p 2 appears to read 08/6/26. **Old text inside:** pp 3-9 reprint the 2021 guidelines without the changes; for paras 5b, 5h and 11 use pp 1-2 only. OCR lost one full line on p 3, quoted Rule 151(ii). Paragraph numbers 14-16 repeat in the source on p 8.
+- Linked: amends `doe-debarment-2021`
+
+### QCBS Method in Procurement of Works and Non-Consultancy Services
+
+**On hold:** Currency: confirm whether the OM still adds anything to the 2025 manuals.
+
+- ID: `doe-qcbs-2023-11`; dated 2023-11-01; 2 pages, scanned; currency: `unverified`
+- Source: <https://doe.gov.in/files/circulars_document/Quality_cum_Cost_Based_Selection_QCBS_Method_in_Procurement_of_Works_and_Non_Consultancy_Services_NCS.pdf>
+- SHA-256: `47d5d85ff4a5c5a1b0d6fdf8aa240ca7bfb6212c71dcd7ee6dc93454dbc25ddd`
+- Checked: Both pages
+- Look at: No weights are given. Para 3: works of any value may use QCBS under the Quality Oriented Procurement (QOP) procedure; non-consultancy services above Rs 10 crore follow the QOP procedure, up to Rs 10 crore the 2021 general instructions. Compare para 4.3.2 of the 2025 Non-Consultancy Manual.
+- Linked: companion `doe-project-management-2021`; companion `doe-ncs-2025`
+
+### Concurrent application of PPP-MSE Order 2012 and PPP-MII Order 2017
+
+**On hold:** Body and worked example can lead to different quantities, and both parent orders have since been amended. Needs a finance ruling.
+
+- ID: `doe-mse-mii-concurrent-2023-05`; dated 2023-05-18; 4 pages, scanned; currency: `listed_no_later_amendment_found`
+- Source: <https://doe.gov.in/files/circulars_document/Concurrent_application_of_Public_Procurement_Policy_for_Micro_and_Small_Enterprises_Order_2012_and_Public_Procurement_Preference_to_Make_in_India_Order_2017_0.pdf>
+- SHA-256: `e7a10eb205d00beb0bd91ea0d92d2253a51a1ee603ed46470de20e8dcc1dc742`
+- Checked: All 4 pages
+- Look at: p 2 para 4c(a)(iv) reads "50%". **Main difficulty:** the body can be read as giving 12 where the worked example on p 4 gives 19. The MSE Order 2012 and the Make in India Order it cites were amended later.
+- Linked: companion `mse-order-2012`; companion `dpiit-ppp-mii-2020-09`
+
+### Amendment in GFR 2017 - Global Tender Enquiry (Rule 161(iv))
+
+**On hold:** Read the later exemptions and consolidated instructions with it; which of them still apply has not been settled.
+
+- ID: `doe-gte-rule-2020-05`; dated 2020-05-15; 2 pages, scanned; currency: `listed_amended_later`
+- Source: <https://doe.gov.in/files/circulars_document/Global_Tender_Enquiry.pdf>
+- SHA-256: `e67968a09d9dc82bb5857e17543015f7ab0a317528a84286b00069cfdbd1acfe`
+- Checked: Both pages
+- Look at: Rule 161(iv)(b): no global tender up to Rs 200 crore "or such limit as may be prescribed" by DoE. The proviso on p 2 continues a table cell from p 1. Read with the later exemptions and consolidated instructions linked below.
+- Linked: amends `gfr-2017`; consolidated_in `gfr-2017-consolidated-2026-01`; companion `doe-gte`; companion `doe-gte-clar-2020-08`; companion `doe-gte-clar-2021-03`; companion `doe-gte-clar-2021-04`; companion `doe-gte-consolidated-2021-06`; companion `doe-gte-consolidated-2021-08`; companion `doe-gte-2021-09`; companion `doe-gte-2023-04`; companion `doe-gte-drugs-2025-01`; companion `doe-gte-medical-devices-2025-02`
+
+### Procurement of Goods/Services through GeM - GeM availability report (GeMAR&PTS)
+
+**On hold:** Para 6 has been withdrawn. Must not be offered as a current rule unless para 6 is marked as withdrawn beside it.
+
+- ID: `doe-gem-outside-2020-01`; dated 2020-01-23; 2 pages, scanned; currency: `listed_amended_later`
+- Source: <https://doe.gov.in/files/circulars_document/Procurement_of_Goods_Services_through_Government_e-Marketplace.pdf>
+- SHA-256: `419e2dbc10fc495c4c7fb68309087a47fb52574041c8197d6c6659c5fa2e5a0a`
+- Checked: Both pages, compared with the OCR on 25 December
+- Look at: **Para 6 is withdrawn.** It allowed screenshots instead of the GeMAR&PTS ID. Paras 4-5 introduce the report from 01.07.2020.
+- Linked: amended_by `doe-gem-outside-2020-10`; amended_by `doe-gem-outside-2021-06`; amended_by `doe-gem-outside-2020-08`
+
+### Procurement of Goods & Services through GeM and outside GeM
+
+**On hold:** Its only operative exception has been withdrawn. Admit, if at all, as history.
+
+- ID: `doe-gem-outside-2020-10`; dated 2020-10-23; 1 pages, scanned; currency: `superseded`
+- Source: <https://doe.gov.in/files/circulars_document/Procurement_Goods_Services_through_GeM_outside_GeM.pdf>
+- SHA-256: `a6b8aff5e745bfd504795c6e40963b9c1fe158661368a0d96d1aa68c96d80456`
+- Checked: 1 page
+- Look at: **Withdrawn.** Its urgency exception ended on 11.06.2021.
+- Linked: amended_by `doe-gem-outside-2021-06`; superseded_by `doe-gem-outside-2021-06`
 
 ## B. Large documents: sample checked, full review still needed
 
@@ -313,5 +334,5 @@ The [MoD website policy](https://mod.gov.in/website-policy) requires prior permi
 |---|---|---|
 | DPM 2025 Vol. I | 295 pages compared with OCR; 6 differing pages seen | p 4: the signed issue order is an image with no text layer. RFPs issued up to 31 Oct 2025 stay under DPM 2009. p 130: the QCBS formulas, including the 0.7 and 0.3 weights, are missing from the text layer. Odd pages: the header year runs into the page number ("20256"). |
 | DPM 2025 Vol. II | 222 pages compared with OCR; 5 differing pages seen | p 40 discounted cash flow example; p 52 Incoterms chart, an image; pp 133-134 price variation formulas, doubled characters. p 165 (DPMF 25): the published form itself prints "1.62345", "67" and "89" where a range or sum was evidently intended. |
-| DFPDS 2026, Army part | All 44 schedule pages seen and compared; 435 rows extracted | See `registry/evidence/dfpds-2026-army-extraction.json` for the traps: units, merged cells, multipliers in notes. |
+| DFPDS 2026, Army part | All 44 schedule pages; 435 rows, each cell read a second time by OCR | See `registry/evidence/dfpds-2026-army-extraction.json`. **Rows are not the whole rule:** it lists 50 notes and table-less pages that carry conditions, ceilings and further powers, 11 of them with amounts. Schedule 20 (p 52): the officer is in a heading row, and VCOAS powers and annual ceilings are only in notes. |
 | DFPM 2026 | 94 pages compared with OCR; 6 seen | Part A is the Army part. Amounts are in crore, while DFPDS uses lakh. p 9 para 9: a value exactly on a limit falls to the lower CFA. p 13, 4.3(ii): the AS, DMA range prints as 60-500, against 250-500 in 4.3(i); check it against DFPDS. |

@@ -6,22 +6,31 @@ Each gap states what is missing, why it matters to an Army buyer or IFA, and wha
 
 | Gap | IDs | Cause seen on 25 Dec 2026 | To close |
 |---|---|---|---|
-| Defence Audit Code, Defence Accounts Code, Army IFA manual, financial advice circulars and compendia, CGDA letters | `defence-audit-code-2022`, `defence-accounts-code-2025`, `ifa-army-manual`, `ifa-financial-advice-*`, `ifa-fac-*`, `ifa-saransh-2017-01`, `cgda-*` | cgda.nic.in resets the connection; one 503 | Download from an Indian network, or ask CGDA. **Largest Army gap.** |
-| DPM 2009, its 2010 Supplement and Amendment 1/2015 | `dpm-2009*` | Old mod.gov.in addresses return 404; the CGDA copy resets | Ask MoD (Finance). Still needed: the DPM 2025 issue order, para 6, keeps RFPs issued up to 31 Oct 2025 under DPM 2009 |
+| Current Defence Audit Code and Defence Accounts Code, financial advice circulars and compendia, CGDA letters | `defence-audit-code-2022`, `defence-accounts-code-2022`, `defence-accounts-code-2025`, `ifa-financial-advice-*`, `ifa-fac-*`, `ifa-saransh-2017-01`, `cgda-*` | cgda.nic.in resets the connection, and about 36 other Defence Accounts addresses do not answer | Download from an Indian network, or ask CGDA. **Largest Army gap.** |
+| **The current IFA procedure** | `ifa-manual-2020`, `cgda-ifa-manual-withdrawal-2022` | CGDA lists the 2020 manual as withdrawn in 2022. What replaced it is unknown. The Army IFA manual now held dates from the DPM 2006 period and is history only | Ask CGDA which manual or instructions apply today |
+| DPM 2009: the 2010 Supplement and Amendment 1/2015 | `dpm-2009-supplement-2010`, `dpm-2009-amendment-1-2015` | DPM 2009 itself is now held, from the CDA Guwahati site. The two later changes return 404 or reset | Ask MoD (Finance). Still needed: the DPM 2025 issue order, para 6, keeps RFPs issued up to 31 Oct 2025 under DPM 2009 |
 | Defence Works Procedure | `defence-works-procedure-2020` | Only document-sharing uploads found; not used | MoD copy. DFPDS 2026 Army Schedule 12 has no table and defers to it |
 | MoD letters cited in DFPDS 2026 | `mod-dma-gsii-2022-10`, `mod-qs-2018-07`, `mod-echs-*`, `adb-ird-sop-2023` | No public copy | May be internal. Do not add unless MoD publishes them |
 | CAG Report 28 of 2025 (Army), full report | `cag-army-28-2025` | Only the press brief was found | CAG website |
 | CAG Report 19 of 2015 (Army) | `cag-army-19-2015` | The file is one page that refers to the printed version | Printed report |
 | MSE order amendments of 2021 and 2022 | `mse-order-amend-2021`, `mse-order-amend-2022` | dcmsme.gov.in has an incomplete certificate chain; TLS checks were not switched off | Gazette copies |
 | GeM handbook, overview, GTC v1.28 | `gem-*` | 403 from GeM's file host; the bank mirror returned a web page, not a PDF | Browser download by a person |
-| GeM Incident Management Policy, from 09.06.2026 | `gem-incident-management-2026-06` | Published as a web page; gem.gov.in unreachable | Capture by a person |
+| GeM Incident Management Policy, from 09.06.2026, and two earlier versions | `gem-incident-management-*` | gem.gov.in is unreachable. GeM's file host says it is "configured to block access from your country". This was not worked around | A person in India opens the registered addresses |
 | CVC circulars | `cvc-cte-common-irregularities-2002`, `cvc-manuals-updation-2026-03` | cvc.gov.in and the mirrors unreachable or 404 | CVC website |
 | DRDO procurement manual and ToT policy | `drdo-*` | drdo.gov.in resets | Comparative only; low priority |
-| GFR 2017 as first issued; GeM OM of 27.08.2020 | `gfr-2017`, `doe-gem-outside-2020-08` | Not on the DoE list | Needed for history only |
+| GFR 2017 as first issued | `gfr-2017` | Not on the DoE list | Needed for history only |
+| DFPDS 2021 and its amendments | `dfpds-2021`, `dfpds-2021-amend-04` | MoD addresses return 404; only a document-sharing copy was found, not used | Needed for sanctions given between 2021 and June 2026 |
+| Performance security OM of 29.12.2023 | `doe-perf-security-2023-12` | Named and replaced by the OM of 01.01.2024; not on the DoE list | History only |
 
 Also cited in DFPDS 2026, with no public copy found and not registered as separate documents: MoD letters 75681 ADG Mov(Budget)/1277/D(QS)/2006 (27.03.2006); 7109/18/DPR/SP-MoD (09.10.2018); 28(166)/2016/D(Res-I) (31.05.2018); 25(01)/2014/US(WE)/D(Res)-Part-I (04.08.2014); 15(14)Misc/2017-D(GS.II) (04.05.2018); 278038/Doc/R&D Proj/SOP/1933-C (29.12.2003); a letter of 15.10.2003 on security systems; and MoF 19(36)/E.Coord/2018 (30.05.2018).
 
-DoE OMs seen only as citations: F.20/42/2021-PPD of 20.05.2024, 18.07.2024 and 05.06.2025 (scientific ministries); 29.12.2023 (performance security, since replaced); F.7/10/2021-PPD of 08.06.2021.
+DoE OM seen only as a citation: F.7/10/2021-PPD of 08.06.2021.
+
+### Coverage of the DoE circulars list
+
+The [DoE list](https://doe.gov.in/orders-circulars/459) had 207 entries on 25 December 2026. An earlier version of this register did not say that 129 of them had no match by address. All 129 were then downloaded and triaged from their titles and first pages. Result: 110 entries registered, 10 have the same bytes as a registered document, 10 repeat another entry, and **77 are not registered**: training and vacancy notices, closed consultations and settlement schemes, medical tender exemptions, replaced manuals and matters outside Army revenue procurement. Every entry, with its result and reason, is in [`doe-circulars-list-2026-12-25.json`](evidence/doe-circulars-list-2026-12-25.json). This triage was automated and can be reversed.
+
+The list is itself incomplete. Three OMs for scientific ministries (F.20/42/2021-PPD of 20.05.2024, July 2024 and 05.06.2025) are not on it and came from other public bodies' sites. **Their higher limits apply to DRDO and the bodies they name, not to the Army.**
 
 ## 2. Latest version not certain
 
@@ -30,26 +39,28 @@ DoE OMs seen only as citations: F.20/42/2021-PPD of 20.05.2024, 18.07.2024 and 0
 - **GFR consolidation to 31.01.2026.** Page 35 still prints the old Rule 151. It must be read with the OMs of 05.05.2026 (Rule 310) and 08.05.2026 (Rule 151).
 - **DPM 2025 Vol. I, para 1.4.1** refers to the Goods Manual 2024 and to the earlier Consultancy and Other Services manual. DoE issued new Consultancy and Non-Consultancy manuals in 2025. Whether the DPM reference moves to them is a decision for MoD.
 - **Performance security.** DoE set 3 to 5 per cent on 01.01.2024; DPM 2025 para 6.28.1 says 3 to 10 per cent and ties the band to Rule 171(i) "as and when" it is revised. A reviewer should decide which applies to an Army case.
-- **Rule 144(xi).** Order No. 4 names the orders it replaces. It does not name the clarification of 09.06.2021 (`doe-rule144xi-clar-2021-06`), whose status is therefore open.
+- **Buying outside GeM.** The OM of 11.06.2021 ended the earlier exceptions. `doe-gem-outside-2020-01` (para 6), `-2020-08` and `-2020-10` must not be quoted as current rules.
+- **Documents on hold.** Eleven records carry a `hold` with the point to settle. The validator refuses to admit them.
 - **GeM GTC.** Version 1.29 of 25.03.2026 is the newest found, from a mirror only.
 - **DoE list errors.** The DoE circulars page has wrongly titled entries (serials 54, 85, 113 and 201) and duplicates. Records here follow the document itself, not the list title.
-- 68 of 152 records have currency `unverified`.
+- 92 of 199 records have currency `unverified`.
 
 ## 3. Reuse rights not settled
 
 | Publisher | Position | Effect |
 |---|---|---|
-| Ministry of Defence | [Policy](https://mod.gov.in/website-policy) requires prior permission by mail. The project owner states that government agencies may use DPM 2025, DFPDS 2026 and DFPM 2026, and that the project will not redistribute them | Settled: held privately for use, never published. DPM 2009 and other MoD items: links only |
+| Ministry of Defence | [Policy](https://mod.gov.in/website-policy) requires prior permission by mail. The project owner states that government agencies may use DPM 2025, DFPDS 2026 and DFPM 2026, and that the project will not redistribute them | Settled: held privately for use, never published. DPM 2009, DFPDS 2016 and other MoD items: links only |
+| Defence Accounts Department (CDA Guwahati site) | [Policy](https://cdaguwahati.gov.in/pages/copyrightpolicy.html) allows accurate, acknowledged reproduction, except third-party material | Can be proposed, file by file. It does not cover MoD manuals hosted there |
 | Department of Expenditure | [Policy](https://doe.gov.in/website-policies) allows accurate, acknowledged reproduction, except third-party material | Can be proposed, file by file |
 | CAG | [Policy](https://cag.gov.in/en/page-copyright), similar terms | Can be proposed, file by file |
-| DPIIT, MeitY, MSME, GeM, CVC, CGDA, CCI, CERT-In, DRDO | Not established for each file | Held |
+| DPIIT, MeitY, MSME, GeM, CVC, cgda.nic.in, CCI, CERT-In, DRDO | Not established for each file | Held |
 | Copies on other organisations' sites (BHEL, ICAR, Cochin Shipyard, Jal Shakti, NEIGRIHMS and others) | A host's copy gives no right to redistribute | Held; an issuer copy is also needed |
 
 ## 4. Text that cannot be trusted without the page image
 
 | Document | Problem |
 |---|---|
-| `doe-alb-2026-11` | Issuer text layer drops "not" from "not more than 30 per cent below", reversing the rule |
+| `doe-alb-2026-11` | Issuer text layer drops "not" from "not more than 30 per cent below", reversing the rule, and loses the "30" elsewhere in the column |
 | `doe-mse-mii-concurrent-2023-05` | One OCR pass read "50%" as "30%" (p 2) |
 | `doe-debarment-2026-05` | OCR dropped a whole line (p 3) |
 | `dpm-2025-vol1` | Issue order (p 4) and QCBS formulas (p 130) are absent from the text layer; page numbers fuse with the header year |

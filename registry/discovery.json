@@ -227,7 +227,7 @@
       "issue_date": null,
       "effective_date": null,
       "currency_status": "unverified",
-      "status": "discovered",
+      "status": "staged",
       "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
       "candidates": [
         {
@@ -369,7 +369,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "F.2/22/2026-PPD; verify signed text, including applicability to each manual.",
+      "notes": "p 2 amended column: the page reads \"not more than 30 per cent below\". The issuer's text layer drops \"not\" there, loses the \"30\" elsewhere and clips words. Amends the four DoE manuals. DPM 2025 Vol. I and II have no matching provision, so its use in a defence case under DPM needs a finance ruling.",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
@@ -410,7 +410,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "2/6/2026-PPD(ii).",
+      "notes": "pp 1-2 amend paras 5b, 5h and 11 of the 2021 guidelines. pp 3-9 reprint the 2021 guidelines WITHOUT the changes, so the old paras 5b, 5h and 11 appear there. Use pp 1-2 for those paras.",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
@@ -419,7 +419,8 @@
           "type": "amends",
           "id": "doe-debarment-2021"
         }
-      ]
+      ],
+      "hold": "The date written beside the signature on p 2 appears to read 08/6/26, while the OM is typed 08.05.2026. Confirm the issue date with DoE."
     },
     {
       "id": "doe-gfr151-2026-05",
@@ -488,7 +489,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "1/3/2026-PPD; check exact title and applicability.",
+      "notes": "Extension of not less than two and not more than four months for obligations due on or after 28.02.2026. Valid only if \"the parties to the contract\" were not in default on 27.02.2026.",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1
@@ -511,7 +512,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Acquire underlying 2021 instruction separately.",
+      "notes": "IIT and IISc directors may declare Quality Oriented Procurement only for cases declared on or before 31.03.2027; the provision is then to be reviewed. Para 15.2.3(vi), on who may sit on the Special Technical Committee, is deleted.",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
@@ -699,17 +700,22 @@
       "issue_date": null,
       "effective_date": null,
       "currency_status": "unverified",
-      "status": "discovered",
-      "rights_status": "pending_document_specific_review",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
       "candidates": [
         {
           "url": "https://cgda.nic.in/ifa/manuals/army.pdf",
           "source_type": "issuer"
+        },
+        {
+          "url": "https://cdaguwahati.gov.in/pages/books/IFA%20Army%20Manual.pdf",
+          "source_type": "issuer_related"
         }
       ],
-      "notes": "Historical procedural examples, not current governing authority without verification.",
+      "notes": "Undated 248-page manual; the file was made in February 2008. It is written around DPM 2006 (cited 75 times) and predates DPM 2009, so it is background only. A later IFA Manual 2020 was issued and withdrawn (`ifa-manual-2020`). It must not be quoted as the current procedure.",
       "applicability": "army_direct",
-      "priority": 1
+      "priority": 1,
+      "rights_evidence_url": "https://cdaguwahati.gov.in/pages/copyrightpolicy.html"
     },
     {
       "id": "ifa-financial-advice-2016-17-02",
@@ -1204,7 +1210,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "",
+      "notes": "p 2: time limits by wage period. p 3: contractor's bills by the 10th and payment by the 15th; the principal employer pays workers directly if payment is badly delayed; blacklisting under Rule 151 for default.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 2,
       "reference_number": "2/6/2026-PPD",
@@ -1293,6 +1299,10 @@
         {
           "type": "consolidated_in",
           "id": "gfr-2017-consolidated-2026-01"
+        },
+        {
+          "type": "companion",
+          "id": "doe-scientific-2024-05"
         }
       ]
     },
@@ -1314,7 +1324,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "",
+      "notes": "Para 7(ii): as a norm, arbitration only for disputes below Rs 10 crore (value of the dispute, not of the contract). Para 7(iii): a wider clause needs recorded reasons and the approval of the authority named there. Para 8 also needs to be read.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
       "reference_number": "F.1/2/2024-PPD",
@@ -1339,7 +1349,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "",
+      "notes": "3 to 5 per cent applies only to goods, consultancy and non-consultancy services. Para 4: for works, performance security plus security deposit or retention money stays at 3 to 10 per cent. The OM expressly supersedes one of 29.12.2023. The OM quotes the 03.04.2023 text as the \"existing rule\"; the link to that OM as superseded is our inference.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
       "reference_number": "F.1/2/2023-PPD",
@@ -1357,6 +1367,10 @@
         {
           "type": "consolidated_in",
           "id": "gfr-2017-consolidated-2026-01"
+        },
+        {
+          "type": "supersedes",
+          "id": "doe-perf-security-2023-12"
         }
       ]
     },
@@ -1433,7 +1447,13 @@
       "priority": 3,
       "reference_number": "F.9/4/2020-PPD",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=10"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=10",
+      "relations": [
+        {
+          "type": "amends",
+          "id": "doe-perf-security-2020-11"
+        }
+      ]
     },
     {
       "id": "doe-manpower-wages-2024-01",
@@ -1509,12 +1529,23 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Check absorption into 2025 manuals.",
+      "notes": "Sets no weights. It draws a line at Rs 10 crore for non-consultancy services: above it the Quality Oriented Procurement procedure applies; up to it the 2021 instructions apply. Works of any value may use QCBS under the QOP procedure. Para 4.3.2 of the 2025 Non-Consultancy Manual covers the same ground.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
       "reference_number": "F.3/26/2023-PPD",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=4"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=4",
+      "relations": [
+        {
+          "type": "companion",
+          "id": "doe-project-management-2021"
+        },
+        {
+          "type": "companion",
+          "id": "doe-ncs-2025"
+        }
+      ],
+      "hold": "Currency: confirm whether the OM still adds anything to the 2025 manuals."
     },
     {
       "id": "doe-award-details-2023-10",
@@ -1641,11 +1672,11 @@
       "title": "Restrictions under Rule 144(xi) - clarification",
       "issuer": "Department of Expenditure",
       "category": "finance",
-      "classification": "governing",
+      "classification": "historical",
       "version": null,
       "issue_date": "2021-06-09",
       "effective_date": null,
-      "currency_status": "unverified",
+      "currency_status": "expired",
       "status": "staged",
       "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
       "candidates": [
@@ -1654,12 +1685,13 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Issued against the 2020 orders; survival after Order No. 4 unconfirmed. Order No. 4 names OM F.7/10/2021-PPD of 08.06.2021 as superseded, not this one (F.20/34/2021-PPD, 09.06.2021); its status needs a reviewer decision.",
+      "notes": "Expired. It only extended the Covid medical-supplies exemption in the Rule 144(xi) order of 23.07.2020 to 31.10.2021. It has no effect now.",
       "applicability": "all_central_ministries_including_mod",
-      "priority": 2,
+      "priority": 3,
       "reference_number": "F.20/34/2021-PPD",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=12"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=12",
+      "valid_until": "2021-10-31"
     },
     {
       "id": "doe-rule144xi-2021-03",
@@ -1710,10 +1742,10 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Named as superseded in the opening paragraph of Order No. 4 (23.02.2023).",
+      "notes": "Named as superseded in the opening paragraph of Order No. 4 (23.02.2023). The DoE list shows another number, F.12/1/2021-PPD(pt.); the document itself reads F.18/37/2020-PPD.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 2,
-      "reference_number": "F.12/1/2021-PPD(pt.)",
+      "reference_number": "F.18/37/2020-PPD",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
       "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=13",
       "relations": [
@@ -2117,7 +2149,7 @@
       "version": null,
       "issue_date": "2020-05-15",
       "effective_date": null,
-      "currency_status": "listed_no_later_amendment_found",
+      "currency_status": "listed_amended_later",
       "status": "staged",
       "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
       "candidates": [
@@ -2126,7 +2158,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "",
+      "notes": "Rule 161(iv)(b): no global tender up to Rs 200 crore \"or such limit as may be prescribed\" by DoE from time to time. Ten later instructions are linked.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
       "reference_number": "F.12/17/2019-PPD",
@@ -2140,8 +2172,49 @@
         {
           "type": "consolidated_in",
           "id": "gfr-2017-consolidated-2026-01"
+        },
+        {
+          "type": "companion",
+          "id": "doe-gte"
+        },
+        {
+          "type": "companion",
+          "id": "doe-gte-clar-2020-08"
+        },
+        {
+          "type": "companion",
+          "id": "doe-gte-clar-2021-03"
+        },
+        {
+          "type": "companion",
+          "id": "doe-gte-clar-2021-04"
+        },
+        {
+          "type": "companion",
+          "id": "doe-gte-consolidated-2021-06"
+        },
+        {
+          "type": "companion",
+          "id": "doe-gte-consolidated-2021-08"
+        },
+        {
+          "type": "companion",
+          "id": "doe-gte-2021-09"
+        },
+        {
+          "type": "companion",
+          "id": "doe-gte-2023-04"
+        },
+        {
+          "type": "companion",
+          "id": "doe-gte-drugs-2025-01"
+        },
+        {
+          "type": "companion",
+          "id": "doe-gte-medical-devices-2025-02"
         }
-      ]
+      ],
+      "hold": "Read the later exemptions and consolidated instructions with it; which of them still apply has not been settled."
     },
     {
       "id": "doe-gte-clar-2020-08",
@@ -2236,23 +2309,37 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "",
+      "notes": "Governing rule for buying outside GeM. It ends every earlier exception (urgency, GeM not working, no internet): the GeMAR&PTS ID is needed in all cases.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
       "reference_number": "F.6/14/2020-PPD",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=11"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=11",
+      "relations": [
+        {
+          "type": "amends",
+          "id": "doe-gem-outside-2020-01"
+        },
+        {
+          "type": "supersedes",
+          "id": "doe-gem-outside-2020-10"
+        },
+        {
+          "type": "supersedes",
+          "id": "doe-gem-outside-2020-08"
+        }
+      ]
     },
     {
       "id": "doe-gem-outside-2020-10",
       "title": "Procurement of Goods & Services through GeM and outside GeM",
       "issuer": "Department of Expenditure",
       "category": "finance",
-      "classification": "governing",
+      "classification": "historical",
       "version": null,
       "issue_date": "2020-10-23",
       "effective_date": null,
-      "currency_status": "listed_amended_later",
+      "currency_status": "superseded",
       "status": "staged",
       "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
       "candidates": [
@@ -2261,7 +2348,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Its urgency route was tightened by the OM of 11.06.2021 (availability report in all cases outside GeM).",
+      "notes": "WITHDRAWN EXCEPTION. The OM of 11.06.2021 requires a GeMAR&PTS ID \"in all cases of procurement outside GeM\". The urgency exception here no longer applies.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
       "reference_number": "F.6/14/2020-PPD",
@@ -2271,8 +2358,13 @@
         {
           "type": "amended_by",
           "id": "doe-gem-outside-2021-06"
+        },
+        {
+          "type": "superseded_by",
+          "id": "doe-gem-outside-2021-06"
         }
-      ]
+      ],
+      "hold": "Its only operative exception has been withdrawn. Admit, if at all, as history."
     },
     {
       "id": "doe-gem-payment-2020-12",
@@ -2297,7 +2389,13 @@
       "priority": 2,
       "reference_number": "F.6/18/2019-PPD",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=13"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=13",
+      "relations": [
+        {
+          "type": "amends",
+          "id": "doe-gem-payment-2020-01"
+        }
+      ]
     },
     {
       "id": "doe-gfr-amend-2019-04",
@@ -2643,12 +2741,23 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "",
+      "notes": "The body can be read as giving 12 where the worked example in the annexure gives 19. It also cites the 2012 MSE Order and the 2020 Make in India Order as they stood before later amendments.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
       "reference_number": "F.1/4/2021-PPD",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=6"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=6",
+      "relations": [
+        {
+          "type": "companion",
+          "id": "mse-order-2012"
+        },
+        {
+          "type": "companion",
+          "id": "dpiit-ppp-mii-2020-09"
+        }
+      ],
+      "hold": "Body and worked example can lead to different quantities, and both parent orders have since been amended. Needs a finance ruling."
     },
     {
       "id": "doe-mdb-2021-07",
@@ -4016,9 +4125,13 @@
         {
           "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/office_mannual/DGADSManualvolume-B-05ffd6bc3359bf4-54150536.pdf",
           "source_type": "issuer"
+        },
+        {
+          "url": "https://cag.gov.in/uploads/office_mannual/DGADSManualvolume-B-05ffd6bc3359bf4-54150536-05ffe96407eeb80-61061286.pdf",
+          "source_type": "issuer"
         }
       ],
-      "notes": "Central test audit of Defence Accounts Department records. The Part A preface is dated 24 May 2005, so quoted rules may be replaced.",
+      "notes": "Central test audit of Defence Accounts Department records. The Part A preface is dated 24 May 2005, so quoted rules may be replaced. Chapter 15 of Part B (contents page: para 481) covers the Integrated Financial Adviser, including the Army Headquarters cell.",
       "applicability": "army_direct",
       "priority": 2,
       "rights_evidence_url": "https://cag.gov.in/en/page-copyright",
@@ -4065,7 +4178,7 @@
       "title": "Procurement of Goods/Services through GeM - GeM availability report (GeMAR&PTS)",
       "issuer": "Department of Expenditure",
       "category": "finance",
-      "classification": "governing",
+      "classification": "historical",
       "version": null,
       "issue_date": "2020-01-23",
       "effective_date": null,
@@ -4078,7 +4191,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Parent of the 2020-2021 series on buying outside GeM.",
+      "notes": "WITHDRAWN EXCEPTION. The OM of 11.06.2021 requires a GeMAR&PTS ID \"in all cases of procurement outside GeM\". Para 6 here, which allowed screenshots instead of the ID, no longer applies. Paras 4 and 5, which introduce the report, are the base the 2021 OM builds on.",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
@@ -4091,24 +4204,34 @@
         {
           "type": "amended_by",
           "id": "doe-gem-outside-2021-06"
+        },
+        {
+          "type": "amended_by",
+          "id": "doe-gem-outside-2020-08"
         }
       ],
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=15"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=15",
+      "hold": "Para 6 has been withdrawn. Must not be offered as a current rule unless para 6 is marked as withdrawn beside it."
     },
     {
       "id": "doe-gem-outside-2020-08",
       "title": "Procurement of Goods/Services through GeM and outside",
       "issuer": "Department of Expenditure",
       "category": "finance",
-      "classification": "governing",
+      "classification": "historical",
       "version": null,
       "issue_date": "2020-08-27",
       "effective_date": null,
-      "currency_status": "listed_amended_later",
-      "status": "not_located",
+      "currency_status": "superseded",
+      "status": "staged",
       "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
-      "candidates": [],
-      "notes": "Cited by the OMs of 23.10.2020 and 11.06.2021; not found in the DoE listing pages reviewed.",
+      "candidates": [
+        {
+          "url": "https://www.iitk.ac.in/centralstores/data/GeM-order.PDF",
+          "source_type": "public_institution_mirror"
+        }
+      ],
+      "notes": "Found in a six-page bundle on the IIT Kanpur stores site: p 1 OM of 23.10.2020; p 2 Ministry of Defence (Finance/GS-II) letter 28(11)2/GS-II/2015 of 07.09.2020 sending the OMs to VCOAS and CGDA for \"strict compliance\"; pp 3-4 this OM; pp 5-6 OM of 23.01.2020. It dropped the no-internet exception. Withdrawn in effect by the OM of 11.06.2021. Scanned copy with handwritten office notes; not the issuer's own file.",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
       "applicability": "all_central_ministries_including_mod",
       "priority": 2,
@@ -4121,8 +4244,13 @@
         {
           "type": "amended_by",
           "id": "doe-gem-outside-2021-06"
+        },
+        {
+          "type": "superseded_by",
+          "id": "doe-gem-outside-2021-06"
         }
-      ]
+      ],
+      "hold": "Mirror copy with handwritten office notes and staff names. History only."
     },
     {
       "id": "doe-gem-scogem-2020-02",
@@ -4222,7 +4350,7 @@
       "issue_date": null,
       "effective_date": "2009-04-01",
       "currency_status": "superseded",
-      "status": "discovered",
+      "status": "staged",
       "rights_status": "permission_required_from_publisher_source_link_only",
       "candidates": [
         {
@@ -4235,6 +4363,10 @@
         },
         {
           "url": "https://cgda.nic.in/pdf/dpm2009.pdf",
+          "source_type": "issuer_related"
+        },
+        {
+          "url": "https://cdaguwahati.gov.in/pages/books/DPM%202009.pdf",
           "source_type": "issuer_related"
         }
       ],
@@ -4322,6 +4454,1355 @@
           "id": "dpm-2009"
         }
       ]
+    },
+    {
+      "id": "doe-bid-security-2020-11",
+      "title": "Bid Security/ Earnest Money Deposit (Covid relief)",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "historical",
+      "version": null,
+      "issue_date": "2020-11-12",
+      "effective_date": null,
+      "currency_status": "expired",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Bid_Security_Earnest_Money_Deposit.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Bid security replaced by a declaration for tenders issued till 31.12.2021. No extension found in the DoE list, unlike the companion performance security OM. Do not quote as a current rule.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "reference_number": "F.9/4/2020-PPD",
+      "valid_until": "2021-12-31"
+    },
+    {
+      "id": "doe-perf-security-2020-11",
+      "title": "Performance Security reduced to 3 per cent (Covid relief)",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "historical",
+      "version": null,
+      "issue_date": "2020-11-12",
+      "effective_date": null,
+      "currency_status": "expired",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Performance_Security.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "First valid for tenders and contracts till 31.12.2021; extended to 31.03.2023 by the OM of 30.12.2021. Para 5: a contract made at 3 per cent keeps that rate for its whole life, so it can still matter for old contracts.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "reference_number": "F.9/4/2020-PPD",
+      "valid_until": "2023-03-31",
+      "relations": [
+        {
+          "type": "amended_by",
+          "id": "doe-perf-security-2021-12"
+        }
+      ]
+    },
+    {
+      "id": "doe-perf-security-covid-2020-05",
+      "title": "Performance Security in terms of Rule 171: guidelines (Covid)",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "historical",
+      "version": null,
+      "issue_date": "2020-05-13",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Performance_Security_Rule171_GFRs%202017_Guidelines_regarding.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Lockdown-period relief. The DoE clarification of 25.06.2020 (list entry 147) says who it covers.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "reference_number": "F.18/4/2020-PPD"
+    },
+    {
+      "id": "doe-pbp-2022-09",
+      "title": "Push Button Procurement on GeM",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2022-09-06",
+      "effective_date": null,
+      "currency_status": "listed_amended_later",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Push_Button_Procurement.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Started \"purely on experimental basis, for one year\". The Manual for Procurement of Goods 2024 still describes it as a GeM function, so use the manual text for present conditions.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "reference_number": "F.6/7/2022-PPD",
+      "relations": [
+        {
+          "type": "consolidated_in",
+          "id": "doe-goods-2024"
+        },
+        {
+          "type": "amended_by",
+          "id": "doe-pbp-2023-01"
+        }
+      ]
+    },
+    {
+      "id": "doe-pbp-2023-01",
+      "title": "Push Button Procurement: changes",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2023-01-11",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Push_Button_Procurement_0.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Raises the case limit to Rs 5 lakh including taxes and allows one 3-day extension when fewer than five bids come in. Carried into the Manual for Procurement of Goods 2024. The DoE list has two copies (entries 83 and 84).",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "reference_number": "F.6/7/2022-PPD",
+      "relations": [
+        {
+          "type": "consolidated_in",
+          "id": "doe-goods-2024"
+        },
+        {
+          "type": "amends",
+          "id": "doe-pbp-2022-09"
+        }
+      ]
+    },
+    {
+      "id": "doe-gfr-rule152-2017-07",
+      "title": "Amendment to GFR Rule 152: enlistment of Indian agents",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2017-07-25",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/GFR_Rule_152_amendment.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Enlistment of Indian agents becomes optional (\"if they so require, may enlist\"). The DoE list gives 26/07/2017; the OM itself is dated 25 July 2017.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "reference_number": "F.26/2/2016-PPD",
+      "relations": [
+        {
+          "type": "amends",
+          "id": "gfr-2017"
+        }
+      ]
+    },
+    {
+      "id": "doe-gfr-rule153-2020-02",
+      "title": "Amendment to GFR Rule 153: reserved items",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2020-02-17",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Amendment_to_Rule153_of_GFR_2017.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Khadi stays reserved; for other textiles at least 20 per cent must be handloom. Relevant to clothing and general stores.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "reference_number": "F.10/2/2019-PPD(Pt.)",
+      "relations": [
+        {
+          "type": "amends",
+          "id": "gfr-2017"
+        }
+      ]
+    },
+    {
+      "id": "doe-gte-2020-02",
+      "title": "Global Tenders: restraint before the 2020 rule change",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "historical",
+      "version": null,
+      "issue_date": "2020-02-06",
+      "effective_date": null,
+      "currency_status": "superseded",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Global_Tenders.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Overtaken by the Rule 161(iv) amendment of 15.05.2020.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "reference_number": "F.12/17/2019-PPD",
+      "relations": [
+        {
+          "type": "superseded_by",
+          "id": "doe-gte-rule-2020-05"
+        }
+      ]
+    },
+    {
+      "id": "doe-gte-proposals-2020-09",
+      "title": "Global Tender Enquiry: forwarding of proposals",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "historical",
+      "version": null,
+      "issue_date": "2020-09-22",
+      "effective_date": null,
+      "currency_status": "superseded",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/GTE_Forwarding_of_Proposals.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Folded into the consolidated instructions of 30.06.2021.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "reference_number": "F.20/1/2020-PPD",
+      "relations": [
+        {
+          "type": "consolidated_in",
+          "id": "doe-gte-consolidated-2021-06"
+        }
+      ]
+    },
+    {
+      "id": "doe-gte-proposals-2020-11",
+      "title": "Global Tender Enquiry: Cabinet Secretariat requirements",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "historical",
+      "version": null,
+      "issue_date": "2020-11-18",
+      "effective_date": null,
+      "currency_status": "superseded",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Global_Tender_Enquiry_0.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Folded into the consolidated instructions of 30.06.2021.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "reference_number": "F.20/38/2020-PPD",
+      "relations": [
+        {
+          "type": "consolidated_in",
+          "id": "doe-gte-consolidated-2021-06"
+        }
+      ]
+    },
+    {
+      "id": "doe-gte-clar-2021-03",
+      "title": "GTE rule: contracts and collaborations before 15.05.2020",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2021-03-12",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Relaxation_Rule_161iv_GFR_2017.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "The Rs 200 crore bar does not apply where a bid was submitted, or a foreign collaboration was signed, before 15.05.2020.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "reference_number": "F.4/1/2021-PPD",
+      "relations": [
+        {
+          "type": "consolidated_in",
+          "id": "doe-gte-consolidated-2021-06"
+        }
+      ]
+    },
+    {
+      "id": "doe-gte-clar-2021-04",
+      "title": "GTE rule: missions abroad and supplies outside India",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2021-04-05",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/GTE_Rule_161iv_of_GFR_2017.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "The bar does not apply to Indian Missions, offices outside India or supplies to a place outside India.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "reference_number": "F.4/1/2021-PPD"
+    },
+    {
+      "id": "doe-gte-relax-2021-06",
+      "title": "GTE relaxation for Covid items",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "historical",
+      "version": null,
+      "issue_date": "2021-06-11",
+      "effective_date": null,
+      "currency_status": "expired",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Relaxation_on_Global_Tender_Enquiry_under_Rule_161_iv.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Relaxation till 31.10.2021 only.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "reference_number": "F.4/1/2021-PPD",
+      "valid_until": "2021-10-31",
+      "relations": [
+        {
+          "type": "consolidated_in",
+          "id": "doe-gte-consolidated-2021-06"
+        }
+      ]
+    },
+    {
+      "id": "doe-gte-consolidated-2021-06",
+      "title": "Consolidated instructions on Global Tender Enquiry, first issue",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2021-06-30",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Consolidated_instructions_Global_Tender_Enquiry_under_Rule_161_iv_2017.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Read with the later consolidated instructions of 03.08.2021 (`doe-gte-consolidated-2021-08`). Para 4.3: spares bought from the original maker on nomination are outside the bar.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "reference_number": "F.4/1/2021-PPD",
+      "relations": [
+        {
+          "type": "companion",
+          "id": "doe-gte-consolidated-2021-08"
+        }
+      ]
+    },
+    {
+      "id": "doe-emergency-covid-2021-04",
+      "title": "Special instructions for Covid-19 relief procurement",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "historical",
+      "version": null,
+      "issue_date": "2021-04-24",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Special_instructions_relating_to_relief_operations_for_COVID-19_0.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Emergency buying for named ministries only. Not a general emergency procurement power.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "reference_number": "F.6/18/2019-PPD"
+    },
+    {
+      "id": "doe-emergency-an-2021-05",
+      "title": "Emergency purchases: relaxation for Andaman and Nicobar Administration",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "historical",
+      "version": null,
+      "issue_date": "2021-05-07",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Relaxation_of_certain_provisions_to_meet_emergency_purchases_reg.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Covid relief for one Union Territory. The DoE list title does not say so. It gives the Army no emergency power.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "reference_number": "F.6/18/2019-PPD"
+    },
+    {
+      "id": "doe-gem-payment-2020-01",
+      "title": "Procedures for payments to sellers in GeM (PFMS and non-PFMS)",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2020-01-23",
+      "effective_date": null,
+      "currency_status": "listed_amended_later",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Procedures_Goods_Services_GeM.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Base OM for GeM payment. Supersedes the OMs of 20.09.2016 and 14.08.2018. Para 7A(iv) on blocking of funds is changed by the OM of 29.12.2020.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "reference_number": "F.6/18/2019-PPD",
+      "relations": [
+        {
+          "type": "amended_by",
+          "id": "doe-gem-payment-2020-12"
+        },
+        {
+          "type": "supersedes",
+          "id": "doe-gem-npae-2018-08"
+        },
+        {
+          "type": "supersedes",
+          "id": "doe-gem-payment-2016-09"
+        }
+      ]
+    },
+    {
+      "id": "doe-gem-npae-2018-08",
+      "title": "GeM pool accounts for non-PFMS entities",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "historical",
+      "version": null,
+      "issue_date": "2018-08-14",
+      "effective_date": null,
+      "currency_status": "superseded",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/GeM-on_Boarding.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "reference_number": "F.13/4/2017-PPD(Pt.)",
+      "relations": [
+        {
+          "type": "superseded_by",
+          "id": "doe-gem-payment-2020-01"
+        }
+      ]
+    },
+    {
+      "id": "doe-gem-payment-2016-09",
+      "title": "Procedures for payments to sellers in GeM",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "historical",
+      "version": null,
+      "issue_date": "2016-09-20",
+      "effective_date": null,
+      "currency_status": "superseded",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/GeM_order.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "reference_number": "F.26/4/2016-PPD",
+      "relations": [
+        {
+          "type": "superseded_by",
+          "id": "doe-gem-payment-2020-01"
+        }
+      ]
+    },
+    {
+      "id": "doe-gem-payment-2016-05",
+      "title": "Procedures for payments to sellers in GeM, first issue",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "historical",
+      "version": null,
+      "issue_date": "2016-05-26",
+      "effective_date": null,
+      "currency_status": "superseded",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/PPD_GeM26062016.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "reference_number": "F.26/4/2016-PPD",
+      "relations": [
+        {
+          "type": "superseded_by",
+          "id": "doe-gem-payment-2016-09"
+        }
+      ]
+    },
+    {
+      "id": "doe-gem-rule149-2018-01",
+      "title": "GeM before Rules 154 and 155",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2018-01-19",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Procurement_through_Govenment_e-Marketplace.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Rules 154 and 155 can be used only when the item is not available on GeM. The DoE list gives 06/04/2018; the OM itself is dated 19 January 2018.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "reference_number": "F.6/1/2018-PPD"
+    },
+    {
+      "id": "doe-mii-eligibility-2018-04",
+      "title": "Make in India: eligibility conditions must not shut out local suppliers",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2018-04-24",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Public_Procurement_Preference_to_Make_in_India_order_2017.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "reference_number": "F.1/15/2018-PPD"
+    },
+    {
+      "id": "doe-mii-debarment-2017-07",
+      "title": "Make in India: debarment for false declaration",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2017-07-04",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Public_Procurement_order_2017.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Read with the 2021 debarment guidelines as amended in 2026.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "reference_number": "F.18/3/2017-PPD"
+    },
+    {
+      "id": "doe-hospitality-2017-10",
+      "title": "Hospitality by suppliers to Government officials",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2017-10-24",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Hospitality_by_Suppliers_to_Government_Officials.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Contracts should not make the supplier pay for travel, stay or hospitality of inspecting officials. Directly relevant to pre-despatch inspection clauses.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "reference_number": "F.11/13/2017-PPD"
+    },
+    {
+      "id": "doe-turnover-consultancy-2020-07",
+      "title": "Turnover criteria in consultancy contracts",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "advisory",
+      "version": null,
+      "issue_date": "2020-07-13",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Advisory_regarding_turnover_criteria_in_consultancy_contracts.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Refers to the 2017 consultancy manual, since replaced.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "reference_number": "F.18/13/2020-PPD"
+    },
+    {
+      "id": "doe-goods-2017-amend-2021-02",
+      "title": "Manual for Procurement of Goods 2017: loss criterion deleted",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "historical",
+      "version": null,
+      "issue_date": "2021-02-11",
+      "effective_date": null,
+      "currency_status": "superseded",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Manual_Procurement_of_Goods_2017.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Amends a manual that has been replaced.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "reference_number": "F.1/16/2020-PPD"
+    },
+    {
+      "id": "doe-consultancy-2017-amend-2021-08",
+      "title": "Manual for Procurement of Consultancy 2017: startup definition",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "historical",
+      "version": null,
+      "issue_date": "2021-08-02",
+      "effective_date": null,
+      "currency_status": "superseded",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Amendment_to_Manual_for_Procurement_of_Consultancy_and_Other_Services_2017.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Amends a manual that has been replaced.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "reference_number": "F.1/7/2021-PPD-2"
+    },
+    {
+      "id": "doe-cppp-2011-11",
+      "title": "Mandatory publication of tender enquiries on CPPP",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2011-11-30",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Pub_tender_Enq_CPPPortal_0.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "reference_number": "10/1/2011-PPC"
+    },
+    {
+      "id": "doe-cppp-2016-05",
+      "title": "Mandatory publication of tender enquiries on CPPP: which portal",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2016-05-17",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/PubTenderInqu17052016.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "reference_number": "10/1/2011-PPD",
+      "relations": [
+        {
+          "type": "companion",
+          "id": "doe-cppp-2011-11"
+        }
+      ]
+    },
+    {
+      "id": "doe-eproc-2012-03",
+      "title": "Comprehensive end-to-end e-procurement",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2012-03-30",
+      "effective_date": null,
+      "currency_status": "listed_amended_later",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/OM_Comp_endtoend_eprocure_0.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "The DoE list dates entry 198 as 09/01/2014, but its file is the OM of 30.03.2012, the same bytes as entry 204. The 09.01.2014 OM itself was not found.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "reference_number": "10/3/2012-PPC",
+      "relations": [
+        {
+          "type": "amended_by",
+          "id": "doe-eproc-2015-01"
+        }
+      ]
+    },
+    {
+      "id": "doe-eproc-2015-01",
+      "title": "Comprehensive end-to-end e-procurement: extension",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2015-01-21",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Implementation_of_comprehensive_end_to_end_e_procurement_OM_dated_21_01_2015_0.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "reference_number": "26/12/2014-PPC",
+      "relations": [
+        {
+          "type": "amends",
+          "id": "doe-eproc-2012-03"
+        }
+      ]
+    },
+    {
+      "id": "doe-nil-bid-2014-01",
+      "title": "Award to a firm that quotes nil consideration",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "historical",
+      "version": null,
+      "issue_date": "2014-01-28",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/ClarifRule160GFR2005_NILbid.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Written under GFR 2005. Check the present manuals before using it.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "reference_number": "29(1)/2014-PPD"
+    },
+    {
+      "id": "doe-perf-security-2023-12",
+      "title": "Performance Security, OM superseded within three days",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "historical",
+      "version": null,
+      "issue_date": "2023-12-29",
+      "effective_date": null,
+      "currency_status": "superseded",
+      "status": "not_located",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [],
+      "notes": "Named and superseded by the OM of 01.01.2024. Not in the DoE list.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "reference_number": "F.1/2/2023-PPD",
+      "relations": [
+        {
+          "type": "superseded_by",
+          "id": "doe-perf-security-2024-01"
+        }
+      ]
+    },
+    {
+      "id": "dfpds-2016",
+      "title": "Delegation of Financial Powers to Defence Services 2016",
+      "issuer": "Ministry of Defence",
+      "category": "financial-powers",
+      "classification": "historical",
+      "version": "2016",
+      "issue_date": "2016-09-06",
+      "effective_date": null,
+      "currency_status": "superseded",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://cdaguwahati.gov.in/pages/books/DFPDS2016.pdf",
+          "source_type": "issuer_related"
+        }
+      ],
+      "notes": "Needed to judge sanctions given before DFPDS 2021.",
+      "applicability": "army_direct",
+      "priority": 2,
+      "reference_number": "231(9)/2016/B-II",
+      "relations": [
+        {
+          "type": "superseded_by",
+          "id": "dfpds-2021"
+        }
+      ]
+    },
+    {
+      "id": "defence-accounts-code-2014",
+      "title": "Defence Account Code 2014",
+      "issuer": "CGDA",
+      "category": "audit",
+      "classification": "historical",
+      "version": "2014",
+      "issue_date": null,
+      "effective_date": null,
+      "currency_status": "superseded",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://cdaguwahati.gov.in/pages/books/Defence%20Account%20code%202014%20150714.pdf",
+          "source_type": "issuer_related"
+        }
+      ],
+      "notes": "315 pages. Later editions of 2022 and 2025 exist on cgda.nic.in, which cannot be reached from here.",
+      "rights_evidence_url": "https://cdaguwahati.gov.in/pages/copyrightpolicy.html",
+      "applicability": "army_direct",
+      "priority": 2,
+      "relations": [
+        {
+          "type": "superseded_by",
+          "id": "defence-accounts-code-2025"
+        }
+      ]
+    },
+    {
+      "id": "defence-accounts-code-2022",
+      "title": "Defence Account Code 2022",
+      "issuer": "CGDA",
+      "category": "audit",
+      "classification": "historical",
+      "version": "2022",
+      "issue_date": null,
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "discovered",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://cgda.nic.in/audit/Defence%20Account%20Code.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Older than the 2025 edition in the register.",
+      "applicability": "army_direct",
+      "priority": 2,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "defence-accounts-code-2025"
+        }
+      ]
+    },
+    {
+      "id": "dad-office-manual-part2-2014",
+      "title": "Defence Accounts Department Office Manual Part II, 2014",
+      "issuer": "CGDA",
+      "category": "audit",
+      "classification": "advisory",
+      "version": "2014",
+      "issue_date": null,
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://cdaguwahati.gov.in/pages/books/OFFICE%20MANUAL%20II.pdf",
+          "source_type": "issuer_related"
+        }
+      ],
+      "notes": "586 pages. Internal working manual of the Department, published on its own site and marked \"For the use in DAD\". The reviewer should confirm that publication was intended.",
+      "rights_evidence_url": "https://cdaguwahati.gov.in/pages/copyrightpolicy.html",
+      "applicability": "army_direct",
+      "priority": 2,
+      "hold": "Marked \"For the use in DAD\". Confirm that wider publication is intended."
+    },
+    {
+      "id": "dad-accounting-handbook-2014",
+      "title": "Accounting Handbook for Regional Controllers",
+      "issuer": "Defence Accounts Department",
+      "category": "audit",
+      "classification": "advisory",
+      "version": null,
+      "issue_date": null,
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://cdaguwahati.gov.in/pages/books/Accounting%20Handbook%20for%20Regional%20Controllers.pdf",
+          "source_type": "issuer_related"
+        }
+      ],
+      "notes": "66 pages on code heads. Says the Classification Handbook prevails in case of doubt.",
+      "rights_evidence_url": "https://cdaguwahati.gov.in/pages/copyrightpolicy.html",
+      "applicability": "army_direct",
+      "priority": 3
+    },
+    {
+      "id": "ifa-manual-2020",
+      "title": "IFA Manual 2020",
+      "issuer": "CGDA",
+      "category": "audit",
+      "classification": "historical",
+      "version": null,
+      "issue_date": "2020-12-04",
+      "effective_date": null,
+      "currency_status": "superseded",
+      "status": "not_located",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [],
+      "notes": "Withdrawn by CGDA Circular 03 of 2022. Only copies on document-sharing sites were found; those are not used. Recorded so that nobody relies on it.",
+      "applicability": "army_direct",
+      "priority": 1,
+      "reference_number": "CGDA Circular 28 of 2020",
+      "relations": [
+        {
+          "type": "companion",
+          "id": "cgda-ifa-manual-withdrawal-2022"
+        }
+      ]
+    },
+    {
+      "id": "cgda-ifa-manual-withdrawal-2022",
+      "title": "Withdrawal of IFA Manual 2020",
+      "issuer": "CGDA",
+      "category": "audit",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2022",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "not_located",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [],
+      "notes": "Listed on the CGDA IFA circulars page (cgda.nic.in/index.php?page=pifaCir). The site refuses connections from here, so the text has not been read and what replaced the manual is unknown.",
+      "applicability": "army_direct",
+      "priority": 1,
+      "reference_number": "CGDA Circular 03 of 2022",
+      "relations": [
+        {
+          "type": "companion",
+          "id": "ifa-manual-2020"
+        }
+      ]
+    },
+    {
+      "id": "doe-scientific-2024-05",
+      "title": "Special provisions for Scientific Ministries/Departments in GFR 2017",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2024-05-20",
+      "effective_date": null,
+      "currency_status": "listed_amended_later",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://imu.edu.in/imunew/uploads/files/circulars/2024/OM%20F20422021-PPD%20dated%2020052024.pdf",
+          "source_type": "public_institution_mirror"
+        }
+      ],
+      "notes": "**Not for the Army.** Applies only to the bodies in para 2, which include DRDO. Service headquarters, formations and units use the general limits in the OM of 10.07.2024. Para 2 of the general OM of 10.07.2024 keeps it in force.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "applicability": "other_organisation_comparative",
+      "priority": 2,
+      "reference_number": "F.20/42/2021-PPD",
+      "hold": "Copy on another public body's website, not the issuer's own file. The DoE circulars list read on 25.12.2026 does not show it.",
+      "relations": [
+        {
+          "type": "amended_by",
+          "id": "doe-scientific-2024-07"
+        },
+        {
+          "type": "amended_by",
+          "id": "doe-scientific-2025-06"
+        },
+        {
+          "type": "companion",
+          "id": "doe-gfr-amend-2024-07"
+        }
+      ]
+    },
+    {
+      "id": "doe-scientific-2024-07",
+      "title": "Special provisions for Scientific Ministries/Departments: GeM limits (Rule 149)",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2024-07",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://www.csir.res.in/sites/default/files/2024-10/gem_gte_gfr_issues_doe_clarifications_with_enclosure_0.pdf",
+          "source_type": "public_institution_mirror"
+        }
+      ],
+      "notes": "**Not for the Army.** Applies only to the bodies in para 2, which include DRDO. Service headquarters, formations and units use the general limits in the OM of 10.07.2024. Raises GeM direct purchase from Rs 50,000 to Rs 1,00,000 for those bodies only. It is on pp 4-5 of a CSIR circular of 18.10.2024. The day is not legible in OCR; the CSIR letter gives 18/07/2024.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "applicability": "other_organisation_comparative",
+      "priority": 2,
+      "reference_number": "F.20/42/2021-PPD",
+      "hold": "Copy on another public body's website, not the issuer's own file. The DoE circulars list read on 25.12.2026 does not show it.",
+      "relations": [
+        {
+          "type": "amends",
+          "id": "doe-scientific-2024-05"
+        }
+      ]
+    },
+    {
+      "id": "doe-scientific-2025-06",
+      "title": "Special provisions for Scientific Ministries/Departments: research equipment",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2025-06-05",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://hnbgu.ac.in/sites/default/files/2025-08/notification%20GFR.pdf",
+          "source_type": "public_institution_mirror"
+        }
+      ],
+      "notes": "**Not for the Army.** Applies only to the bodies in para 2, which include DRDO. Service headquarters, formations and units use the general limits in the OM of 10.07.2024. Only for scientific equipment and consumables for research. Allows purchase outside GeM and higher limits under Rules 154, 155, 161 and 162. It is on pp 2-3 of a university notice.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "applicability": "other_organisation_comparative",
+      "priority": 2,
+      "reference_number": "F.20/42/2021-PPD",
+      "hold": "Copy on another public body's website, not the issuer's own file. The DoE circulars list read on 25.12.2026 does not show it.",
+      "relations": [
+        {
+          "type": "amends",
+          "id": "doe-scientific-2024-05"
+        }
+      ]
+    },
+    {
+      "id": "gem-incident-management-v14-1",
+      "issuer": "Government e-Marketplace",
+      "category": "gem",
+      "version": "V14.1",
+      "issue_date": null,
+      "effective_date": null,
+      "status": "discovered",
+      "rights_status": "pending_document_specific_review",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "title": "GeM Incident Management Policy, version 14.1 (Transition 3.0)",
+      "classification": "historical",
+      "currency_status": "unverified",
+      "candidates": [
+        {
+          "url": "https://assets-bg.gem.gov.in/resources/pdf/incident_management_policy_v14.1.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Not read. Dates to be confirmed from the file. GeM's file server answers \"configured to block access from your country\" to this container. A person in India should be able to open the address.",
+      "relations": [
+        {
+          "type": "companion",
+          "id": "gem-incident-management-2024-04"
+        }
+      ]
+    },
+    {
+      "id": "gem-incident-management-2024-04",
+      "issuer": "Government e-Marketplace",
+      "category": "gem",
+      "version": null,
+      "issue_date": null,
+      "effective_date": "2024-04-01",
+      "status": "discovered",
+      "rights_status": "pending_document_specific_review",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "title": "GeM Incident Management Policy (applicable w.e.f. 01.04.2024)",
+      "classification": "historical",
+      "currency_status": "superseded",
+      "candidates": [
+        {
+          "url": "https://assets-bg.gem.gov.in/resources/upload/shared_doc/im-policy-version-01_1713529595.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Not read. A later policy applies from 09.06.2026 (`gem-incident-management-2026-06`). Needed for older contracts. GeM's file server answers \"configured to block access from your country\" to this container. A person in India should be able to open the address.",
+      "relations": [
+        {
+          "type": "superseded_by",
+          "id": "gem-incident-management-2026-06"
+        }
+      ]
+    },
+    {
+      "id": "dfpds-2021",
+      "title": "Delegation of Financial Powers to Defence Services 2021",
+      "version": "2021",
+      "issue_date": "2021-09-07",
+      "status": "not_located",
+      "candidates": [],
+      "notes": "In force until DFPDS 2026 took effect on 08.06.2026. Needed to judge sanctions given in between. Only a document-sharing copy was found; not used.",
+      "relations": [
+        {
+          "type": "superseded_by",
+          "id": "dfpds-2026"
+        },
+        {
+          "type": "supersedes",
+          "id": "dfpds-2016"
+        },
+        {
+          "type": "amended_by",
+          "id": "dfpds-2021-amend-04"
+        }
+      ],
+      "issuer": "Ministry of Defence",
+      "category": "financial-powers",
+      "classification": "historical",
+      "effective_date": null,
+      "currency_status": "superseded",
+      "rights_status": "pending_document_specific_review",
+      "applicability": "army_direct",
+      "priority": 2
+    },
+    {
+      "id": "dfpds-2021-amend-04",
+      "title": "DFPDS 2021, Army Schedules of Powers: Addendum/Amendment Order 04",
+      "version": null,
+      "issue_date": "2024-09-11",
+      "status": "discovered",
+      "candidates": [
+        {
+          "url": "https://mod.gov.in/sites/default/files/whats_new_1709.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Date and title from a search index; the address returns 404. Its number implies at least three earlier amendments that have not been found.",
+      "relations": [
+        {
+          "type": "amends",
+          "id": "dfpds-2021"
+        }
+      ],
+      "issuer": "Ministry of Defence",
+      "category": "financial-powers",
+      "classification": "historical",
+      "effective_date": null,
+      "currency_status": "superseded",
+      "rights_status": "pending_document_specific_review",
+      "applicability": "army_direct",
+      "priority": 2
     }
   ]
 }

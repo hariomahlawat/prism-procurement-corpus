@@ -44,3 +44,11 @@ The full list, with what to look for on each page, is in `registry/dossier.md`. 
 
 ## How OCR was used
 Scans were read twice with different settings. Where the two readings differ, the page is flagged. The combined text stays outside Git, is marked UNVERIFIED on every page, and has not been silently corrected. Two readings by one engine can agree and both be wrong, so agreement is not proof.
+
+# Corrections after independent assurance - 25 December 2026
+
+The text above is kept as first written. [Independent assurance](https://github.com/hariomahlawat/prism-procurement-corpus/blob/claude/youthful-hopper-4ti4i1/reports/2026-12-25-pr2-independent-assurance-review.md) found errors in it and in the dossier. See the [closure matrix](../reports/2026-12-25-pr2-closure-matrix.md).
+- The dossier said every Part A page had been compared with the OCR. For 13 pages in six documents that was not so. They have now been compared, and every page has a result in `evidence/part-a-pages-2026-12-25.json`. For most first-pass pages no separate note was kept at the time, and the file says so.
+- The first number cross-check ignored order. It has been run again with a stricter comparison.
+- DPM 2025 Vol. I pp 22, 28, 122 and 186, GFR p 43 and DFPDS p 206 were opened. The PDF text agrees with the image on each; the OCR had missed closely set words.
+- Every reading here is still by an automated assessor.

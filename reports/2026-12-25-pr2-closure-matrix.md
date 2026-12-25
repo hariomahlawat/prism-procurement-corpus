@@ -1,0 +1,70 @@
+# Closure of the assurance findings on PR 2, 25 December 2026
+
+Answers the [independent assurance review](https://github.com/hariomahlawat/prism-procurement-corpus/blob/claude/youthful-hopper-4ti4i1/reports/2026-12-25-pr2-independent-assurance-review.md). Written by the automated assessor that did the corrective work, so **"done" here means ready for re-assurance, not accepted**. Nothing has been merged or admitted.
+
+- **18 of 22 findings:** corrective work done.
+- **4 findings (4, 12, 20, 21):** prepared as far as an automated assessor can. Each needs a decision or work by a person.
+
+## Conditions before merge
+
+| Condition | Findings | State |
+|---|---|---|
+| 1. Refuse or flag a changed unit, with a test | 1 | Done |
+| 2. Schedule 20 authority | 2 | Done |
+| 3. Part A heading | 3 | Done |
+| 4. Expired clarification; withdrawn GeM exceptions | 6, 7 | Done |
+| 5. Rule 149; dossier notes | 5, 10 to 18 | Done. The debarment date still needs DoE (12) |
+| 6. Page-count statement or check | 8 | Done: the validator now refuses a mismatch |
+
+## High severity
+
+| # | What was wrong | What changed | Evidence | State |
+|---|---|---|---|---|
+| 1 | A new unit on a repeated heading was ignored | The new unit is used and the row marked `unit_changed_within_schedule`. Several units on one page give `ambiguous`. Also handled: a schedule starting part way down a page, "9A", title-case headings, cross-references in body text | `tools/extract_power_schedules.py`; tests in `tests/test_tools.py` | Done |
+| 2 | Schedule 20 named an accounting head as the officer | 20.1 to 20.3 now name the GOC-in-C, taken from the heading row and marked `authority_from_group_heading`. Every cell of all 435 rows was read again by OCR; the 11 rows it did not confirm were checked on the image. The evidence file now lists 50 notes and table-less pages, and states the VCOAS power and the ceilings | `registry/evidence/dfpds-2026-army-extraction.json`; `tools/check_rows_ocr.py` | Done |
+| 3 | "Every page was compared" was untrue for 13 pages | The 13 pages were compared. The heading now says who compared them. All 77 pages have a recorded result. Where no page note was kept in the first pass, the file says so | `registry/evidence/part-a-pages-2026-12-25.json` | Done |
+| 4 | The reviewer was not told that verified text is missing | The dossier now opens with it: no Part A file can be admitted, and why. **No verified text has been produced**, because a person must do it | `registry/dossier.md` | **Needs a person** |
+| 5 | Rule 149 missing from the GFR checklist | Added, with pages. All ten pages were read again and every changed amount listed. Rule 201 rises five times, not twice | `registry/dossier.md`; `changed_amounts` in the Part A evidence | Done |
+| 6 | Expired document classed as governing | Now historical and expired, with `valid_until` 2021-10-31 | `doe-rule144xi-clar-2021-06` | Done |
+| 7 | Withdrawn GeM exceptions offered as current | The 2020 OMs are historical and on hold, with a warning. The missing OM of 27.08.2020 was found and registered | `doe-gem-outside-*` | Done |
+| 8 | Validator accepted entries it should refuse | Rights and source types must be on a list. Reviewers must be registered people. Also checked: proposer, page count, grade, dates, rights address, per-file rights review, verified text for scans, holds | `tools/validate_register.py`; `tests/test_validation.py` | Done |
+| 9 | Cross-check ignored order and meaning | It now compares numbers, number words, negations, conditions and units in order. The large documents were run again | `tools/crosscheck_ocr.py`; `registry/evidence/number-crosscheck-2026-12-25.json` | Done |
+
+## Medium severity
+
+| # | Subject | What changed | State |
+|---|---|---|---|
+| 10 | Abnormally low bids | Notes the lost "30", the clipped words and that DPM 2025 has no matching provision | Done. How it applies to defence is for a finance ruling |
+| 11 | QCBS | "Weights" removed; Rs 10 crore line and QOP procedure stated; links added; on hold for currency | Done |
+| 12 | Debarment | Handwritten date and the reprinted old paragraphs are recorded; on hold | **Needs DoE to confirm the date** |
+| 13 | Performance security 2024 | Scope and the works figure added; OM of 29.12.2023 registered as not located; the inferred link is called an inference | Done |
+| 14 | Global tenders | Missing words added; ten later instructions linked; on hold | Done |
+| 15 | MSE and Make in India | The 12 against 19 difficulty and the amended parent orders recorded; on hold | Done. Needs a finance ruling before use |
+| 16 | Project management | 31.03.2027 end date and deleted para 15.2.3(vi) added | Done |
+| 17 | Wages, arbitration, force majeure | Missing points added and the wrong wording corrected | Done |
+| 18 | Wrong reference number | Now F.18/37/2020-PPD, with the list's error noted | Done |
+| 19 | DoE list coverage | All 207 entries now have a result and reason. The 129 unmatched were downloaded and triaged; 77 entries stay unregistered | Done. `registry/evidence/doe-circulars-list-2026-12-25.json` |
+| 20 | Redistribution | A pending entry for each of the 25 files, with hash, policy and acknowledgement text. README wording corrected | **Needs a person to decide each file** |
+| 21 | Personal details | README corrected. Each rights entry counts the telephone and email details | **Needs the owner: publish as issued, or redact** |
+| 22 | Reproducibility | `requirements.txt` added. GitHub Actions runs tests, validator and history check on each pull request | Done |
+
+## The review's own probes, run again
+
+`probes.py` from the review branch, against this version:
+
+- **Extractor:** the crore heading now gives `INR_crore` with a warning. The other cases are either right or marked.
+- **Cross-check:** all six altered passages are reported.
+- **Validator:** all twelve bad entries are refused. Nine of them stop at the first check, because the probe entries carry no page count; the tests in this repository check each reason separately.
+- **"Priya Talbot" is still refused by the probe**, now because nobody is registered. A test shows the same name is accepted once registered.
+
+## Also asked for by the owner
+
+- **More documents:** 47 records added, and a file obtained for 42 documents (39 new records and 3 older ones). New from the Defence Accounts Department: DPM 2009, DFPDS 2016, Defence Account Code 2014, an accounting handbook, an office manual (on hold) and an old Army IFA manual. The current CGDA codes, IFA circulars and GeM policies could **not** be obtained: those sites refuse connections from here. See the [gap register](../registry/gaps.md).
+- **Keeping the PDFs:** all 161 files are packed in nine bundles and listed with their hashes in [`registry/preservation.json`](../registry/preservation.json). They were handed to the owner privately. **No permanent storage has been named yet.** Nothing was uploaded publicly.
+
+## Decisions waiting for the owner
+
+1. Who will be the human reviewer (`registry/reviewers.json`).
+2. Whether officials' names and contact details are published as issued or redacted.
+3. Where the PDFs are to be kept.
+4. Who will ask DoE about the debarment date, and Defence Finance about abnormally low bids, performance security and MSE with Make in India.

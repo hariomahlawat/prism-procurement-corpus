@@ -1,12 +1,14 @@
 """Compare a PDF's text layer with an independent Tesseract reading of the rendered pages.
 
-Reports, per page, number tokens and meaning-bearing words (not, no, nil, except, unless ...) whose
-counts differ. A difference is a pointer to a page a person must look at, not a finding about which
-reading is right; agreement does not validate table row/column association.
+Reports, per page, where the two readings differ in the ORDER of their numbers and of their meaning-bearing
+words (negations, exceptions, and/or, modal verbs, amounts in words). Order matters: two officers' limits
+swapped, or a "not" moved to another clause, leave every count unchanged. A difference is a pointer to a page
+a person must look at, not a finding about which reading is right. Agreement is not proof: names, ordinary
+words and table layout are not compared (tools/check_rows_ocr.py checks table rows).
 """
 import argparse
-import collections
 import concurrent.futures
+import difflib
 import json
 import os
 from pathlib import Path
@@ -14,21 +16,32 @@ import re
 import subprocess
 import tempfile
 
-CRITICAL = {"not", "no", "nil", "non", "never", "except", "excluding", "unless", "without", "only", "above", "below",
-            "upto", "exceeding", "less", "more", "lakh", "lakhs", "crore", "crores", "full", "shall", "may"}
+CRITICAL = set("""not no nil non never neither nor cannot can either or and except excluding including unless without within only
+ above below upto up exceed exceeding exceeds less more least most minimum maximum before after until lakh lakhs crore crores thousand
+ thousands hundred full shall may must should will if provided one two three four five six seven eight nine ten eleven twelve
+ thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety half quarter
+ per percent annum""".split())
 NUMBER = re.compile(r"\d[\d,]*(?:\.\d+)?%?")
+NOT = re.compile(r"\b(ca|wo|sha|do|does|is|are|should|must|would|could)n't\b")
 
 
 def tokens(text):
-    text = text.lower().replace("\u2019", "'")
-    numbers = collections.Counter(t.replace(",", "") for t in NUMBER.findall(text))
-    words = collections.Counter(w for w in re.findall(r"[a-z]+", text) if w in CRITICAL)
-    return numbers, words
+    """Return the ordered numbers and the ordered meaning-bearing words of a text."""
+    text = NOT.sub(lambda m: {"ca": "can", "wo": "will", "sha": "shall"}.get(m[1], m[1]) + " not", text.lower().replace("\u2019", "'"))
+    numbers = [t.replace(",", "") for t in NUMBER.findall(text)]
+    return numbers, [w for w in re.findall(r"[a-z]+", text) if w in CRITICAL]
 
 
 def difference(layer, ocr):
-    keys = sorted(set(layer) | set(ocr))
-    return {k: [layer[k], ocr[k]] for k in keys if layer[k] != ocr[k]}
+    """Order-aware edits between two token lists: {position in layer: [layer tokens, OCR tokens]}; {} when identical."""
+    layer, ocr = list(layer), list(ocr)
+    return {str(a): [layer[a:b], ocr[c:d]] for op, a, b, c, d in
+            difflib.SequenceMatcher(None, layer, ocr, autojunk=False).get_opcodes() if op != "equal"}
+
+
+def agreement(layer, ocr):
+    """Tokens of the text layer that the OCR reading confirms in the same order."""
+    return sum(m.size for m in difflib.SequenceMatcher(None, layer, ocr, autojunk=False).get_matching_blocks())
 
 
 def page_check(pdf, page, dpi):
@@ -41,9 +54,8 @@ def page_check(pdf, page, dpi):
         read = subprocess.run(["tesseract", f"{d}/p.png", "-", "--psm", "4", "-l", "eng"],
                               capture_output=True, text=True, check=True, timeout=180, env=env).stdout
     (ln, lw), (on, ow) = tokens(layer), tokens(read)
-    total = sum(ln.values())
-    common = sum((ln & on).values())
-    return {"page": page, "layer_numbers": total, "numbers_confirmed": common,
+    return {"page": page, "text_layer": bool(layer.strip()), "layer_numbers": len(ln), "numbers_confirmed_in_order": agreement(ln, on),
+            "layer_words": len(lw), "words_confirmed_in_order": agreement(lw, ow),
             "number_differences": difference(ln, on), "critical_word_differences": difference(lw, ow)}
 
 
