@@ -19,7 +19,8 @@ def case(i, edit=None, origin=None):
              proposed_by=B, review_date="2026-12-25", rights_evidence_url=d.get("rights_evidence_url"), gates={k: "pass" for k in v.GATES},
              verified_text={"sha256": "0" * 64, "verified_by": P}, effective_from=d.get("effective_date") or "2024-07-01",
              amendment_check=dict(checked_by=P, checked_on="2026-12-25", source="https://doe.gov.in/", amendments_found=later),
-             affected_paragraphs={q: ["x"] for q in later})
+             affected_paragraphs={q: ["x"] for q in later},
+             conflicts_acknowledged=[c["id"] for c in g["conflicts"]["conflicts"] if i in {q["document_id"] for q in c["positions"]}])
     g["admitted"]["documents"].append(e)
     g["reviewers"]["reviewers"] = [dict(name=n, role="reviewer", named_by="owner", named_on="2026-12-25") for n in (P, B)]
     g["rights_review"]["documents"] = [dict(document_id=i, sha256=s["sha256"], decision="approved", decided_by=P, decided_on="2026-12-25",
@@ -51,12 +52,13 @@ T = [
   ("month 13", G, U(effective_from="2026-13-01")), ("start differs from register", DPM, U(effective_from="2025-10-01")),
   ("one-way link", G, rel(G, "supersedes", "doe-works-2025")),
   ("two documents supersede each other", G, lambda e, d, g, r: [rel(a, k, b)(e, d, g, r) for a, b in ((G, "doe-works-2025"), ("doe-works-2025", G)) for k in ("supersedes", "superseded_by")]),
+  ("registered conflict left out", DPM, U(conflicts_acknowledged=[])),
   ("open conflict not acknowledged", DPM, lambda e, d, g, r: g["conflicts"]["conflicts"].append(conflict())),
   ("conflict resolved by a tool", DPM, lambda e, d, g, r: g["conflicts"]["conflicts"].append(conflict("resolved", "Gemini"))),
   ("missing cited order", DPM, lambda e, d, g, r: g["citations"]["citations"].append(dict(document_id=DPM, cited="x", pdf_pages=[1], status="missing", reason="r"))),
   ("future Annexure I admitted", "dfpr-annexure1-2026-06", None), ("restricted book", "cvc-vigilance-manual-2026", lambda e, d, *_: (d.update(rights_evidence_url="https://cvc.gov.in/"), e.update(rights_evidence_url="https://cvc.gov.in/")))]),
  ("questionable if ACCEPTED", [
-  ("conflicts never checked for this document", DPM, None), ("cited orders never checked", GFR, None),
+  ("conflicts never checked for this document", "dfpm-2026", None), ("cited orders never checked", GFR, None),
   ("conflict resolved by the proposer", DPM, lambda e, d, g, r: g["conflicts"]["conflicts"].append(conflict("resolved", B))),
   ("affected paragraphs filled with a blank", GFR, lambda e, *_: e.update(affected_paragraphs={k: [" "] for k in e["affected_paragraphs"]})),
   ("amendment link removed on both sides", GFR, lambda e, d, g, r: ([q.update(relations=[z for z in q["relations"] if {q["id"], z["id"]} != {GFR, "doe-gfr151-2026-05"}]) for q in (d, r["doe-gfr151-2026-05"])], e["amendment_check"]["amendments_found"].remove("doe-gfr151-2026-05"))),
