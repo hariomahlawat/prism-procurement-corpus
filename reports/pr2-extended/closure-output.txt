@@ -1,0 +1,34 @@
+2017-07-26 | GFR Rule 152 amendment | register: NONE | cited: DPM2 p41
+2018-01-19 | F.6/1/2018-PPD (GeM) | register: NONE | cited: GFR p36; Goods p130,132
+2020-02-17 | F.10/2/2019-PPD(Pt.) (Rule 153) | register: NONE | cited: GFR p36; Goods p39; DPM2 p31
+2024-07-12 | 14(37)/2015-E.IIA | register: NONE | cited: GFR p6,57,89,95
+2017-07-31 | 1(10)/E.IIA/2015 | register: NONE | cited: GFR p69
+2020-10-09 | 8(5)/2020-E.IIA | register: NONE | cited: GFR p70,71
+2021-09-03 | 8(1)/2021-E.IIA | register: NONE | cited: GFR p68
+2022-05-06 | 8(18)/2021/E.II.A | register: NONE | cited: GFR p16,107
+2022-07-20 | 8(18)/2021/E.II.A (2nd) | register: NONE | cited: GFR p135
+2024-01-18 | TA-2-03001 | register: NONE | cited: GFR p27
+2020-10-29 | GTE clarification | register: NONE | cited: Goods p105
+2021-03-12 | GTE | register: NONE | cited: Goods p106
+2021-07-27 | GTE | register: doe-mdb-2021-07 | cited: Goods p106
+2022-04-01 | GTE | register: doe-bid-security-return-2022-04 | cited: GFR p42,43; Goods p106,160; NCS p123,124; Consultancy p118,119; Works p127
+2022-08-29 | GTE | register: NONE | cited: Goods p105
+2023-03-23 | GTE | register: NONE | cited: Goods p106
+2024-06-07 | GTE | register: NONE | cited: Goods p106
+2024-06-28 | GTE | register: NONE | cited: Goods p106
+2022-05-02 | Cabinet Secretariat GTE | register: NONE | cited: Goods p104; Works p95
+2022-09-06 | GeM push-button | register: NONE | cited: Goods p140
+2023-01-11 | GeM push-button | register: NONE | cited: Goods p141
+2020-02-05 | F.6/15/2018-PPD | register: doe-gem-scogem-2020-02 | cited: Goods p140
+2022-10-18 | MSE classification S.O. 4926(E) | register: NONE | cited: Goods p41; NCS p29; Consultancy p28
+2020-06-26 | Udyam S.O. 2119(E) | register: NONE | cited: Goods p333,337; NCS p248,253; Consultancy p252,257
+2021-03-04 | DPIIT MII OM | register: NONE | cited: Goods p310; NCS p276; Consultancy p278; Works p284
+2019-06-20 | DPIIT MII OM | register: NONE | cited: Consultancy p169
+2021-06-03 | CVC Integrity Pact SOP | register: NONE | cited: Goods p83; NCS p69; Consultancy p69; Works p222
+2023-06-14 | CVC Integrity Pact SOP | register: NONE | cited: Goods p83; NCS p69; Consultancy p69; Works p222
+2016-09-20 | Startup relaxations | register: doe-startup-2016-09 | cited: Goods p147,186,336; NCS p110,145,251; Consultancy p100,255; Works p113,151
+2021-07-29 | Prepaid meters advance | register: NONE | cited: NCS p130
+2020-07-13 | Consultancy turnover | register: NONE | cited: Consultancy p134
+2011-11-30 | e-publishing | register: NONE | cited: Goods p66; NCS p66; Consultancy p65
+2012-07-09 | ESM / DGR | register: NONE | cited: NCS p171
+2021-05-13 | ESM / DGR | register: NONE | cited: NCS p171

@@ -1,0 +1,49 @@
+1. PART A GATES (25 documents, in-memory admission with every gate marked pass)
+   as registered: {'rights unresolved': 25}
+   after rights are confirmed: {'ACCEPTED': 24, 'currency unverified': 1}
+
+2. VALIDATOR: entries that should be refused, then one that should be accepted
+   reviewer 'Gemini': ACCEPTED
+   reviewer 'Copilot': ACCEPTED
+   reviewer 'AI assistant': ACCEPTED
+   no proposed_by: ACCEPTED
+   self-review, different case: ACCEPTED
+   wrong page count (999): ACCEPTED
+   grade A+ for a scan: ACCEPTED
+   review date 2001 / 2099: ACCEPTED / ACCEPTED
+   unrelated rights URL: ACCEPTED
+   rights_status 'unknown': ACCEPTED
+   rights_status 'denied_by_publisher': ACCEPTED
+   SHOULD BE ACCEPTED, human 'Priya Talbot': rejected: doe-alb-2026-11: reviewer is not independent of the proposer
+
+3. CROSS-CHECK: altered meaning; {} means no difference was reported
+   rows swapped: numbers {}, words {}
+   amount in words: numbers {}, words {}
+   cannot -> can: numbers {}, words {}
+   neither/nor -> either/or: numbers {}, words {}
+   'not' moved: numbers {}, words {}
+   or -> and: numbers {}, words {}
+
+4. EXTRACTOR: (schedule, sub-schedule, value, unit, anomalies) per row; invented tables
+   fix under review: heading repeated, same unit:
+       (9, '9.1', '50', 'INR_lakh', [])
+       (9, '9.1', '10', 'INR_lakh', [])
+   heading repeated, unit now CRORE:
+       (9, '9.1', '50', 'INR_lakh', [])
+       (9, '9.1', '10', 'INR_lakh', [])
+   first page headed crore:
+       (9, '9.1', '50', None, [])
+   next schedule starts halfway down a page:
+       (9, '9.1', '50', 'INR_lakh', [])
+       (10, None, '10', 'INR_lakh', [])
+       (10, '10.1', '5', 'INR_lakh', [])
+   cross-reference in capitals in body text:
+       (9, '9.1', '50', 'INR_lakh', [])
+       (12, None, '10', None, [])
+   heading 9A after 9:
+       (9, '9.1', '50', 'INR_lakh', [])
+       (9, '9.1', '10', 'INR_lakh', [])
+   title-case heading:
+       (None, '9.1', '50', None, [])
+   lower-case 'in lakhs':
+       (9, '9.1', '50', None, [])

@@ -1,0 +1,36 @@
+1 amended rulebook admitted without its amendments: ACCEPTED
+2 Goods Manual admitted without the 2026 amendments: ACCEPTED
+3 governing order admitted with no effective date: ACCEPTED | effective_date = None
+4 effective date earlier than 1900: ACCEPTED
+5 all relations deleted from an amended rulebook: ACCEPTED
+6 document marked amended by itself through a two-step loop: ACCEPTED
+register: one-way links 25
+    doe-gfr151-2026-05 amends gfr-2017
+    doe-gfr-amend-2024-07 amends gfr-2017
+    doe-perf-security-2024-01 amends gfr-2017
+    doe-perf-security-2024-01 supersedes doe-perf-security-2023-04
+    doe-rule144xi-amend-2023-02 amends gfr-2017
+    doe-epbg-2022-08 amends gfr-2017
+    doe-bid-security-return-2022-04 amends gfr-2017
+    doe-surety-bonds-2022-02 amends gfr-2017
+    doe-rule227a-2021 amends gfr-2017
+    doe-gte-rule-2020-05 amends gfr-2017
+    doe-gem-outside-2020-10 amended_by doe-gem-outside-2021-06
+    doe-gfr-amend-2019-04 amends gfr-2017
+    doe-rule170-2017-07 amends gfr-2017
+    doe-goods-2022 superseded_by doe-goods-2024
+    dfpr-annexure1-2026-06 amends dfpr-2024
+    doe-gfr-rule310-2026-05 amends gfr-2017
+    dpiit-ppp-mii-2020-06 superseded_by dpiit-ppp-mii-2020-09
+    dpiit-ppp-mii-2019-05 superseded_by dpiit-ppp-mii-2020-06
+    dpiit-ppp-mii-2018-05 superseded_by dpiit-ppp-mii-2019-05
+    doe-consultancy-2022 superseded_by doe-consultancy-2025
+    doe-consultancy-2022 superseded_by doe-ncs-2025
+    doe-gem-outside-2020-01 amended_by doe-gem-outside-2020-10
+    doe-gem-outside-2020-01 amended_by doe-gem-outside-2021-06
+    doe-gem-outside-2020-08 amended_by doe-gem-outside-2020-10
+    doe-gem-outside-2020-08 amended_by doe-gem-outside-2021-06
+register: governing 101 | no effective date 97 | no relation at all 48
+register: 'amended later' but no amending document linked: []
+register: amended_by link but currency says no later amendment: []
+register: currency claimed for documents never obtained: ['gfr-2017', 'doe-gem-outside-2020-08']
