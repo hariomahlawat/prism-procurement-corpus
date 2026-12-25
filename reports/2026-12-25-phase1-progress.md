@@ -7,7 +7,7 @@ For independent review. Scope: [Issue 1](https://github.com/hariomahlawat/prism-
 - The register has grown from 35 to **152 documents**. A PDF is held and checked by machine for **117** of them.
 - **25 documents are ready for an independent reviewer**, after a check of every page. Another 8 large ones are proposed but need a fuller review. See the [dossier](../registry/dossier.md).
 - **Nothing is admitted.** That needs a human reviewer who did not do this work.
-- **The core Army manuals are held and checked, but not uploaded.** The project owner states that they have permission to use DPM 2025, DFPDS 2026 and DFPM 2026. The written permission is needed before any public upload.
+- **The core Army manuals are held and checked, but not uploaded.** The project owner states that government agencies may use DPM 2025, DFPDS 2026 and DFPM 2026. They are for use only and will not be redistributed.
 - **The largest gap is CGDA**: the Defence Audit and Accounts Codes, the Army IFA manual and the financial advice circulars. Its website refused every connection from here.
 
 ## Findings that affect meaning
@@ -37,7 +37,7 @@ All figures are actual, produced by `python3 tools/summarise.py` from the regist
 | Different files held | 119 (6,841 pages) |
 | Files found identical at more than one address | 7 |
 | Proposed for review | 33 (25 page-checked, 8 large) |
-| Held because reuse rights are unsettled, with a PDF | 25, including 4 MoD manuals |
+| Not publishable at present, with a PDF | 25: 21 with rights unsettled, 4 MoD manuals for use only |
 | Independently verified admissions | **0** |
 
 Of the 117 documents, the latest copy is a scan for 77, mixed for 19 and digital for 21.
@@ -96,7 +96,7 @@ DFPR is low mainly because 12 pages are printed sideways and boxed page numbers 
 
 ## Decisions taken
 
-- MoD manuals stay out of public repositories until the written permission is on record. No PDF or full text has been uploaded anywhere.
+- MoD manuals are for use only and stay out of public repositories. The validator enforces this. No PDF or full text has been uploaded anywhere.
 - Copies on document-sharing sites were not used, even where nothing else exists.
 - MoD's website blocks automated browsers. No attempt was made to get round that.
 - Failed and repeated downloads stay in the record.
@@ -111,7 +111,7 @@ DFPR is low mainly because 12 pages are printed sideways and boxed page numbers 
 
 ## Next steps
 
-1. **Project owner:** supply the date, reference and scope of the MoD permission for DPM 2025, DFPDS 2026 and DFPM 2026. It must cover public redistribution before the files can go on Hugging Face.
+1. **Project owner:** choose a private place to keep the MoD manuals and the other held files. This session's storage is temporary.
 2. **Project owner or a colleague in India:** download the CGDA files, DPM 2009 and the GeM documents in a browser. The [gap register](../registry/gaps.md) lists them.
 3. **Independent reviewer:** start with part A of the dossier, ALB OM first.
 4. Finish page-by-page review of the GFR, Goods Manual and DFPR tables.

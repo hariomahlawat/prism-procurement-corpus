@@ -43,7 +43,7 @@ Re-run discovery periodically for amendments and changing GeM conditions. Store 
 - **History is kept.** `registry/assessment.json` is append-only. A retry adds a row; it never replaces an earlier success or failure.
 - **Links between documents** go in `relations` (`amends`, `amended_by`, `supersedes`, `superseded_by`, `companion`, `consolidates`, `consolidated_in`, `index_of`, `referenced_by`). A target must be a registered ID.
 - **Currency** is stated as evidence, not as a promise. `listed_no_later_amendment_found` means only that the issuer's list, on the date checked, showed nothing later.
-- **Rights.** `permission_required_from_publisher_source_link_only` and any status containing `pending` block admission. Publish the link only. A permission the owner reports is recorded as `permission_reported_by_project_owner_written_evidence_pending` until the letter, its date and its scope are on record.
+- **Rights.** `permission_required_from_publisher_source_link_only` and any status containing `pending` block admission. Publish the link only. `use_only_no_redistribution_per_project_owner` means the project may use the file but never publishes it: no PDF or full text on GitHub or Hugging Face, only its details and source link. The validator refuses to admit such a file to the public corpus.
 - The validator rejects an admission whose reviewer is automated or is the proposer, whose rights or currency are open, or whose hash or page count does not match a staged file.
 
 ## 7. Scans and OCR

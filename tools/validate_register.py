@@ -15,7 +15,7 @@ CURRENCY = {"unverified", "listed_no_later_amendment_found", "listed_amended_lat
 APPLICABILITY = {"army_direct", "army_via_mod", "all_central_ministries_including_mod", "mod_secretariat_level",
                  "other_service_comparative", "other_organisation_comparative", "capital_acquisition_reference"}
 RELATIONS = {"amends", "amended_by", "supersedes", "superseded_by", "companion", "consolidates", "consolidated_in", "index_of", "referenced_by"}
-RIGHTS_BLOCKING = ("permission_required", "pending")
+RIGHTS_BLOCKING = ("permission_required", "pending", "no_redistribution")
 PROPOSER = re.compile(r"claude|codex|gpt|bot|agent|automat", re.I)
 
 

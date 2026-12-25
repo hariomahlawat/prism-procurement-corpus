@@ -305,9 +305,9 @@ Every document below comes from doe.gov.in. Its [website policy](https://doe.gov
 - Look at: Low Army priority; read with the 18.06.2026 correction.
 - Linked: amended_by `doe-works-amend-2026-06`; amended_by `doe-alb-2026-11`; amended_by `doe-gfr151-2026-05`
 
-## C. Most important for the Army: held, awaiting the written permission
+## C. Most important for the Army: for use only, never published
 
-The [MoD website policy](https://mod.gov.in/website-policy) requires prior permission for reproduction. The project owner states that they have permission to use these documents. Before admission, the reviewer needs the letter itself, and must confirm that it covers public redistribution. The files match the live MoD copies, downloaded again on 25 December 2026; review of their content can start now.
+The [MoD website policy](https://mod.gov.in/website-policy) requires prior permission for reproduction. The project owner states that government agencies may use these documents and that the project will not redistribute them. They are therefore not proposed for the public corpus. Their content still needs independent review before use. The files match the live MoD copies, downloaded again on 25 December 2026.
 
 | Document | Checked | Look at |
 |---|---|---|
