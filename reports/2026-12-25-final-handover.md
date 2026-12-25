@@ -52,3 +52,14 @@ All 18 points are **closed**. I read every changed entry and compared it with th
 ## To resume
 
 Branch `claude/youthful-hopper-4ti4i1`. Scripts are in `reports/wp-c/`: `closure_probes_4.py CHECKOUT`, `hf_remote_check.sh WORKDIR` and `hf_staging_check.py CHECKOUT WORKDIR/listing.txt`. After the merge: run the validator on the merge commit, build the release list again and compare its hash, then check that the dataset is still private.
+
+## After the merge
+
+PR #2 was merged on 25 December 2026 at 15:04 UTC as `914ab8cfcdebbb74510c8caf3143fc0c7d1338b4`. **Verified: PASS.**
+
+- The merged files are identical to the version checked above (`6dc171f`), and the full commit history is kept.
+- All 76 tests, the validator, history, readiness, preservation list and CI pass on the merge commit. The bad-entry probes give the same result as before.
+- The release list built from the merge commit has 15 files, all matching their hashes. Its SHA-256 is `b63953b7d39fd07de903352e564c8f4bcdb08b6314976e7c7a90a607c992771c`, the same as WP-D's. It covers details and source links only, and has no destination.
+- The private dataset is still private, with the same 152 PDFs. Its registers match the merged ones.
+
+The draft release list moves from CONDITIONAL to **ASSURED CANDIDATE**. A release still needs the owner's approval and a separate, clean repository. Every HOLD above still stands. H-1 (Low) is open.
