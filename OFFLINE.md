@@ -7,8 +7,9 @@ For the project owner, or a person the owner authorises. Nothing here publishes 
 | Item | Place |
 |---|---|
 | Details, links, hashes, checks | This repository |
-| The PDFs | Bundles handed to the owner privately. Listed in [`registry/preservation.json`](registry/preservation.json) |
-| Permanent storage | **Not chosen yet.** The owner must name it |
+| Permanent storage | The private Hugging Face dataset `hariomahlawat/prism-procurement-corpus`, folder `staging/`. It holds the files whose publishers allow copying |
+| All other held PDFs | Only in the private bundles given to the owner. No cloud copy, because the publisher's terms are missing, unclear or ask for permission |
+| List of every held PDF | [`registry/preservation.json`](registry/preservation.json) |
 | Admitted documents | None |
 
 [`registry/readiness.md`](registry/readiness.md) shows which records have a file and what blocks each one.
@@ -22,6 +23,15 @@ python3 tools/check_preserved.py /path/to/private/folder
 ```
 
 The folder may hold the zip bundles or the PDFs from them. Every file is compared by SHA-256. A missing or altered file is named, and the command fails. It also fails if the register holds a file that the list leaves out. Extra files are named, but do not fail the check, because a private folder may hold more. Do this after every copy to new storage, and keep two copies in different places.
+
+To check the private dataset itself, with a login that can read it:
+
+```sh
+python3 -m pip install huggingface_hub
+python3 tools/stage_private.py verify --read-back all
+```
+
+It stops if the dataset is not private, if a file is missing, extra or altered, or if a downloaded file differs from its SHA-256. `plan` instead of `verify` lists what may be stored and why the rest may not. **Never make this dataset public:** its history keeps every file.
 
 ## 3. Get a document again, or get a missing one
 
@@ -43,7 +53,7 @@ All of these must be true. None can be skipped by a tool.
 1. The bundles are complete: section 2 passes.
 2. `python3 tools/validate_register.py` passes on the exact Git commit being used.
 3. The release manifest matches the copy: `python3 tools/release_manifest.py verify release.json --dir COPY --expect-commit COMMIT`.
-4. The owner has named the storage and has decided on officials' contact details.
+4. The owner has decided on officials' contact details.
 5. A named reviewer is in `registry/reviewers.json` and has admitted each document used as current text.
 6. The test questions in `registry/questions.json` have answers agreed by that reviewer.
 
@@ -53,6 +63,8 @@ The system must show the reader every open conflict, later amendment, clarificat
 - **Search text** must be labelled "for finding only", with its page number and, for scans, "OCR, not verified".
 
 ## 5. Build a proposed release
+
+A public release needs its own clean repository, named by the owner. Add it with `--destination`. The tool refuses the private master dataset.
 
 ```sh
 python3 tools/release_manifest.py build --commit FULL_40_CHARACTER_COMMIT > release.json

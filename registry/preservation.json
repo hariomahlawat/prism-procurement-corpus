@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "date": "2026-12-25",
- "storage": "not yet designated. The bundles were handed to the project owner privately in the working session. Nothing was uploaded to GitHub, Hugging Face or any cloud drive.",
+ "storage": "Private master: the Hugging Face dataset hariomahlawat/prism-procurement-corpus, folder staging/originals, for files whose publishers allow copying (see storage.json). Every file is also in the bundles handed to the project owner privately. Files that storage.json keeps out are in the bundles only.",
  "rule": "Bundles are for keeping, not for publication. The mod-use-only bundle may be used but never redistributed. Files in the rights-pending bundles still have undecided reuse rights.",
  "files": 279,
  "total_bytes": 664845633,
@@ -218,7 +218,7 @@
    "pages": 40,
    "file": "cag-compliance-auditing--dea2dfb3ae2f.pdf",
    "bundle": "prism-rights-pending-1.zip",
-   "rights_status": "pending_document_specific_review"
+   "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
   },
   {
    "document_id": "cci-diagnostic-toolkit",

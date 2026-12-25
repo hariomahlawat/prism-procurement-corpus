@@ -5,7 +5,7 @@ A public-source reference corpus for Indian government revenue procurement, with
 ## Repositories
 
 - GitHub: source discovery, provenance, quality controls, scripts, and audit trail.
-- Hugging Face: https://huggingface.co/datasets/hariomahlawat/prism-procurement-corpus — approved source files and release manifests only.
+- Hugging Face: `hariomahlawat/prism-procurement-corpus` is the **private master store** for acquired files whose publishers allow copying. A stored file is staged, not admitted or released. It must never be made public, because its history keeps every file. Any public release goes to a separate, clean repository.
 
 ## Start here
 
@@ -19,7 +19,7 @@ A public-source reference corpus for Indian government revenue procurement, with
 - [Gap register](registry/gaps.md): what is missing, uncertain or held
 - [Review notes](registry/review_notes.md)
 - [Rights review](registry/rights_review.json) and [registered reviewers](registry/reviewers.json) (both still await people)
-- [Preservation list](registry/preservation.json): every held file and its SHA-256
+- [Preservation list](registry/preservation.json): every held file and its SHA-256. [Storage policy](registry/storage.json): which publishers allow a stored copy
 - [Readiness by release level](registry/readiness.md): what blocks each document
 - [Known conflicts between sources](registry/conflicts.json) and [test questions](registry/questions.json)
 - [Keeping and importing the documents offline](OFFLINE.md)

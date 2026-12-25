@@ -11,7 +11,7 @@
 | Details only, no file | 40 |
 | Admitted | 0 |
 
-The files (279, because some documents have several copies) were handed to the owner in private bundles. **The machine that fetched them is temporary**, so the owner's copies are the lasting ones. Check them as [`OFFLINE.md`](../OFFLINE.md) section 2 shows.
+The files (279, because some documents have several copies) were handed to the owner in private bundles. 152 of them are also in the private master dataset on Hugging Face, checked byte for byte. **The other 127 exist only in the bundles**, because their publishers' terms do not clearly allow a stored copy. Check them as [`OFFLINE.md`](../OFFLINE.md) section 2 shows.
 
 ## Release levels
 
@@ -26,7 +26,7 @@ The draft manifest is posted on issue 4, not stored here: it names a commit, so 
 
 ## Before an offline import
 
-[`OFFLINE.md`](../OFFLINE.md) section 4 lists six conditions. **Still open:** permanent storage, the decision on officials' contact details, a named reviewer, and agreed answers to the 28 test questions.
+[`OFFLINE.md`](../OFFLINE.md) section 4 lists six conditions. **Still open:** the decision on officials' contact details, a named reviewer, and agreed answers to the 28 test questions.
 
 ## To fetch by hand
 

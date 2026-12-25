@@ -718,7 +718,11 @@ class PrivateStaging(unittest.TestCase):
 
     def test_staging_dataset_cannot_be_the_release_destination(self):
         staging = json.loads((ROOT / "registry" / "storage.json").read_text())["staging"]["repository"]
-        self.assertNotIn(staging.lower(), str(release_manifest.DESTINATION).lower())
+        for bad in (f"https://huggingface.co/datasets/{staging}", f"https://huggingface.co/datasets/{staging.upper()}/tree/main", f"hf://datasets/{staging}", "somewhere", ""):
+            with self.subTest(bad=bad), self.assertRaisesRegex(RegisterError, "destination"):
+                release_manifest.check_destination(bad)
+        release_manifest.check_destination(None)
+        release_manifest.check_destination("https://huggingface.co/datasets/owner/clean-public-release")
 
 
 class Releases(unittest.TestCase):

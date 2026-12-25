@@ -1,6 +1,6 @@
 """Build a release manifest pinned to a Git commit, and verify files against one.
 
-build:  python tools/release_manifest.py build --commit <40-hex> --previous <old.json> > release.json
+build:  python tools/release_manifest.py build --commit <40-hex> --previous <old.json> [--destination <https URL named by the owner>] > release.json
 verify: python tools/release_manifest.py verify release.json --dir <downloaded copy> [--expect-commit <40-hex>]
 
 The manifest covers registry metadata and approved originals only. Reads committed bytes with
@@ -18,9 +18,6 @@ from validate_register import REGISTERS, ROOT, RegisterError, need, validate
 
 FILES = {**{f"registry/{n}.json": f"manifests/{n}.json" for n in REGISTERS}, "registry/review_notes.md": "registry/review_notes.md",
          **{f"registry/{n}": f"registry/{n}" for n in ("gaps.md", "conflicts.md", "readiness.md", "readiness.json", "preservation.json")}}
-# The owner made hariomahlawat/prism-procurement-corpus the private staging store. Its history keeps every staged
-# file, so it can never be the public release. The owner has not chosen a public destination yet.
-DESTINATION = None
 LEVELS = {False: "R1 link: details and source links only; no document file or text", True: "admitted originals, with details and source links"}
 ALLOWED_EXTRA = {"release.json", "README.md", ".gitattributes"}  # the manifest, and the page and settings of the dataset site
 COMMIT = re.compile(r"[0-9a-f]{40}")
@@ -32,18 +29,24 @@ def committed(commit, path, root=ROOT):
     return done.stdout
 
 
-def build(commit, previous=None, root=ROOT):
+def check_destination(destination):
+    """The private master dataset keeps every staged file in its history, so it can never be the public release."""
+    master = json.loads((ROOT / "registry" / "storage.json").read_text())["staging"]["repository"]
+    need(destination is None or (destination.startswith("https://") and master.lower() not in destination.lower()),
+         "a release needs its own https:// destination, never the private master dataset")
+
+
+def build(commit, previous=None, root=ROOT, destination=None):
     need(COMMIT.fullmatch(commit or ""), "full 40-character commit ID required")
     blobs = {path: committed(commit, path, root) for path in FILES}
     registers = [json.loads(blobs[f"registry/{n}.json"]) for n in REGISTERS]
     validate(*registers)
     d, a, m = registers[:3]
-    staging = json.loads((ROOT / "registry" / "storage.json").read_text())["staging"]["repository"]
-    need(DESTINATION is None or staging.lower() not in DESTINATION.lower(), "the private staging dataset cannot be a release destination")
+    check_destination(destination)
     if previous:
         check_history(previous, a)
     return {"schema_version": 1, "source_commit": commit, "status": "proposed; the project owner must approve before upload",
-            "destination": DESTINATION or "not chosen; it must not be the private staging dataset", "release_level": LEVELS[bool(m["documents"])],
+            "destination": destination or "not chosen by the owner", "release_level": LEVELS[bool(m["documents"])],
             "files": [{"path": FILES[p], "source_path": p, "bytes": len(b), "sha256": hashlib.sha256(b).hexdigest()} for p, b in blobs.items()],
             "originals": [{"path": x["publication_path"], "sha256": x["sha256"]} for x in m["documents"]],
             "counts": {"discoveries": len(d["documents"]), "assessments": len(a["candidates"]), "admissions": len(m["documents"])}}
@@ -93,6 +96,7 @@ def main():
     sub = parser.add_subparsers(dest="command", required=True)
     b = sub.add_parser("build")
     b.add_argument("--commit", required=True)
+    b.add_argument("--destination", help="where the owner has decided to publish; the private master dataset is refused")
     b.add_argument("--previous", type=Path, help="previously released assessment.json")
     v = sub.add_parser("verify")
     v.add_argument("manifest", type=Path)
@@ -101,7 +105,7 @@ def main():
     args = parser.parse_args()
     try:
         if args.command == "build":
-            print(json.dumps(build(args.commit, json.loads(args.previous.read_text()) if args.previous else None), indent=2))
+            print(json.dumps(build(args.commit, json.loads(args.previous.read_text()) if args.previous else None, destination=args.destination), indent=2))
         else:
             print(f"PASS: {verify(json.loads(args.manifest.read_text()), args.dir, args.expect_commit)} files match")
             print("NOT CHECKED: README.md, .gitattributes and the .git folder. The owner must read README.md before approving a release.")

@@ -114,11 +114,11 @@ DFPR is low mainly because 12 pages are printed sideways and boxed page numbers 
 
 ## Next steps
 
-1. **Project owner:** choose a private place to keep the held files. They were handed over as bundles in the working session and are listed in [`registry/preservation.json`](../registry/preservation.json). This session's storage is temporary.
+1. **Project owner:** keep the 18 private bundles. 152 of the 279 files are now also in the private master dataset. The other 127 exist only in the bundles, because their publishers' terms are missing, unclear or ask for permission.
 2. **Project owner or a colleague in India:** download the CGDA and GeM documents in a browser. The [gap register](../registry/gaps.md) lists them.
 3. **Project owner:** name a human reviewer, and decide on reuse and on officials' personal details. The reviewer then starts with part A of the dossier.
 4. Finish page-by-page review of the GFR, Goods Manual and DFPR tables.
 5. Get rulings on the [recorded conflicts](../registry/conflicts.md), the 20 marked first before the rest, and on abnormally low bids in defence cases.
-6. **After this PR is merged:** build the release manifest from the merged commit with `python3 tools/release_manifest.py build --commit <commit>` and update the Hugging Face registers to match. They still show the 35-document version, and stay so until the owner approves an upload.
+6. **After this PR is merged:** build the release manifest from the merged commit with `python3 tools/release_manifest.py build --commit <commit>`. Publish only to a separate, clean repository that the owner names. The existing dataset stays private.
 
 No application work was started.

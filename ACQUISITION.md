@@ -27,13 +27,15 @@ Render cover, issue order, contents, first and final substantive pages, represen
 - **Authority:** identity, signed order where applicable, publisher, edition, effective date and scope validated, with archive/transition status.
 - **Completeness and quality:** all pages present, accurate text or separately verified OCR, critical tables independently checked.
 - **Currency:** amendment chain checked against issuer repositories; "current" never inferred merely from date; historical versions kept distinguishable. Unresolved authority conflicts are explicit.
-- **Provenance:** immutable source bytes + SHA-256, candidate selection rationale, retrieval timestamp, review record and approved destination path.
+- **Provenance:** immutable source bytes + SHA-256, candidate selection rationale, retrieval timestamp, review record, and an approved public path that is separate from the private staging path.
 
 No auto-promotion. A separate reviewer signs each decision. Unresolved records remain discovered, staged, quarantined or source-link-only. A documented manual exception cannot bypass public/rights/authenticity gates.
 
 ## 5. Releases
 
-HF paths: originals/<category>/<document_id>.pdf, derived/<document_id>/ (if independently verified), manifests/admitted.json. No staged candidate PDFs on GitHub. Source records and review evidence are kept under registry/. Every public release pins Git and HF commit IDs, checks manifest hashes against uploaded files and distinguishes active, transitional and historical versions. Archive superseded documents; never overwrite past revisions. No model training or generated advice is part of acquisition.
+**Private staging** is not a release. The master dataset keeps files under `staging/originals/`, chosen by `tools/stage_private.py` from [`registry/storage.json`](registry/storage.json): a file goes in only if its publisher's own policy allows copying. It must stay private for good.
+
+**A public release** needs its own clean repository, named by the owner. `tools/release_manifest.py` refuses the master dataset. Paths there: originals/<category>/<document_id>.pdf, derived/<document_id>/ (if independently verified), manifests/admitted.json. No staged candidate PDFs on GitHub. Source records and review evidence are kept under registry/. Every public release pins Git and HF commit IDs, checks manifest hashes against uploaded files and distinguishes active, transitional and historical versions. Archive superseded documents; never overwrite past revisions. No model training or generated advice is part of acquisition.
 
 Re-run discovery periodically for amendments and changing GeM conditions. Store only public material eligible for redistribution. Do not apply any single licensing label to the source corpus; source-specific terms govern.
 

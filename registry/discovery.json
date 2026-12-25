@@ -1205,7 +1205,7 @@
       "effective_date": null,
       "currency_status": "unverified",
       "status": "staged",
-      "rights_status": "pending_document_specific_review",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
       "candidates": [
         {
           "url": "https://cag.gov.in/uploads/cms_pages_files/Compliance-Auditing-Guidelines-05fa53889d457c0-54795260.pdf",
@@ -1214,7 +1214,8 @@
       ],
       "notes": "Issued February 2016 (preface). Written for the CAG's own auditors; useful to see how a compliance audit is planned and reported. Sets no buying rule. Later edition not checked.",
       "applicability": "all_central_ministries_including_mod",
-      "priority": 2
+      "priority": 2,
+      "rights_evidence_url": "https://cag.gov.in/en/page-copyright"
     },
     {
       "id": "cci-diagnostic-toolkit",

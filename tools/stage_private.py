@@ -21,6 +21,21 @@ from urllib.parse import urlparse
 from validate_register import ROOT, RegisterError, load, need
 
 BLOCKED_RIGHTS = ("use_only", "permission_required")
+PAGE = """---
+pretty_name: PRISM Procurement Corpus (private master)
+viewer: false
+---
+# PRISM Procurement Corpus: private master
+
+**Private. Do not make this dataset public.** Its history keeps every file ever stored, and most reuse rights are not settled file by file.
+
+- `staging/originals/`: {files} unaltered PDFs from official websites whose own policies allow copying
+- `staging/manifest.json`: source, edition, date fetched, SHA-256, rights and holds for each file
+- `staging/registry/`: the registers at GitHub commit `{commit}`
+- `manifests/`: the first snapshot, kept unchanged
+
+Nothing here is admitted, released or verified by a person. No single licence applies: each publisher's terms do. This is not a government publication or legal or financial advice.
+"""
 EVIDENCE = ("*.json", "*.md", "evidence/*.json")
 
 
@@ -139,6 +154,7 @@ def upload(entries, storage, folder, limit):
     manifest = {"schema_version": 1, "status": "private staging; not admitted, not released", "github_commit": head, "originals_revision": private_info(api, staging).sha,
                 "written_at_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), "files": len(entries), "total_bytes": sum(e["bytes"] for e in entries), "entries": entries}
     operations.append(CommitOperationAdd(prefix + "manifest.json", (json.dumps(manifest, indent=1, ensure_ascii=False) + "\n").encode()))
+    operations.append(CommitOperationAdd("README.md", PAGE.format(files=len(entries), commit=head).encode()))
     done = api.create_commit(operations=operations, commit_message=f"Record {len(entries)} staged files and the registers at {head[:12]}", **repo)
     print(f"manifest and registers written at {done.oid}")
 
