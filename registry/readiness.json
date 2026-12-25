@@ -387,7 +387,6 @@
      "held from a mirror, not the issuer",
      "text not verified by a person",
      "currency unverified",
-     "start date to be confirmed by a person",
      "never compared with other sources for conflicts",
      "never searched for cited orders",
      "no independent human review"
@@ -631,7 +630,7 @@
    "priority": 1,
    "classification": "governing",
    "currency_status": "unverified",
-   "applicability": "all_central_ministries_including_mod",
+   "applicability": "mod_secretariat_level",
    "category": "finance",
    "sha256": "7fcbe7283f66175422d79cf005e49e6007ad6ae156bbf217d66a36f3d47c0fad",
    "pages": 140,
@@ -886,7 +885,7 @@
   {
    "document_id": "doe-consultancy-criteria-2026-07",
    "priority": 1,
-   "classification": "governing",
+   "classification": "advisory",
    "currency_status": "listed_amended_later",
    "applicability": "all_central_ministries_including_mod",
    "category": "finance",
@@ -908,9 +907,6 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
-     "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
-     "amendments not yet admitted or marked: doe-consultancy-criteria-corr-2026-09",
      "no independent human review"
     ]
    }
@@ -918,7 +914,7 @@
   {
    "document_id": "doe-consultancy-criteria-corr-2026-09",
    "priority": 1,
-   "classification": "governing",
+   "classification": "advisory",
    "currency_status": "listed_no_later_amendment_found",
    "applicability": "all_central_ministries_including_mod",
    "category": "finance",
@@ -940,8 +936,6 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
-     "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -1225,7 +1219,6 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
-     "start date to be confirmed by a person",
      "never compared with other sources for conflicts",
      "amendments not yet admitted or marked: doe-gem-payment-2020-12",
      "no independent human review"
@@ -1561,6 +1554,7 @@
      "on hold: Read the later exemptions and consolidated instructions with it; which of them still apply has not been settled.",
      "start date to be confirmed by a person",
      "never compared with other sources for conflicts",
+     "amendments not yet admitted or marked: doe-gte",
      "no independent human review"
     ]
    }
@@ -1730,7 +1724,7 @@
   {
    "document_id": "doe-mtd-goods-2021",
    "priority": 1,
-   "classification": "governing",
+   "classification": "operational",
    "currency_status": "unverified",
    "applicability": "all_central_ministries_including_mod",
    "category": "finance",
@@ -1930,7 +1924,7 @@
   {
    "document_id": "doe-ppi-2026-07",
    "priority": 1,
-   "classification": "governing",
+   "classification": "advisory",
    "currency_status": "listed_no_later_amendment_found",
    "applicability": "all_central_ministries_including_mod",
    "category": "finance",
@@ -1952,8 +1946,6 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
-     "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -1985,7 +1977,7 @@
      "text not verified by a person",
      "start date to be confirmed by a person",
      "never compared with other sources for conflicts",
-     "amendments not yet admitted or marked: doe-project-management-amendment-2024",
+     "amendments not yet admitted or marked: doe-project-management-amendment-2024, doe-qcbs-2023-11",
      "no independent human review"
     ]
    }
@@ -2110,7 +2102,6 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
-     "start date to be confirmed by a person",
      "cites an order not held or explained: F.7/10/2021-PPD of 2021-06-08",
      "never compared with other sources for conflicts",
      "no independent human review"
@@ -2177,6 +2168,7 @@
      "start date to be confirmed by a person",
      "never compared with other sources for conflicts",
      "never searched for cited orders",
+     "amendments not yet admitted or marked: doe-startup-2016-09",
      "no independent human review"
     ]
    }
@@ -2209,6 +2201,7 @@
      "currency unverified",
      "start date to be confirmed by a person",
      "never compared with other sources for conflicts",
+     "amendments not yet admitted or marked: doe-startup-turnover-2020-06",
      "no independent human review"
     ]
    }
@@ -2516,7 +2509,6 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
-     "start date to be confirmed by a person",
      "never compared with other sources for conflicts",
      "no independent human review"
     ]
@@ -4263,7 +4255,7 @@
   {
    "document_id": "cvc-vigilance-manual-2026",
    "priority": 2,
-   "classification": "governing",
+   "classification": "advisory",
    "currency_status": "latest_located",
    "applicability": "all_central_ministries_including_mod",
    "category": "audit",
@@ -4291,9 +4283,6 @@
      "carries a restriction marking",
      "held from a mirror, not the issuer",
      "text not verified by a person",
-     "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
-     "never searched for cited orders",
      "no independent human review"
     ]
    }
@@ -4556,7 +4545,7 @@
    "priority": 2,
    "classification": "governing",
    "currency_status": "not_yet_in_force",
-   "applicability": "all_central_ministries_including_mod",
+   "applicability": "mod_secretariat_level",
    "category": "finance",
    "sha256": "26e230fc316804d88282e4f70e8ce180214fe29c84c2d5ef94c9ea071be5a4e4",
    "pages": 9,
@@ -5592,7 +5581,7 @@
   {
    "document_id": "doe-lcc-2019-01",
    "priority": 2,
-   "classification": "governing",
+   "classification": "advisory",
    "currency_status": "unverified",
    "applicability": "all_central_ministries_including_mod",
    "category": "finance",
@@ -5615,8 +5604,6 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "currency unverified",
-     "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
      "no independent human review"
     ]
    }
@@ -5688,7 +5675,7 @@
   {
    "document_id": "doe-mtd-consultancy-2023",
    "priority": 2,
-   "classification": "governing",
+   "classification": "operational",
    "currency_status": "unverified",
    "applicability": "all_central_ministries_including_mod",
    "category": "finance",
@@ -5721,7 +5708,7 @@
   {
    "document_id": "doe-mtd-ncs-2021",
    "priority": 2,
-   "classification": "governing",
+   "classification": "operational",
    "currency_status": "unverified",
    "applicability": "all_central_ministries_including_mod",
    "category": "finance",
@@ -7423,7 +7410,7 @@
    "priority": 3,
    "classification": "governing",
    "currency_status": "unverified",
-   "applicability": "all_central_ministries_including_mod",
+   "applicability": "mod_secretariat_level",
    "category": "finance",
    "sha256": "cf7e14abf623b6eca2719d6cabcbc73b0f410d8abcfa767b4fbc149a4a004285",
    "pages": 4,

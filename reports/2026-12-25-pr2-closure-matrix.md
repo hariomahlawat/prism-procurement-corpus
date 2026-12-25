@@ -170,4 +170,16 @@ Each finding was checked on its page before anything was changed. All were right
 | W-4 | The 26 orders not yet searched for have been searched: one found and registered, `doe-appraisal-2016-08`. A search of 125 short orders in force added the rest | 73 orders not found; each has its reason |
 | (own) | 45 records had no note. Each opening was read and a note written | Corrected |
 | (own) | `doe-nil-bid-2016` was treated as an order on nil bids. It is a letter saying that an OM of 14.09.2014 was **not** issued by DoE. Title, date and note corrected | Corrected |
-| (own) | The notes not yet checked independently are being checked again on their pages | In progress |
+
+## Notes and coverage, batch 9
+
+| Finding | Correction | Status |
+|---|---|---|
+| (own) | Three sub-agents read the 137 notes that the independent check had not covered against their pages. 99 needed a change: 8 of high, 59 of medium and 85 of low severity. All eight high ones were confirmed on the page and corrected | Closed, for recheck |
+| (own), high | `dfpr-2024` does not apply to spending from Defence Services Estimates (Rule 21(2)(b)). It was recorded as applying to MoD | Corrected in three records |
+| (own), high | The higher limits for scientific bodies also cover institutes under any Ministry with post-graduate courses or research, so "not for the Army" was too wide | Corrected in three records |
+| (own), high | `doe-alb-2026-11` now states the rule: more than 30 per cent below the estimate must be examined, and is not in itself a ground for rejection | Corrected |
+| (own), high | Global tenders: the exception in the rule, the deciding authority and the limits of the 2021 clarification added | Corrected in three records |
+| (own), high | `dpm-2025-vol1` states which manual governs a running case; `doe-force-majeure-2026-04` states the cause test | Corrected |
+| (own) | The debarment order of 08.05.2026 says the four DoE manuals are deemed amended. The link is now `amends`, not `clarifies` | Corrected |
+| WP-D | `coverage.json` maps 32 buying questions to their sources, conflicts and gaps. The check fails if a current rule or an open conflict is left out, or a gap is hidden | New |
