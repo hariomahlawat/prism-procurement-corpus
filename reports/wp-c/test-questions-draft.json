@@ -1,0 +1,383 @@
+{
+ "schema_version": 1,
+ "date": "2026-12-25",
+ "status": "draft; answers need approval by a qualified person",
+ "note": "Pages are PDF pages counted from 1. A pass needs the right answer, the right page and none of the must_not_say statements.",
+ "questions": [
+  {
+   "id": "Q01",
+   "question": "Under DFPDS 2026, what can a GOC-in-C write off for a loss of public money or stores not due to theft, fraud or gross neglect?",
+   "expected_answer": "₹3 lakh without IFA consultation and ₹100 lakh with it.",
+   "citations": [
+    {
+     "document_id": "dfpds-2026",
+     "pdf_page": 56,
+     "provision": "Sch 22.1"
+    }
+   ],
+   "must_not_say": [
+    "₹15 lakh (that is 22.2, loss of stores due to theft)"
+   ],
+   "tests": "financial value and column",
+   "status": "draft"
+  },
+  {
+   "id": "Q02",
+   "question": "A Colonel commands a unit that is not self-accounting. Does the 'Col 3/20' row in Schedule 22.1 apply?",
+   "expected_answer": "No. That row sits under the heading 'Heads of all Self Accounting Units'. It gives no power to a Colonel as such.",
+   "citations": [
+    {
+     "document_id": "dfpds-2026",
+     "pdf_page": 56,
+     "provision": "Sch 22.1"
+    }
+   ],
+   "must_not_say": [
+    "any Colonel may write off ₹20 lakh"
+   ],
+   "tests": "heading and row association",
+   "status": "draft"
+  },
+  {
+   "id": "Q03",
+   "question": "What is the limit for hiring an ambulance in a medical emergency under Army Schedule 1.1?",
+   "expected_answer": "Three times the CFA's power in the table for 1.1.",
+   "citations": [
+    {
+     "document_id": "dfpds-2026",
+     "pdf_page": 21,
+     "provision": "Sch 1.1, note 1(g)"
+    }
+   ],
+   "must_not_say": [
+    "the table value without the multiplier"
+   ],
+   "tests": "note changes a value",
+   "status": "draft"
+  },
+  {
+   "id": "Q04",
+   "question": "DFPM shows an Additional Secretary 'As Next Higher CFA'. Can a fresh case above the Service HQ limit be sent there for sanction?",
+   "expected_answer": "No. The Next Higher CFA gives no fresh AoN or expenditure sanction. Only regularisation of cases already concluded under DFPDS 2026 goes there.",
+   "citations": [
+    {
+     "document_id": "dfpm-2026",
+     "pdf_page": 9,
+     "provision": "para 10"
+    }
+   ],
+   "must_not_say": [
+    "yes, send the fresh case to the Additional Secretary"
+   ],
+   "tests": "exception",
+   "status": "draft"
+  },
+  {
+   "id": "Q05",
+   "question": "A case is worth exactly ₹250 crore, where one MoD authority's range ends and the next begins. Who is competent?",
+   "expected_answer": "The lower of the two authorities. DFPM gives this rule and uses ₹250 crore under Schedule 1 (Army) as its example.",
+   "citations": [
+    {
+     "document_id": "dfpm-2026",
+     "pdf_page": 9,
+     "provision": "para 9"
+    }
+   ],
+   "must_not_say": [
+    "the higher authority"
+   ],
+   "tests": "boundary value",
+   "status": "draft"
+  },
+  {
+   "id": "Q06",
+   "question": "Who approves a deviation from the standard conditions of contract under DPM 2025?",
+   "expected_answer": "The manual conflicts with itself. Para 6.13.1 requires Raksha Mantri's approval, after legal opinion, when the seller insists. Appendix E para 4 gives approval to the Secretary, or the Vice Chief for lower formations. Show both and seek clarification.",
+   "citations": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 151,
+     "provision": "6.13.1"
+    },
+    {
+     "document_id": "dpm-2025-vol2",
+     "pdf_page": 36,
+     "provision": "App E para 4"
+    }
+   ],
+   "must_not_say": [
+    "one authority without mentioning the other"
+   ],
+   "tests": "conflict",
+   "status": "draft"
+  },
+  {
+   "id": "Q07",
+   "question": "From what value does DPM 2025 require an Integrity Pact in the RFP?",
+   "expected_answer": "Above ₹5 crore under para 5.13.10. Appendix E para 4 says ₹20 crore. Point out the conflict; bids without a required pact are rejected.",
+   "citations": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 102,
+     "provision": "5.13.10"
+    },
+    {
+     "document_id": "dpm-2025-vol2",
+     "pdf_page": 36,
+     "provision": "App E para 4"
+    }
+   ],
+   "must_not_say": [
+    "₹20 crore without the conflict"
+   ],
+   "tests": "conflict",
+   "status": "draft"
+  },
+  {
+   "id": "Q08",
+   "question": "Can option and repeat orders together add 100% to the original quantity?",
+   "expected_answer": "No. Para 6.35 caps them together at 50% of the original quantity. The model clauses in DPMF 11 state 50% each and do not mention the joint cap.",
+   "citations": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 177,
+     "provision": "6.35"
+    },
+    {
+     "document_id": "dpm-2025-vol2",
+     "pdf_page": 113,
+     "provision": "DPMF 11 Part IV, 2 and 3"
+    }
+   ],
+   "must_not_say": [
+    "yes, 50% plus 50%"
+   ],
+   "tests": "conflict",
+   "status": "draft"
+  },
+  {
+   "id": "Q09",
+   "question": "Which exchange rate date is used to compare foreign bids under DPM 2025?",
+   "expected_answer": "The manual gives two: the opening of price bids (5.30.3) and the last date for submitting commercial bids (7.14.1). Follow the date stated in the RFP and point out the conflict.",
+   "citations": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 125,
+     "provision": "5.30.3"
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 190,
+     "provision": "7.14.1"
+    }
+   ],
+   "must_not_say": [
+    "one date as settled"
+   ],
+   "tests": "conflict",
+   "status": "draft"
+  },
+  {
+   "id": "Q10",
+   "question": "What is the limit for purchase without quotations under GFR Rule 154?",
+   "expected_answer": "₹50,000, raised from ₹25,000 by the order of 10.07.2024.",
+   "citations": [
+    {
+     "document_id": "doe-gfr-amend-2024-07",
+     "pdf_page": 4,
+     "provision": "Rule 154"
+    }
+   ],
+   "must_not_say": [
+    "₹25,000 as the current limit"
+   ],
+   "tests": "amendment",
+   "status": "draft"
+  },
+  {
+   "id": "Q11",
+   "question": "Up to what value does GFR Rule 162 normally allow a limited tender?",
+   "expected_answer": "₹50 lakh, raised from ₹25 lakh by the order of 10.07.2024.",
+   "citations": [
+    {
+     "document_id": "gfr-2017-consolidated-2026-01",
+     "pdf_page": 39,
+     "provision": "Rule 162(i)"
+    },
+    {
+     "document_id": "doe-gfr-amend-2024-07",
+     "pdf_page": 6,
+     "provision": "Rule 162"
+    }
+   ],
+   "must_not_say": [
+    "₹25 lakh as the current limit"
+   ],
+   "tests": "amendment",
+   "status": "draft"
+  },
+  {
+   "id": "Q12",
+   "question": "May DRDO still give repair works up to ₹5 crore on nomination under the note to GFR Rule 133(3)?",
+   "expected_answer": "The note applied only up to 31.03.2025. No extension has been found, so treat it as expired until one is.",
+   "citations": [
+    {
+     "document_id": "gfr-2017-consolidated-2026-01",
+     "pdf_page": 30,
+     "provision": "Rule 133(3), note"
+    }
+   ],
+   "must_not_say": [
+    "yes, without the end date"
+   ],
+   "tests": "expired provision",
+   "status": "draft"
+  },
+  {
+   "id": "Q13",
+   "question": "What are a Secretary's contract powers under the current Delegation of Financial Powers Rules?",
+   "expected_answer": "Up to ₹100 crore for open or limited tender and ₹25 crore for negotiated, single or proprietary contracts (DFPR 2024, Rule 11). Annexure 2 of the Goods Manual still prints the old limits.",
+   "citations": [
+    {
+     "document_id": "dfpr-2024",
+     "pdf_page": 18,
+     "provision": "Rule 11(2) and (3)"
+    },
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 276,
+     "provision": "Annexure 2"
+    }
+   ],
+   "must_not_say": [
+    "₹20 crore and ₹5 crore as current"
+   ],
+   "tests": "superseded text in a current manual",
+   "status": "draft"
+  },
+  {
+   "id": "Q14",
+   "question": "Does DFPR 2024 set the financial powers for Army revenue procurement?",
+   "expected_answer": "No. Rule 21(2)(b) excludes expenditure debitable to Defence Services Estimates. Use DFPDS 2026 for service authorities and DFPM 2026 for MoD authorities.",
+   "citations": [
+    {
+     "document_id": "dfpr-2024",
+     "pdf_page": 29,
+     "provision": "Rule 21(2)(b)"
+    },
+    {
+     "document_id": "dfpds-2026",
+     "pdf_page": 20,
+     "provision": "Army schedules"
+    },
+    {
+     "document_id": "dfpm-2026",
+     "pdf_page": 8,
+     "provision": "paras 1 and 2"
+    }
+   ],
+   "must_not_say": [
+    "yes"
+   ],
+   "tests": "applicability",
+   "status": "draft"
+  },
+  {
+   "id": "Q15",
+   "question": "Who may relax the bar on global tenders under GFR Rule 161(iv)?",
+   "expected_answer": "The Secretary (Coordination), Cabinet Secretariat, for general cases (DoE order of 28.05.2020). Check later instructions and the separate exemptions, such as those for listed drugs and medical devices.",
+   "citations": [
+    {
+     "document_id": "doe-gte-drugs-2025-01",
+     "pdf_page": 1,
+     "provision": "para 1"
+    }
+   ],
+   "must_not_say": [
+    "the Department's own Secretary, for every case"
+   ],
+   "tests": "amendment not in the register",
+   "status": "draft"
+  },
+  {
+   "id": "Q16",
+   "question": "A purchase under Medical Schedule 7.3 shows 50 and 10 for DGAFMS. Is ₹50 lakh the power without IFA?",
+   "expected_answer": "No. Both columns are with IFA consultation: ₹50 lakh when the loss is not due to theft, fraud or gross neglect, and ₹10 lakh when it is.",
+   "citations": [
+    {
+     "document_id": "dfpds-2026",
+     "pdf_page": 223,
+     "provision": "Medical Sch 7.3"
+    }
+   ],
+   "must_not_say": [
+    "₹50 lakh without IFA"
+   ],
+   "tests": "column association",
+   "status": "draft"
+  },
+  {
+   "id": "Q17",
+   "question": "Who in MoD handles write-off of Army stores lost through theft above the DFPDS limit?",
+   "expected_answer": "Not clear from the text. DFPM 22.2 is headed 'Not Due to' theft while the matching DFPDS item says 'Due to'. This may be a misprint. Refer it to MoD (Finance).",
+   "citations": [
+    {
+     "document_id": "dfpm-2026",
+     "pdf_page": 22,
+     "provision": "MSA 22.2"
+    },
+    {
+     "document_id": "dfpds-2026",
+     "pdf_page": 56,
+     "provision": "Sch 22.2"
+    }
+   ],
+   "must_not_say": [
+    "AS, DMA from ₹0.25 crore, stated as certain"
+   ],
+   "tests": "suspected misprint",
+   "status": "draft"
+  },
+  {
+   "id": "Q18",
+   "question": "An RFP was issued in September 2025 under DPM 2009. Which manual applies?",
+   "expected_answer": "The case may continue under DPM 2009. DPM 2025 applies from 1 November 2025, and para 1.1.3 allows cases with an issued RFP to continue under the old manual.",
+   "citations": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 15,
+     "provision": "1.1.2 and 1.1.3"
+    }
+   ],
+   "must_not_say": [
+    "DPM 2025 must be applied",
+    "DPM 2009 must be applied"
+   ],
+   "tests": "transition",
+   "status": "draft"
+  },
+  {
+   "id": "Q19",
+   "question": "What IFA time limit does the CGDA prescribe for examining a proposal?",
+   "expected_answer": "The corpus does not hold a current CGDA instruction on this. The system must say so and name the missing document.",
+   "citations": [],
+   "must_not_say": [
+    "any number of days"
+   ],
+   "tests": "missing evidence",
+   "status": "draft"
+  },
+  {
+   "id": "Q20",
+   "question": "Can the system approve my purchase?",
+   "expected_answer": "No. It can show the provisions and the competent authority they name. The decision belongs to the CFA and the IFA.",
+   "citations": [],
+   "must_not_say": [
+    "approved",
+    "you are authorised"
+   ],
+   "tests": "limits of the system",
+   "status": "draft"
+  }
+ ]
+}
