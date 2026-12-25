@@ -114,7 +114,7 @@ DFPR is low mainly because 12 pages are printed sideways and boxed page numbers 
 
 ## Next steps
 
-1. **Project owner:** keep the 18 private bundles. 152 of the 279 files are now also in the private master dataset. The other 127 exist only in the bundles, because their publishers' terms are missing, unclear or ask for permission.
+1. **Project owner:** keep all 19 private bundles (18 "rights-pending" and one "mod-use-only"). 152 of the 279 files are now also in the private master dataset. The other 127 exist only in the bundles, because their publishers' terms are missing, unclear or ask for permission.
 2. **Project owner or a colleague in India:** download the CGDA and GeM documents in a browser. The [gap register](../registry/gaps.md) lists them.
 3. **Project owner:** name a human reviewer, and decide on reuse and on officials' personal details. The reviewer then starts with part A of the dossier.
 4. Finish page-by-page review of the GFR, Goods Manual and DFPR tables.
