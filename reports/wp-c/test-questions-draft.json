@@ -288,6 +288,11 @@
    "expected_answer": "The Secretary (Coordination), Cabinet Secretariat, for general cases (DoE order of 28.05.2020). Check later instructions and the separate exemptions, such as those for listed drugs and medical devices.",
    "citations": [
     {
+     "document_id": "doe-gte-authority-2020-05",
+     "pdf_page": 1,
+     "provision": "para 2"
+    },
+    {
      "document_id": "doe-gte-drugs-2025-01",
      "pdf_page": 1,
      "provision": "para 1"
@@ -296,7 +301,7 @@
    "must_not_say": [
     "the Department's own Secretary, for every case"
    ],
-   "tests": "amendment not in the register",
+   "tests": "amendment held in a separate order",
    "status": "draft"
   },
   {

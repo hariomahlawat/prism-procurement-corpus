@@ -81,7 +81,7 @@ Where both documents give numbers for an Army item, the DFPDS maximum equals the
 | G-7 | Medium | **Unexplained change in Rule 238(2):** the words "on provisional basis" were added, with no order cited for them | GFR 69 |
 | G-8 | Medium | **DFPR 2024 does not cover Defence Services Estimates** (Rule 21(2)(b)). It must not be offered as the delegation for Army revenue procurement | DFPR 29 |
 
-The consolidation also cites amending orders that are not in the register: 31.07.2017, 09.10.2020, 03.09.2021, 06.05.2022, 20.07.2022, 18.01.2024, 20.05.2024 and 05.06.2025.
+The consolidation also cites seven DoE orders that are not in the register: 31.07.2017, 09.10.2020, 03.09.2021, 06.05.2022, 20.07.2022, 18.01.2024 and 12.07.2024 (No. 14(37)/2015-E.II.A). **Correction:** the first version of this report also listed the orders of 20.05.2024 and 05.06.2025. That was wrong. They were already registered as `doe-scientific-2024-05` and `doe-scientific-2025-06`.
 
 ## C4. Text against page images
 
@@ -97,7 +97,7 @@ The consolidation also cites amending orders that are not in the register: 31.07
 
 1. **WP-A and WP-D:** a machine-readable list of known conflicts, holding at least P-1 to P-10, F-1 to F-5 and G-1 to G-5. An answer that uses a listed provision must show the other one.
 2. **WP-A:** record the effect of each DFPDS note, not only its hash. Limit the extraction tool to the Army pages, or fix F-5 and F-6.
-3. **WP-B:** locate the eight orders listed under C3.
+3. **WP-B:** locate the seven orders listed under C3.
 4. **Owner:** consider asking MoD (Finance) about F-3 and F-4, and MoD about P-1 to P-8.
 
 ## Not checked
