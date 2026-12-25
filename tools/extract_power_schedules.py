@@ -39,7 +39,11 @@ def unit_of(value, header_unit):
 def parse_page(tables, text, page, state):
     found = SCHEDULE.search(text)
     if found:
-        state.update(schedule=int(found[1]), sub=None, title=None, unit="INR_lakh" if re.search(r"in Lakhs", text) else None)
+        number, unit = int(found[1]), "INR_lakh" if re.search(r"in Lakhs", text) else None
+        if number == state["schedule"]:  # heading repeated on a continuation page
+            state["unit"] = unit or state["unit"]
+        else:
+            state.update(schedule=number, sub=None, title=None, unit=unit)
     rows, notes = [], []
     for table in tables:
         for raw in table:

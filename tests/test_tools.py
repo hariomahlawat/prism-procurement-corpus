@@ -211,6 +211,13 @@ class PowerSchedules(unittest.TestCase):
         rows, _ = self.parse([["", "Bde Cdr", "2", "10"]], text="", state=state)
         self.assertEqual((rows[0]["schedule"], rows[0]["sub_schedule"], rows[0]["units"]["with_ifa"]), (9, "9.1", "INR_lakh"))
 
+    def test_repeated_heading_keeps_sub_schedule_and_new_schedule_resets_it(self):
+        _, state = self.parse([["9.1", "Repairs", None, None], ["", "GOC-in-C", "10", "50"]])
+        rows, _ = self.parse([["", "Bde Cdr", "2", "10"]], text="SCHEDULE \u2013 9 (Contd.)", state=state)
+        self.assertEqual((rows[0]["sub_schedule"], rows[0]["units"]["with_ifa"]), ("9.1", "INR_lakh"))
+        rows, _ = self.parse([["", "Bde Cdr", "2", "10"]], text="SCHEDULE \u2013 10", state=state)
+        self.assertEqual((rows[0]["schedule"], rows[0]["sub_schedule"], rows[0]["units"]["with_ifa"]), (10, None, None))
+
     def test_years_and_percentages_are_not_read_as_lakh(self):
         rows, _ = self.parse([["", "VCOAS", "5 years", "10%"]])
         self.assertEqual(rows[0]["units"], {"without_ifa": "years", "with_ifa": "percent"})
