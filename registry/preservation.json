@@ -3,8 +3,8 @@
  "date": "2026-12-25",
  "storage": "not yet designated. The bundles were handed to the project owner privately in the working session. Nothing was uploaded to GitHub, Hugging Face or any cloud drive.",
  "rule": "Bundles are for keeping, not for publication. The mod-use-only bundle may be used but never redistributed. Files in the rights-pending bundles still have undecided reuse rights.",
- "files": 274,
- "total_bytes": 608547476,
+ "files": 277,
+ "total_bytes": 663448054,
  "bundles": [
   {
    "bundle": "prism-mod-use-only-1.zip",
@@ -85,6 +85,16 @@
    "bundle": "prism-rights-pending-15.zip",
    "bytes": 40048669,
    "sha256": "c443673af1f9a04605dda0c3eebe759f1a83998ade6f20f333e046c2b4205a7a"
+  },
+  {
+   "bundle": "prism-rights-pending-16.zip",
+   "bytes": 53712005,
+   "sha256": "a4a4514b01f0b59898c8727de7dcbf37e5f1af2e7d04d3e28a2b5fe81e2df8eb"
+  },
+  {
+   "bundle": "prism-rights-pending-17.zip",
+   "bytes": 1189101,
+   "sha256": "aa830ec7c2cb95f0eda04bda2d2403fed39414d2d76836b1bcf653308e3bf2a9"
   }
  ],
  "entries": [
@@ -287,6 +297,15 @@
    "rights_status": "pending_document_specific_review"
   },
   {
+   "document_id": "cvc-master-circulars-2026",
+   "sha256": "8890ecf4ba25e1142e5ae54ac8810f93836b44c8ebeab0dc83b0462c369c1015",
+   "bytes": 53711821,
+   "pages": 223,
+   "file": "cvc-master-circulars-2026--8890ecf4ba25.pdf",
+   "bundle": "prism-rights-pending-16.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
    "document_id": "cvc-vigilance-manual-2026",
    "sha256": "68059555c0558e4cc294b5a5b03d8a5ace1389f1c04795ab4cd12e7120cdf7c7",
    "bytes": 41862341,
@@ -338,6 +357,15 @@
    "pages": 7,
    "file": "ddp-mii-notification-2018-06--1db143d248e4.pdf",
    "bundle": "prism-rights-pending-3.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "ddp-mii-notification-2018-07",
+   "sha256": "cbe023416390008c7e2df4f0975357f496a07846d499df296026dbffd19089e3",
+   "bytes": 267664,
+   "pages": 4,
+   "file": "ddp-mii-notification-2018-07--cbe023416390.pdf",
+   "bundle": "prism-rights-pending-17.zip",
    "rights_status": "pending_document_specific_review"
   },
   {
@@ -509,6 +537,15 @@
    "pages": 2,
    "file": "doe-alb-aps-2020-11--967cb732c6f0.pdf",
    "bundle": "prism-rights-pending-3.zip",
+   "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
+  },
+  {
+   "document_id": "doe-appraisal-2016-08",
+   "sha256": "62a1e84e731a6579e74a436bb4575c3b2d7399ec631b0164ee699874ad7c01b7",
+   "bytes": 921093,
+   "pages": 16,
+   "file": "doe-appraisal-2016-08--62a1e84e731a.pdf",
+   "bundle": "prism-rights-pending-17.zip",
    "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
   },
   {

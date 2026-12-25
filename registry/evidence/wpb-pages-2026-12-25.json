@@ -1440,6 +1440,32 @@
      "what_was_seen": "Payment through a contractor"
     }
    ]
+  },
+  {
+   "document_id": "cvc-master-circulars-2026",
+   "sha256": "8890ecf4ba25e1142e5ae54ac8810f93836b44c8ebeab0dc83b0462c369c1015",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "01/MC/2026, number 024/VGL/017-1, dated 27.07.2026; supersession text (viewed as image)"
+    },
+    {
+     "page": 18,
+     "what_was_seen": "02/MC/2026, number 024/VGL/017-2, dated 27.07.2026 (viewed as image)"
+    },
+    {
+     "page": 26,
+     "what_was_seen": "Item (ix): six CTE-type examinations a year (viewed as image)"
+    },
+    {
+     "page": 64,
+     "what_was_seen": "Para 15: tender process need not be stopped on a complaint (viewed as image)"
+    },
+    {
+     "page": 190,
+     "what_was_seen": "Para 4.1: rotation after three years (text layer)"
+    }
+   ]
   }
  ]
 }

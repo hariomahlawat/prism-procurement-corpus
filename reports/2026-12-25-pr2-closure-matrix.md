@@ -81,7 +81,7 @@ Answers the [recheck of batch 1](https://github.com/hariomahlawat/prism-procurem
 | C-3 | A proposer could approve their own evidence | Refused for the rights decision, the scanned text and the amendment check. Each has a test | Done |
 | C-4 | Schedule 20 warning left out a limit | The warning names each Command's ceiling and the 7.5 per cent limit on 20.3 (note 3, PDF p 52) | Done |
 | C-5 | Departmental marking treated unevenly | All 161 held files were searched for such wording. Both Defence Accounts books are on hold, link only. The CVC Vigilance Manual 2026 also needs written permission (PDF p 7) | Done: `registry/evidence/restriction-markings-2026-12-25.json` |
-| C-6 | Limits of the tools | A unit stated in words is now flagged. "Prohibited" against "permitted" and "mandatory" against "optional" are now reported. Officers swapped between unchanged amounts are still missed by that tool, and `ACQUISITION.md` says so. The DFPDS rows come out the same. The committed cross-check results were made before these words were added | Done, with that limit |
+| C-6 | Limits of the tools | A unit stated in words is now flagged. "Prohibited" against "permitted" and "mandatory" against "optional" are now reported. Officers swapped between unchanged amounts are still missed by that tool, and `ACQUISITION.md` says so. The DFPDS rows come out the same. The committed cross-check was run again with these words: two pages gained a difference, and in both the word is there but read in another order | Done, with that limit |
 | C-7 | GFR 2017 as first issued | Being acquired in lane B2 | Open |
 | C-8 | History check compared only with `main` | CI also compares with the previous push of the pull request | Done |
 
@@ -123,7 +123,7 @@ From the extended report: E3, E10, E11 and E12 are done, and the gates asked for
 | Finding | Correction | Status |
 |---|---|---|
 | C-7, E13 | The original GFR 2017 **is** on the DoE list; our record said it was not. Both the DoE scan and a text copy are now held (208 pages). It took effect on 08.03.2017, not on the preface date of 11.02.2017 (`doe-gfr-2017-om-2017-03`) | Closed, for recheck |
-| E5 | Compared with the original. 17 unexplained differences are in `gfr-2017-unmarked-changes-2026-12-25.json`. Rule 158 now points to Rule 140, probably a printing error. The full amendment chain is in `gfr-amendment-chain-2026-12-25.json` | Closed as a record; appendices and forms were not compared |
+| E5 | Compared with the original. 17 unexplained differences are in `gfr-2017-unmarked-changes-2026-12-25.json`. Rule 158 now points to Rule 140, probably a printing error. The amendment chain for the purchase chapters is in `gfr-amendment-chain-2026-12-25.json`; six orders on accounts, grants and guarantees are only in `citations.json` | Closed as a record; appendices and forms were not compared |
 | E9 | The whole text of 12 core documents was searched for dated orders. Every hit is registered, explained or listed as missing in `citations.json` | Closed as a record; undated citations are not captured |
 | E2 | The full Make in India chain, with ministry lists, is in `make-in-india-chain-2026-12-25.json` | Closed as a record |
 | (own) | `doe-gem-automobiles-2021-08` was shown as current. The order of 18.01.2022 removed its Rs 30 lakh limit, so it is now marked replaced | Corrected |
@@ -149,3 +149,25 @@ From the extended report: E3, E10, E11 and E12 are done, and the gates asked for
 | E20 | 18 of the independent checker's draft questions added, 28 in all. Two test that the system refuses to answer | Drafted; **a named officer must agree the answers** |
 | E14 | The two Defence Accounts files marked for departmental use are on hold, with the exact marking. The Office Manual also says it should not be quoted outside the Department | Closed; permission is for CGDA |
 | E15, E16 | No current IFA instruction, other Defence Accounts site or GeM page could be reached. Listed in the gap register | Open; **needs a person in India** |
+
+## Recheck of lanes B2 and B4, and cited orders, batch 8
+
+Each finding was checked on its page before anything was changed. All were right.
+
+| Finding | Correction | Status |
+|---|---|---|
+| **W-7** | `msme-udyam-nic-2020-12` now says the vehicle repair passage was withdrawn, and is linked to `msme-traders-2021-07` | Closed, for recheck |
+| **W-8** | The agency that needs the tender files; its Ministry examines and approves. Both notes corrected; one domestic tender per proposal added | Closed, for recheck |
+| **W-9** | Deposit or guarantee of up to 10 per cent of one month's wage bill added | Closed, for recheck |
+| **W-10** | "At any value" removed from both notes; the exemptions in paras 4 and 4A added | Closed, for recheck |
+| **W-11** | 8 shipbuilding items and 16 others. The line on Army stores is removed | Closed, for recheck |
+| **W-12** | `certin-audit-policy-2025-07` is now governing, with its scope | Closed, for recheck |
+| W-13 | The MeitY notification of 27.03.2025 is recorded as missing. The mobile phone order of 2021 now needs checking | Closed as a record; order not found |
+| W-14 | 17 start dates added and three wrong bases corrected. A search of the other rules in force for printed start dates found one more: `doe-cppp-2011-11` | Closed, for recheck. `pharma-mii-guidelines-2021-02` prints a supersession, but no start date is printed on its three pages |
+| W-15, W-16 | Conditions added and descriptions corrected in 13 documents | Closed, for recheck |
+| W-17 | Portal name dated to the edition of 31.07.2024; scope of the amendment chain stated | Closed, for recheck |
+| CVC circular 04/06/23 | Already registered in batch 7 as `cvc-ip-sop-2023-06`, with the same hash | Closed |
+| W-4 | The 26 orders not yet searched for have been searched: one found and registered, `doe-appraisal-2016-08`. A search of 125 short orders in force added the rest | 73 orders not found; each has its reason |
+| (own) | 45 records had no note. Each opening was read and a note written | Corrected |
+| (own) | `doe-nil-bid-2016` was treated as an order on nil bids. It is a letter saying that an OM of 14.09.2014 was **not** issued by DoE. Title, date and note corrected | Corrected |
+| (own) | The notes not yet checked independently are being checked again on their pages | In progress |

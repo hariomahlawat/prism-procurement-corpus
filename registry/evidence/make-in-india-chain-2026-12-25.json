@@ -8,7 +8,7 @@
    "sha256": "39cd7b3ea841d0e3c948ca577d860afc402b09c8401f37659798f9ec3b5de114"
   }
  ],
- "finding": "The order of 19.07.2024 is a full restatement and is in force. The 2020 order governs only tenders issued before 19.07.2024. Ministry item lists made under the 2020 order are neither saved nor withdrawn in words by the 2024 order; DPIIT still listed them in May 2025, so treat them as current until replaced.",
+ "finding": "The order of 19.07.2024 is a full restatement and is in force. The 2020 order governs only tenders issued before 19.07.2024. Ministry item lists made under the 2020 order are neither saved nor withdrawn in words by the 2024 order; DPIIT still listed them in May 2025, so treat them as current until replaced. Older lists: the 2024 order asked ministries to review them within two months (p 11, para 19). Compulsory Class-I sourcing inside turnkey and service contracts applies only to items notified with HSN codes (p 4). Purchases below Rs 5 lakh, spares for closed systems and maintenance by the original maker are exempt (paras 4 and 4A).",
  "parent_chain": [
   {
    "instrument": "PPP-MII Order 2017 (first issue), P-45021/2/2017-B.E.-II",
@@ -56,7 +56,7 @@
    "instrument": "Clarification on imported products and services",
    "date": "2021-03-04",
    "supersedes": null,
-   "status": "In use; same rule now in the 2024 notes to para 2",
+   "status": "Not withdrawn in words. The notes to para 2 of the 2024 order do not repeat it",
    "evidence_page": "dpiit-mii-services-value-2021-03 p1"
   },
   {
@@ -100,7 +100,7 @@
    "instrument": "Heavy Industry: automobiles and components",
    "date": "2020-10",
    "supersedes": "04.05.2020",
-   "status": "On DPIIT list; day blank on order, list says 29.11.2020; amendment of 29.12.2021 listed, not obtained",
+   "status": "On DPIIT list; day blank on order, list says 29.11.2020; amendment of 29.12.2021 listed, not obtained; the list also shows 29.04.2025 for this ministry",
    "evidence_page": "mhi-mii-automobile-2020 p1"
   },
   {
@@ -156,7 +156,7 @@
    "instrument": "MeitY mobile phones",
    "date": "2021-03-09",
    "supersedes": "29.04.2020",
-   "status": "In force",
+   "status": "Needs checking: the notification of 27.03.2025 may replace it",
    "evidence_page": "meity-mii-mobile-2021-03 p1"
   },
   {
@@ -193,6 +193,13 @@
    "supersedes": null,
    "status": "On DPIIT list; not opened",
    "evidence_page": "dpiit-mii-notified-items p1-2"
+  },
+  {
+   "instrument": "MeitY: one item with HSN code",
+   "date": "2025-03-27",
+   "supersedes": "not known",
+   "status": "On DPIIT list; looked for and not found",
+   "evidence_page": "dpiit-mii-notified-items p1"
   }
  ]
 }
