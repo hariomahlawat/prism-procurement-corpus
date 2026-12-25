@@ -2,7 +2,7 @@
 
 Read with the [recheck](2026-12-25-recheck-f0a307a.md). Pages are PDF pages. "Vol I" and "Vol II" are DPM 2025. **M** is Medium and **L** is Low. Items marked F are in the main report.
 
-**Corrected at 08:40 UTC:** note 17 and the conflict `closed-system-spares-vs-notified-items`. The first version told readers to leave the Rs 5 lakh question open. The order settles it.
+**Corrected at 08:31 UTC:** note 17 and the conflict `closed-system-spares-vs-notified-items`. The first version told readers to leave the Rs 5 lakh question open. The order settles it.
 
 **Then checked by me on the pages:** most of the Medium items below. No other error was found.
 
