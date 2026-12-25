@@ -1,7 +1,7 @@
 """Fail if a change rewrites the assessment history or tracks a file that must stay out of Git.
 
 Compares the working tree with a base commit: every assessment row present there must still be present,
-unchanged and in the same order. Also fails on tracked PDFs, page images, OCR sidecars or staging files.
+unchanged and in the same order, and no document or link between documents may vanish without a reason. Also fails on tracked PDFs, page images, OCR sidecars or staging files.
 """
 import argparse
 import json
@@ -10,11 +10,11 @@ import re
 import subprocess
 import sys
 
-from release_manifest import check_history
+from release_manifest import check_history, check_relations
 from validate_register import RegisterError
 
 ROOT = Path(__file__).resolve().parents[1]
-ASSESSMENT = "registry/assessment.json"
+ASSESSMENT, DISCOVERY = "registry/assessment.json", "registry/discovery.json"
 PRIVATE = re.compile(r"(^|/)(staging|tmp)/|\.(pdf|png|jpe?g|tiff?|zip|docx?|xlsx?)$|\.ocr\.(txt|json)$|(^|/)\.env", re.I)
 
 
@@ -37,6 +37,7 @@ def main():
         old, new = json.loads(git("show", f"{base}:{ASSESSMENT}")), json.loads((ROOT / ASSESSMENT).read_text())
         try:
             check_history(old, new)
+            check_relations(json.loads(git("show", f"{base}:{DISCOVERY}")), json.loads((ROOT / DISCOVERY).read_text()))
             print(f"assessment history kept: {len(old['candidates'])} earlier rows, {len(new['candidates']) - len(old['candidates'])} added")
         except RegisterError as error:
             problems.append(str(error))

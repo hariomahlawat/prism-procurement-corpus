@@ -14,10 +14,9 @@ import re
 import subprocess
 import sys
 
-from validate_register import ROOT, RegisterError, need, validate
+from validate_register import REGISTERS, ROOT, RegisterError, need, validate
 
-FILES = {"registry/discovery.json": "manifests/discovery.json", "registry/assessment.json": "manifests/assessment.json",
-         "registry/admitted.json": "manifests/admitted.json", "registry/review_notes.md": "registry/review_notes.md"}
+FILES = {**{f"registry/{n}.json": f"manifests/{n}.json" for n in REGISTERS}, "registry/review_notes.md": "registry/review_notes.md"}
 COMMIT = re.compile(r"[0-9a-f]{40}")
 
 
@@ -30,8 +29,9 @@ def committed(commit, path, root=ROOT):
 def build(commit, previous=None, root=ROOT):
     need(COMMIT.fullmatch(commit or ""), "full 40-character commit ID required")
     blobs = {path: committed(commit, path, root) for path in FILES}
-    d, a, m = (json.loads(blobs[f"registry/{n}.json"]) for n in ("discovery", "assessment", "admitted"))
-    validate(d, a, m)
+    registers = [json.loads(blobs[f"registry/{n}.json"]) for n in REGISTERS]
+    validate(*registers)
+    d, a, m = registers[:3]
     if previous:
         check_history(previous, a)
     return {"schema_version": 1, "source_commit": commit,
@@ -44,6 +44,18 @@ def check_history(old_assessment, new_assessment):
     """Every earlier attempt must still be present, unchanged and in order."""
     old, new = old_assessment["candidates"], new_assessment["candidates"]
     need(new[:len(old)] == old, "earlier assessment rows were removed, changed or reordered")
+
+
+def check_relations(old_discovery, new_discovery):
+    """A link between documents may be removed only with a recorded reason."""
+    new = {d["id"]: d for d in new_discovery["documents"]}
+    for d in old_discovery["documents"]:
+        need(d["id"] in new, f"{d['id']}: record removed from the register")
+        now = new[d["id"]]
+        kept = {(r["type"], r["id"]) for r in now.get("relations", [])}
+        explained = {(r.get("type"), r.get("id")) for r in now.get("relation_corrections", []) if r.get("reason")}
+        for r in d.get("relations", []):
+            need((r["type"], r["id"]) in kept | explained, f"{d['id']}: link '{r['type']} {r['id']}' was removed without a relation_corrections entry")
 
 
 def verify(manifest, folder, expect_commit=None):

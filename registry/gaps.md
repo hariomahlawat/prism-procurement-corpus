@@ -28,7 +28,7 @@ DoE OM seen only as a citation: F.7/10/2021-PPD of 08.06.2021.
 
 ### Coverage of the DoE circulars list
 
-The [DoE list](https://doe.gov.in/orders-circulars/459) had 207 entries on 25 December 2026. An earlier version of this register did not say that 129 of them had no match by address. All 129 were then downloaded and triaged from their titles and first pages. Result: 110 entries registered, 10 have the same bytes as a registered document, 10 repeat another entry, and **77 are not registered**: training and vacancy notices, closed consultations and settlement schemes, medical tender exemptions, replaced manuals and matters outside Army revenue procurement. Every entry, with its result and reason, is in [`doe-circulars-list-2026-12-25.json`](evidence/doe-circulars-list-2026-12-25.json). This triage was automated and can be reversed.
+The [DoE list](https://doe.gov.in/orders-circulars/459) had 207 entries on 25 December 2026. 117 entries are registered, 10 have the same bytes as a registered document, 10 repeat another entry, and **70 are not registered**: training notices, closed consultations and settlement schemes, ended medical exemptions, replaced manuals and matters outside Army revenue procurement. Until the second check (finding C-1), most of these had been sorted by title alone, although this page said otherwise, and five orders were wrongly left out. The opening text of every unregistered entry has now been read. Three are marked as left open: entries 83 (push-button procurement on GeM), 187 and 200. Every entry, with its result and reason, is in [`doe-circulars-list-2026-12-25.json`](evidence/doe-circulars-list-2026-12-25.json). The decisions are automated and can be reversed.
 
 The list is itself incomplete. Three OMs for scientific ministries (F.20/42/2021-PPD of 20.05.2024, July 2024 and 05.06.2025) are not on it and came from other public bodies' sites. **Their higher limits apply to DRDO and the bodies they name, not to the Army.**
 
@@ -40,10 +40,10 @@ The list is itself incomplete. Three OMs for scientific ministries (F.20/42/2021
 - **DPM 2025 Vol. I, para 1.4.1** refers to the Goods Manual 2024 and to the earlier Consultancy and Other Services manual. DoE issued new Consultancy and Non-Consultancy manuals in 2025. Whether the DPM reference moves to them is a decision for MoD.
 - **Performance security.** DoE set 3 to 5 per cent on 01.01.2024; DPM 2025 para 6.28.1 says 3 to 10 per cent and ties the band to Rule 171(i) "as and when" it is revised. A reviewer should decide which applies to an Army case.
 - **Buying outside GeM.** The OM of 11.06.2021 ended the earlier exceptions. `doe-gem-outside-2020-01` (para 6), `-2020-08` and `-2020-10` must not be quoted as current rules.
-- **Documents on hold.** Eleven records carry a `hold` with the point to settle. The validator refuses to admit them.
+- **Documents on hold.** Fourteen records carry a `hold` with the point to settle. The validator refuses to admit them.
 - **GeM GTC.** Version 1.29 of 25.03.2026 is the newest found, from a mirror only.
 - **DoE list errors.** The DoE circulars page has wrongly titled entries (serials 54, 85, 113 and 201) and duplicates. Records here follow the document itself, not the list title.
-- 92 of 199 records have currency `unverified`.
+- 97 of 208 records have currency `unverified`.
 
 ## 3. Reuse rights not settled
 

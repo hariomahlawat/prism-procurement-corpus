@@ -13,13 +13,16 @@ import tempfile
 import unittest
 from unittest import mock
 import urllib.error
+import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 import check_history
+import check_preserved
 import crosscheck_ocr
 import extract_power_schedules as schedules
 import inspect_pdf
+import readiness
 import release_manifest
 import stage_candidates
 import summarise
@@ -43,7 +46,7 @@ def pdf_bytes(content=b"BT /F1 12 Tf 50 700 Td (Hello) Tj ET", extra=b"", resour
 
 def document(**changes):
     return {"id": "doc-a", "title": "T", "issuer": "I", "category": "c", "classification": "governing", "issue_date": "2026-01-02",
-            "effective_date": None, "currency_status": "latest_located", "status": "staged", "rights_status": "conditional_reuse_confirmed",
+            "effective_date": "2026-01-05", "effective_basis": "stated_in_document", "effective_evidence": "PDF p 1", "currency_status": "latest_located", "status": "staged", "rights_status": "conditional_reuse_confirmed",
             "rights_evidence_url": "https://example.gov.in/policy",
             "candidates": [{"url": "https://example.gov.in/a.pdf", "source_type": "issuer"}],
             "applicability": "army_direct", "priority": 1, **changes}
@@ -61,11 +64,21 @@ def registers(origin="digital", **admission):
          "review_status": "machine_triage_only", "sha256": sha, "pdf_pages": 3, "final_url": "https://example.gov.in/a.pdf"}]}
     m = {"schema_version": 1, "documents": [{"document_id": "doc-a", "sha256": sha, "publication_path": "originals/finance/doc-a.pdf",
          "quality_grade": "A", "pdf_pages": 3, "reviewer": "Priya Talbot", "proposed_by": "someone-else", "review_date": "2026-02-01",
-         "rights_evidence_url": "https://example.gov.in/policy", "gates": dict.fromkeys(validate_register.GATES, "pass"), **admission}]}
+         "rights_evidence_url": "https://example.gov.in/policy", "gates": dict.fromkeys(validate_register.GATES, "pass"),
+         "effective_from": "2026-01-05", "amendment_check": {"checked_by": "Priya Talbot", "checked_on": "2026-02-01", "source": "https://example.gov.in/list",
+         "amendments_found": []}, **admission}]}
     people = {"schema_version": 1, "reviewers": [{"name": "Priya Talbot", "role": "reviewer", "named_by": "Project Owner", "named_on": "2026-01-01"}]}
     rights = {"schema_version": 1, "documents": [{"document_id": "doc-a", "sha256": sha, "decision": "approved", "decided_by": "Priya Talbot",
               "decided_on": "2026-02-01", "acknowledgement": "Source: Example", "personal_details_decision": "publish as issued"}]}
-    return d, a, m, people, rights
+    return d, a, m, people, rights, {"schema_version": 1, "conflicts": []}, {"schema_version": 1, "citations": []}
+
+
+def linked(d, kind="amended_by", **changes):
+    """Add a second document that changes the first, with the link recorded at both ends."""
+    first = d["documents"][0]
+    first.setdefault("relations", []).append({"type": kind, "id": "doc-b"})
+    d["documents"].append(document(id="doc-b", issue_date="2026-01-10", effective_date="2026-01-10",
+                                   relations=[{"type": validate_register.INVERSE[kind], "id": "doc-a"}], **changes))
 
 
 class RegisterRules(unittest.TestCase):
@@ -85,13 +98,14 @@ class RegisterRules(unittest.TestCase):
 
     def test_each_defect_is_rejected(self):
         doc = lambda d: d["documents"][0]
-        put = lambda **k: lambda d, a, m, p, r: m["documents"][0].update(k)
-        drop = lambda key: lambda d, a, m, p, r: m["documents"][0].pop(key)
-        record = lambda **k: lambda d, a, m, p, r: doc(d).update(k)
-        source = lambda url, kind="issuer": lambda d, a, m, p, r: doc(d)["candidates"].append({"url": url, "source_type": kind})
+        put = lambda **k: lambda d, a, m, p, r, *x: m["documents"][0].update(k)
+        drop = lambda key: lambda d, a, m, p, r, *x: m["documents"][0].pop(key)
+        record = lambda **k: lambda d, a, m, p, r, *x: doc(d).update(k)
+        second = lambda p: p["reviewers"].append({**p["reviewers"][0], "name": "Asha Verma"})
+        source = lambda url, kind="issuer": lambda d, a, m, p, r, *x: doc(d)["candidates"].append({"url": url, "source_type": kind})
         cases = {
-            "malformed manifest": ("must be a list", lambda d, a, m, p, r: d.update(documents={})),
-            "unknown schema": ("schema_version", lambda d, a, m, p, r: d.update(schema_version=9)),
+            "malformed manifest": ("must be a list", lambda d, a, m, p, r, *x: d.update(documents={})),
+            "unknown schema": ("schema_version", lambda d, a, m, p, r, *x: d.update(schema_version=9)),
             "http source": ("HTTPS", source("http://example.gov.in/b.pdf")),
             "credentials in URL": ("HTTPS", source("https://u:p@example.gov.in/b.pdf")),
             "unknown source type": ("source_type", source("https://example.gov.in/b.pdf", "sharing_site")),
@@ -100,29 +114,31 @@ class RegisterRules(unittest.TestCase):
             "superseded but governing": ("classified as governing", record(currency_status="superseded")),
             "expired but governing": ("classified as governing", record(currency_status="expired")),
             "validity ended": ("validity ended", record(valid_until="2026-02-28")),
-            "missing applicability": ("applicability", lambda d, a, m, p, r: doc(d).pop("applicability")),
+            "missing applicability": ("applicability", lambda d, a, m, p, r, *x: doc(d).pop("applicability")),
             "empty hold": ("hold needs a reason", record(hold=" ")),
             "on hold": ("on hold", record(hold="date unclear")),
-            "assessed URL not registered": ("not registered", lambda d, a, m, p, r: a["candidates"][0].update(candidate_url="https://example.gov.in/z.pdf")),
-            "bad hash": ("valid sha256", lambda d, a, m, p, r: a["candidates"][0].update(sha256="xyz")),
-            "same hash, other page count": ("different page", lambda d, a, m, p, r: a["candidates"].append({**a["candidates"][0], "pdf_pages": 4})),
-            "failure without reason": ("without reason", lambda d, a, m, p, r: a["candidates"].append({**a["candidates"][0], "status": "failed"})),
-            "self-graded assessment": ("machine triage only", lambda d, a, m, p, r: a["candidates"][0].update(review_status="approved")),
+            "assessed URL not registered": ("not registered", lambda d, a, m, p, r, *x: a["candidates"][0].update(candidate_url="https://example.gov.in/z.pdf")),
+            "bad hash": ("valid sha256", lambda d, a, m, p, r, *x: a["candidates"][0].update(sha256="xyz")),
+            "same hash, other page count": ("different page", lambda d, a, m, p, r, *x: a["candidates"].append({**a["candidates"][0], "pdf_pages": 4})),
+            "failure without reason": ("without reason", lambda d, a, m, p, r, *x: a["candidates"].append({**a["candidates"][0], "status": "failed"})),
+            "self-graded assessment": ("machine triage only", lambda d, a, m, p, r, *x: a["candidates"][0].update(review_status="approved")),
             "admitted hash never staged": ("byte-level", put(sha256="b" * 64)),
             "wrong page count": ("page count", put(pdf_pages=999)),
             "page count missing": ("page count", drop("pdf_pages")),
-            "gate not passed": ("gates", lambda d, a, m, p, r: m["documents"][0]["gates"].update(currency="fail")),
-            "gate missing": ("gates", lambda d, a, m, p, r: m["documents"][0]["gates"].pop("public_rights")),
+            "gate not passed": ("gates", lambda d, a, m, p, r, *x: m["documents"][0]["gates"].update(currency="fail")),
+            "gate missing": ("gates", lambda d, a, m, p, r, *x: m["documents"][0]["gates"].pop("public_rights")),
             "no reviewer": ("reviewer missing", put(reviewer=" ")),
             "no proposer": ("proposed_by missing", drop("proposed_by")),
             "proposer reviews own work": ("is the proposer", put(proposed_by="Priya Talbot")),
+            "proposer approves the rights": ("proposer approved the rights", lambda d, a, m, p, r, *x: (second(p), r["documents"][0].update(decided_by="Asha Verma"), m["documents"][0].update(proposed_by="Asha Verma"))),
+            "proposer checks the amendments": ("proposer checked the amendments", lambda d, a, m, p, r, *x: (second(p), m["documents"][0]["amendment_check"].update(checked_by="Asha Verma"), m["documents"][0].update(proposed_by="Asha Verma"))),
             "same person, other case": ("is the proposer", put(proposed_by="priya  TALBOT")),
             "Claude": ("not in registry", put(reviewer="Claude")),
             "Gemini": ("not in registry", put(reviewer="Gemini")),
             "Copilot": ("not in registry", put(reviewer="Copilot")),
             "AI assistant": ("not in registry", put(reviewer="AI assistant")),
-            "tool registered as a person": ("looks like a tool", lambda d, a, m, p, r: p["reviewers"][0].update(name="Gemini Pro")),
-            "no reviewer register": ("not a registered reviewer", lambda d, a, m, p, r: p["reviewers"].clear()),
+            "tool registered as a person": ("looks like a tool", lambda d, a, m, p, r, *x: p["reviewers"][0].update(name="Gemini Pro")),
+            "no reviewer register": ("not a registered reviewer", lambda d, a, m, p, r, *x: p["reviewers"].clear()),
             "year only": ("full date", put(review_date="2001")),
             "review before retrieval": ("before retrieval", put(review_date="2026-01-19")),
             "review in the future": ("in the future", put(review_date="2099-01-01")),
@@ -131,19 +147,81 @@ class RegisterRules(unittest.TestCase):
             "permission needed": ("rights unresolved", record(rights_status="permission_required_from_publisher_source_link_only")),
             "rights unknown": ("unknown rights_status", record(rights_status="unknown")),
             "rights denied": ("unknown rights_status", record(rights_status="denied_by_publisher")),
-            "rights review pending": ("per-file rights review", lambda d, a, m, p, r: r["documents"][0].update(decision="pending")),
-            "rights review of other bytes": ("per-file rights review", lambda d, a, m, p, r: r["documents"][0].update(sha256="d" * 64)),
-            "rights approved by a tool": ("not a registered reviewer", lambda d, a, m, p, r: r["documents"][0].update(decided_by="Claude")),
-            "no decision on personal details": ("personal-details", lambda d, a, m, p, r: r["documents"][0].pop("personal_details_decision")),
+            "rights review pending": ("per-file rights review", lambda d, a, m, p, r, *x: r["documents"][0].update(decision="pending")),
+            "rights review of other bytes": ("per-file rights review", lambda d, a, m, p, r, *x: r["documents"][0].update(sha256="d" * 64)),
+            "rights approved by a tool": ("not a registered reviewer", lambda d, a, m, p, r, *x: r["documents"][0].update(decided_by="Claude")),
+            "no decision on personal details": ("personal-details", lambda d, a, m, p, r, *x: r["documents"][0].pop("personal_details_decision")),
             "currency unverified": ("currency unverified", record(currency_status="unverified")),
+            "restriction marking": ("carries the marking", record(restriction_marking="For the use in DAD")),
+            "no statement about the start date": ("effective_basis", lambda d, a, m, p, r, *x: doc(d).pop("effective_basis")),
+            "start date without evidence": ("effective_evidence", lambda d, a, m, p, r, *x: doc(d).pop("effective_evidence")),
+            "start date in 1800": ("not plausible", record(effective_date="1800-01-01")),
+            "future rule shown as current": ("disagree", record(effective_date="2027-04-01")),
+            "future rule admitted": ("not yet in force", record(effective_date="2027-04-01", currency_status="not_yet_in_force")),
+            "admission without a start date": ("effective_from", drop("effective_from")),
+            "admission with another start date": ("differs from the register", put(effective_from="2026-01-06")),
+            "amendments never checked": ("amendment chain", drop("amendment_check")),
+            "amendments checked by a tool": ("amendment chain", lambda d, a, m, p, r, *x: m["documents"][0]["amendment_check"].update(checked_by="Claude")),
             "path traversal": ("publication_path", put(publication_path="originals/../doc-a.pdf")),
-            "repeated admission": ("repeated document", lambda d, a, m, p, r: m["documents"].append(copy.deepcopy(m["documents"][0]))),
-            "register admits, manifest does not": ("disagree", lambda d, a, m, p, r: m["documents"].clear()),
+            "repeated admission": ("repeated document", lambda d, a, m, p, r, *x: m["documents"].append(copy.deepcopy(m["documents"][0]))),
+            "register admits, manifest does not": ("disagree", lambda d, a, m, p, r, *x: m["documents"].clear()),
             "manifest admits, register does not": ("does not say admitted", record(status="staged")),
         }
         for name, (reason, change) in cases.items():
             with self.subTest(name):
                 self.refused(reason, change)
+
+    def test_links_must_agree_from_both_ends_and_not_loop(self):
+        docs = lambda d: d["documents"]
+        def one_way(d, *x):
+            linked(d)
+            docs(d)[1].pop("relations")
+        def loop(d, *x):
+            linked(d, "supersedes")
+            for i, j in ((0, 1), (1, 0)):
+                docs(d)[i]["relations"] = [{"type": k, "id": docs(d)[j]["id"]} for k in ("supersedes", "superseded_by")]
+                docs(d)[i].update(classification="historical", issue_date="2026-01-02")
+        def older_amends_newer(d, *x):
+            linked(d)
+            docs(d)[1]["issue_date"] = "2025-12-31"
+        def denied(d, *x):
+            linked(d)
+            docs(d)[0]["currency_status"] = "listed_no_later_amendment_found"
+        for reason, change in (("no matching", one_way), ("loop", loop), ("amends the later document", older_amends_newer), ("no later amendment", denied),
+                               ("no amendment is linked", lambda d, *x: docs(d)[0].update(currency_status="listed_amended_later")),
+                               ("never obtained", lambda d, *x: docs(d).append(document(id="doc-c", status="not_located", candidates=[], currency_status="listed_no_later_amendment_found")))):
+            with self.subTest(reason):
+                self.refused(reason, change)
+
+    def test_amended_rule_cannot_be_admitted_alone(self):
+        def admitted_with(**k):
+            parts = registers()
+            linked(parts[0])
+            parts[2]["documents"][0]["amendment_check"]["amendments_found"] = ["doc-b"]
+            parts[2]["documents"][0].update(k)
+            return parts
+        with self.assertRaisesRegex(RegisterError, "neither admitted with it nor marked"):
+            validate(*admitted_with(), today=TODAY)
+        validate(*admitted_with(affected_paragraphs={"doc-b": "para 4"}), today=TODAY)
+        self.refused("differ from the register", lambda d, *x: linked(d))
+        # deleting the links from the register does not help: the reviewer's own list then disagrees
+        self.refused("differ from the register", lambda d, a, m, *x: m["documents"][0]["amendment_check"].update(amendments_found=["doc-b"]))
+
+    def test_conflicts_and_missing_orders_block_until_dealt_with(self):
+        conflict = {"id": "c-1", "question": "Which order applies?", "refer_to": "Ministry", "status": "open",
+                    "positions": [{"document_id": "doc-a", "pdf_page": 3, "says": "the 2020 order"}]}
+        add = lambda **k: lambda d, a, m, p, r, c, x: c["conflicts"].append({**conflict, **k})
+        cite = lambda **k: lambda d, a, m, p, r, c, x: x["citations"].append({"document_id": "doc-a", "cited": "OM 1", "pdf_pages": [2], "status": "missing", "reason": "not found", **k})
+        self.refused("open conflicts not acknowledged", add())
+        self.refused("only a registered reviewer can resolve", add(status="resolved", resolved_by="Claude", resolution="x", resolved_on="2026-02-01"))
+        self.refused("registered document, a page", add(positions=[{"document_id": "doc-a", "says": "x"}]))
+        self.refused("neither registered nor explained", cite())
+        self.refused("unknown registered_id", cite(status="registered", registered_id="nope"))
+        self.refused("reason required", cite(status="obsolete", reason=""))
+        parts = registers(conflicts_acknowledged=["c-1"])
+        add()(*parts)
+        cite(status="obsolete", reason="replaced in 2024")(*parts)
+        validate(*parts, today=TODAY)
 
     def test_scans_and_mirrors_cannot_take_digital_grades(self):
         nothing = lambda *parts: None
@@ -152,12 +230,15 @@ class RegisterRules(unittest.TestCase):
         self.refused("needs text verified", nothing, origin="scanned", quality_grade="C")
         self.refused("needs text verified", nothing, origin="mixed", quality_grade="B",
                      verified_text={"sha256": "c" * 64, "verified_by": "Claude"})
+        self.refused("proposer verified the text", nothing, origin="scanned", quality_grade="B", proposed_by="Asha Verma",
+                     verified_text={"sha256": "c" * 64, "verified_by": "asha verma"})
         self.refused("issuer-hosted", lambda d, a, *rest: a["candidates"][0].update(source_type="government_mirror"), quality_grade="A+")
         self.refused("never assessed", lambda d, a, *rest: a["candidates"][0].pop("page_origin"))
 
     def test_nothing_can_be_admitted_without_the_new_registers(self):
-        with self.assertRaises(RegisterError):
-            validate(*registers()[:3], today=TODAY)
+        for n in range(3, 7):
+            with self.subTest(registers_given=n), self.assertRaises(RegisterError):
+                validate(*registers()[:n], today=TODAY)
 
     def test_checks_survive_python_optimised_mode(self):
         code = ("import sys;sys.path[:0]=['tools','tests'];from test_tools import registers;from validate_register import *\n"
@@ -267,7 +348,8 @@ class OcrComparison(unittest.TestCase):
 
     def test_changes_of_meaning_without_digits(self):
         for left, right in (("Rupees Sixty Lakhs", "Rupees Thirty Lakhs"), ("suppliers cannot bid", "suppliers can bid"), ("A or B", "A and B"),
-                            ("neither debarred nor suspended", "either debarred or suspended"), ("may be paid", "must be paid")):
+                            ("neither debarred nor suspended", "either debarred or suspended"), ("may be paid", "must be paid"),
+                            ("splitting is prohibited", "splitting is permitted"), ("GeM is mandatory", "GeM is optional")):
             with self.subTest(left):
                 self.assertEqual(self.differs(left, right), [False, True])
 
@@ -313,6 +395,8 @@ class PowerSchedules(unittest.TestCase):
         self.assertIn("several_units_on_page", rows[0]["anomalies"])
 
     def test_heading_styles(self):
+        self.assertEqual(schedules.page_headings("SCHEDULE \u2013 9 (in Lakhs)\nAll figures in crores")[2], "ambiguous")
+        self.assertEqual(schedules.page_headings("SCHEDULE \u2013 9 (in Lakhs)\nThe work must be completed in 5 years")[2], "INR_lakh")
         for text, schedule, unit in (("Schedule \u2013 9 (in lakhs)", 9, "INR_lakh"), ("ASP - 2026 SCHEDULE -9\n(\u20b9in Lakhs)", 9, "INR_lakh"),
                                      ("SCHEDULE \u2013 9 (Rs in Crores)", 9, "INR_crore")):
             rows, _ = self.parse(self.FIRST, text=text)
@@ -379,6 +463,37 @@ class PowerSchedules(unittest.TestCase):
         self.assertEqual(rows[0]["units"]["without_ifa"], "unparsed")
 
 
+class Readiness(unittest.TestCase):
+    def blockers(self, change=lambda *parts: None):
+        parts = registers()
+        change(*parts)
+        return readiness.inventory(parts)["documents"][0]["blockers"]
+
+    def test_even_a_clean_record_is_never_ready_as_assured_text(self):
+        b = self.blockers()
+        self.assertEqual((b["R1_link"], b["R1_copy"], b["R2_search"], b["R3_assured"]), ([], [], [], ["no independent human review"]))
+
+    def test_each_problem_blocks_the_right_level(self):
+        record = lambda **k: lambda d, *rest: d["documents"][0].update(k)
+        for level, words, change in (
+                ("R1_copy", "use only", record(rights_status="use_only_no_redistribution_per_project_owner")),
+                ("R2_search", "reuse not confirmed", record(rights_status="pending_document_specific_review")),
+                ("R1_copy", "no approved rights", lambda d, a, m, p, r, *rest: r["documents"][0].update(decision="pending")),
+                ("R1_copy", "restriction marking", record(restriction_marking="For the use in DAD")),
+                ("R1_copy", "mirror", lambda d, a, *rest: a["candidates"][0].update(source_type="public_institution_mirror")),
+                ("R1_link", "never opened", lambda d, a, *rest: a["candidates"].clear()),
+                ("R3_assured", "on hold", record(hold="date unclear")),
+                ("R3_assured", "start date", record(effective_basis="not_stated", effective_date=None)),
+                ("R3_assured", "amendments not yet", lambda d, *rest: linked(d))):
+            with self.subTest(words):
+                self.assertTrue(any(words in b for b in self.blockers(change)[level]))
+
+    def test_ocr_text_is_labelled_for_search_and_blocked_for_assurance(self):
+        b = self.blockers(lambda d, a, *rest: a["candidates"][0].update(page_origin="scanned"))
+        self.assertEqual(len(b["R2_search"]), 1)
+        self.assertIn("text not verified by a person", b["R3_assured"])
+
+
 class Counts(unittest.TestCase):
     def test_retries_and_shared_files_are_not_counted_twice(self):
         base = {k: "x" for k in ("status", "classification", "currency_status", "applicability", "category", "rights_status")}
@@ -410,6 +525,24 @@ class Releases(unittest.TestCase):
         for rows in ([{"n": 1}], [{"n": 2}, {"n": 1}], [{"n": 1}, {"n": 9}]):
             with self.assertRaises(RegisterError):
                 release_manifest.check_history(old, {"candidates": rows})
+
+    def test_links_and_records_cannot_vanish_silently(self):
+        old = {"documents": [{"id": "a", "relations": [{"type": "amends", "id": "b"}]}, {"id": "b"}]}
+        check = lambda *documents: release_manifest.check_relations(old, {"documents": list(documents)})
+        check(*old["documents"])
+        check({"id": "a", "relation_corrections": [{"type": "amends", "id": "b", "reason": "wrong rule"}]}, {"id": "b"})
+        for documents in ([{"id": "a"}, {"id": "b"}], [old["documents"][0]]):
+            with self.assertRaises(RegisterError):
+                check(*documents)
+
+    def test_preserved_files_are_compared_by_hash_even_inside_a_bundle(self):
+        with tempfile.TemporaryDirectory() as d:
+            with zipfile.ZipFile(Path(d) / "b.zip", "w") as z:
+                z.writestr("one.pdf", b"one")
+                z.writestr("other.pdf", b"changed")
+            manifest = {"entries": [{"file": n, "sha256": hashlib.sha256(n.encode()).hexdigest()} for n in ("one", "two")]}
+            missing, unknown = check_preserved.compare(manifest, check_preserved.found(d))
+        self.assertEqual((missing, len(unknown)), (["two"], 1))
 
     def test_private_files_are_recognised(self):
         names = ["README.md", "registry/assessment.json", "staging/a.json", "x/a.PDF", "a.ocr.txt", ".env"]

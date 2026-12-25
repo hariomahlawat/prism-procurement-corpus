@@ -27,6 +27,7 @@ HEADING = re.compile(r"\s*(?:ASP\s*-\s*\d{4}\s+)?SCHEDULE\s*[\u2013\u2014-]\s*(\
                      + UNIT + r"\s*)?", re.I)
 MENTION = re.compile(r"\bSCHEDULE\s*[\u2013\u2014-]\s*\d")  # capitals only: may be a heading in an unknown layout
 DECLARED = re.compile(UNIT, re.I)
+STATED = re.compile(r"\b(?:figures|amounts?|values?|powers)\s+(?:are\s+|is\s+)?(?:given\s+|shown\s+)?in\s+(?:\u20b9\s*|rs\.?\s*|rupees\s+)?(?:in\s+)?(lakh|crore|thousand)s?\b", re.I)
 SUB = re.compile(r"^(\d{1,2}[A-Z]?)\.\d{1,2}[A-Z]?$")
 GROUP = re.compile(r"special fin(?:ancial)? powers of (.{3,90})", re.I)
 AMOUNT = re.compile(r"\d[\d,.]*\s*(?:lakh|crore|%)|\u20b9\s*\d", re.I)
@@ -54,7 +55,7 @@ def page_headings(text):
     """Return (schedule or None, whether it opens the page, unit or None, page-level anomalies)."""
     lines = [line for line in text.splitlines() if line.strip()]
     found = [(n, m[1].upper()) for n, line in enumerate(lines) if (m := HEADING.fullmatch(line))]
-    units = {f"INR_{u.lower()}" for u in DECLARED.findall(text)}
+    units = {f"INR_{u.lower()}" for u in DECLARED.findall(text) + STATED.findall(text)}
     flags = []
     if len(found) > 1:
         flags.append("several_schedule_headings_on_page")

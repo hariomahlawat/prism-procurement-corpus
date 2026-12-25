@@ -3,8 +3,8 @@
 Reports, per page, where the two readings differ in the ORDER of their numbers and of their meaning-bearing
 words (negations, exceptions, and/or, modal verbs, amounts in words). Order matters: two officers' limits
 swapped, or a "not" moved to another clause, leave every count unchanged. A difference is a pointer to a page
-a person must look at, not a finding about which reading is right. Agreement is not proof: names, ordinary
-words and table layout are not compared (tools/check_rows_ocr.py checks table rows).
+a person must look at, not a finding about which reading is right. Agreement is not proof: names (so two
+officers changing places between unchanged amounts), ordinary words and table layout are not compared (tools/check_rows_ocr.py checks table rows).
 """
 import argparse
 import concurrent.futures
@@ -20,7 +20,8 @@ CRITICAL = set("""not no nil non never neither nor cannot can either or and exce
  above below upto up exceed exceeding exceeds less more least most minimum maximum before after until lakh lakhs crore crores thousand
  thousands hundred full shall may must should will if provided one two three four five six seven eight nine ten eleven twelve
  thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety half quarter
- per percent annum""".split())
+ per percent annum permitted prohibited allowed barred mandatory optional compulsory required exempt exempted applicable inapplicable
+""".split())
 NUMBER = re.compile(r"\d[\d,]*(?:\.\d+)?%?")
 NOT = re.compile(r"\b(ca|wo|sha|do|does|is|are|should|must|would|could)n't\b")
 

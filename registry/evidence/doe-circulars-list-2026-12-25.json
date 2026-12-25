@@ -4,12 +4,12 @@
  "read_on": "2026-12-25",
  "entries_read": 207,
  "summary": {
-  "registered": 110,
-  "not registered": 77,
+  "registered": 117,
+  "not registered": 70,
   "same bytes as another entry": 10,
   "same bytes as a registered document": 10
  },
- "note": "Entries not already matched by address were downloaded and their first pages read by OCR. \"Not registered\" is an automated triage decision; the owner can reverse it.",
+ "note": "The opening text of every unregistered entry (text layer, or OCR of its first two pages) was read on 2026-12-25, and each has its own reason. Annexures were not read. \"Not registered\" is an automated decision; the owner can reverse it.",
  "entries": [
   {
    "entry": 1,
@@ -99,7 +99,7 @@
    "listed_date": "20/04/2026",
    "url": "https://doe.gov.in/files/circulars_document/OM13012025_20042026.pdf",
    "result": "not registered",
-   "reason": "training or seminar notice",
+   "reason": "training notice",
    "sha256_of_unregistered_file": "86c44c237419ff997017cc69e602497819637006fa463e0d339aaa89ae567dd7"
   },
   {
@@ -109,7 +109,7 @@
    "listed_date": "06/04/2026",
    "url": "https://doe.gov.in/files/circulars_document/OM13012025_06042026.pdf",
    "result": "not registered",
-   "reason": "training or seminar notice",
+   "reason": "training notice",
    "sha256_of_unregistered_file": "06da2075ad37bcecf13e86f7a9755cf59eeba638e3621a899195d71ff3ca17b0"
   },
   {
@@ -119,7 +119,7 @@
    "listed_date": "06/04/2026",
    "url": "https://doe.gov.in/files/circulars_document/OM13012025I_06042026.pdf",
    "result": "not registered",
-   "reason": "training or seminar notice",
+   "reason": "training notice",
    "sha256_of_unregistered_file": "cd9cee15d64c8b5f9f516e36973e8a926a0716a6adde8e75102b98b81dddf1c0"
   },
   {
@@ -129,7 +129,7 @@
    "listed_date": "16/02/2026",
    "url": "https://doe.gov.in/files/circulars_document/OM_16022026.pdf",
    "result": "not registered",
-   "reason": "training or seminar notice",
+   "reason": "training notice",
    "sha256_of_unregistered_file": "291a78a986d069dd24ec354329bb6f970d84beab0cf8b868416c31549c2ed7d7"
   },
   {
@@ -148,7 +148,7 @@
    "listed_date": "10/12/2025",
    "url": "https://doe.gov.in/files/circulars_document/IICA_OM_10122025.pdf",
    "result": "not registered",
-   "reason": "training or seminar notice",
+   "reason": "training notice",
    "sha256_of_unregistered_file": "bbbd60947ac36fb040c73ac8696badc27efc106500a587a2137f112848e5bbf4"
   },
   {
@@ -176,7 +176,7 @@
    "listed_date": "25/04/2025",
    "url": "https://doe.gov.in/files/circulars_document/OM_25042025.pdf",
    "result": "not registered",
-   "reason": "training or seminar notice",
+   "reason": "training notice",
    "sha256_of_unregistered_file": "720acddd886f1ee8b123bed4ac858d0766554afc3f7a37c6f89dd33456e08ae1"
   },
   {
@@ -186,7 +186,7 @@
    "listed_date": "07/04/2025",
    "url": "https://doe.gov.in/files/circulars_document/OM_07042025.pdf",
    "result": "not registered",
-   "reason": "consultation on a draft, since closed",
+   "reason": "request for comments on a draft; the final document is what matters",
    "sha256_of_unregistered_file": "5d905946a6902c997e458b06f0358a07dc6033e68f828f5a939652d20368a00b"
   },
   {
@@ -196,7 +196,7 @@
    "listed_date": "25/03/2025",
    "url": "https://doe.gov.in/files/circulars_document/OM_25032025_0.pdf",
    "result": "not registered",
-   "reason": "training or seminar notice",
+   "reason": "training notice",
    "sha256_of_unregistered_file": "ec437402c43e9a0e4c09de7ee69750a1e96786ac07c8fd0128674c100207281c"
   },
   {
@@ -206,7 +206,7 @@
    "listed_date": "25/03/2025",
    "url": "https://doe.gov.in/files/circulars_document/OM_25032025_.pdf",
    "result": "not registered",
-   "reason": "training or seminar notice",
+   "reason": "training notice",
    "sha256_of_unregistered_file": "aa146f67c978176c6229ff5d00dc42a83c5ccfb91e0afd492f992ba9a7d7f1ff"
   },
   {
@@ -242,9 +242,8 @@
    "listed_subject": "Relaxation under Rule 161(iv) of General Financial Rules 2017 for issuance of Global Tender Enquiry (GTE) for procurement of 127 Drugs",
    "listed_date": "09/08/2024",
    "url": "https://doe.gov.in/files/circulars_document/OM_09082024.pdf",
-   "result": "not registered",
-   "reason": "relaxation for listed medical items; noted only",
-   "sha256_of_unregistered_file": "f56890a5b55a092907b49b862856630d099561df813b2d8a79213072083a410a"
+   "result": "registered",
+   "document_id": "doe-gte-drugs-2024-08"
   },
   {
    "entry": 26,
@@ -262,7 +261,7 @@
    "listed_date": "02/07/2024",
    "url": "https://doe.gov.in/files/circulars_document/OM02_07_2024_0.pdf",
    "result": "not registered",
-   "reason": "training or seminar notice",
+   "reason": "training notice",
    "sha256_of_unregistered_file": "cb525e1ac13869cf4d993cc5b27c3d9857c6f91141067a1eeee4ccf9515e1f2e"
   },
   {
@@ -271,9 +270,8 @@
    "listed_subject": "Relaxation under Rule 161(iv) of General Financial Rules 2017 for issuance of Global Tender Enquiry (GTE) for procurement of Medical Devices",
    "listed_date": "28/06/2024",
    "url": "https://doe.gov.in/files/circulars_document/OM28_06_2024.pdf",
-   "result": "not registered",
-   "reason": "relaxation for listed medical items; noted only",
-   "sha256_of_unregistered_file": "e4e3da7076cc344c0b5c4f2c2f53cfddede6b5490b895ec5f32cd99d9f29d131"
+   "result": "registered",
+   "document_id": "doe-gte-medical-devices-2024-06"
   },
   {
    "entry": 29,
@@ -281,9 +279,8 @@
    "listed_subject": "Relaxation under Rule 161(iv) of General Financial Rules 2017 for issuance of Global Tender Enquiry (GTE) for procurement of Drugs",
    "listed_date": "07/06/2024",
    "url": "https://doe.gov.in/files/circulars_document/Relaxation_under_Rule_161_iv_of_General_Financial_Rules_2017_for_issuance_of_Global_Tender_Enquiry_GTE_for_procurement_of_Drugs_reg.pdf",
-   "result": "not registered",
-   "reason": "relaxation for listed medical items; noted only",
-   "sha256_of_unregistered_file": "9754f5599b0a78dc3f22b8ce22bae980ecc7e8083cb7a93dd00d0cb7cf868689"
+   "result": "registered",
+   "document_id": "doe-gte-drugs-2024-06"
   },
   {
    "entry": 30,
@@ -301,7 +298,7 @@
    "listed_date": "02/04/2024",
    "url": "https://doe.gov.in/files/circulars_document/Training_Programs_on_Public_Procurement_for_Government_officers_at_Administrative_Staff_College_of_India_ASCI_Hyderabad_1.pdf",
    "result": "not registered",
-   "reason": "training or seminar notice",
+   "reason": "training notice",
    "sha256_of_unregistered_file": "35ed58d208edadfbf709f65e762b6d1fa9e1d2f0d358a065a113cc076a840af1"
   },
   {
@@ -320,7 +317,7 @@
    "listed_date": "27/02/2024",
    "url": "https://doe.gov.in/files/circulars_document/Seeking_feedback_from_Stakeholders_on_Draft_Manuals_for_Procurement_of_Consultancy_Services_Non_Consultancy_Services_2024.pdf",
    "result": "not registered",
-   "reason": "consultation on a draft, since closed",
+   "reason": "request for comments on a draft; the final document is what matters",
    "sha256_of_unregistered_file": "64a49effaee144784c35c2ea34225c5fdb4bf0a1094d49192b9092224ce7e3b1"
   },
   {
@@ -330,7 +327,7 @@
    "listed_date": "22/02/2024",
    "url": "https://doe.gov.in/files/circulars_document/Seeking_feedback_from_Stakeholders_on_Draft_Manual_for_Procurement_of_Non_Consultancy_Services_2024_0.pdf",
    "result": "not registered",
-   "reason": "consultation on a draft, since closed",
+   "reason": "request for comments on a draft; the final document is what matters",
    "sha256_of_unregistered_file": "be452fc738e2458d1e958cb870f3a92a76bdd4593ff320d69c045cd0225036aa"
   },
   {
@@ -340,7 +337,7 @@
    "listed_date": "12/02/2024",
    "url": "https://doe.gov.in/files/circulars_document/Training_Programs_on_Public_Procurement_for_Government_officers_at_Arun_Jaitley_National_Institute_of_Financial_Management_AJNIFM_Faridabad_0.pdf",
    "result": "not registered",
-   "reason": "training or seminar notice",
+   "reason": "training notice",
    "sha256_of_unregistered_file": "2d46a9d1f247a68a7017c37fef23816ab03f7f6a29423d67df21678b3ac619cc"
   },
   {
@@ -350,7 +347,7 @@
    "listed_date": "17/01/2024",
    "url": "https://doe.gov.in/files/circulars_document/Vivad_Se_Vishwas_II_Contractual_Disputes_Clarification_reg.pdf",
    "result": "not registered",
-   "reason": "one-time dispute settlement scheme, closed; noted only",
+   "reason": "Vivad se Vishwas dispute or MSME relief scheme; last claim date in the orders read is 31.03.2024",
    "sha256_of_unregistered_file": "725c114483284a022b2fc7d0594ae5d21efcfb356bd7648cd86d95d6f6572539"
   },
   {
@@ -378,7 +375,7 @@
    "listed_date": "01/01/2024",
    "url": "https://doe.gov.in/files/circulars_document/Vivad_se_Vishwas_I_Relief_for_MSMEs.pdf",
    "result": "not registered",
-   "reason": "one-time dispute settlement scheme, closed; noted only",
+   "reason": "Vivad se Vishwas dispute or MSME relief scheme; last claim date in the orders read is 31.03.2024",
    "sha256_of_unregistered_file": "73971a686cf0b2bd55f2138522132b1d5e95379de1665af339798ea5c2a058b8"
   },
   {
@@ -388,7 +385,7 @@
    "listed_date": "29/12/2023",
    "url": "https://doe.gov.in/files/circulars_document/Vivad_se_Vishwas_II_Contractual_Disputes_2.pdf",
    "result": "not registered",
-   "reason": "one-time dispute settlement scheme, closed; noted only",
+   "reason": "Vivad se Vishwas dispute or MSME relief scheme; last claim date in the orders read is 31.03.2024",
    "sha256_of_unregistered_file": "6a612ea12f66a47937cad8504a8b2f894099176572f0b3ca6faea17606ff8c02"
   },
   {
@@ -398,7 +395,7 @@
    "listed_date": "19/12/2023",
    "url": "https://doe.gov.in/files/circulars_document/OM_No_4_1_2023_PPD_I_dated_19_12_2023.pdf",
    "result": "not registered",
-   "reason": "relaxation for listed medical items; noted only",
+   "reason": "relaxation for 364 devices and 85 drugs; ended 31.03.2024",
    "sha256_of_unregistered_file": "9ac469f199a98c221c59c54b7d288176f9e2711db2ccaa4d23104b87b77d6cfd"
   },
   {
@@ -408,7 +405,7 @@
    "listed_date": "17/11/2023",
    "url": "https://doe.gov.in/files/circulars_document/Seeking_feedback_from_Stakeholders_on_DraftManual_for_Procurement_of_Goods_2nd_Edition.pdf",
    "result": "not registered",
-   "reason": "consultation on a draft, since closed",
+   "reason": "request for comments on a draft; the final document is what matters",
    "sha256_of_unregistered_file": "85cd7a69258409eaab5145efd9961484c0cd182c2c4c32ffd86f267aac02578f"
   },
   {
@@ -418,7 +415,7 @@
    "listed_date": "09/11/2023",
    "url": "https://doe.gov.in/files/circulars_document/Vivad_se_Vishwas_II_Contractual_Disputes_Extension.pdf",
    "result": "not registered",
-   "reason": "one-time dispute settlement scheme, closed; noted only",
+   "reason": "Vivad se Vishwas dispute or MSME relief scheme; last claim date in the orders read is 31.03.2024",
    "sha256_of_unregistered_file": "f121ce7e1337cb87d8e55bd982d60911f42bd4cf27614fea676b98b0a7fa70f4"
   },
   {
@@ -464,7 +461,7 @@
    "listed_date": "18/07/2023",
    "url": "https://doe.gov.in/files/circulars_document/Vivad_se_Vishwas_I_VsV_I_Relief_for_MSMEs_0.pdf",
    "result": "not registered",
-   "reason": "one-time dispute settlement scheme, closed; noted only",
+   "reason": "Vivad se Vishwas dispute or MSME relief scheme; last claim date in the orders read is 31.03.2024",
    "sha256_of_unregistered_file": "806ea8fa11ba8903db57247d649a05cbb904a02e1620732dbaf1da84c9562f38"
   },
   {
@@ -503,7 +500,7 @@
    "listed_date": "15/06/2023",
    "url": "https://doe.gov.in/files/circulars_document/Vivad_Se_Vishwas_I_Relief_for_MSMES_Inclusion_of_Earning_Contracts.pdf",
    "result": "not registered",
-   "reason": "one-time dispute settlement scheme, closed; noted only",
+   "reason": "Vivad se Vishwas dispute or MSME relief scheme; last claim date in the orders read is 31.03.2024",
    "sha256_of_unregistered_file": "63ce6c6bf946a666832c1322ff915dc0344718e13e08fa4e331227d66154f862"
   },
   {
@@ -523,7 +520,7 @@
    "listed_date": "08/06/2023",
    "url": "https://doe.gov.in/files/circulars_document/Training_Programs_on_Public_Procurement_for_Government_officers_at_Arun_Jaitley_National_Institute_of_Financial_Management_AJNIFM_Faridabad_1.pdf",
    "result": "not registered",
-   "reason": "read by title and first page; not registered: closed, or not Army revenue procurement",
+   "reason": "training notice; the list names a model tender document, but the link opens the training notice",
    "list_error": "The link opens a training notice, not the model tender document named in the list.",
    "sha256_of_unregistered_file": "61046e5d249aaae93ee7978c6278d141490e47345db2e9c7f0ef53137c17e689"
   },
@@ -543,7 +540,7 @@
    "listed_date": "02/06/2023",
    "url": "https://doe.gov.in/files/circulars_document/Vivad_Se_Vishwas_I_Relief_for_MSMEs_Amendments_dated_02_06_2023.pdf",
    "result": "not registered",
-   "reason": "one-time dispute settlement scheme, closed; noted only",
+   "reason": "Vivad se Vishwas dispute or MSME relief scheme; last claim date in the orders read is 31.03.2024",
    "sha256_of_unregistered_file": "a96b827c179d1d0c717f2c1df1657b3b0d2ca3a7b5e078b719cd026bfd25e62c"
   },
   {
@@ -553,7 +550,7 @@
    "listed_date": "02/06/2023",
    "url": "https://doe.gov.in/files/circulars_document/Training_Programs_on_Public_Procurement_for_Government_officers_at_Administrative_Staff_College_of_India_ASCI_Hyderabad_0.pdf",
    "result": "not registered",
-   "reason": "training or seminar notice",
+   "reason": "training notice",
    "sha256_of_unregistered_file": "a4b096bae05ec76c675ac7729341684feb4e685d20adabbe9b69c65aac8c592c"
   },
   {
@@ -639,7 +636,7 @@
    "listed_date": "11/04/2023",
    "url": "https://doe.gov.in/files/circulars_document/Vivad_Se_Vishwa_I_Relief_for_MSMEs_dated_11_04_2023.pdf",
    "result": "not registered",
-   "reason": "one-time dispute settlement scheme, closed; noted only",
+   "reason": "Vivad se Vishwas dispute or MSME relief scheme; last claim date in the orders read is 31.03.2024",
    "sha256_of_unregistered_file": "076fe5871651b4707ef04c320ef8fdc9a8c61688644bd4fe850b9f255bca324d"
   },
   {
@@ -659,7 +656,7 @@
    "listed_date": "10/04/2023",
    "url": "https://doe.gov.in/files/circulars_document/Vivad_Se_Vishwas_I_Relief_for_MSMEs_dated_10_04_2023_0.pdf",
    "result": "not registered",
-   "reason": "one-time dispute settlement scheme, closed; noted only",
+   "reason": "Vivad se Vishwas dispute or MSME relief scheme; last claim date in the orders read is 31.03.2024",
    "sha256_of_unregistered_file": "bf309178946f4afaacbd7abec0526c9722b909cb1f4bca177db09652127b6c8b"
   },
   {
@@ -669,7 +666,7 @@
    "listed_date": "10/04/2023",
    "url": "https://doe.gov.in/files/circulars_document/MX-M452N_20230410_200004.pdf",
    "result": "not registered",
-   "reason": "one-time dispute settlement scheme, closed; noted only",
+   "reason": "Vivad se Vishwas dispute or MSME relief scheme; last claim date in the orders read is 31.03.2024",
    "sha256_of_unregistered_file": "d248d00ea3855d713b03cc0038ea7284260e9aa6b4f1c42edac25862dd5136e5"
   },
   {
@@ -745,7 +742,7 @@
    "listed_date": "08/02/2023",
    "url": "https://doe.gov.in/files/circulars_document/Draft_Scheme_for_stakeholder_consultation_Vivad_se_Vishwas_II_Contractual_Disputes_0.pdf",
    "result": "not registered",
-   "reason": "consultation on a draft, since closed",
+   "reason": "Vivad se Vishwas dispute or MSME relief scheme; last claim date in the orders read is 31.03.2024",
    "sha256_of_unregistered_file": "e5ea247c00be023aef261f560f4fdb5d7326c37a43c0bd2f8e431e7ee4005b48"
   },
   {
@@ -765,7 +762,7 @@
    "listed_date": "06/02/2023",
    "url": "https://doe.gov.in/files/circulars_document/Vivad_Se_Vishwas_I_Relief_for_MSMEs_dated_06_02_2023_0.pdf",
    "result": "not registered",
-   "reason": "one-time dispute settlement scheme, closed; noted only",
+   "reason": "Vivad se Vishwas dispute or MSME relief scheme; last claim date in the orders read is 31.03.2024",
    "sha256_of_unregistered_file": "aa98a22d15ed2ddfd5cc42b9374c94f1a6e07f8cd729411830962ea5662a9cd0"
   },
   {
@@ -805,7 +802,7 @@
    "listed_date": "11/01/2023",
    "url": "https://doe.gov.in/files/circulars_document/Push_Button_Procurement_2.pdf",
    "result": "not registered",
-   "reason": "read by title and first page; not registered: closed, or not Army revenue procurement",
+   "reason": "push-button procurement on GeM: limit raised to Rs 5 lakh. LEFT OPEN: whether the scheme still runs is being checked",
    "sha256_of_unregistered_file": "6eb33443c6717a7d01efdb924c5cb4c5fd9238526b3740f04f6a9d2197139193"
   },
   {
@@ -836,7 +833,7 @@
    "listed_date": "25/11/2022",
    "url": "https://doe.gov.in/files/circulars_document/Relaxation_on_Global_Tender_Enquiry_GTE_under_Rule_161_iv_of_General_Financial_Rules_GFRs_2017_relaxation_of_90_drugmedicines_reg.pdf",
    "result": "not registered",
-   "reason": "relaxation for listed medical items; noted only",
+   "reason": "relaxation for listed drugs; ended 31.03.2023",
    "sha256_of_unregistered_file": "15cedd7571d5d452934334e57c343b6b3db8e333e224c594530588b37f1fde91"
   },
   {
@@ -856,7 +853,7 @@
    "listed_date": "10/11/2022",
    "url": "https://doe.gov.in/files/circulars_document/Relaxation_procurement_certain_items_through_GTE_Exemption_additional_16.pdf",
    "result": "not registered",
-   "reason": "relaxation for listed medical items; noted only",
+   "reason": "relaxation for 16 more medical items; ended 31.03.2023",
    "sha256_of_unregistered_file": "8cab5cb1865b85d68e369d70056c6b00d0e5bfc745791f03dd16df845b32a260"
   },
   {
@@ -866,7 +863,7 @@
    "listed_date": "28/09/2022",
    "url": "https://doe.gov.in/files/circulars_document/Manual_for_Procurement_of_Works_updated_2022_Amendment_to_para_7_6_3_0.pdf",
    "result": "not registered",
-   "reason": "edition or change of a manual since replaced; noted only",
+   "reason": "amends para 7.6.3 of the 2022 Works Manual, since replaced by the 2025 edition",
    "sha256_of_unregistered_file": "40c492afa485a2d8bcab38714a0d6bee45d0e5a23914d202545a7fb6e626f78c"
   },
   {
@@ -876,7 +873,7 @@
    "listed_date": "28/09/2022",
    "url": "https://doe.gov.in/files/circulars_document/Manual_for_Procurement_of_Works_updated_2022_Amendment.pdf",
    "result": "not registered",
-   "reason": "edition or change of a manual since replaced; noted only",
+   "reason": "amends para 7.6.3 of the 2022 Works Manual (second copy of entry 89), since replaced by the 2025 edition",
    "sha256_of_unregistered_file": "c1bd2c46446c262d0ff842be5c3027dfc57e0a550c1c52fd89c76626310ca92a"
   },
   {
@@ -905,7 +902,7 @@
    "listed_date": "04/08/2022",
    "url": "https://doe.gov.in/files/circulars_document/Corrigendum_Updated_Manual_for_Procurement_of_Works.pdf",
    "result": "not registered",
-   "reason": "edition or change of a manual since replaced; noted only",
+   "reason": "corrects para 3.3.6(iv) of the 2022 Works Manual, since replaced by the 2025 edition",
    "sha256_of_unregistered_file": "ac4e35f2c9a5428d60670edf090bfbe125de67f173d2b83a3dd5481769bba2ef"
   },
   {
@@ -915,7 +912,7 @@
    "listed_date": "01/08/2022",
    "url": "https://doe.gov.in/files/circulars_document/Seeking_inputs_from_stakeholders_on_Draft_Model_Tender_Documents.pdf",
    "result": "not registered",
-   "reason": "consultation on a draft, since closed",
+   "reason": "request for comments on a draft; the final document is what matters",
    "sha256_of_unregistered_file": "3c7fbdcc4a3519e442842550e260cb5f9ad26700a6e8d40a5f9346c289b0548d"
   },
   {
@@ -925,7 +922,7 @@
    "listed_date": "01/07/2022",
    "url": "https://doe.gov.in/files/circulars_document/Manual_for_Procurement_of_Works.pdf",
    "result": "not registered",
-   "reason": "edition or change of a manual since replaced; noted only",
+   "reason": "Works Manual 2022; replaced by the 2025 edition",
    "sha256_of_unregistered_file": "9a965a9d7dfef09653475d257ac40ef629dd64cfa2b4a2d6d84aac0ccf3d80c8"
   },
   {
@@ -953,7 +950,7 @@
    "listed_date": "21/06/2022",
    "url": "https://doe.gov.in/files/circulars_document/Relaxation_on_Global_Tender_Enquiry_under_Rule_161_iv_2.pdf",
    "result": "not registered",
-   "reason": "relaxation for listed medical items; noted only",
+   "reason": "relaxation for 371 medical devices; ended 31.03.2023",
    "sha256_of_unregistered_file": "dcc473ee5ddbfd83ed0120d06dbc01f657cb23dc0470550eb584edd63b3027a5"
   },
   {
@@ -990,7 +987,7 @@
    "listed_date": "14/01/2022",
    "url": "https://doe.gov.in/files/circulars_document/Training_Programs_on_Public_Procurement_for_Government_officers_at_Arun_Jaitley.pdf",
    "result": "not registered",
-   "reason": "training or seminar notice",
+   "reason": "training notice",
    "sha256_of_unregistered_file": "38372d3352818a98a1f8fabce0036dc3e72e376e36bec261c743fc5ee80f659f"
   },
   {
@@ -1000,7 +997,7 @@
    "listed_date": "07/01/2022",
    "url": "https://doe.gov.in/files/circulars_document/Department_of_Public_Enterprises_circular.pdf",
    "result": "not registered",
-   "reason": "read by title and first page; not registered: closed, or not Army revenue procurement",
+   "reason": "Public Enterprises circular passing the October 2021 general instructions to government companies; not addressed to the Army",
    "sha256_of_unregistered_file": "b926caf5f7271f488e0d044267fff7a6d6fd0ad22420222c8d9cd52c732763bc"
   },
   {
@@ -1010,7 +1007,7 @@
    "listed_date": "06/01/2022",
    "url": "https://doe.gov.in/files/circulars_document/Relaxation_on_Global_Tender_Enquiry_under_Rule_161_iv_of_General_Financial_Rules_2017_for_procurement_of_Medical_Devices_0.pdf",
    "result": "not registered",
-   "reason": "relaxation for listed medical items; noted only",
+   "reason": "relaxation for 128 medical devices; replaced by the order of 21.06.2022",
    "sha256_of_unregistered_file": "4d9605dede2ebf2744b2ae9a74e2db5dc59674c373342f5f00ed12413645995d"
   },
   {
@@ -1020,7 +1017,7 @@
    "listed_date": "06/01/2022",
    "url": "https://doe.gov.in/files/circulars_document/Relaxation_on_Global_Tender_Enquiry_under_Rule_161_iv_1.pdf",
    "result": "not registered",
-   "reason": "relaxation for listed medical items; noted only",
+   "reason": "relaxation for 128 medical devices (second copy of entry 104); replaced by the order of 21.06.2022",
    "sha256_of_unregistered_file": "c0c085a664a5632940c2146f19d62a065fc9283063861d5d379f222ca4869046"
   },
   {
@@ -1120,9 +1117,8 @@
    "listed_subject": "Advance payment to recharge pre-paid meters for the electricity usage in Government offices",
    "listed_date": "29/07/2021",
    "url": "https://doe.gov.in/files/circulars_document/Advance_payment_to_recharge_pre-paid_meters_for_the_electricity_usage.pdf",
-   "result": "not registered",
-   "reason": "read by title and first page; not registered: closed, or not Army revenue procurement",
-   "sha256_of_unregistered_file": "e2c1d328b0922a286d87dea45c291dfef60037af6a7860fcf5e2ffdfacc0e781"
+   "result": "registered",
+   "document_id": "doe-prepaid-electricity-2021-07"
   },
   {
    "entry": 117,
@@ -1189,7 +1185,7 @@
    "listed_date": "27/04/2021",
    "url": "https://doe.gov.in/files/circulars_document/relief_operations_COVID-19_Global_Pendemic.pdf",
    "result": "not registered",
-   "reason": "read by title and first page; not registered: closed, or not Army revenue procurement",
+   "reason": "Covid relief buying by missions abroad; emergency has ended",
    "sha256_of_unregistered_file": "a977fb8cddf422a351d31cbe9f39413553b0974be1b916df586ac4bec863c060"
   },
   {
@@ -1229,7 +1225,7 @@
    "listed_date": "05/03/2021",
    "url": "https://doe.gov.in/files/circulars_document/Non_Consultancy_Services.pdf",
    "result": "not registered",
-   "reason": "consultation on a draft, since closed",
+   "reason": "request for comments on a draft; the final document is what matters",
    "sha256_of_unregistered_file": "475c05b5df397b96c908f10cafa0fea01f7db55373e1aa0a9f53e1248b3cfb35"
   },
   {
@@ -1248,7 +1244,7 @@
    "listed_date": "01/03/2021",
    "url": "https://doe.gov.in/files/circulars_document/Arun_Jaitley_National_Institute_Financial_Management_Faridabad.pdf",
    "result": "not registered",
-   "reason": "training or seminar notice",
+   "reason": "training notice",
    "sha256_of_unregistered_file": "59f12cf86b59cdd4918d835895b68fdd2862150f5fd863acee1cc54a904777d5"
   },
   {
@@ -1277,7 +1273,7 @@
    "listed_date": "07/01/2021",
    "url": "https://doe.gov.in/files/circulars_document/Seeking_inputs_from_Stakeholders.pdf",
    "result": "not registered",
-   "reason": "consultation on a draft, since closed",
+   "reason": "request for comments on a draft; the final document is what matters",
    "sha256_of_unregistered_file": "dd6dd2fb2130b991e2cefa5fefe509cf6c4652066d18b49a36bdb0c7f7133aeb"
   },
   {
@@ -1343,9 +1339,8 @@
    "listed_subject": "Proposals seeking exemptions under Global Tender Enquiry",
    "listed_date": "08/10/2020",
    "url": "https://doe.gov.in/files/circulars_document/Proposals_seeking_exemptions_under_Global_Tender_Enquiry.pdf",
-   "result": "not registered",
-   "reason": "consultation on a draft, since closed",
-   "sha256_of_unregistered_file": "4e25670e0a2282b839a5bd235c934f6223475c4bc661a423eaab4c2e56b5c8e7"
+   "result": "registered",
+   "document_id": "doe-gte-proposals-2020-10"
   },
   {
    "entry": 140,
@@ -1419,7 +1414,7 @@
    "listed_date": "25/06/2020",
    "url": "https://doe.gov.in/files/circulars_document/Clarification_applicability_OMsdtd13_05_2020.pdf",
    "result": "not registered",
-   "reason": "read by title and first page; not registered: closed, or not Army revenue procurement",
+   "reason": "states that the May 2020 performance-security and force-majeure orders also cover government companies; not addressed to the Army",
    "sha256_of_unregistered_file": "0e468526340adfa7a552dd473f0e747563c6a5dffb47085fd4997795a2d97348"
   },
   {
@@ -1438,9 +1433,8 @@
    "listed_subject": "Global Tender Equiry-GTE- clarification regarding relaxation",
    "listed_date": "28/05/2020",
    "url": "https://doe.gov.in/files/circulars_document/GTE_clarification_regarding_relaxation.pdf",
-   "result": "not registered",
-   "reason": "relaxation for listed medical items; noted only",
-   "sha256_of_unregistered_file": "92fe709fd5cbac7db48dfd45dafdfd435032e827c64b56f48b3ba3f88afdd306"
+   "result": "registered",
+   "document_id": "doe-gte-authority-2020-05"
   },
   {
    "entry": 150,
@@ -1486,7 +1480,7 @@
    "listed_date": "10/05/2020",
    "url": "https://doe.gov.in/files/circulars_document/Special_instructions_relating_to_relief_operations_for_COVID-19.pdf",
    "result": "not registered",
-   "reason": "read by title and first page; not registered: closed, or not Army revenue procurement",
+   "reason": "Covid special instructions extended to 31.05.2020; ended",
    "sha256_of_unregistered_file": "4f4ea0bbfa5c9ad4eca02d2be62837924018cbe4ce551d7ce03dac4b63d57d9e"
   },
   {
@@ -1562,7 +1556,7 @@
    "listed_date": "01/01/2020",
    "url": "https://doe.gov.in/files/circulars_document/Training_programs_on_NIFM_Faridabad_0.pdf",
    "result": "not registered",
-   "reason": "training or seminar notice",
+   "reason": "training notice",
    "sha256_of_unregistered_file": "38f08017fb941186001e375624701f462d640f7c0530d86e4d4471e2b5b880e7"
   },
   {
@@ -1572,7 +1566,7 @@
    "listed_date": "30/09/2019",
    "url": "https://doe.gov.in/files/circulars_document/Seeking_preliminary_inputs_from_stakeholder.pdf",
    "result": "not registered",
-   "reason": "consultation on a draft, since closed",
+   "reason": "request for comments on a draft; the final document is what matters",
    "sha256_of_unregistered_file": "fc1027636413d1035e34c2cfb8ecfa5d19ee1acf8e299d9ac01fdb34bed62931"
   },
   {
@@ -1582,7 +1576,7 @@
    "listed_date": "04/07/2019",
    "url": "https://doe.gov.in/files/circulars_document/Revision_of_Manual_for_Procurement_of_Works_2019.pdf",
    "result": "not registered",
-   "reason": "edition or change of a manual since replaced; noted only",
+   "reason": "Works Manual 2019; replaced by the 2022 and 2025 editions",
    "sha256_of_unregistered_file": "77e6d869635a4dfd33fde22b861dfc9425052b021813a4de1a58da5734925be2"
   },
   {
@@ -1610,7 +1604,7 @@
    "listed_date": "28/12/2018",
    "url": "https://doe.gov.in/files/circulars_document/Manual_for_procurement_of_Goods_2017_0.pdf",
    "result": "not registered",
-   "reason": "edition or change of a manual since replaced; noted only",
+   "reason": "covering note recommending the 2017 Goods and Consultancy Manuals, since replaced",
    "sha256_of_unregistered_file": "2013a6ff92969e6a07989e7fa7f2447cf6a16b309c41958a185750a0c39c14f5"
   },
   {
@@ -1620,7 +1614,7 @@
    "listed_date": "06/12/2018",
    "url": "https://doe.gov.in/files/circulars_document/Training_Programs_at_NIFM_Faridabad.pdf",
    "result": "not registered",
-   "reason": "training or seminar notice",
+   "reason": "training notice",
    "sha256_of_unregistered_file": "6637190814a82540d35072d16495fe6e496048c25373c48e53563debb02114ab"
   },
   {
@@ -1640,7 +1634,7 @@
    "listed_date": "07/05/2018",
    "url": "https://doe.gov.in/files/circulars_document/Task_Force_on_Sustainable_Public_Procurement.pdf",
    "result": "not registered",
-   "reason": "read by title and first page; not registered: closed, or not Army revenue procurement",
+   "reason": "sets up a task force on sustainable procurement; no buying rule",
    "sha256_of_unregistered_file": "57e775abe076844789b11207eeb00b82f6ed9e348c5d3ab8988b5c07d76c7b92"
   },
   {
@@ -1671,7 +1665,7 @@
    "listed_date": "27/03/2018",
    "url": "https://doe.gov.in/files/circulars_document/Training_Programs_at_NIFM.pdf",
    "result": "not registered",
-   "reason": "training or seminar notice",
+   "reason": "training notice",
    "sha256_of_unregistered_file": "43be7d093d6f5346e83abbc62c35f62cbedb356a1796bb629bd000b8e276b5ea"
   },
   {
@@ -1691,7 +1685,7 @@
    "listed_date": "24/10/2017",
    "url": "https://doe.gov.in/files/circulars_document/Clarification_on_Model_RFQ.pdf",
    "result": "not registered",
-   "reason": "read by title and first page; not registered: closed, or not Army revenue procurement",
+   "reason": "public-private partnership bid documents; not Army revenue procurement",
    "sha256_of_unregistered_file": "6e8af85ca2e3352ab7d2c7c4476b9aff2250a7fd8d3abf3122d6418d37d8c8aa"
   },
   {
@@ -1701,7 +1695,7 @@
    "listed_date": "29/09/2017",
    "url": "https://doe.gov.in/files/circulars_document/NIFM_Training_on_Advanced_Public_Procurement.pdf",
    "result": "not registered",
-   "reason": "training or seminar notice",
+   "reason": "training notice",
    "sha256_of_unregistered_file": "4722dda3490e3bdf3bb8309cbb84cd4b2d5e4b08c868af52af79cea5a7b77755"
   },
   {
@@ -1749,7 +1743,7 @@
    "listed_date": "16/05/2017",
    "url": "https://doe.gov.in/files/circulars_document/Manual_Procurement_Consultancy_Other_Services_2017.pdf",
    "result": "not registered",
-   "reason": "edition or change of a manual since replaced; noted only",
+   "reason": "Consultancy and Other Services Manual 2017; replaced by the 2025 manuals",
    "sha256_of_unregistered_file": "890cf591da80b068874f5ee1cef3fae8f4bd17d6fd5304fb76961d742c16a9f4"
   },
   {
@@ -1759,7 +1753,7 @@
    "listed_date": "16/05/2017",
    "url": "https://doe.gov.in/files/circulars_document/Manual_for_Procurement_of_Goods_2017.pdf",
    "result": "not registered",
-   "reason": "edition or change of a manual since replaced; noted only",
+   "reason": "Goods Manual 2017; replaced by the 2024 edition",
    "sha256_of_unregistered_file": "9d4d7179170aea9effcec3d134e98c53785db548cd1b8b18b5e7ce6836621f9f"
   },
   {
@@ -1769,7 +1763,7 @@
    "listed_date": "08/02/2017",
    "url": "https://doe.gov.in/files/circulars_document/Training_NIFM08022107.pdf",
    "result": "not registered",
-   "reason": "training or seminar notice",
+   "reason": "training notice",
    "sha256_of_unregistered_file": "9ac470c68af9d4cef0fd5f6e6efd1d744617a6e7e2da25e68668b210fc9ae5bb"
   },
   {
@@ -1807,7 +1801,7 @@
    "listed_date": "24/08/2016",
    "url": "https://doe.gov.in/files/circulars_document/Recommendation_EMC24082016.pdf",
    "result": "not registered",
-   "reason": "read by title and first page; not registered: closed, or not Army revenue procurement",
+   "reason": "e-procurement systems to be certified by STQC (2016). LEFT OPEN: useful background for audit of portals, not a rule for a buyer",
    "sha256_of_unregistered_file": "207af4f9a4548b1828dda5fd95dc83b9d882469fdaf7ec8c38c01f61943b8fe5"
   },
   {
@@ -1817,7 +1811,7 @@
    "listed_date": "04/08/2016",
    "url": "https://doe.gov.in/files/circulars_document/EMC_recomendation_PPD.pdf",
    "result": "not registered",
-   "reason": "read by title and first page; not registered: closed, or not Army revenue procurement",
+   "reason": "reminds departments of buy-back and leasing under GFR 2005; GFR 2017 now covers buy-back",
    "sha256_of_unregistered_file": "ab14d7f22d4ca982f763c8b68b5e2c0dbdc4d4776c3e423ebf43a56a96dd0feb"
   },
   {
@@ -1856,7 +1850,7 @@
    "listed_date": "03/05/2016",
    "url": "https://doe.gov.in/files/circulars_document/Rule141A_03052016.pdf",
    "result": "not registered",
-   "reason": "read by title and first page; not registered: closed, or not Army revenue procurement",
+   "reason": "inserts Rule 141A (GeM) in GFR 2005; replaced by Rule 149 of GFR 2017",
    "sha256_of_unregistered_file": "73234a15f97ee5c601c5e5a0f435817cd79578909d531df03c8e7b0f99927ffa"
   },
   {
@@ -1866,7 +1860,7 @@
    "listed_date": "13/04/2016",
    "url": "https://doe.gov.in/files/circulars_document/Rule126AmendmentGFR2005_13042016.pdf",
    "result": "not registered",
-   "reason": "read by title and first page; not registered: closed, or not Army revenue procurement",
+   "reason": "amends Rule 126 of GFR 2005; replaced by GFR 2017",
    "sha256_of_unregistered_file": "e505cf279bd67ba9d62994c32639e409145fecafbdfce3adaf3321e80a6f96f7"
   },
   {
@@ -1876,7 +1870,7 @@
    "listed_date": "22/12/2015",
    "url": "https://doe.gov.in/files/circulars_document/NIFM_training22122015.pdf",
    "result": "not registered",
-   "reason": "training or seminar notice",
+   "reason": "training notice",
    "sha256_of_unregistered_file": "20e906c7deca3276245d3eec5a73927e424cdc4f541b1a410679c062129a5da5"
   },
   {
@@ -1886,7 +1880,7 @@
    "listed_date": "17/06/2015",
    "url": "https://doe.gov.in/files/circulars_document/Training_PP17062015.pdf",
    "result": "not registered",
-   "reason": "training or seminar notice",
+   "reason": "training notice",
    "sha256_of_unregistered_file": "1747cac7326489bbfc74298d79703ad05ac1be1cff45f1b5637d4a1927b24678"
   },
   {
@@ -1936,7 +1930,7 @@
    "listed_date": "30/04/2013",
    "url": "https://doe.gov.in/files/circulars_document/court_order.pdf",
    "result": "not registered",
-   "reason": "read by title and first page; not registered: closed, or not Army revenue procurement",
+   "reason": "Delhi High Court order of 13.04.2012: tell a party the reasons when its tender is rejected or documents are refused. LEFT OPEN: a court order, for a legal reviewer",
    "sha256_of_unregistered_file": "57f546f148c5f0a1d9ae88f6df3e3dd754e953013163254ad1aac6feccaac334"
   },
   {
@@ -1957,7 +1951,7 @@
    "listed_date": "11/04/2013",
    "url": "https://doe.gov.in/files/circulars_document/guideline_public_comp_symbols_0.pdf",
    "result": "not registered",
-   "reason": "read by title and first page; not registered: closed, or not Army revenue procurement",
+   "reason": "public competitions for logos and symbols; not Army revenue procurement",
    "sha256_of_unregistered_file": "99378a4dfe7d58035397dca6ab7d84eb97c48baa1cd8ece9a493aed3eab910db"
   },
   {
@@ -1966,9 +1960,8 @@
    "listed_subject": "Procurement of energy efficient electrical appliances",
    "listed_date": "21/01/2013",
    "url": "https://doe.gov.in/files/circulars_document/OM_energy_ElecAppl.pdf",
-   "result": "not registered",
-   "reason": "read by title and first page; not registered: closed, or not Army revenue procurement",
-   "sha256_of_unregistered_file": "c97c6f707090c0f945d24d6460a09eb0ddd649d9e65e9c6c940ddc388e343a62"
+   "result": "registered",
+   "document_id": "doe-bee-star-2013-01"
   },
   {
    "entry": 204,
@@ -1997,7 +1990,7 @@
    "listed_date": "20/07/2011",
    "url": "https://doe.gov.in/files/circulars_document/20_07_2011_OM.pdf",
    "result": "not registered",
-   "reason": "read by title and first page; not registered: closed, or not Army revenue procurement",
+   "reason": "integrity pacts in public sector undertakings; not addressed to the Army",
    "sha256_of_unregistered_file": "6fe0acb5d84ac0dcad0255d0606ff441515f75787b2660563affe065bf63e53f"
   },
   {
@@ -2009,5 +2002,6 @@
    "result": "registered",
    "document_id": "doe-integrity-pact-2011"
   }
- ]
+ ],
+ "correction": "The first version of this file said that every entry had been read. That was not true: most unregistered entries had been sorted by their title alone, and five orders were wrongly left out (finding C-1). The opening text of all 77 was then read. Seven are now registered: entries 25, 28, 29, 116, 139, 149 and 203."
 }

@@ -44,8 +44,26 @@
         {
           "type": "supersedes",
           "id": "dpm-2009"
+        },
+        {
+          "type": "companion",
+          "id": "doe-debarment-2026-05"
+        },
+        {
+          "type": "companion",
+          "id": "doe-gfr151-2026-05"
+        },
+        {
+          "type": "companion",
+          "id": "dfpds-2026"
+        },
+        {
+          "type": "references",
+          "id": "doe-consultancy-2022"
         }
-      ]
+      ],
+      "effective_evidence": "PDF p 4, para 1 and 6 of the issue order (image page): takes effect 1 November 2025",
+      "effective_basis": "stated_in_document"
     },
     {
       "id": "dpm-2025-vol2",
@@ -78,7 +96,9 @@
           "type": "companion",
           "id": "dpm-2025-vol1"
         }
-      ]
+      ],
+      "effective_evidence": "Issue order in Vol. I, PDF p 4",
+      "effective_basis": "stated_in_document"
     },
     {
       "id": "dfpds-2026",
@@ -110,8 +130,38 @@
         {
           "type": "companion",
           "id": "dpm-2025-vol1"
+        },
+        {
+          "type": "supersedes",
+          "id": "dfpds-2021"
+        },
+        {
+          "type": "references",
+          "id": "dpiit-ppp-mii-2025-07"
+        },
+        {
+          "type": "references",
+          "id": "defence-works-procedure-2020"
+        },
+        {
+          "type": "references",
+          "id": "mod-dma-gsii-2022-10"
+        },
+        {
+          "type": "references",
+          "id": "mod-qs-2018-07"
+        },
+        {
+          "type": "references",
+          "id": "mod-echs-2024-07"
+        },
+        {
+          "type": "references",
+          "id": "mod-echs-2019-07"
         }
-      ]
+      ],
+      "effective_evidence": "PDF p 12: takes effect from 08/06/2026 except where specifically stated",
+      "effective_basis": "stated_in_document"
     },
     {
       "id": "dfpm-2026",
@@ -134,7 +184,19 @@
       "notes": "Ministry-level delegation; verify applicability. 25 Dec 2026: the project owner states that government agencies may use this document and that the project will not redistribute it. The file is held privately; only its details and source link are published. Amounts are in crore. Page 9 para 9: a value exactly on a limit falls to the lower CFA.",
       "applicability": "mod_secretariat_level",
       "priority": 2,
-      "rights_evidence_url": "https://mod.gov.in/website-policy"
+      "rights_evidence_url": "https://mod.gov.in/website-policy",
+      "effective_evidence": "PDF p 8: effective from 21 December 2026",
+      "effective_basis": "stated_in_document",
+      "relations": [
+        {
+          "type": "supersedes",
+          "id": "dfpm-2015"
+        },
+        {
+          "type": "supersedes",
+          "id": "dfpm-2018"
+        }
+      ]
     },
     {
       "id": "gfr-2017-consolidated-2026-01",
@@ -214,8 +276,13 @@
         {
           "type": "consolidates",
           "id": "doe-gfr-amend-2019-04"
+        },
+        {
+          "type": "consolidates",
+          "id": "doe-debarment-2021"
         }
-      ]
+      ],
+      "effective_basis": "not_checked"
     },
     {
       "id": "dfpr-2024",
@@ -225,7 +292,7 @@
       "classification": "governing",
       "version": "2024",
       "issue_date": null,
-      "effective_date": null,
+      "effective_date": "2024-04-01",
       "currency_status": "unverified",
       "status": "staged",
       "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
@@ -238,7 +305,19 @@
       "notes": "Verify amended annexures and rules.",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
       "applicability": "all_central_ministries_including_mod",
-      "priority": 1
+      "priority": 1,
+      "effective_evidence": "PDF p 9: in force from 1 April 2024",
+      "effective_basis": "stated_in_document",
+      "relations": [
+        {
+          "type": "amended_by",
+          "id": "dfpr-annexure1-2026-06"
+        },
+        {
+          "type": "companion",
+          "id": "dfpr-writeoff-2024-04"
+        }
+      ]
     },
     {
       "id": "doe-goods-2024",
@@ -274,8 +353,21 @@
         {
           "type": "amended_by",
           "id": "doe-gfr151-2026-05"
+        },
+        {
+          "type": "supersedes",
+          "id": "doe-goods-2022"
+        },
+        {
+          "type": "consolidates",
+          "id": "doe-pbp-2022-09"
+        },
+        {
+          "type": "consolidates",
+          "id": "doe-pbp-2023-01"
         }
-      ]
+      ],
+      "effective_basis": "not_checked"
     },
     {
       "id": "doe-consultancy-2025",
@@ -311,8 +403,17 @@
         {
           "type": "amended_by",
           "id": "doe-gfr151-2026-05"
+        },
+        {
+          "type": "companion",
+          "id": "doe-consultancy-criteria-2026-07"
+        },
+        {
+          "type": "supersedes",
+          "id": "doe-consultancy-2022"
         }
-      ]
+      ],
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-ncs-2025",
@@ -348,8 +449,17 @@
         {
           "type": "amended_by",
           "id": "doe-gfr151-2026-05"
+        },
+        {
+          "type": "companion",
+          "id": "doe-qcbs-2023-11"
+        },
+        {
+          "type": "supersedes",
+          "id": "doe-consultancy-2022"
         }
-      ]
+      ],
+      "effective_basis": "not_checked"
     },
     {
       "id": "doe-alb-2026-11",
@@ -390,7 +500,8 @@
           "type": "amends",
           "id": "doe-works-2025"
         }
-      ]
+      ],
+      "effective_basis": "not_checked"
     },
     {
       "id": "doe-debarment-2026-05",
@@ -418,9 +529,14 @@
         {
           "type": "amends",
           "id": "doe-debarment-2021"
+        },
+        {
+          "type": "companion",
+          "id": "dpm-2025-vol1"
         }
       ],
-      "hold": "The date written beside the signature on p 2 appears to read 08/6/26, while the OM is typed 08.05.2026. Confirm the issue date with DoE."
+      "hold": "The date written beside the signature on p 2 appears to read 08/6/26, while the OM is typed 08.05.2026. Confirm the issue date with DoE.",
+      "effective_basis": "not_checked"
     },
     {
       "id": "doe-gfr151-2026-05",
@@ -468,8 +584,13 @@
         {
           "type": "amends",
           "id": "doe-works-2025"
+        },
+        {
+          "type": "companion",
+          "id": "dpm-2025-vol1"
         }
-      ]
+      ],
+      "effective_basis": "not_checked"
     },
     {
       "id": "doe-force-majeure-2026-04",
@@ -492,7 +613,8 @@
       "notes": "Extension of not less than two and not more than four months for obligations due on or after 28.02.2026. Valid only if \"the parties to the contract\" were not in default on 27.02.2026.",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
       "applicability": "all_central_ministries_including_mod",
-      "priority": 1
+      "priority": 1,
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-project-management-amendment-2024",
@@ -521,7 +643,8 @@
           "type": "amends",
           "id": "doe-project-management-2021"
         }
-      ]
+      ],
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-rule144xi-order4",
@@ -570,8 +693,17 @@
         {
           "type": "supersedes",
           "id": "doe-rule144xi-order3-2020-07"
+        },
+        {
+          "type": "companion",
+          "id": "doe-rule144xi-exempt-2023-09"
+        },
+        {
+          "type": "companion",
+          "id": "doe-rule144xi-amend-2023-02"
         }
-      ]
+      ],
+      "effective_basis": "not_checked"
     },
     {
       "id": "doe-gte",
@@ -581,7 +713,7 @@
       "classification": "governing",
       "version": null,
       "issue_date": "2020-05-28",
-      "effective_date": null,
+      "effective_date": "2020-05-15",
       "currency_status": "unverified",
       "status": "staged",
       "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
@@ -594,7 +726,19 @@
       "notes": "Verify date and later exemptions.",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
       "applicability": "all_central_ministries_including_mod",
-      "priority": 1
+      "priority": 1,
+      "effective_basis": "stated_in_document",
+      "relations": [
+        {
+          "type": "companion",
+          "id": "doe-gte-rule-2020-05"
+        },
+        {
+          "type": "companion",
+          "id": "doe-gte-authority-2020-05"
+        }
+      ],
+      "effective_evidence": "PDF p 1, para (ii): applies to tenders published after 15.05.2020"
     },
     {
       "id": "gem-handbook",
@@ -616,7 +760,8 @@
       ],
       "notes": "Confirm edition and rights; platform updates independently.",
       "applicability": "all_central_ministries_including_mod",
-      "priority": 1
+      "priority": 1,
+      "effective_basis": "not_checked"
     },
     {
       "id": "gem-gtc-4-v129",
@@ -644,7 +789,8 @@
           "type": "supersedes",
           "id": "gem-gtc-4-v128"
         }
-      ]
+      ],
+      "effective_basis": "not_checked"
     },
     {
       "id": "defence-audit-code-2022",
@@ -666,7 +812,8 @@
       ],
       "notes": "Confirm currency and publication terms.",
       "applicability": "army_via_mod",
-      "priority": 1
+      "priority": 1,
+      "effective_basis": "not_checked"
     },
     {
       "id": "defence-accounts-code-2025",
@@ -688,7 +835,19 @@
       ],
       "notes": "Confirm currency and publication terms.",
       "applicability": "army_via_mod",
-      "priority": 1
+      "priority": 1,
+      "effective_basis": "not_checked",
+      "hold": "The 2014 edition is marked for the use of the Defence Accounts Department only, and this edition may be too. Do not fetch, use or admit without checking its marking and getting CGDA permission.",
+      "relations": [
+        {
+          "type": "supersedes",
+          "id": "defence-accounts-code-2014"
+        },
+        {
+          "type": "companion",
+          "id": "defence-accounts-code-2022"
+        }
+      ]
     },
     {
       "id": "ifa-army-manual",
@@ -825,7 +984,14 @@
       ],
       "notes": "Check withdrawal/assimilation of historical guidance.",
       "applicability": "all_central_ministries_including_mod",
-      "priority": 2
+      "priority": 2,
+      "effective_basis": "not_stated",
+      "relations": [
+        {
+          "type": "companion",
+          "id": "cvc-manuals-updation-2026-03"
+        }
+      ]
     },
     {
       "id": "cag-compliance-auditing",
@@ -935,7 +1101,8 @@
       ],
       "notes": "Verify scope, amendments and specific application.",
       "applicability": "all_central_ministries_including_mod",
-      "priority": 2
+      "priority": 2,
+      "effective_basis": "not_checked"
     },
     {
       "id": "meity-pppmii-advisory",
@@ -957,7 +1124,8 @@
       ],
       "notes": "Verify exact title, issue date and scope.",
       "applicability": "all_central_ministries_including_mod",
-      "priority": 2
+      "priority": 2,
+      "effective_basis": "not_stated"
     },
     {
       "id": "dpiit-ppp-mii",
@@ -985,7 +1153,8 @@
           "type": "index_of",
           "id": "dpiit-ppp-mii-2024-07"
         }
-      ]
+      ],
+      "effective_basis": "not_checked"
     },
     {
       "id": "msme-public-procurement",
@@ -1013,7 +1182,8 @@
           "type": "index_of",
           "id": "mse-order-2012"
         }
-      ]
+      ],
+      "effective_basis": "not_checked"
     },
     {
       "id": "adb-ird-sop-2023",
@@ -1030,7 +1200,8 @@
       "candidates": [],
       "notes": "Referenced by DFPDS 2026. No authenticated public copy located. No internal access or upload.",
       "applicability": "army_direct",
-      "priority": 1
+      "priority": 1,
+      "effective_basis": "not_checked"
     },
     {
       "id": "doe-works-2025",
@@ -1068,7 +1239,8 @@
           "type": "amended_by",
           "id": "doe-gfr151-2026-05"
         }
-      ]
+      ],
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-works-amend-2026-06",
@@ -1099,7 +1271,8 @@
           "type": "amends",
           "id": "doe-works-2025"
         }
-      ]
+      ],
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-ppi-2026-07",
@@ -1124,7 +1297,8 @@
       "priority": 1,
       "reference_number": "1/5/2026-PPD",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-consultancy-criteria-2026-07",
@@ -1159,7 +1333,8 @@
           "type": "companion",
           "id": "doe-consultancy-2025"
         }
-      ]
+      ],
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-consultancy-criteria-corr-2026-09",
@@ -1190,7 +1365,8 @@
           "type": "amends",
           "id": "doe-consultancy-criteria-2026-07"
         }
-      ]
+      ],
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-wages-2026-05",
@@ -1215,7 +1391,8 @@
       "priority": 2,
       "reference_number": "2/6/2026-PPD",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "effective_basis": "not_checked"
     },
     {
       "id": "doe-gte-medical-devices-2025-02",
@@ -1240,7 +1417,19 @@
       "priority": 3,
       "reference_number": "4/1/2023-PPD",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=2"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=2",
+      "effective_basis": "not_checked",
+      "relations": [
+        {
+          "type": "companion",
+          "id": "doe-gte-rule-2020-05"
+        },
+        {
+          "type": "amends",
+          "id": "doe-gte-medical-devices-2024-06"
+        }
+      ],
+      "valid_until": "2027-03-31"
     },
     {
       "id": "doe-gte-drugs-2025-01",
@@ -1265,7 +1454,19 @@
       "priority": 3,
       "reference_number": "4/1/2023-PPD(pt.)",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=2"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=2",
+      "effective_basis": "not_stated",
+      "relations": [
+        {
+          "type": "companion",
+          "id": "doe-gte-rule-2020-05"
+        },
+        {
+          "type": "amends",
+          "id": "doe-gte-drugs-2024-08"
+        }
+      ],
+      "valid_until": "2027-03-31"
     },
     {
       "id": "doe-gfr-amend-2024-07",
@@ -1304,7 +1505,8 @@
           "type": "companion",
           "id": "doe-scientific-2024-05"
         }
-      ]
+      ],
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-arbitration-mediation-2024-06",
@@ -1329,7 +1531,8 @@
       "priority": 1,
       "reference_number": "F.1/2/2024-PPD",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=2"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=2",
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-perf-security-2024-01",
@@ -1372,7 +1575,8 @@
           "type": "supersedes",
           "id": "doe-perf-security-2023-12"
         }
-      ]
+      ],
+      "effective_basis": "not_checked"
     },
     {
       "id": "doe-perf-security-2023-04",
@@ -1397,7 +1601,13 @@
       "priority": 3,
       "reference_number": "F.1/2/2023-PPD",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=6"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=6",
+      "relations": [
+        {
+          "type": "superseded_by",
+          "id": "doe-perf-security-2024-01"
+        }
+      ]
     },
     {
       "id": "doe-perf-security-multiyear-2023-05",
@@ -1422,7 +1632,8 @@
       "priority": 1,
       "reference_number": "F.1/6/2023-PPD",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=6"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=6",
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-perf-security-2021-12",
@@ -1484,7 +1695,8 @@
           "type": "companion",
           "id": "doe-manpower-floor-2023-06"
         }
-      ]
+      ],
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-manpower-floor-2023-06",
@@ -1509,7 +1721,14 @@
       "priority": 1,
       "reference_number": "F.6/1/2023-PPD",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=4"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=4",
+      "effective_basis": "not_stated",
+      "relations": [
+        {
+          "type": "companion",
+          "id": "doe-manpower-wages-2024-01"
+        }
+      ]
     },
     {
       "id": "doe-qcbs-2023-11",
@@ -1545,7 +1764,8 @@
           "id": "doe-ncs-2025"
         }
       ],
-      "hold": "Currency: confirm whether the OM still adds anything to the 2025 manuals."
+      "hold": "Currency: confirm whether the OM still adds anything to the 2025 manuals.",
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-award-details-2023-10",
@@ -1570,7 +1790,8 @@
       "priority": 2,
       "reference_number": "F.6/5/2023-PPD",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=4"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=4",
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-demerged-2023-10",
@@ -1595,7 +1816,8 @@
       "priority": 2,
       "reference_number": "F.8/78/2023-PPD",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=4"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=4",
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-rule144xi-exempt-2023-09",
@@ -1665,7 +1887,8 @@
           "type": "consolidated_in",
           "id": "gfr-2017-consolidated-2026-01"
         }
-      ]
+      ],
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-rule144xi-clar-2021-06",
@@ -1819,7 +2042,8 @@
           "type": "consolidated_in",
           "id": "gfr-2017-consolidated-2026-01"
         }
-      ]
+      ],
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-bid-security-return-2022-04",
@@ -1854,7 +2078,8 @@
           "type": "consolidated_in",
           "id": "gfr-2017-consolidated-2026-01"
         }
-      ]
+      ],
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-surety-bonds-2022-02",
@@ -1889,7 +2114,8 @@
           "type": "consolidated_in",
           "id": "gfr-2017-consolidated-2026-01"
         }
-      ]
+      ],
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-l1-withdrawal-2022-04",
@@ -1914,7 +2140,8 @@
       "priority": 3,
       "reference_number": "1/1/2021-PPD",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=9"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=9",
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-debarment-2021",
@@ -1944,8 +2171,13 @@
         {
           "type": "amended_by",
           "id": "doe-debarment-2026-05"
+        },
+        {
+          "type": "consolidated_in",
+          "id": "gfr-2017-consolidated-2026-01"
         }
-      ]
+      ],
+      "effective_basis": "not_checked"
     },
     {
       "id": "doe-project-management-2021",
@@ -1975,8 +2207,13 @@
         {
           "type": "amended_by",
           "id": "doe-project-management-amendment-2024"
+        },
+        {
+          "type": "companion",
+          "id": "doe-qcbs-2023-11"
         }
-      ]
+      ],
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-rule227a-2021",
@@ -2011,7 +2248,8 @@
           "type": "consolidated_in",
           "id": "gfr-2017-consolidated-2026-01"
         }
-      ]
+      ],
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-mtd-goods-2021",
@@ -2035,7 +2273,8 @@
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=11"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=11",
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-mtd-ncs-2021",
@@ -2059,7 +2298,8 @@
       "applicability": "all_central_ministries_including_mod",
       "priority": 2,
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=10"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=10",
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-mtd-consultancy-2023",
@@ -2088,7 +2328,8 @@
       "priority": 2,
       "reference_number": "F.13/1/2022-PPD",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=5"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=5",
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-gte-consolidated-2021-08",
@@ -2113,7 +2354,22 @@
       "priority": 1,
       "reference_number": "F.4/1/2021-PPD",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=11"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=11",
+      "effective_basis": "not_stated",
+      "relations": [
+        {
+          "type": "companion",
+          "id": "doe-gte-rule-2020-05"
+        },
+        {
+          "type": "companion",
+          "id": "doe-gte-consolidated-2021-06"
+        },
+        {
+          "type": "consolidates",
+          "id": "doe-gte-proposals-2020-10"
+        }
+      ]
     },
     {
       "id": "doe-gte-2021-09",
@@ -2138,7 +2394,14 @@
       "priority": 2,
       "reference_number": "F.4/1/2021-PPD",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=11"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=11",
+      "effective_basis": "not_stated",
+      "relations": [
+        {
+          "type": "companion",
+          "id": "doe-gte-rule-2020-05"
+        }
+      ]
     },
     {
       "id": "doe-gte-rule-2020-05",
@@ -2212,9 +2475,30 @@
         {
           "type": "companion",
           "id": "doe-gte-medical-devices-2025-02"
+        },
+        {
+          "type": "supersedes",
+          "id": "doe-gte-2020-02"
+        },
+        {
+          "type": "companion",
+          "id": "doe-gte-authority-2020-05"
+        },
+        {
+          "type": "companion",
+          "id": "doe-gte-drugs-2024-06"
+        },
+        {
+          "type": "companion",
+          "id": "doe-gte-drugs-2024-08"
+        },
+        {
+          "type": "companion",
+          "id": "doe-gte-medical-devices-2024-06"
         }
       ],
-      "hold": "Read the later exemptions and consolidated instructions with it; which of them still apply has not been settled."
+      "hold": "Read the later exemptions and consolidated instructions with it; which of them still apply has not been settled.",
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-gte-clar-2020-08",
@@ -2239,18 +2523,25 @@
       "priority": 2,
       "reference_number": "F.20/1/2020-PPD",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=14"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=14",
+      "effective_basis": "not_stated",
+      "relations": [
+        {
+          "type": "companion",
+          "id": "doe-gte-rule-2020-05"
+        }
+      ]
     },
     {
       "id": "doe-gte-2023-04",
       "title": "Relaxation for procurement of certain items through GTE",
       "issuer": "Department of Expenditure",
       "category": "finance",
-      "classification": "governing",
+      "classification": "historical",
       "version": null,
       "issue_date": "2023-04-03",
       "effective_date": null,
-      "currency_status": "unverified",
+      "currency_status": "expired",
       "status": "staged",
       "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
       "candidates": [
@@ -2259,12 +2550,20 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "",
+      "notes": "Page 1: extended to 31.03.2024 or further orders, whichever is earlier, for 364 devices and 70 drugs. Replaced in practice by the 2024 relaxations.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 2,
       "reference_number": "F.4/1/2023-PPD",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=7"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=7",
+      "effective_basis": "not_stated",
+      "relations": [
+        {
+          "type": "companion",
+          "id": "doe-gte-rule-2020-05"
+        }
+      ],
+      "valid_until": "2024-03-31"
     },
     {
       "id": "doe-gem-automobiles-2021-08",
@@ -2289,7 +2588,8 @@
       "priority": 2,
       "reference_number": "F.1/26/2018-PPD",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=11"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=11",
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-gem-outside-2021-06",
@@ -2327,8 +2627,17 @@
         {
           "type": "supersedes",
           "id": "doe-gem-outside-2020-08"
+        },
+        {
+          "type": "amends",
+          "id": "doe-gem-outside-2020-10"
+        },
+        {
+          "type": "amends",
+          "id": "doe-gem-outside-2020-08"
         }
-      ]
+      ],
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-gem-outside-2020-10",
@@ -2362,6 +2671,14 @@
         {
           "type": "superseded_by",
           "id": "doe-gem-outside-2021-06"
+        },
+        {
+          "type": "amends",
+          "id": "doe-gem-outside-2020-01"
+        },
+        {
+          "type": "amends",
+          "id": "doe-gem-outside-2020-08"
         }
       ],
       "hold": "Its only operative exception has been withdrawn. Admit, if at all, as history."
@@ -2395,7 +2712,8 @@
           "type": "amends",
           "id": "doe-gem-payment-2020-01"
         }
-      ]
+      ],
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-gfr-amend-2019-04",
@@ -2430,7 +2748,8 @@
           "type": "consolidated_in",
           "id": "gfr-2017-consolidated-2026-01"
         }
-      ]
+      ],
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-force-majeure-2020-02",
@@ -2455,7 +2774,8 @@
       "priority": 2,
       "reference_number": "F.18/4/2020-PPD",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=15"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=15",
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-force-majeure-2020-05",
@@ -2505,7 +2825,8 @@
       "priority": 2,
       "reference_number": "F.12/17/2019-PPD",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=15"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=15",
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-alb-aps-2020-11",
@@ -2530,7 +2851,8 @@
       "priority": 2,
       "reference_number": "F.9/4/2020-PPD",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=13"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=13",
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-standards-2020-05",
@@ -2555,7 +2877,8 @@
       "priority": 2,
       "reference_number": "F.12/17/2019-PPD",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=15"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=15",
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-lcc-2019-01",
@@ -2580,7 +2903,8 @@
       "priority": 2,
       "reference_number": "F.1/37/2018-PPD",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=16"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=16",
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-startup-turnover-2020-06",
@@ -2611,7 +2935,8 @@
           "type": "companion",
           "id": "doe-startup-2016-07"
         }
-      ]
+      ],
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-startup-2016-07",
@@ -2636,7 +2961,14 @@
       "priority": 1,
       "reference_number": "F.20/2/2014-PPD(pt)",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=18"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=18",
+      "effective_basis": "not_checked",
+      "relations": [
+        {
+          "type": "companion",
+          "id": "doe-startup-turnover-2020-06"
+        }
+      ]
     },
     {
       "id": "doe-startup-2016-09",
@@ -2661,7 +2993,8 @@
       "priority": 1,
       "reference_number": "F.20/2/2014-PPD(pt)",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=18"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=18",
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-startup-2017-07",
@@ -2686,7 +3019,8 @@
       "priority": 1,
       "reference_number": "F.20/2/2014-PPD(pt)",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=17"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=17",
+      "effective_basis": "not_checked"
     },
     {
       "id": "doe-rule170-2017-07",
@@ -2721,7 +3055,8 @@
           "type": "consolidated_in",
           "id": "gfr-2017-consolidated-2026-01"
         }
-      ]
+      ],
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-mse-mii-concurrent-2023-05",
@@ -2757,7 +3092,8 @@
           "id": "dpiit-ppp-mii-2020-09"
         }
       ],
-      "hold": "Body and worked example can lead to different quantities, and both parent orders have since been amended. Needs a finance ruling."
+      "hold": "Body and worked example can lead to different quantities, and both parent orders have since been amended. Needs a finance ruling.",
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-mdb-2021-07",
@@ -2782,7 +3118,8 @@
       "priority": 3,
       "reference_number": "F.7/12/2021-PPD-I",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=11"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=11",
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-integrity-pact-2011",
@@ -2807,7 +3144,8 @@
       "priority": 2,
       "reference_number": "14(12)/2008-E-II(A)",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=20"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=20",
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-erv-it-2013",
@@ -2832,7 +3170,8 @@
       "priority": 3,
       "reference_number": "F.26/1/2012-PPD",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=19"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=19",
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-nil-bid-2016",
@@ -2857,7 +3196,8 @@
       "priority": 2,
       "reference_number": "F.29/1/2014-PPD",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=18"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=18",
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-vsv2-2023",
@@ -2922,8 +3262,8 @@
       "classification": "governing",
       "version": null,
       "issue_date": "2026-06-09",
-      "effective_date": null,
-      "currency_status": "listed_no_later_amendment_found",
+      "effective_date": "2027-04-01",
+      "currency_status": "not_yet_in_force",
       "status": "staged",
       "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
       "candidates": [
@@ -2932,7 +3272,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Delegation to civil Ministries; MoD delegations are DFPDS/DFPM.",
+      "notes": "**Not in force until financial year 2027-28.** Until 31 March 2027 the original Annexure I of the DFPR 2024 applies. Delegation to civil Ministries; MoD delegations are DFPDS/DFPM.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 2,
       "rights_evidence_url": "https://doe.gov.in/website-policies",
@@ -2942,7 +3282,9 @@
           "type": "amends",
           "id": "dfpr-2024"
         }
-      ]
+      ],
+      "effective_evidence": "PDF p 1, para 2: takes effect from financial year 2027-28, which starts on 1 April 2027",
+      "effective_basis": "stated_in_document"
     },
     {
       "id": "doe-gfr-rule310-2026-05",
@@ -2976,7 +3318,8 @@
           "type": "amends",
           "id": "gfr-2017-consolidated-2026-01"
         }
-      ]
+      ],
+      "effective_basis": "not_stated"
     },
     {
       "id": "dfpr-writeoff-2024-04",
@@ -3006,7 +3349,8 @@
           "type": "companion",
           "id": "dfpr-2024"
         }
-      ]
+      ],
+      "effective_basis": "not_stated"
     },
     {
       "id": "gfr-2017",
@@ -3017,7 +3361,7 @@
       "version": null,
       "issue_date": "2017-02-11",
       "effective_date": null,
-      "currency_status": "listed_amended_later",
+      "currency_status": "unverified",
       "status": "not_located",
       "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
       "candidates": [],
@@ -3029,8 +3373,65 @@
         {
           "type": "consolidated_in",
           "id": "gfr-2017-consolidated-2026-01"
+        },
+        {
+          "type": "amended_by",
+          "id": "doe-gfr151-2026-05"
+        },
+        {
+          "type": "amended_by",
+          "id": "doe-gfr-amend-2024-07"
+        },
+        {
+          "type": "amended_by",
+          "id": "doe-perf-security-2024-01"
+        },
+        {
+          "type": "amended_by",
+          "id": "doe-rule144xi-amend-2023-02"
+        },
+        {
+          "type": "amended_by",
+          "id": "doe-epbg-2022-08"
+        },
+        {
+          "type": "amended_by",
+          "id": "doe-bid-security-return-2022-04"
+        },
+        {
+          "type": "amended_by",
+          "id": "doe-surety-bonds-2022-02"
+        },
+        {
+          "type": "amended_by",
+          "id": "doe-rule227a-2021"
+        },
+        {
+          "type": "amended_by",
+          "id": "doe-gte-rule-2020-05"
+        },
+        {
+          "type": "amended_by",
+          "id": "doe-gfr-amend-2019-04"
+        },
+        {
+          "type": "amended_by",
+          "id": "doe-rule170-2017-07"
+        },
+        {
+          "type": "amended_by",
+          "id": "doe-gfr-rule310-2026-05"
+        },
+        {
+          "type": "amended_by",
+          "id": "doe-gfr-rule152-2017-07"
+        },
+        {
+          "type": "amended_by",
+          "id": "doe-gfr-rule153-2020-02"
         }
-      ]
+      ],
+      "effective_basis": "not_checked"
     },
     {
       "id": "dpiit-ppp-mii-2024-07",
@@ -3040,7 +3441,7 @@
       "classification": "governing",
       "version": null,
       "issue_date": "2024-07-19",
-      "effective_date": null,
+      "effective_date": "2024-07-19",
       "currency_status": "latest_located",
       "status": "staged",
       "rights_status": "pending_document_specific_review",
@@ -3066,19 +3467,33 @@
         {
           "type": "amended_by",
           "id": "dpiit-ppp-mii-2025-07"
+        },
+        {
+          "type": "supersedes",
+          "id": "dpiit-ppp-mii-2020-09"
+        },
+        {
+          "type": "indexed_by",
+          "id": "dpiit-ppp-mii"
+        },
+        {
+          "type": "companion",
+          "id": "ddp-mii-notification-2018-06"
         }
-      ]
+      ],
+      "effective_evidence": "PDF p 2: dated 19.07.2024, immediate effect",
+      "effective_basis": "stated_in_document"
     },
     {
       "id": "dpiit-ppp-mii-2020-09",
       "title": "PPP-MII Order 2017 - Revision dated 16.09.2020",
       "issuer": "DPIIT",
       "category": "preferences",
-      "classification": "governing",
+      "classification": "historical",
       "version": null,
       "issue_date": "2020-09-16",
       "effective_date": null,
-      "currency_status": "listed_amended_later",
+      "currency_status": "superseded",
       "status": "staged",
       "rights_status": "pending_document_specific_review",
       "candidates": [
@@ -3099,8 +3514,21 @@
         {
           "type": "amended_by",
           "id": "dpiit-ppp-mii-2024-07"
+        },
+        {
+          "type": "companion",
+          "id": "doe-mse-mii-concurrent-2023-05"
+        },
+        {
+          "type": "superseded_by",
+          "id": "dpiit-ppp-mii-2024-07"
+        },
+        {
+          "type": "supersedes",
+          "id": "dpiit-ppp-mii-2020-06"
         }
-      ]
+      ],
+      "effective_basis": "not_stated"
     },
     {
       "id": "dpiit-ppp-mii-2020-06",
@@ -3128,6 +3556,10 @@
         {
           "type": "superseded_by",
           "id": "dpiit-ppp-mii-2020-09"
+        },
+        {
+          "type": "supersedes",
+          "id": "dpiit-ppp-mii-2019-05"
         }
       ]
     },
@@ -3157,6 +3589,10 @@
         {
           "type": "superseded_by",
           "id": "dpiit-ppp-mii-2020-06"
+        },
+        {
+          "type": "supersedes",
+          "id": "dpiit-ppp-mii-2018-05"
         }
       ]
     },
@@ -3197,7 +3633,7 @@
       "classification": "governing",
       "version": null,
       "issue_date": "2018-06-29",
-      "effective_date": null,
+      "effective_date": "2018-06-29",
       "currency_status": "unverified",
       "status": "staged",
       "rights_status": "pending_document_specific_review",
@@ -3215,7 +3651,9 @@
           "type": "companion",
           "id": "dpiit-ppp-mii-2024-07"
         }
-      ]
+      ],
+      "effective_evidence": "PDF p 5: takes effect immediately; the date of issue is used",
+      "effective_basis": "stated_in_document"
     },
     {
       "id": "meity-mii-mobile-2018-08",
@@ -3225,7 +3663,7 @@
       "classification": "governing",
       "version": null,
       "issue_date": "2018-08-01",
-      "effective_date": null,
+      "effective_date": "2018-08-01",
       "currency_status": "unverified",
       "status": "staged",
       "rights_status": "pending_document_specific_review",
@@ -3237,7 +3675,9 @@
       ],
       "notes": "",
       "applicability": "all_central_ministries_including_mod",
-      "priority": 3
+      "priority": 3,
+      "effective_evidence": "PDF p 3, para 4: takes effect immediately; the date of issue is used",
+      "effective_basis": "stated_in_document"
     },
     {
       "id": "mse-order-2012",
@@ -3247,7 +3687,7 @@
       "classification": "governing",
       "version": null,
       "issue_date": "2012-03-26",
-      "effective_date": null,
+      "effective_date": "2012-04-01",
       "currency_status": "listed_amended_later",
       "status": "staged",
       "rights_status": "pending_document_specific_review",
@@ -3280,8 +3720,26 @@
         {
           "type": "amended_by",
           "id": "mse-order-amend-2022"
+        },
+        {
+          "type": "indexed_by",
+          "id": "msme-public-procurement"
+        },
+        {
+          "type": "companion",
+          "id": "doe-mse-mii-concurrent-2023-05"
+        },
+        {
+          "type": "companion",
+          "id": "mse-faq-2022"
+        },
+        {
+          "type": "companion",
+          "id": "mse-faq-2022-03"
         }
-      ]
+      ],
+      "effective_evidence": "PDF p 3: in force from 1 April 2012",
+      "effective_basis": "stated_in_document"
     },
     {
       "id": "mse-order-amend-2018",
@@ -3309,7 +3767,8 @@
           "type": "amends",
           "id": "mse-order-2012"
         }
-      ]
+      ],
+      "effective_basis": "not_checked"
     },
     {
       "id": "mse-order-amend-2021",
@@ -3320,7 +3779,7 @@
       "version": null,
       "issue_date": "2021-08-11",
       "effective_date": null,
-      "currency_status": "listed_no_later_amendment_found",
+      "currency_status": "unverified",
       "status": "discovered",
       "rights_status": "pending_document_specific_review",
       "candidates": [
@@ -3337,7 +3796,8 @@
           "type": "amends",
           "id": "mse-order-2012"
         }
-      ]
+      ],
+      "effective_basis": "not_checked"
     },
     {
       "id": "mse-order-amend-2022",
@@ -3348,7 +3808,7 @@
       "version": null,
       "issue_date": "2022-12-08",
       "effective_date": null,
-      "currency_status": "listed_no_later_amendment_found",
+      "currency_status": "unverified",
       "status": "discovered",
       "rights_status": "pending_document_specific_review",
       "candidates": [
@@ -3365,7 +3825,8 @@
           "type": "amends",
           "id": "mse-order-2012"
         }
-      ]
+      ],
+      "effective_basis": "not_checked"
     },
     {
       "id": "mse-faq-2022",
@@ -3429,7 +3890,8 @@
           "type": "companion",
           "id": "cvc-withdrawal-2022"
         }
-      ]
+      ],
+      "effective_basis": "not_checked"
     },
     {
       "id": "cag-army-15-2017",
@@ -3573,7 +4035,13 @@
       "applicability": "army_direct",
       "priority": 1,
       "rights_evidence_url": "https://cag.gov.in/en/page-copyright",
-      "listing_evidence_url": "https://cag.gov.in/en"
+      "listing_evidence_url": "https://cag.gov.in/en",
+      "relations": [
+        {
+          "type": "companion",
+          "id": "cag-army-28-2025"
+        }
+      ]
     },
     {
       "id": "cag-army-28-2025",
@@ -3647,7 +4115,15 @@
       ],
       "notes": "Web page policy; gem.gov.in times out from this environment.",
       "applicability": "all_central_ministries_including_mod",
-      "priority": 1
+      "priority": 1,
+      "effective_evidence": "Title of the GeM web page as listed by a search index; the page itself has not been opened",
+      "effective_basis": "stated_in_document",
+      "relations": [
+        {
+          "type": "supersedes",
+          "id": "gem-incident-management-2024-04"
+        }
+      ]
     },
     {
       "id": "gem-overview-2025-11",
@@ -3669,7 +4145,8 @@
       ],
       "notes": "Public overview; explains custom bid, BOQ and RA workflows. Not legal authority.",
       "applicability": "all_central_ministries_including_mod",
-      "priority": 2
+      "priority": 2,
+      "effective_basis": "not_checked"
     },
     {
       "id": "certin-sbom-v2",
@@ -3900,7 +4377,8 @@
           "type": "referenced_by",
           "id": "dfpds-2026"
         }
-      ]
+      ],
+      "effective_basis": "not_stated"
     },
     {
       "id": "mse-faq-2022-03",
@@ -3941,7 +4419,7 @@
       "effective_date": null,
       "currency_status": "latest_located",
       "status": "staged",
-      "rights_status": "pending_document_specific_review",
+      "rights_status": "permission_required_from_publisher_source_link_only",
       "candidates": [
         {
           "url": "https://www.bhel.com/sites/default/files/CVC_Vigilance_Manual_2026.pdf",
@@ -3950,7 +4428,9 @@
       ],
       "notes": "Public sector mirror; cvc.gov.in resets connections from this environment, so the issuer copy is not compared. Procurement content is one part of a general vigilance manual.",
       "applicability": "all_central_ministries_including_mod",
-      "priority": 2
+      "priority": 2,
+      "effective_basis": "not_stated",
+      "restriction_marking": "All rights reserved; no reproduction without the prior written permission of the Central Vigilance Commission (PDF p 7)"
     },
     {
       "id": "dgads-manual-vol1a",
@@ -4011,7 +4491,8 @@
           "type": "referenced_by",
           "id": "dfpds-2026"
         }
-      ]
+      ],
+      "effective_basis": "not_checked"
     },
     {
       "id": "mod-dma-gsii-2022-10",
@@ -4035,7 +4516,8 @@
           "type": "referenced_by",
           "id": "dfpds-2026"
         }
-      ]
+      ],
+      "effective_basis": "not_checked"
     },
     {
       "id": "mod-qs-2018-07",
@@ -4059,7 +4541,8 @@
           "type": "referenced_by",
           "id": "dfpds-2026"
         }
-      ]
+      ],
+      "effective_basis": "not_checked"
     },
     {
       "id": "mod-echs-2024-07",
@@ -4083,7 +4566,8 @@
           "type": "referenced_by",
           "id": "dfpds-2026"
         }
-      ]
+      ],
+      "effective_basis": "not_checked"
     },
     {
       "id": "mod-echs-2019-07",
@@ -4107,7 +4591,8 @@
           "type": "referenced_by",
           "id": "dfpds-2026"
         }
-      ]
+      ],
+      "effective_basis": "not_checked"
     },
     {
       "id": "dgads-manual-vol1b",
@@ -4248,6 +4733,10 @@
         {
           "type": "superseded_by",
           "id": "doe-gem-outside-2021-06"
+        },
+        {
+          "type": "amends",
+          "id": "doe-gem-outside-2020-01"
         }
       ],
       "hold": "Mirror copy with handwritten office notes and staff names. History only."
@@ -4276,7 +4765,8 @@
       "priority": 2,
       "reference_number": "F.6/15/2018-PPD",
       "relations": [],
-      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=15"
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=15",
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-rule144xi-order2-2020-07",
@@ -4387,7 +4877,9 @@
           "type": "amended_by",
           "id": "dpm-2009-amendment-1-2015"
         }
-      ]
+      ],
+      "effective_evidence": "PDF p 9: in force from 1 April 2009. A search index says Amendment I moved this to 1 June 2009; that amendment has not been read",
+      "effective_basis": "stated_in_document"
     },
     {
       "id": "dpm-2009-supplement-2010",
@@ -4571,7 +5063,8 @@
           "type": "amended_by",
           "id": "doe-pbp-2023-01"
         }
-      ]
+      ],
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-pbp-2023-01",
@@ -4606,7 +5099,8 @@
           "type": "amends",
           "id": "doe-pbp-2022-09"
         }
-      ]
+      ],
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-gfr-rule152-2017-07",
@@ -4637,7 +5131,8 @@
           "type": "amends",
           "id": "gfr-2017"
         }
-      ]
+      ],
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-gfr-rule153-2020-02",
@@ -4668,7 +5163,8 @@
           "type": "amends",
           "id": "gfr-2017"
         }
-      ]
+      ],
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-gte-2020-02",
@@ -4791,8 +5287,13 @@
         {
           "type": "consolidated_in",
           "id": "doe-gte-consolidated-2021-06"
+        },
+        {
+          "type": "companion",
+          "id": "doe-gte-rule-2020-05"
         }
-      ]
+      ],
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-gte-clar-2021-04",
@@ -4817,7 +5318,14 @@
       "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
       "applicability": "all_central_ministries_including_mod",
       "priority": 2,
-      "reference_number": "F.4/1/2021-PPD"
+      "reference_number": "F.4/1/2021-PPD",
+      "effective_basis": "not_stated",
+      "relations": [
+        {
+          "type": "companion",
+          "id": "doe-gte-rule-2020-05"
+        }
+      ]
     },
     {
       "id": "doe-gte-relax-2021-06",
@@ -4879,8 +5387,29 @@
         {
           "type": "companion",
           "id": "doe-gte-consolidated-2021-08"
+        },
+        {
+          "type": "companion",
+          "id": "doe-gte-rule-2020-05"
+        },
+        {
+          "type": "consolidates",
+          "id": "doe-gte-proposals-2020-09"
+        },
+        {
+          "type": "consolidates",
+          "id": "doe-gte-proposals-2020-11"
+        },
+        {
+          "type": "consolidates",
+          "id": "doe-gte-clar-2021-03"
+        },
+        {
+          "type": "consolidates",
+          "id": "doe-gte-relax-2021-06"
         }
-      ]
+      ],
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-emergency-covid-2021-04",
@@ -4969,7 +5498,8 @@
           "type": "supersedes",
           "id": "doe-gem-payment-2016-09"
         }
-      ]
+      ],
+      "effective_basis": "not_checked"
     },
     {
       "id": "doe-gem-npae-2018-08",
@@ -5030,6 +5560,10 @@
         {
           "type": "superseded_by",
           "id": "doe-gem-payment-2020-01"
+        },
+        {
+          "type": "supersedes",
+          "id": "doe-gem-payment-2016-05"
         }
       ]
     },
@@ -5087,7 +5621,8 @@
       "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
-      "reference_number": "F.6/1/2018-PPD"
+      "reference_number": "F.6/1/2018-PPD",
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-mii-eligibility-2018-04",
@@ -5112,7 +5647,8 @@
       "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
       "applicability": "all_central_ministries_including_mod",
       "priority": 2,
-      "reference_number": "F.1/15/2018-PPD"
+      "reference_number": "F.1/15/2018-PPD",
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-mii-debarment-2017-07",
@@ -5137,7 +5673,8 @@
       "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
       "applicability": "all_central_ministries_including_mod",
       "priority": 2,
-      "reference_number": "F.18/3/2017-PPD"
+      "reference_number": "F.18/3/2017-PPD",
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-hospitality-2017-10",
@@ -5162,7 +5699,8 @@
       "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
-      "reference_number": "F.11/13/2017-PPD"
+      "reference_number": "F.11/13/2017-PPD",
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-turnover-consultancy-2020-07",
@@ -5262,7 +5800,14 @@
       "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
-      "reference_number": "10/1/2011-PPC"
+      "reference_number": "10/1/2011-PPC",
+      "effective_basis": "not_checked",
+      "relations": [
+        {
+          "type": "companion",
+          "id": "doe-cppp-2016-05"
+        }
+      ]
     },
     {
       "id": "doe-cppp-2016-05",
@@ -5293,7 +5838,8 @@
           "type": "companion",
           "id": "doe-cppp-2011-11"
         }
-      ]
+      ],
+      "effective_basis": "not_checked"
     },
     {
       "id": "doe-eproc-2012-03",
@@ -5324,7 +5870,8 @@
           "type": "amended_by",
           "id": "doe-eproc-2015-01"
         }
-      ]
+      ],
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-eproc-2015-01",
@@ -5355,7 +5902,8 @@
           "type": "amends",
           "id": "doe-eproc-2012-03"
         }
-      ]
+      ],
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-nil-bid-2014-01",
@@ -5463,7 +6011,9 @@
           "type": "superseded_by",
           "id": "defence-accounts-code-2025"
         }
-      ]
+      ],
+      "restriction_marking": "For use of Defence Accounts Department only (PDF p 2)",
+      "hold": "Marked for departmental use. Kept as a link only unless CGDA gives written permission."
     },
     {
       "id": "defence-accounts-code-2022",
@@ -5491,7 +6041,8 @@
           "type": "companion",
           "id": "defence-accounts-code-2025"
         }
-      ]
+      ],
+      "hold": "The 2014 edition is marked for the use of the Defence Accounts Department only, and this edition may be too. Do not fetch, use or admit without checking its marking and getting CGDA permission."
     },
     {
       "id": "dad-office-manual-part2-2014",
@@ -5515,7 +6066,8 @@
       "rights_evidence_url": "https://cdaguwahati.gov.in/pages/copyrightpolicy.html",
       "applicability": "army_direct",
       "priority": 2,
-      "hold": "Marked \"For the use in DAD\". Confirm that wider publication is intended."
+      "hold": "Marked for departmental use. Kept as a link only unless CGDA gives written permission.",
+      "restriction_marking": "For the use in DAD (PDF p 2)"
     },
     {
       "id": "dad-accounting-handbook-2014",
@@ -5586,7 +6138,8 @@
           "type": "companion",
           "id": "ifa-manual-2020"
         }
-      ]
+      ],
+      "effective_basis": "not_checked"
     },
     {
       "id": "doe-scientific-2024-05",
@@ -5625,7 +6178,8 @@
           "type": "companion",
           "id": "doe-gfr-amend-2024-07"
         }
-      ]
+      ],
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-scientific-2024-07",
@@ -5656,7 +6210,8 @@
           "type": "amends",
           "id": "doe-scientific-2024-05"
         }
-      ]
+      ],
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-scientific-2025-06",
@@ -5687,7 +6242,8 @@
           "type": "amends",
           "id": "doe-scientific-2024-05"
         }
-      ]
+      ],
+      "effective_basis": "not_stated"
     },
     {
       "id": "gem-incident-management-v14-1",
@@ -5742,8 +6298,14 @@
         {
           "type": "superseded_by",
           "id": "gem-incident-management-2026-06"
+        },
+        {
+          "type": "companion",
+          "id": "gem-incident-management-v14-1"
         }
-      ]
+      ],
+      "effective_evidence": "Search index only; the file has not been opened",
+      "effective_basis": "stated_in_document"
     },
     {
       "id": "dfpds-2021",
@@ -5803,6 +6365,275 @@
       "rights_status": "pending_document_specific_review",
       "applicability": "army_direct",
       "priority": 2
+    },
+    {
+      "id": "dfpm-2015",
+      "title": "Delegation of Financial Powers to Ministry of Defence 2015",
+      "issue_date": "2015",
+      "notes": "Named as superseded in the DFPM 2026 order, PDF p 8. No copy found.",
+      "issuer": "Ministry of Defence",
+      "category": "financial-powers",
+      "classification": "historical",
+      "version": null,
+      "effective_date": null,
+      "currency_status": "superseded",
+      "status": "not_located",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [],
+      "applicability": "army_via_mod",
+      "priority": 3,
+      "relations": [
+        {
+          "type": "superseded_by",
+          "id": "dfpm-2026"
+        }
+      ]
+    },
+    {
+      "id": "dfpm-2018",
+      "title": "Delegation of Financial Powers to Ministry of Defence 2018",
+      "issue_date": "2018",
+      "notes": "Named as superseded in the DFPM 2026 order, PDF p 8. No copy found.",
+      "issuer": "Ministry of Defence",
+      "category": "financial-powers",
+      "classification": "historical",
+      "version": null,
+      "effective_date": null,
+      "currency_status": "superseded",
+      "status": "not_located",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [],
+      "applicability": "army_via_mod",
+      "priority": 3,
+      "relations": [
+        {
+          "type": "superseded_by",
+          "id": "dfpm-2026"
+        }
+      ]
+    },
+    {
+      "id": "doe-gte-authority-2020-05",
+      "title": "Global tenders below Rs 200 crore: Secretary (Coordination) named as approving authority",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2020-05-28",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/GTE_clarification_regarding_relaxation.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference F.12/17/2019-PPD. A different order from doe-gte, which has the same reference and the same date.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "effective_basis": "not_stated",
+      "relations": [
+        {
+          "type": "companion",
+          "id": "doe-gte-rule-2020-05"
+        },
+        {
+          "type": "companion",
+          "id": "doe-gte"
+        }
+      ]
+    },
+    {
+      "id": "doe-gte-drugs-2024-06",
+      "title": "Global tender relaxation for 120 drugs",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2024-06-07",
+      "effective_date": null,
+      "currency_status": "listed_amended_later",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Relaxation_under_Rule_161_iv_of_General_Financial_Rules_2017_for_issuance_of_Global_Tender_Enquiry_GTE_for_procurement_of_Drugs_reg.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference F.4/1/2023-PPD(pt.). Until 31.03.2027 or further orders. The list became 127 drugs on 09.08.2024 and 128 on 15.01.2025.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "effective_basis": "not_stated",
+      "relations": [
+        {
+          "type": "amended_by",
+          "id": "doe-gte-drugs-2024-08"
+        },
+        {
+          "type": "companion",
+          "id": "doe-gte-rule-2020-05"
+        }
+      ],
+      "valid_until": "2027-03-31"
+    },
+    {
+      "id": "doe-gte-drugs-2024-08",
+      "title": "Global tender relaxation extended to 127 drugs",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2024-08-09",
+      "effective_date": null,
+      "currency_status": "listed_amended_later",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/OM_09082024.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference F.4/1/2023-PPD(pt.). Annexure A holds the full list of 127 drugs. Until 31.03.2027 or further orders. One drug was added on 15.01.2025.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "effective_basis": "not_stated",
+      "relations": [
+        {
+          "type": "amends",
+          "id": "doe-gte-drugs-2024-06"
+        },
+        {
+          "type": "amended_by",
+          "id": "doe-gte-drugs-2025-01"
+        },
+        {
+          "type": "companion",
+          "id": "doe-gte-rule-2020-05"
+        }
+      ],
+      "valid_until": "2027-03-31"
+    },
+    {
+      "id": "doe-gte-medical-devices-2024-06",
+      "title": "Global tender relaxation for 354 medical devices",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2024-06-28",
+      "effective_date": null,
+      "currency_status": "listed_amended_later",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/OM28_06_2024.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference F.4/1/2023-PPD(pt.). Until 31.03.2027 or further orders. Its list was replaced on 17.02.2025, but para 4 (spares and accessories; buyer frames the specification) appears only here.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "effective_basis": "not_stated",
+      "relations": [
+        {
+          "type": "amended_by",
+          "id": "doe-gte-medical-devices-2025-02"
+        },
+        {
+          "type": "companion",
+          "id": "doe-gte-rule-2020-05"
+        }
+      ],
+      "valid_until": "2027-03-31"
+    },
+    {
+      "id": "doe-gte-proposals-2020-10",
+      "title": "Global tender proposals: Cabinet Secretariat format and monthly date",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "historical",
+      "version": null,
+      "issue_date": "2020-10-08",
+      "effective_date": null,
+      "currency_status": "superseded",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Proposals_seeking_exemptions_under_Global_Tender_Enquiry.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference F.20/1/2020-PPD. The instructions were consolidated in 2021; the same Cabinet Secretariat format of 06.10.2020 is still Annexure I of the August 2021 instructions.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "effective_basis": "not_stated",
+      "relations": [
+        {
+          "type": "consolidated_in",
+          "id": "doe-gte-consolidated-2021-08"
+        }
+      ]
+    },
+    {
+      "id": "doe-prepaid-electricity-2021-07",
+      "title": "Advance payment for prepaid electricity meters without a bank guarantee",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2021-07-29",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Advance_payment_to_recharge_pre-paid_meters_for_the_electricity_usage.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference F.1/8/2021-PPD. An exception to the safeguards of Rule 172(1) of the GFR for payments to authorised distribution companies.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "effective_basis": "not_stated",
+      "relations": []
+    },
+    {
+      "id": "doe-bee-star-2013-01",
+      "title": "Minimum energy star ratings for electrical appliances",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2013-01-21",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/OM_energy_ElecAppl.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference 26/6/12-PPD. Issued under GFR 2005; no later order replacing it was found in the DoE list. Star labels have been revised since 2013, so check before use.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "effective_basis": "not_stated",
+      "relations": []
     }
   ]
 }

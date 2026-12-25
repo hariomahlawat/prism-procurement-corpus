@@ -35,7 +35,18 @@ jobs:
         run: python tools/validate_register.py
       - name: Registers are valid with assertions switched off
         run: python -O tools/validate_register.py
+      - name: Readiness inventory matches the registers
+        run: python3 tools/readiness.py --check
       - name: Assessment history is append-only and nothing private is tracked
         env:
           BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
         run: python tools/check_history.py --base "$BASE"
+      - name: History since the previous push of this pull request is append-only too
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ -n "$BEFORE" ] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            python tools/check_history.py --base "$BEFORE"
+          else
+            echo "no earlier commit of this pull request to compare with"
+          fi

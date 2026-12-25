@@ -68,3 +68,21 @@ Answers the [independent assurance review](https://github.com/hariomahlawat/pris
 2. Whether officials' names and contact details are published as issued or redacted.
 3. Where the PDFs are to be kept.
 4. Who will ask DoE about the debarment date, and Defence Finance about abnormally low bids, performance security and MSE with Make in India.
+
+# Second check (C-1 to C-8), batch 2
+
+Answers the [recheck of batch 1](https://github.com/hariomahlawat/prism-procurement-corpus/blob/4fc9de1d1e5edb9d62273ffa893221a62f4da39e/reports/2026-12-25-recheck-wpa-a8ef6c4.md). "Done" again means ready for re-assurance.
+
+| # | What was wrong | What changed | State |
+|---|---|---|---|
+| C-1 | Five DoE orders left out for a wrong reason | **The finding is right, and the cause was worse than reported.** The evidence file said every entry had been read; most had been sorted by title. The opening text of all 77 was then read and each has its own reason. Seven orders are now registered: the five named, plus entries 139 and 203. The 2024 and 2025 relaxations are linked and end on 31.03.2027 | Done |
+| (own) | Found while reading for C-1 | `doe-gte-2023-04` was listed as a current rule, but its first page ends it on 31.03.2024. Now historical and expired | Done |
+| C-2 | Start dates missing | `dfpr-annexure1-2026-06` starts 01.04.2027 and is `not_yet_in_force`; `dfpr-2024` starts 01.04.2024. Every rule now says whether its start date is printed, not printed or not yet checked | Done; unchecked ones are listed in the readiness inventory |
+| C-3 | A proposer could approve their own evidence | Refused for the rights decision, the scanned text and the amendment check. Each has a test | Done |
+| C-4 | Schedule 20 warning left out a limit | The warning names each Command's ceiling and the 7.5 per cent limit on 20.3 (note 3, PDF p 52) | Done |
+| C-5 | Departmental marking treated unevenly | All 161 held files were searched for such wording. Both Defence Accounts books are on hold, link only. The CVC Vigilance Manual 2026 also needs written permission (PDF p 7) | Done: `registry/evidence/restriction-markings-2026-12-25.json` |
+| C-6 | Limits of the tools | A unit stated in words is now flagged. "Prohibited" against "permitted" and "mandatory" against "optional" are now reported. Officers swapped between unchanged amounts are still missed by that tool, and `ACQUISITION.md` says so. The DFPDS rows come out the same. The committed cross-check results were made before these words were added | Done, with that limit |
+| C-7 | GFR 2017 as first issued | Being acquired in lane B2 | Open |
+| C-8 | History check compared only with `main` | CI also compares with the previous push of the pull request | Done |
+
+From the extended report: E3, E10, E11 and E12 are done, and the gates asked for in E17 and E18 are in the validator with a test for each. E1, E2, E4 to E9, E13 to E16, E19 and E20 follow as their evidence is checked.

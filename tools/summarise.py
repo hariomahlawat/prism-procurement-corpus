@@ -1,7 +1,7 @@
 """Print the counts used in the progress report, derived only from the registers."""
 import collections
 
-from validate_register import load, validate
+from validate_register import REGISTERS, load, validate
 
 
 def counts(discovery, assessment, admitted):
@@ -29,9 +29,9 @@ def counts(discovery, assessment, admitted):
 
 
 def main():
-    registers = [load(n) for n in ("discovery", "assessment", "admitted")]
+    registers = [load(n) for n in REGISTERS]
     validate(*registers)
-    for key, value in counts(*registers).items():
+    for key, value in counts(*registers[:3]).items():
         print(f"{key}: {value}")
 
 
