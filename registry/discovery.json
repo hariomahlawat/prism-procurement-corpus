@@ -244,7 +244,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Consolidated copy; later amendments separately recorded. Consolidation stops at 31.01.2026: it still prints the old Rule 151 (PDF page 35), replaced on 08.05.2026, and predates the Rule 310 amendment of 05.05.2026. Read with both.",
+      "notes": "Consolidated copy; later amendments separately recorded. Consolidation stops at 31.01.2026: it still prints the old Rule 151 (PDF page 35), replaced on 08.05.2026, and predates the Rule 310 amendment of 05.05.2026. Read with both. No single start date: Rule 1 brought the rules into force at once in 2017, and each amendment has its own date in the footnotes.",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
@@ -306,7 +306,15 @@
           "id": "doe-debarment-2021"
         }
       ],
-      "effective_basis": "not_checked"
+      "effective_basis": "not_checked",
+      "ended_provisions": [
+        {
+          "reference": "Note to Rule 133(3)",
+          "ended": "2025-03-31",
+          "pdf_page": 30,
+          "says": "Same provision, still printed in the consolidation."
+        }
+      ]
     },
     {
       "id": "dfpr-2024",
@@ -2393,6 +2401,14 @@
           "type": "consolidates",
           "id": "doe-gte-proposals-2020-10"
         }
+      ],
+      "ended_provisions": [
+        {
+          "reference": "Para 4.2",
+          "ended": "2021-10-31",
+          "pdf_page": 2,
+          "says": "The Secretary could approve global tenders for Covid-19 items."
+        }
       ]
     },
     {
@@ -3384,7 +3400,7 @@
       "classification": "governing",
       "version": null,
       "issue_date": "2017-02-11",
-      "effective_date": null,
+      "effective_date": "2017-02-11",
       "currency_status": "unverified",
       "status": "not_located",
       "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
@@ -3455,7 +3471,8 @@
           "id": "doe-gfr-rule153-2020-02"
         }
       ],
-      "effective_basis": "not_checked"
+      "effective_basis": "stated_in_document",
+      "effective_evidence": "Rule 1 as printed in the consolidation (gfr-2017-consolidated-2026-01): they come into force at once. The date is the date of issue."
     },
     {
       "id": "dpiit-ppp-mii-2024-07",
@@ -3773,7 +3790,7 @@
       "classification": "governing",
       "version": null,
       "issue_date": "2018-11-09",
-      "effective_date": null,
+      "effective_date": "2018-11-09",
       "currency_status": "listed_no_later_amendment_found",
       "status": "staged",
       "rights_status": "pending_document_specific_review",
@@ -3792,7 +3809,8 @@
           "id": "mse-order-2012"
         }
       ],
-      "effective_basis": "not_checked"
+      "effective_basis": "stated_in_document",
+      "effective_evidence": "PDF p 2, clause (ii): in force on the date of publication in the Gazette, 09.11.2018"
     },
     {
       "id": "mse-order-amend-2021",
@@ -5409,7 +5427,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Read with the later consolidated instructions of 03.08.2021 (`doe-gte-consolidated-2021-08`). Para 4.3: spares bought from the original maker on nomination are outside the bar.",
+      "notes": "Read with the later consolidated instructions of 03.08.2021 (`doe-gte-consolidated-2021-08`). Para 4.3: spares bought from the original maker on nomination are outside the bar. The August text covers the same ground and calls itself revised, but does not say that it replaces this one. A person should confirm.",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
       "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
       "applicability": "all_central_ministries_including_mod",
@@ -5441,7 +5459,15 @@
           "id": "doe-gte-relax-2021-06"
         }
       ],
-      "effective_basis": "not_stated"
+      "effective_basis": "not_stated",
+      "ended_provisions": [
+        {
+          "reference": "Para 4.2",
+          "ended": "2021-10-31",
+          "pdf_page": 2,
+          "says": "The Secretary could approve global tenders for Covid-19 items."
+        }
+      ]
     },
     {
       "id": "doe-emergency-covid-2021-04",
@@ -5827,7 +5853,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "",
+      "notes": "Phased start, from 01.01.2012 for ministries (found by the independent check).",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
       "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
       "applicability": "all_central_ministries_including_mod",
@@ -5859,7 +5885,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "",
+      "notes": "Phased start, from 01.01.2012 for ministries (found by the independent check).",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
       "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
       "applicability": "all_central_ministries_including_mod",
@@ -6215,7 +6241,15 @@
           "id": "doe-gfr-amend-2024-07"
         }
       ],
-      "effective_basis": "not_stated"
+      "effective_basis": "not_stated",
+      "ended_provisions": [
+        {
+          "reference": "Note to Rule 133(3)",
+          "ended": "2025-03-31",
+          "pdf_page": 2,
+          "says": "Scientific departments could give repair works up to Rs 5 crore on nomination. A review was promised; no extension has been found."
+        }
+      ]
     },
     {
       "id": "doe-scientific-2024-07",

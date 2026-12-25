@@ -70,7 +70,9 @@ def registers(origin="digital", **admission):
     people = {"schema_version": 1, "reviewers": [{"name": "Priya Talbot", "role": "reviewer", "named_by": "Project Owner", "named_on": "2026-01-01"}]}
     rights = {"schema_version": 1, "documents": [{"document_id": "doc-a", "sha256": sha, "decision": "approved", "decided_by": "Priya Talbot",
               "decided_on": "2026-02-01", "acknowledgement": "Source: Example", "personal_details_decision": "publish as issued"}]}
-    return d, a, m, people, rights, {"schema_version": 1, "conflicts": []}, {"schema_version": 1, "citations": []}
+    return d, a, m, people, rights, {"schema_version": 1, "conflicts": []}, {"schema_version": 1, "citations": []}, {"schema_version": 1, "questions": []}, \
+        {"schema_version": 1, "checks": [{"document_id": "doc-a", "sha256": sha, "subject": s, "checked_by": "Priya Talbot", "checked_on": "2026-02-01",
+                                          "scope": "read in full"} for s in validate_register.CHECK_SUBJECTS]}
 
 
 def linked(d, kind="amended_by", **changes):
@@ -202,7 +204,10 @@ class RegisterRules(unittest.TestCase):
             return parts
         with self.assertRaisesRegex(RegisterError, "neither admitted with it nor marked"):
             validate(*admitted_with(), today=TODAY)
-        validate(*admitted_with(affected_paragraphs={"doc-b": "para 4"}), today=TODAY)
+        validate(*admitted_with(affected_paragraphs={"doc-b": ["para 4"]}), today=TODAY)
+        for bad in ("para 4", [" "], ["x"], [None]):
+            with self.assertRaisesRegex(RegisterError, "real paragraph references"):
+                validate(*admitted_with(affected_paragraphs={"doc-b": bad}), today=TODAY)
         self.refused("differ from the register", lambda d, *x: linked(d))
         # deleting the links from the register does not help: the reviewer's own list then disagrees
         self.refused("differ from the register", lambda d, a, m, *x: m["documents"][0]["amendment_check"].update(amendments_found=["doc-b"]))
@@ -210,8 +215,8 @@ class RegisterRules(unittest.TestCase):
     def test_conflicts_and_missing_orders_block_until_dealt_with(self):
         conflict = {"id": "c-1", "question": "Which order applies?", "refer_to": "Ministry", "status": "open",
                     "positions": [{"document_id": "doc-a", "pdf_page": 3, "says": "the 2020 order"}]}
-        add = lambda **k: lambda d, a, m, p, r, c, x: c["conflicts"].append({**conflict, **k})
-        cite = lambda **k: lambda d, a, m, p, r, c, x: x["citations"].append({"document_id": "doc-a", "cited": "OM 1", "pdf_pages": [2], "status": "missing", "reason": "not found", **k})
+        add = lambda **k: lambda d, a, m, p, r, c, x, *y: c["conflicts"].append({**conflict, **k})
+        cite = lambda **k: lambda d, a, m, p, r, c, x, *y: x["citations"].append({"document_id": "doc-a", "cited": "OM 1", "pdf_pages": [2], "status": "missing", "reason": "not found", **k})
         self.refused("open conflicts not acknowledged", add())
         self.refused("only a registered reviewer can resolve", add(status="resolved", resolved_by="Claude", resolution="x", resolved_on="2026-02-01"))
         self.refused("registered document, a page", add(positions=[{"document_id": "doc-a", "says": "x"}]))
@@ -221,6 +226,48 @@ class RegisterRules(unittest.TestCase):
         parts = registers(conflicts_acknowledged=["c-1"])
         add()(*parts)
         cite(status="obsolete", reason="replaced in 2024")(*parts)
+        validate(*parts, today=TODAY)
+
+    def test_unchecked_is_not_the_same_as_no_conflict(self):
+        for subject in validate_register.CHECK_SUBJECTS:
+            def without(*parts):
+                parts[-1]["checks"] = [c for c in parts[-1]["checks"] if c["subject"] != subject]
+            def by_tool(*parts):
+                next(c for c in parts[-1]["checks"] if c["subject"] == subject)["checked_by"] = "automated"
+            self.refused(f"{subject} not checked for this file", without)
+            self.refused(f"{subject} not checked for this file", by_tool)
+        self.refused("not a file held", lambda *parts: parts[-1]["checks"][0].update(sha256="b" * 64))
+        self.refused("must be a registered reviewer", lambda *parts: parts[-1]["checks"][0].update(checked_by="Claude"))
+        self.refused("say what was read", lambda *parts: parts[-1]["checks"][0].update(scope=""))
+
+    def test_proposer_cannot_check_or_resolve_conflicts(self):
+        def second(*parts):
+            parts[2]["documents"][0]["proposed_by"] = "Asha Verma"
+            parts[3]["reviewers"].append({"name": "Asha Verma", "role": "reviewer", "named_by": "Project Owner", "named_on": "2026-01-01"})
+        self.refused("conflicts not checked", lambda *parts: (second(*parts), parts[-1]["checks"][0].update(checked_by="asha verma")))
+        settled = {"id": "c-1", "question": "Which?", "refer_to": "Ministry", "status": "resolved", "resolution": "x", "resolved_on": "2026-02-01",
+                   "positions": [{"document_id": "doc-a", "pdf_page": 3, "says": "x"}]}
+        self.refused("proposer resolved a conflict", lambda *parts: (second(*parts), parts[5]["conflicts"].append({**settled, "resolved_by": "Asha Verma"})))
+        parts = registers()
+        second(*parts)
+        parts[5]["conflicts"].append({**settled, "resolved_by": "Priya Talbot"})
+        validate(*parts, today=TODAY)
+
+    def test_amendment_check_must_use_an_official_page(self):
+        source = lambda url: lambda d, a, m, *x: m["documents"][0]["amendment_check"].update(source=url)
+        self.refused("issuer's site", source("https://example.com/"))
+        self.refused("issuer's site", source("https://example.gov.in.evil.com/"))
+        parts = registers()
+        parts[0]["documents"][0]["listing_evidence_url"] = "https://www.list.gov.in/orders"
+        source("https://list.gov.in/orders")(*parts)
+        validate(*parts, today=TODAY)
+
+    def test_ended_provision_must_be_marked(self):
+        ended = lambda date: lambda d, *x: d["documents"][0].update(ended_provisions=[{"reference": "Para 4.2", "ended": date, "pdf_page": 2, "says": "x"}])
+        self.refused("Para 4.2 ended on", ended("2026-01-31"))
+        self.refused("has not ended yet", ended("2026-06-30"))
+        parts = registers(ended_provisions_marked=["Para 4.2"])
+        ended("2026-01-31")(*parts)
         validate(*parts, today=TODAY)
 
     def test_scans_and_mirrors_cannot_take_digital_grades(self):
@@ -236,7 +283,7 @@ class RegisterRules(unittest.TestCase):
         self.refused("never assessed", lambda d, a, *rest: a["candidates"][0].pop("page_origin"))
 
     def test_nothing_can_be_admitted_without_the_new_registers(self):
-        for n in range(3, 7):
+        for n in range(3, 9):
             with self.subTest(registers_given=n), self.assertRaises(RegisterError):
                 validate(*registers()[:n], today=TODAY)
 
@@ -449,6 +496,13 @@ class PowerSchedules(unittest.TestCase):
                          [(20, "table_note", True), (21, "page_without_ruled_table", True)])
         self.assertNotIn("ceiling", json.dumps(made))
 
+    def test_unchecked_schedules_are_refused(self):
+        army = next(iter(schedules.CHECKED))
+        schedules.refuse_unchecked(army, 20, 63)
+        for job in ((army, 110, 110), (army, 60, 64), ("f" * 64, 20, 63)):
+            with self.subTest(job), self.assertRaisesRegex(SystemExit, "REFUSED"):
+                schedules.refuse_unchecked(*job)
+
     def test_years_and_percentages_are_not_read_as_lakh(self):
         rows, _ = self.parse([["", "VCOAS", "5 years", "10%"]])
         self.assertEqual(rows[0]["units"], {"without_ifa": "years", "with_ifa": "percent"})
@@ -469,7 +523,7 @@ class Questions(unittest.TestCase):
         linked(parts[0], kind="companion")
         side = lambda i, page=1: {"document_id": i, "pdf_page": page, "says": "x"}
         parts[5]["conflicts"].append({"id": "rate", "question": "Which?", "refer_to": "MoD", "status": "open", "positions": [side("doc-a"), side("doc-b")]})
-        q = {"id": "q1", "question": "?", "draft_answer": "a", "must": ["b"], "sources": [side("doc-a")], "status": "draft", **change}
+        q = {"id": "q1", "question": "?", "draft_answer": "a", "must": ["b"], "sources": [side("doc-a", 2)], "status": "draft", **change}
         validate_register.validate_questions({"schema_version": 1, "questions": [q]}, {d["id"]: d for d in parts[0]["documents"]},
                                              parts[1]["candidates"], parts[5], validate_register.validate_reviewers(parts[3]))
 
@@ -477,10 +531,17 @@ class Questions(unittest.TestCase):
         self.check()
         self.check(sources=[{"document_id": "doc-a", "pdf_page": 1}, {"document_id": "doc-b", "pdf_page": 1}], conflicts=["rate"])
 
+    def test_unrelated_conflict_on_the_same_page_needs_a_reason(self):
+        one = [{"document_id": "doc-a", "pdf_page": 1}]
+        self.check(sources=one, unrelated_conflicts={"rate": "the answer uses para 2 only"})
+        with self.assertRaisesRegex(RegisterError, "open conflict 'rate' without naming it"):
+            self.check(sources=one, unrelated_conflicts={"rate": ""})
+
     def test_defects_are_refused(self):
         for reason, change in (("page 4 is not in", {"sources": [{"document_id": "doc-a", "pdf_page": 4}]}),
                                ("unregistered source", {"sources": [{"document_id": "nope", "pdf_page": 1}]}),
                                ("without naming it", {"sources": [{"document_id": "doc-a", "pdf_page": 1}, {"document_id": "doc-b", "pdf_page": 1}]}),
+                               ("cites a page of open conflict", {"sources": [{"document_id": "doc-a", "pdf_page": 1}]}),
                                ("unknown conflict", {"conflicts": ["other"]}),
                                ("not a registered reviewer", {"status": "agreed", "agreed_by": "Claude", "agreed_on": "2026-02-01"}),
                                ("required", {"must": []})):

@@ -162,6 +162,17 @@ def extract(path, first, last):
             "pages_without_ruled_table": empty, "rows": rows, "table_notes": notes}
 
 
+# Pages whose columns were checked row by row. Elsewhere the same layout means other things: in the Medical
+# schedules both columns can be "with IFA", and some Navy rows hold two values, so the output would be wrong.
+CHECKED = {"4a3dc86f0c06b66c462dde2e3a64c1367e5e5ee09ab2d352608e191508dfeaa6": (20, 63)}  # DFPDS 2026, Army schedules
+
+
+def refuse_unchecked(sha256, first, last):
+    pages = CHECKED.get(sha256)
+    if not pages or first < pages[0] or last > pages[1]:
+        raise SystemExit(f"REFUSED: this tool is checked only for {CHECKED}. Its columns are wrong on other schedules.")
+
+
 def summary(result):
     rows = result["rows"]
     canonical = json.dumps([[r["schedule"], r["sub_schedule"], r["authority"], r["without_ifa"], r["with_ifa"], r.get("merged_value")]
@@ -185,6 +196,7 @@ def main():
     parser.add_argument("--out", type=Path, required=True, help="full rows; use a staging path")
     parser.add_argument("--summary", type=Path, help="counts, digest and anomalies only; safe to commit")
     args = parser.parse_args()
+    refuse_unchecked(hashlib.sha256(args.pdf.read_bytes()).hexdigest(), args.first, args.last)
     result = extract(args.pdf, args.first, args.last)
     args.out.write_text(json.dumps(result, indent=1, ensure_ascii=False) + "\n")
     text = json.dumps(summary(result), indent=1) + "\n"

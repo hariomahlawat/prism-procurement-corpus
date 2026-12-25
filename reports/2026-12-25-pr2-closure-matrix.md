@@ -101,3 +101,19 @@ From the extended report: E3, E10, E11 and E12 are done, and the gates asked for
 | E3, E10, E11, E12, E17, E18 | See batch 2 | Done |
 | E9 | `registry/citations.json` started with 37 orders cited by DPM, DFPDS, DFPM and the works amendment. 26 are still missing and are listed as such | Partly done; GFR and Goods Manual citations are with lane B2 |
 | E5, E13 to E16 | In lanes B2 and B3 | Open |
+
+## Third check (D-1 to D-6) and conflicts P-1 to P-12, batch 5
+
+| Finding | Correction | Status |
+|---|---|---|
+| D-1 | New register `checks.json`: which file was compared, for what, by whom. An `automated` entry never satisfies admission. A registered reviewer other than the proposer must have checked conflicts and cited orders for that exact file. The validator now prints how many rules were **never checked**, instead of leaving "0" to mislead | Closed, for recheck |
+| D-2 | Affected paragraphs must be a list of real references. The amendment check must use the issuer's site or the recorded listing page | Closed, for recheck |
+| D-3 | Admission is refused if the proposer resolved a conflict that involves the document | Closed, for recheck |
+| D-4 | Raksha Mantri's approval on variations (DPM 1.7.1) added to the precedence record and the test question. Wording checked on PDF pp 26-27 | Closed, for recheck |
+| D-5 | DFPM para 5 (p 8) added to the precedence record | Closed, for recheck |
+| D-6 | A question citing any **page** of an open conflict must name it, or give a written reason why it is unrelated | Closed, for recheck |
+| Ended powers | New field `ended_provisions`, on the two global tender instructions, `doe-scientific-2024-05` and the GFR consolidation. Admission needs them marked | Closed, for recheck |
+| Start dates | Recorded for `mse-order-amend-2018`; phases noted for the two CPPP orders. The GFR date is being settled from the original | Partly done |
+| P-1 to P-12, DPM against wider rules, F-3, G-1, G-2, G-4 | Each side read again on its page before recording: 17 more conflicts, 26 in all. P-5 is wider than reported: Vol I para 6.20.5 also says 90 days | Recorded; **each needs a ruling** |
+| F-1, F-2 | Effects of the notes, and the Next Higher CFA rule, are in `general-rules-2026-12-25.json` | Closed as records |
+| F-5, F-6 | The extraction tool now refuses any file or page range other than the checked Army schedules (DFPDS PDF pp 20-63) | Closed, for recheck |

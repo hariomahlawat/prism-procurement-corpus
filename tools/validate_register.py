@@ -28,6 +28,8 @@ RIGHTS_OPEN = {"publisher_conditional_reuse_policy_located_document_review_pendi
 RIGHTS_ADMISSIBLE = {"conditional_reuse_confirmed", "publisher_permission_confirmed"}
 SOURCE_TYPES = {"issuer", "issuer_related", "issuer_landing", "government_mirror", "public_institution_mirror"}
 ENDED = {"superseded", "expired"}
+CHECK_SUBJECTS = ("conflicts", "citations")
+PARAGRAPH = re.compile(r"\d|\bwhole\b", re.I)  # "Rule 151", "para 4", "Appendix 7", or "whole document"
 # A register of people is the real control; this list only stops an obvious tool name being registered as a person.
 TOOL_NAMES = {"claude", "codex", "chatgpt", "gpt", "gemini", "copilot", "fable", "llama", "mistral", "grok", "ai", "llm", "bot", "chatbot",
               "agent", "assistant", "model", "automated", "automatic", "automation", "script", "ci", "github", "actions"}
@@ -190,6 +192,27 @@ def validate_citations(citations, by_id):
     return missing
 
 
+def validate_checks(checks, by_id, attempts, people):
+    """Which files were compared for conflicts and for cited orders. Returns {(document_id, sha256, subject): registered people who checked}."""
+    held = {(a["document_id"], a["sha256"]) for a in attempts if a["status"] == "staged"}
+    done, seen = {}, set()
+    for c in records_of(checks, "checks", "checks", {1}):
+        key = (c.get("document_id"), c.get("sha256"), c.get("subject"))
+        where = f"check {key[2]!r} of {key[0]!r}"
+        need(key[0] in by_id and key[:2] in held, f"{where}: not a file held for a registered document")
+        need(key[2] in CHECK_SUBJECTS, f"{where}: subject")
+        need(c.get("scope"), f"{where}: say what was read and compared")
+        full_date(c.get("checked_on"), where)
+        who = same_name(c.get("checked_by"))
+        need(who == "automated" or who in people, f"{where}: checked_by must be a registered reviewer or 'automated'")
+        need((key, who) not in seen, f"{where}: repeated")
+        seen.add((key, who))
+        done.setdefault(key, set())
+        if who != "automated":
+            done[key].add(who)
+    return done
+
+
 def validate_questions(questions, by_id, attempts, conflicts, people):
     """Test questions with cited answers. An answer counts as agreed only when a registered reviewer has agreed it."""
     pages = {a["document_id"]: a["pdf_pages"] for a in attempts if a["status"] == "staged"}
@@ -202,10 +225,12 @@ def validate_questions(questions, by_id, attempts, conflicts, people):
         need(q.get("question") and q.get("draft_answer") and q.get("must") and q.get("sources"), f"{where}: question, answer, 'must' points and sources required")
         need(all(p.get("document_id") in by_id for p in q["sources"]), f"{where}: unregistered source")
         cited += [(where, p) for p in q["sources"]]
-        used = {p["document_id"] for p in q["sources"]}
+        exact = {(p["document_id"], p.get("pdf_page")) for p in q["sources"]}
         for c in (conflicts or {}).get("conflicts", []):
-            both = len(used & {p["document_id"] for p in c["positions"]}) > 1
-            need(c["status"] != "open" or not both or c["id"] in q.get("conflicts", []), f"{where}: relies on both sides of open conflict {c['id']!r} without naming it")
+            one = bool(exact & {(p["document_id"], p["pdf_page"]) for p in c["positions"]})
+            unrelated = (q.get("unrelated_conflicts") or {}).get(c["id"])  # same page, different paragraph: the reason must be written down
+            need(c["status"] != "open" or not one or c["id"] in q.get("conflicts", []) or unrelated,
+                 f"{where}: cites a page of open conflict {c['id']!r} without naming it")
         need(set(q.get("conflicts", [])) <= {c["id"] for c in (conflicts or {}).get("conflicts", [])}, f"{where}: unknown conflict")
         need(q.get("status") in {"draft", "agreed"}, f"{where}: status")
         if q["status"] == "agreed":
@@ -252,6 +277,9 @@ def validate_discovery(discovery, today=None):
             need(d["currency_status"] not in ENDED or d["classification"] != "governing", f"{i}: {d['currency_status']} record classified as governing")
             if any(r.get("type") == "superseded_by" for r in d.get("relations", [])):
                 need(d["classification"] != "governing", f"{i}: superseded_by another document but classified as governing")
+            for e in d.get("ended_provisions", []):
+                need(e.get("reference") and e.get("says") and type(e.get("pdf_page")) is int, f"{i}: ended provision needs a reference, a page and what it said")
+                need(full_date(e.get("ended"), f"{i}.ended_provisions") < (today or datetime.date.today()), f"{i}: provision {e['reference']} has not ended yet")
             if d.get("valid_until") is not None:
                 need(full_date(d["valid_until"], i) >= (today or datetime.date.today()) or d["currency_status"] in ENDED,
                      f"{i}: validity ended {d['valid_until']} but the record is not marked expired or superseded")
@@ -283,7 +311,13 @@ def validate_assessment(assessment, by_id):
     return rows
 
 
-def validate_context(a, d, i, by_id, admitted_ids, people, conflicts, missing, today):
+def official_hosts(d):
+    """Where an amendment check may look: the issuer's own site, or a page already recorded for the document."""
+    urls = [c["url"] for c in d["candidates"] if c["source_type"].startswith("issuer")] + [d.get("listing_evidence_url")]
+    return {urlparse(u).hostname.removeprefix("www.") for u in urls if u}
+
+
+def validate_context(a, d, i, by_id, admitted_ids, people, conflicts, missing, today, checks):
     """A document can be sound on its own and still mislead: check what it depends on."""
     need(conflicts is not None and missing is not None, f"{i}: nothing can be admitted without the conflicts and citations registers")
     need(not d.get("restriction_marking") or d["rights_status"] == "publisher_permission_confirmed",
@@ -291,8 +325,14 @@ def validate_context(a, d, i, by_id, admitted_ids, people, conflicts, missing, t
     need(d["currency_status"] != "not_yet_in_force", f"{i}: not yet in force")
     known = set(a.get("conflicts_acknowledged") or [])
     need(conflicts.get(i, set()) <= known, f"{i}: open conflicts not acknowledged: {sorted(conflicts.get(i, set()) - known)}")
-    if d["classification"] not in {"governing", "operational"}:
+    need(checks is not None, f"{i}: nothing can be admitted without the checks register")
+    rule = d["classification"] in {"governing", "operational"}
+    for subject in CHECK_SUBJECTS if rule else CHECK_SUBJECTS[:1]:
+        need(checks.get((i, a["sha256"], subject), set()) - {same_name(a["proposed_by"])}, f"{i}: {subject} not checked for this file by a registered reviewer other than the proposer")
+    if not rule:
         return
+    for e in d.get("ended_provisions", []):
+        need(e["reference"] in (a.get("ended_provisions_marked") or []), f"{i}: {e['reference']} ended on {e['ended']} and is not marked")
     need(not missing.get(i), f"{i}: cites orders that are neither registered nor explained: {missing.get(i)}")
     start = full_date(a.get("effective_from"), f"{i}.effective_from")
     need(EARLIEST <= start <= today and (not d.get("effective_date") or a["effective_from"] == d["effective_date"]), f"{i}: effective_from is implausible or differs from the register")
@@ -300,14 +340,17 @@ def validate_context(a, d, i, by_id, admitted_ids, people, conflicts, missing, t
     need(isinstance(chain, dict) and same_name(chain.get("checked_by")) in people, f"{i}: amendment chain not checked by a registered reviewer")
     need(full_date(chain.get("checked_on"), f"{i}.amendment_check") <= today, f"{i}: amendment check in the future")
     https(chain.get("source"), f"{i}.amendment_check")
+    need(urlparse(chain["source"]).hostname.removeprefix("www.") in official_hosts(d), f"{i}: amendment check did not use the issuer's site or the listing page on record")
     linked = sorted(r["id"] for r in d.get("relations", []) if r["type"] == "amended_by")
     need(sorted(chain.get("amendments_found") or []) == linked, f"{i}: amendments found by the reviewer differ from the register ({linked})")
     marked = a.get("affected_paragraphs") or {}
     for other in linked:
-        need(other in admitted_ids or marked.get(other), f"{i}: amended by {other}, which is neither admitted with it nor marked against the affected paragraphs")
+        paragraphs = marked.get(other) or []
+        need(isinstance(paragraphs, list) and all(isinstance(x, str) and PARAGRAPH.search(x) for x in paragraphs), f"{i}: affected paragraphs for {other} must be a list of real paragraph references")
+        need(other in admitted_ids or paragraphs, f"{i}: amended by {other}, which is neither admitted with it nor marked against the affected paragraphs")
 
 
-def validate_admitted(admitted, by_id, attempts, people, rights, today, conflicts=None, missing=None):
+def validate_admitted(admitted, by_id, attempts, people, rights, today, conflicts=None, missing=None, checks=None, resolvers=None):
     seen, paths = set(), set()
     admitted_ids = {a.get("document_id") for a in records_of(admitted, "documents", "admitted", {1})}
     for a in records_of(admitted, "documents", "admitted", {1}):
@@ -351,13 +394,14 @@ def validate_admitted(admitted, by_id, attempts, people, rights, today, conflict
         need(rights.get((i, a["sha256"]), {}).get("decision") == "approved", f"{i}: no approved per-file rights review")
         need(same_name(rights[i, a["sha256"]]["decided_by"]) != same_name(a["proposed_by"]), f"{i}: the proposer approved the rights review")
         need(same_name((a.get("amendment_check") or {}).get("checked_by")) != same_name(a["proposed_by"]), f"{i}: the proposer checked the amendments")
-        validate_context(a, d, i, by_id, admitted_ids, people, conflicts, missing, today)
+        validate_context(a, d, i, by_id, admitted_ids, people, conflicts, missing, today, checks)
+        need(same_name(a["proposed_by"]) not in (resolvers or {}).get(i, set()), f"{i}: the proposer resolved a conflict that involves it")
         gates = a.get("gates")
         need(isinstance(gates, dict) and all(gates.get(g) == "pass" for g in GATES), f"{i}: gates")
     need(seen == {i for i, d in by_id.items() if d["status"] == "admitted"}, "Admission manifest and register disagree")
 
 
-def validate(discovery, assessment, admitted, reviewers=None, rights_review=None, conflicts=None, citations=None, questions=None, today=None):
+def validate(discovery, assessment, admitted, reviewers=None, rights_review=None, conflicts=None, citations=None, questions=None, checks=None, today=None):
     """Any register left out blocks admission; it never relaxes a check."""
     today = today or datetime.datetime.now(datetime.timezone.utc).date()
     by_id = validate_discovery(discovery, today)
@@ -366,9 +410,15 @@ def validate(discovery, assessment, admitted, reviewers=None, rights_review=None
     rights = validate_rights_review(rights_review or {"schema_version": 1, "documents": []}, by_id, people)
     open_conflicts = validate_conflicts(conflicts, by_id, people) if conflicts is not None else None
     missing = validate_citations(citations, by_id) if citations is not None else None
+    resolvers = {}
+    for c in (conflicts or {}).get("conflicts", []):
+        if c["status"] == "resolved":
+            for p in c["positions"]:
+                resolvers.setdefault(p["document_id"], set()).add(same_name(c["resolved_by"]))
     if questions is not None:
         validate_questions(questions, by_id, attempts, conflicts, people)
-    validate_admitted(admitted, by_id, attempts, people, rights, today, open_conflicts, missing)
+    validate_admitted(admitted, by_id, attempts, people, rights, today, open_conflicts, missing,
+                      validate_checks(checks, by_id, attempts, people) if checks is not None else None, resolvers)
 
 
 def load(name, root=ROOT):
@@ -382,7 +432,7 @@ def load(name, root=ROOT):
         raise RegisterError(f"{name}: unreadable manifest ({e})") from None
 
 
-REGISTERS = ("discovery", "assessment", "admitted", "reviewers", "rights_review", "conflicts", "citations", "questions")
+REGISTERS = ("discovery", "assessment", "admitted", "reviewers", "rights_review", "conflicts", "citations", "questions", "checks")
 
 
 def main():
@@ -392,11 +442,16 @@ def main():
     r = {n: load(n, root) for n in REGISTERS}
     validate(*r.values())
     documents = r["discovery"]["documents"]
+    held = {a["document_id"]: a["sha256"] for a in r["assessment"]["candidates"] if a["status"] == "staged"}
+    rules = [d["id"] for d in documents if d["classification"] in {"governing", "operational"}]
+    compared = {s: {c["document_id"] for c in r["checks"]["checks"] if c["subject"] == s and held.get(c["document_id"]) == c["sha256"]} for s in CHECK_SUBJECTS}
     print(f"PASS: {len(documents)} discoveries; {len(r['assessment']['candidates'])} candidate assessments; {len(r['admitted']['documents'])} admissions; "
           f"{len(r['reviewers']['reviewers'])} registered reviewers; {sum('hold' in d for d in documents)} on hold; "
           f"{sum(c['status'] == 'open' for c in r['conflicts']['conflicts'])} open conflicts; "
           f"{sum(c['status'] == 'missing' for c in r['citations']['citations'])} cited orders missing; "
           f"{sum(q['status'] == 'agreed' for q in r['questions']['questions'])} of {len(r['questions']['questions'])} test questions agreed")
+    print(f"NOT CHECKED: {sum(i not in compared['conflicts'] for i in rules)} of {len(rules)} rules in force never compared for conflicts; "
+          f"{sum(i not in compared['citations'] for i in rules)} never searched for cited orders. For these, no recorded conflict does not mean no conflict.")
 
 
 if __name__ == "__main__":

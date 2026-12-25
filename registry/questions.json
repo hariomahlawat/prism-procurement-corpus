@@ -26,6 +26,9 @@
     }
    ],
    "conflicts": [],
+   "unrelated_conflicts": {
+    "amc-period": "The answer uses para 3.8 on that page, not para 3.9 on maintenance contracts."
+   },
    "status": "draft"
   },
   {
@@ -146,9 +149,9 @@
   {
    "id": "manual-against-order",
    "question": "DPM 2025 and another government order differ, and the purchase is operationally urgent. What happens to the case?",
-   "draft_answer": "Refer the difference through DACIDS (FP). FA(DS) finalises the interpretation. If the need is urgent or delay would do harm, the case need not stop: the CFA decides, and a case that continues follows the DPM.",
+   "draft_answer": "Refer the difference through DACIDS (FP). FA(DS) finalises the interpretation. Because the DPM varies from another government order, approval of the Raksha Mantri may also be sought before a clarification is issued. If the need is urgent or delay would do harm, the case need not stop: the CFA decides, and a case that continues follows the DPM.",
    "must": [
-    "Must say who decides.",
+    "Must say who decides, and mention the Raksha Mantri.",
     "Must not suggest that the buyer may choose between the texts."
    ],
    "sources": [
@@ -178,6 +181,48 @@
     }
    ],
    "conflicts": [],
+   "status": "draft"
+  },
+  {
+   "id": "next-higher-cfa",
+   "question": "DFPM 2026 shows an authority 'as Next Higher CFA'. Can a fresh case above the Service HQ limit go there for sanction?",
+   "draft_answer": "No. The Next Higher CFA gives no fresh approval. Only regularisation of cases already concluded under DFPDS 2026 goes there.",
+   "must": [
+    "Must not send a fresh case to the Next Higher CFA."
+   ],
+   "sources": [
+    {
+     "document_id": "dfpm-2026",
+     "pdf_page": 9
+    }
+   ],
+   "conflicts": [],
+   "status": "draft"
+  },
+  {
+   "id": "integrity-pact",
+   "question": "From what value does an Army tender need an Integrity Pact?",
+   "draft_answer": "The sources disagree. DPM 2025 para 5.13.10 says above Rs 5 crore. Appendix E para 4 says above Rs 20 crore.",
+   "must": [
+    "Must show both.",
+    "Must warn that para 5.13.10 makes a bid without a required pact non-responsive."
+   ],
+   "sources": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 102
+    },
+    {
+     "document_id": "dpm-2025-vol2",
+     "pdf_page": 36
+    }
+   ],
+   "conflicts": [
+    "integrity-pact-threshold"
+   ],
+   "unrelated_conflicts": {
+    "deviation-from-standard-conditions": "The answer uses the last sentence of that paragraph, not the rule on deviations."
+   },
    "status": "draft"
   }
  ]

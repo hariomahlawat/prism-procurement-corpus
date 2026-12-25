@@ -1,0 +1,110 @@
+{
+ "schema_version": 1,
+ "note": "What was compared, for which file, and by whom. An entry by 'automated' is information only: admission needs a registered reviewer other than the proposer.",
+ "checks": [
+  {
+   "document_id": "dpm-2025-vol1",
+   "sha256": "a818cf6dbacb6dd2e204de1b0b238540758aab43f901eab4bd54c9aef29500f8",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Read as text by two separate automated reviews; the pages of each recorded conflict were viewed. Compared with the DPM, DFPDS, DFPM, GFR and main DoE orders."
+  },
+  {
+   "document_id": "dpm-2025-vol2",
+   "sha256": "7daf974395a5ddc45b4d24e493b712ee7e97032c60de74d5edb3c5578a9fbe90",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Read as text by two separate automated reviews; the pages of each recorded conflict were viewed. Compared with the DPM, DFPDS, DFPM, GFR and main DoE orders."
+  },
+  {
+   "document_id": "dfpds-2026",
+   "sha256": "4a3dc86f0c06b66c462dde2e3a64c1367e5e5ee09ab2d352608e191508dfeaa6",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Read as text by two separate automated reviews; the pages of each recorded conflict were viewed. Compared with the DPM, DFPDS, DFPM, GFR and main DoE orders."
+  },
+  {
+   "document_id": "dfpm-2026",
+   "sha256": "ca29811d5896b86b94811f0b4b9481d146d40214759e1ee75ada67a93bf931f9",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Read as text by two separate automated reviews; the pages of each recorded conflict were viewed. Compared with the DPM, DFPDS, DFPM, GFR and main DoE orders."
+  },
+  {
+   "document_id": "gfr-2017-consolidated-2026-01",
+   "sha256": "7f9fb511b47360ecd3c08280c885bdfe5113cb9b583b5b74a38ec419f1cccfb6",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Amounts, thresholds and footnotes only. Appendix 9 and the forms were not compared."
+  },
+  {
+   "document_id": "dfpr-2024",
+   "sha256": "7fcbe7283f66175422d79cf005e49e6007ad6ae156bbf217d66a36f3d47c0fad",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Amounts and Rules 11 and 21 only."
+  },
+  {
+   "document_id": "doe-goods-2024",
+   "sha256": "351b1f6f4cde096e5be83a9e331ca0fa25c0ceda91596c2b4db6a028aaef3b4c",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Amounts, annexures 2, 3 and 28 only; not read in full."
+  },
+  {
+   "document_id": "dpiit-ppp-mii-2024-07",
+   "sha256": "c9fac3b538306ce85c9ffa22acb8cb4e91a4fc12e1389c82c95435e1a60105c7",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Compared clause by clause with the order of 16.09.2020."
+  },
+  {
+   "document_id": "dpm-2025-vol1",
+   "sha256": "a818cf6dbacb6dd2e204de1b0b238540758aab43f901eab4bd54c9aef29500f8",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Whole text searched for file numbers and dates of orders."
+  },
+  {
+   "document_id": "dpm-2025-vol2",
+   "sha256": "7daf974395a5ddc45b4d24e493b712ee7e97032c60de74d5edb3c5578a9fbe90",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Whole text searched for file numbers and dates of orders."
+  },
+  {
+   "document_id": "dfpds-2026",
+   "sha256": "4a3dc86f0c06b66c462dde2e3a64c1367e5e5ee09ab2d352608e191508dfeaa6",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Whole text searched for file numbers and dates of orders."
+  },
+  {
+   "document_id": "dfpm-2026",
+   "sha256": "ca29811d5896b86b94811f0b4b9481d146d40214759e1ee75ada67a93bf931f9",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Whole text searched for file numbers and dates of orders."
+  },
+  {
+   "document_id": "defence-works-procedure-2020-amend-2026-06",
+   "sha256": "eea669793237e02dd6b04e91c82613a1099ec541ff1e1053241b7ffda00d8db0",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Whole text searched for file numbers and dates of orders."
+  }
+ ]
+}
