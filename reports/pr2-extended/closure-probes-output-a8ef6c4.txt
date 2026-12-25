@@ -1,0 +1,47 @@
+A. VALIDATOR
+baseline, everything valid (must be ACCEPTED): ACCEPTED
+  reviewer Gemini: refused: doe-goods-2024: reviewer 'Gemini' is not in registry/reviewers.json
+  reviewer unregistered person: refused: doe-goods-2024: reviewer 'C Person' is not in registry/reviewers.json
+  no proposer: refused: doe-goods-2024: proposed_by missing
+  self-review, other case: refused: doe-goods-2024: reviewer is the proposer
+  page count 999: refused: doe-goods-2024: page count 999 does not match the assessed file (392)
+  review date 2001: refused: doe-goods-2024: review date 2001-01-01 is before retrieval (2026-12-25) or in the future
+  review date 2099: refused: doe-goods-2024: review date 2099-01-01 is before retrieval (2026-12-25) or in the future
+  unrelated rights URL: refused: doe-goods-2024: rights evidence is not the page recorded for this document
+  rights unknown: refused: doe-goods-2024: unknown rights_status 'unknown'
+  on hold: refused: doe-goods-2024: on hold: x
+  no per-file rights approval: refused: doe-goods-2024: no approved per-file rights review
+  a gate missing: refused: doe-goods-2024: gates
+  tool registered as a person: refused: reviewers: 'Gemini Reviewer' looks like a tool, not a person
+  A+ for a scan: refused: doe-goods-2024: grade A+ is not available for a scanned file
+  scan with no verified text: refused: doe-goods-2024: scanned file needs text verified by a registered reviewer
+ Still open if ACCEPTED:
+  amended rulebook, its amendments not admitted: ACCEPTED
+  no effective date: ACCEPTED
+  effective date in 1800: ACCEPTED
+  effective date in 2031, still governing: ACCEPTED
+  month 13: ACCEPTED
+  relations deleted: ACCEPTED
+  two documents supersede each other: ACCEPTED
+  rights approved by the proposer: ACCEPTED
+  scan text verified by the proposer: ACCEPTED
+
+B. EXTRACTOR (invented pages; first page SCHEDULE - 9 in lakhs, second as shown)
+  ok   second page 'SCHEDULE – 9 (₹ in Lakhs)': INR_lakh []
+  ok   second page 'SCHEDULE – 9 (₹ in Crores)': INR_crore ['unit_changed_within_schedule']
+  ok   second page 'SCHEDULE – 9 (Contd.) (Rs in Crores)': INR_crore ['unit_changed_within_schedule']
+  ok   second page 'SCHEDULE – 9 (₹ Crores)': INR_lakh ['schedule_mentioned_but_not_as_heading']
+  ok   second page 'SCHEDULE – 9 (Rs. Crore)': INR_lakh ['schedule_mentioned_but_not_as_heading']
+  ok   second page 'SCHEDULE – 9 ₹ in Crores': INR_lakh ['schedule_mentioned_but_not_as_heading']
+  MISS second page 'All figures in crores': INR_lakh []
+  ok   second page 'SCHEDULE – 9 (in Rs crores)': INR_lakh ['schedule_mentioned_but_not_as_heading']
+  ok   second page 'SCHEDULE – 9 (in cr)': INR_lakh ['schedule_mentioned_but_not_as_heading']
+
+C. CROSS-CHECK ({} means no difference reported)
+  'not exceeding sixty lakh' -> 'exceeding sixty lakh': {'w0': [['not'], []]}
+  'goods other than spares' -> 'goods and spares': {'w0': [[], ['and']]}
+  'prohibited' -> 'permitted': {}
+  'Rule 147' -> 'Rule 140': {'0': [['147'], ['140']]}
+  'Brigadier 50 Colonel 25' -> 'Colonel 50 Brigadier 25': {}
+  'mandatory' -> 'optional': {}
+  'Rs 5.0 crore' -> 'Rs 50 crore': {'0': [['5.0'], ['50']]}
