@@ -2,6 +2,10 @@
 
 Read with the [recheck](2026-12-25-recheck-f0a307a.md). Pages are PDF pages. "Vol I" and "Vol II" are DPM 2025. **M** is Medium and **L** is Low. Items marked F are in the main report.
 
+**Corrected at 08:40 UTC:** note 17 and the conflict `closed-system-spares-vs-notified-items`. The first version told readers to leave the Rs 5 lakh question open. The order settles it.
+
+**Then checked by me on the pages:** most of the Medium items below. No other error was found.
+
 ## Notes (42)
 
 | No. | Record | | Correction |
@@ -22,7 +26,7 @@ Read with the [recheck](2026-12-25-recheck-f0a307a.md). Pages are PDF pages. "Vo
 | 14 | `meity-oss-policy` | M | Open source is the preferred option (pp 3, 5). Date basis: `not_stated` |
 | 15 | `doe-gem-payment-2020-12` | M | For delivery in March or later, blocking funds in the current year is optional (p 2) |
 | 16 | `dpiit-mii-notified-items` | M | Add the exemptions in paras 4 and 4A of the 2024 order |
-| 17 | `ddp-mii-notification-2020-08` | M | Para 3.2 (p 2) says "irrespective of purchase value". Para 4 of the 2024 order exempts purchases below Rs 5 lakh. State both and leave it open |
+| 17 | `ddp-mii-notification-2020-08` | M | Purchases below Rs 5 lakh are exempt. Para 3.2 (p 2) says "irrespective of purchase value", but para 4 of the 2024 order (p 5) applies "notwithstanding anything contained in paragraph 3" |
 | 18 | `meity-mii-mobile-2021-03` | M | Add the exemptions. Class-I means at least 50 per cent (p 2) |
 | 19 | `mse-order-2012` | M | Price matching applies only when L1 is not a micro or small firm, and only for a share of the order (p 4) |
 | 20 | `mse-faq-2022` | M | Say that the FAQ of 25.03.2022 changed answers 8 and 29 |
@@ -74,7 +78,7 @@ Read with the [recheck](2026-12-25-recheck-f0a307a.md). Pages are PDF pages. "Vo
 | `security-guard-performance-security` | M | "May be asked". Add the order on multi-year contracts |
 | `bid-security-exempt-firms-gem` | M | Exemption is for the same item or range. None is taken up to Rs 5 lakh |
 | `startup-relaxation-optional` | M | DPM 2.1.10(c)(iii) opens with "shall be provided" (Vol I p 40), then says "may" |
-| `closed-system-spares-vs-notified-items` | M | Add the Rs 5 lakh exemption in the 2024 order beside "at any value". Treat steel separately (p 35) |
+| `closed-system-spares-vs-notified-items` | M | Replace "at any value": purchases below Rs 5 lakh are exempt, because para 4 of the 2024 order (p 5) overrides para 3. Treat steel separately (p 35) |
 | `technical-textiles-certificate-threshold` | M | The order names neither tentage nor protective clothing. Add para 19 of the 2024 order |
 | `steel-foreign-certification-approval` | M | Para 19 may settle it if the Cabinet approved the steel policy. Not confirmed |
 | `emergency-small-purchase-item-on-gem` | M | Add the separate emergency route (Vol I p 47) |
