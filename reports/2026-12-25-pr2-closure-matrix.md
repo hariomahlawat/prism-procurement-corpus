@@ -222,3 +222,18 @@ Answers the recheck at `f0a307a`. Each correction was compared with its page by 
 | S-1, high | The dataset is the private master store. The release tool refuses it as a destination, with a test | Closed by the independent check |
 | (own) | 152 files stored privately and read back. `storage.json` records each publisher's policy | Closed by the independent check |
 | (own) | The working page reader mixed up scans when agents ran in parallel, and opened a mirror copy of three orders. Fixed. Scanned pages were read again, and three new page numbers for the 2024 Make in India order were put right before publication | New, for check |
+
+## Second recheck, batch 13
+
+Answers the 18 points found at `e3592dd`. The assessor compared each one with its page. All 18 were right. No person has checked them.
+
+| Finding | Correction | Status |
+|---|---|---|
+| G-1, G-2 | The Works and Consultancy notes name the reprinted debarment guidelines, which still have the old text | Closed, for recheck |
+| G-3, G-4 | Land border: control by other means, and citizens of such a country. OSH Code: security, cleaning and similar services are not core activities | Closed, for recheck |
+| G-5 | The bid security passage no longer decides the open point | Closed, for recheck |
+| G-6 | The steel amendment of 07.08.2026 is recorded as not found, after a web search and a look at the Ministry's policy page | Closed as a record; order not found |
+| G-7, G-8, G-10, G-11 | Three conflicts corrected: heads of research bodies, the DPSU rule on its own, the link to `integrity-pact-threshold`, and the words on a declared crisis | Closed, for recheck |
+| G-9 | S.O. 2332(E) was found on the BIS website and is held as `qco-protective-textiles-2023-05`. It sets the start at 07.10.2023, so the count of 180 days was wrong and is removed | Closed, for recheck |
+| G-12 to G-17 | Six passages corrected | Closed, for recheck |
+| G-18 | Five citation rows now give page 1 | Closed, for recheck |

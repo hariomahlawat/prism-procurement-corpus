@@ -2297,7 +2297,7 @@
    "cited": "P-45021/2/2017-B.E.-II of 2017-06-15",
    "subject": "First Make in India order",
    "pdf_pages": [
-    2
+    1
    ],
    "status": "obsolete",
    "reason": "Replaced; the current text is dpiit-ppp-mii-2024-07. A copy of this first issue is in doe-mii-debarment-2017-07, PDF pp 2-7"
@@ -2307,7 +2307,7 @@
    "cited": "P-45021/2/2017-PP (BE-II) of 2018-05-28",
    "subject": "PPP-MII Order 2017 - Revision dated 28.05.2018",
    "pdf_pages": [
-    2
+    1
    ],
    "status": "registered",
    "registered_id": "dpiit-ppp-mii-2018-05"
@@ -2317,7 +2317,7 @@
    "cited": "P-45021/2/2017-PP (BE-II) of 2019-05-29",
    "subject": "PPP-MII Order 2017 - Revision dated 29.05.2019",
    "pdf_pages": [
-    2
+    1
    ],
    "status": "registered",
    "registered_id": "dpiit-ppp-mii-2019-05"
@@ -2327,7 +2327,7 @@
    "cited": "P-45021/2/2017-PP (BE-II) of 2020-06-04",
    "subject": "PPP-MII Order 2017 - Revision dated 04.06.2020",
    "pdf_pages": [
-    2
+    1
    ],
    "status": "registered",
    "registered_id": "dpiit-ppp-mii-2020-06"
@@ -2337,7 +2337,7 @@
    "cited": "P-45021/2/2017-PP (BE-II) of 2020-09-16",
    "subject": "PPP-MII Order 2017 - Revision dated 16.09.2020",
    "pdf_pages": [
-    2
+    1
    ],
    "status": "registered",
    "registered_id": "dpiit-ppp-mii-2020-09"
@@ -2756,6 +2756,16 @@
    ],
    "status": "missing",
    "reason": "Para 6 of its appendix defines the special conditions for the Rs 75,000 limit. No public copy was looked for beyond the DESW lists"
+  },
+  {
+   "document_id": "steel-dmisp-amend-2026-10",
+   "cited": "DMI&SP Policy amendment of 2026-08-07",
+   "subject": "Steel preference policy, Appendix A",
+   "pdf_pages": [
+    2
+   ],
+   "status": "missing",
+   "reason": "Reported as G.S.R. 720(E). Looked for on 2026-12-25 by web search and on the Ministry of Steel policy page, which lists only the policy and the October amendment. Reports say it moved most other steel articles to the melt-and-pour condition"
   }
  ],
  "note": "Orders that the core documents cite, found by searching their whole text for dated orders. Two things are not captured: orders cited without a date, and citations whose date is misread in a scan. Where several registered orders share a date and the text does not settle which is meant, the citation is left out.",

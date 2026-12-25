@@ -1115,6 +1115,22 @@
    "scope": "Text layer or unverified OCR searched for dated orders. Dates that match no registered order were read in context, and the ones that matter are in citations.json. Undated citations, and dates misread in a scan, are not caught."
   },
   {
+   "document_id": "qco-protective-textiles-2023-05",
+   "sha256": "acd4978e354623b16ac6d4c8c3d50629ae5be5528166dd617092f8bd04add14f",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "English text read in full. The only order it cites, S.O. 1707(E), is registered."
+  },
+  {
+   "document_id": "qco-protective-textiles-2023-05",
+   "sha256": "acd4978e354623b16ac6d4c8c3d50629ae5be5528166dd617092f8bd04add14f",
+   "subject": "conflicts",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "English text read in full and compared with the main order and the amendment of 2024."
+  },
+  {
    "document_id": "qco-protective-textiles-2024-09",
    "sha256": "05f7d4f557eeceb70541f8877bd31f9bb3cdb7204daa3e64847488d6bef9f92d",
    "subject": "citations",

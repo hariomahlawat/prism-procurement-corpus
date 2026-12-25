@@ -3866,7 +3866,7 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "open conflict: bis-mark-preferred-or-compulsory",
-     "amendments not yet admitted or marked: qco-protective-textiles-2024-09",
+     "amendments not yet admitted or marked: qco-protective-textiles-2023-05, qco-protective-textiles-2024-09",
      "no independent human review"
     ]
    }
@@ -3922,6 +3922,7 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "start date to be confirmed by a person",
+     "cites an order not held or explained: DMI&SP Policy amendment of 2026-08-07",
      "no independent human review"
     ]
    }
@@ -6117,6 +6118,7 @@
      "on hold: Copy on another public body's website, not the issuer's own file. The DoE circulars list read on 25.12.2026 does not show it.",
      "currency unverified",
      "start date to be confirmed by a person",
+     "open conflict: gte-approving-authority",
      "open conflict: research-equipment-outside-gem",
      "cites an order not held or explained: 13/4/2017-PPD(Pt.) of 2018-05-04",
      "no independent human review"
@@ -7078,6 +7080,33 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "open conflict: bis-mark-preferred-or-compulsory",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "qco-protective-textiles-2023-05",
+   "priority": 2,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "reference",
+   "sha256": "acd4978e354623b16ac6d4c8c3d50629ae5be5528166dd617092f8bd04add14f",
+   "pages": 2,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
      "no independent human review"
     ]
    }

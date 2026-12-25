@@ -3,8 +3,8 @@
  "date": "2026-12-25",
  "storage": "Private master: the Hugging Face dataset hariomahlawat/prism-procurement-corpus, folder staging/originals, for files whose publishers allow copying (see storage.json). Every file is also in the bundles handed to the project owner privately. Files that storage.json keeps out are in the bundles only.",
  "rule": "Bundles are for keeping, not for publication. The mod-use-only bundle may be used but never redistributed. Files in the rights-pending bundles still have undecided reuse rights.",
- "files": 279,
- "total_bytes": 664845633,
+ "files": 280,
+ "total_bytes": 666507664,
  "bundles": [
   {
    "bundle": "prism-mod-use-only-1.zip",
@@ -100,6 +100,11 @@
    "bundle": "prism-rights-pending-18.zip",
    "bytes": 1397915,
    "sha256": "98f7062d371f3424ea116eaa0c41d2f8f18131a5024574b7ef89c9a2df93bf30"
+  },
+  {
+   "bundle": "prism-rights-pending-19.zip",
+   "bytes": 1662227,
+   "sha256": "d06bdeba4b78264162ab56dcd2af36efe14551bebd7ff3b5512a250dcf0a925f"
   }
  ],
  "entries": [
@@ -2531,6 +2536,15 @@
    "pages": 4,
    "file": "qco-protective-textiles-2022--468fec962a71.pdf",
    "bundle": "prism-rights-pending-15.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "qco-protective-textiles-2023-05",
+   "sha256": "acd4978e354623b16ac6d4c8c3d50629ae5be5528166dd617092f8bd04add14f",
+   "bytes": 1662031,
+   "pages": 2,
+   "file": "qco-protective-textiles-2023-05--acd4978e3546.pdf",
+   "bundle": "prism-rights-pending-19.zip",
    "rights_status": "pending_document_specific_review"
   },
   {

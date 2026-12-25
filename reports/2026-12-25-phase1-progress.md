@@ -4,7 +4,7 @@ For independent review. Updated the same day after [independent assurance](https
 
 ## Result
 
-- The register has grown from 35 to **313 documents**. A PDF is held and checked by machine for **273** of them.
+- The register has grown from 35 to **314 documents**. A PDF is held and checked by machine for **274** of them.
 - **19 documents are proposed for human review**, and 6 more wait until a named point is settled. Another 8 large ones need a fuller review. See the [dossier](../registry/dossier.md). None is ready to admit: each still needs verified text, a rights decision and a registered human reviewer.
 - **Nothing is admitted.**
 - **[Coverage by buying question](../registry/readiness.md)** lists 32 topics with their main rules, recorded conflicts and gaps.
@@ -33,14 +33,14 @@ All figures are actual, produced by `python3 tools/summarise.py` from the regist
 
 | Measure | Count |
 |---|---:|
-| Documents registered | 313 (35 before) |
+| Documents registered | 314 (35 before) |
 | Documents with a PDF held | 273 |
 | Documents without a PDF | 41 |
 | Candidate addresses registered, all tried | 327 |
-| Download attempts, including retries | 354 |
+| Download attempts, including retries | 355 |
 | Successful / failed attempts | 303 / 49 |
 | Addresses that never worked | 41 |
-| Different files held | 279 (12,635 pages) |
+| Different files held | 280 (12,637 pages) |
 | Files found identical at more than one address | 9 |
 | Proposed for review | 27 (19 page-checked, 8 large) |
 | On hold | 25 |
@@ -68,7 +68,7 @@ There is no estimate of how many relevant documents exist in total. MoD's lists 
 | Check | Result |
 |---|---|
 | `python3 -m unittest discover -s tests` | `Ran 76 tests ... OK` |
-| `python3 tools/validate_register.py` | `PASS: 313 discoveries; 354 candidate assessments; 0 admissions; 0 registered reviewers; 25 on hold; 86 open conflicts` |
+| `python3 tools/validate_register.py` | `PASS: 314 discoveries; 355 candidate assessments; 0 admissions; 0 registered reviewers; 25 on hold; 86 open conflicts` |
 | Earlier assessment rows unchanged | Yes, checked against `main` (13 rows) and the last pushed commit (352 rows, 2 added) |
 | Original files downloaded again | Every file that could be fetched has the same SHA-256 as before |
 
@@ -114,7 +114,7 @@ DFPR is low mainly because 12 pages are printed sideways and boxed page numbers 
 
 ## Next steps
 
-1. **Project owner:** keep all 19 private bundles (18 "rights-pending" and one "mod-use-only"). 152 of the 279 files are now also in the private master dataset. The other 127 exist only in the bundles, because their publishers' terms are missing, unclear or ask for permission.
+1. **Project owner:** keep all 20 private bundles (19 "rights-pending" and one "mod-use-only"). 152 of the 280 files are now also in the private master dataset. The other 128 exist only in the bundles, because their publishers' terms are missing, unclear or ask for permission.
 2. **Project owner or a colleague in India:** download the CGDA and GeM documents in a browser. The [gap register](../registry/gaps.md) lists them.
 3. **Project owner:** name a human reviewer, and decide on reuse and on officials' personal details. The reviewer then starts with part A of the dossier.
 4. Finish page-by-page review of the GFR, Goods Manual and DFPR tables.

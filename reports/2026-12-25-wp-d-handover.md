@@ -6,12 +6,12 @@
 
 | | Documents |
 |---|---:|
-| Registered | 313 |
+| Registered | 314 |
 | With a file held privately | 273 |
 | Details only, no file | 40 |
 | Admitted | 0 |
 
-The files (279, because some documents have several copies) were handed to the owner in private bundles. 152 of them are also in the private master dataset on Hugging Face, checked byte for byte. **The other 127 exist only in the bundles**, because their publishers' terms do not clearly allow a stored copy. Check them as [`OFFLINE.md`](../OFFLINE.md) section 2 shows.
+The files (280, because some documents have several copies) were handed to the owner in private bundles. 152 of them are also in the private master dataset on Hugging Face, checked byte for byte. **The other 128 exist only in the bundles**, because their publishers' terms do not clearly allow a stored copy. Check them as [`OFFLINE.md`](../OFFLINE.md) section 2 shows.
 
 ## Release levels
 

@@ -31,9 +31,10 @@ Ask: Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras
 - **General Financial Rules 2017, updated through 31 January 2026** (`gfr-2017-consolidated-2026-01`), PDF p 38: Rule 161(iv)(b): Prior approval of the authority specified by the Department of Expenditure.
 - **Global tenders below Rs 200 crore: Secretary (Coordination) named as approving authority** (`doe-gte-authority-2020-05`), PDF p 1: Para 2: That authority is the Secretary (Coordination), Cabinet Secretariat.
 - **Global tender proposals only through the GTE portal (with user manual)** (`cabsec-gte-portal-2022-05`), PDF p 3: Para 4; steps on pp 6-8: Proposals go only through the online portal. After the ministry's Secretary approves, DoE and DPIIT comment and the Secretary (Coordination) in the Cabinet Secretariat decides.
-- **Manual for Procurement of Goods, Second Edition 2024** (`doe-goods-2024`), PDF p 105: Para 4.3.2, sub-para 4: The limit does not apply to nomination purchases of spares and maintenance from the original maker. For research equipment, and for IT items until further orders, the ministry's own Secretary approves.
+- **Manual for Procurement of Goods, Second Edition 2024** (`doe-goods-2024`), PDF p 105: Para 4.3.2, sub-para 4: The limit does not apply to nomination purchases of spares and maintenance from the original maker. For specialised research equipment for the use of educational and research institutes, and for IT items until further orders, the ministry's own Secretary approves.
+- **Special provisions for Scientific Ministries/Departments: research equipment** (`doe-scientific-2025-06`), PDF p 3: Para 3(iii): For scientific equipment and consumables for research only, the Vice-Chancellor or director of a body named in para 2 may approve a global tender up to Rs 200 crore, if satisfied that it is justified.
 
-Why it matters: A buyer who stops at an MoD approval may issue a global tender without the approval that the GFR requires. The question does not arise for the exceptions, such as purchases by nomination from the original maker. For research equipment and IT items the Secretary of the ministry may approve.
+Why it matters: A buyer who stops at an MoD approval may issue a global tender without the approval that the GFR requires. The question does not arise for the exceptions, such as purchases by nomination from the original maker. For IT items, and for research equipment for the use of educational and research institutes, the Secretary of the ministry may approve. Since June 2025 the heads of the bodies named in that order may approve research equipment themselves; ordinary units are not among them.
 
 Ask: Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27). Once the point is referred, an urgent purchase may go on if the CFA so decides, following the DPM (p 27)
 
@@ -824,15 +825,15 @@ Why it matters: A small consultancy evaluated by one officer fits the Finance Mi
 
 Ask: Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27). Once the point is referred, an urgent purchase may go on if the CFA so decides, following the DPM (p 27)
 
-### Where the tender itself needs an integrity pact, which sub-contractors must sign it?
+### Which sub-contractors must sign an integrity pact?
 
 `integrity-pact-subcontractors`, open
 
-- **CVC Circular No. 04/06/23 - Adoption and implementation of Integrity Pact, revised Standard Operating Procedure** (`cvc-ip-sop-2023-06`), PDF p 7: CVC SOP para 4.6: Where there are sub-contractors, all of them must sign.
-- **Manual for Procurement of Consultancy Services, Second Edition 2025** (`doe-consultancy-2025`), PDF p 69: Consultancy manual para 3.4: Same: sub-contractors must also sign.
-- **Defence Procurement Manual 2025, Volume I** (`dpm-2025-vol1`), PDF p 102: DPM 2025 para 5.13.12: The only sub-vendor clause found: a DPSU given a nomination contract signs with each sub-vendor whose sub-contract exceeds Rs 5 crore.
+- **CVC Circular No. 04/06/23 - Adoption and implementation of Integrity Pact, revised Standard Operating Procedure** (`cvc-ip-sop-2023-06`), PDF p 7: CVC SOP para 4.6, where the tender needs a pact: if there are sub-contractors, all of them must sign.
+- **Manual for Procurement of Consultancy Services, Second Edition 2025** (`doe-consultancy-2025`), PDF p 69: Consultancy manual para 3.4, where the tender needs a pact: same, sub-contractors must also sign.
+- **Defence Procurement Manual 2025, Volume I** (`dpm-2025-vol1`), PDF p 102: DPM 2025 para 5.13.12, the only sub-vendor clause found: a DPSU buying on a single vendor or nomination basis is itself exempt from the pact, but must still sign one with each sub-vendor whose sub-contract is estimated above Rs 5 crore.
 
-Why it matters: The question arises only where the tender needs a pact. In the DPM that is above Rs 5 crore (Vol I p 102, para 5.13.10). There, sub-contractors below Rs 5 crore, or of private bidders, may be left without a pact.
+Why it matters: In the DPM, sub-contractors of private bidders, and those of Rs 5 crore or less, may be left without a pact that the other two texts require. The DPSU rule stands on its own: it applies although the DPSU gives no pact for the tender. From what value a tender needs a pact is itself disputed: see the conflict integrity-pact-threshold (Rs 5 crore or Rs 20 crore).
 
 Ask: Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27). Once the point is referred, an urgent purchase may go on if the CFA so decides, following the DPM (p 27)
 
@@ -1024,16 +1025,16 @@ Why it matters: Approval inside the Ministry of Defence would not meet the steel
 
 Ask: Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27). Once the point is referred, an urgent purchase may go on if the CFA so decides, following the DPM (p 27)
 
-### In a crisis, who may allow a small purchase outside GeM of an item that is on GeM?
+### In a declared crisis or disaster, who may allow a small purchase outside GeM of an item that is on GeM?
 
 `emergency-small-purchase-item-on-gem`, open
 
-- **Manual for Procurement of Goods, Second Edition 2024** (`doe-goods-2024`), PDF p 210: Para 8.1.2, sub-para 14: In urgent, emergent and disaster situations, below Rs 50,000, local purchase is allowed if GeM delivery does not suit. Sanction of the Secretary may be taken before or after.
+- **Manual for Procurement of Goods, Second Edition 2024** (`doe-goods-2024`), PDF p 210: Para 8.1.2 (starts on p 209), sub-para 14, for crises such as a disaster or pandemic, which the competent authority may declare by order: in urgent, emergent and disaster situations, below Rs 50,000, local purchase is allowed if GeM delivery does not suit. Sanction of the Secretary may be taken before or after.
 - **Defence Procurement Manual 2025, Volume I** (`dpm-2025-vol1`), PDF p 85: Para 5.2.1(g): Approval of the standing committee on GeM and of the Defence Secretary. No small-value or after-the-event exception.
 - **Defence Procurement Manual 2025, Volume I** (`dpm-2025-vol1`), PDF p 47: Para 2.8: When the Government notifies war preparation, hostilities, special operations or disasters, specified authorities may use emergency powers. The procedure needs the Raksha Mantri's approval and MoD's standing procedure may be referred to. GeM is not mentioned.
 - **Manual for Procurement of Goods, Second Edition 2024** (`doe-goods-2024`), PDF p 139: Para 4.17.2, sub-para 6(a), note 2: If the item is on GeM, purchase under Rule 154 is not permitted.
 
-Why it matters: Under the Goods Manual a formation may buy first in an urgent, emergent or disaster situation and take sanction later. The DPM paragraph on GeM needs two approvals and gives no such exception. The DPM also has a separate emergency route, but that paragraph does not say whether it frees the buyer from GeM.
+Why it matters: The Goods Manual relaxation belongs to its rules for crises such as disasters, not to every urgent case. There a formation may buy first and take sanction later. The DPM paragraph on GeM needs two approvals and gives no such exception. The DPM also has a separate emergency route, but that paragraph does not say whether it frees the buyer from GeM.
 
 Ask: Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27). Once the point is referred, an urgent purchase may go on if the CFA so decides, following the DPM (p 27)
 

@@ -14280,6 +14280,42 @@
       ],
       "status": "staged",
       "staged_name": "mod-echs-2019-07-1.pdf"
+    },
+    {
+      "document_id": "qco-protective-textiles-2023-05",
+      "candidate_url": "https://www.bis.gov.in/wp-content/uploads/2023/10/Protective-Textiles-Quality-ControlAmendment-Order-2023.pdf",
+      "source_type": "issuer",
+      "retrieved_at_utc": "2026-12-25T09:29:20.488012+00:00",
+      "review_status": "machine_triage_only",
+      "attempts": 1,
+      "final_url": "https://www.bis.gov.in/wp-content/uploads/2023/10/Protective-Textiles-Quality-ControlAmendment-Order-2023.pdf",
+      "http_status": 200,
+      "declared_type": "application/pdf",
+      "declared_length": "1662031",
+      "last_modified": "Mon, 29 Jun 2026 11:39:38 GMT",
+      "sha256": "acd4978e354623b16ac6d4c8c3d50629ae5be5528166dd617092f8bd04add14f",
+      "bytes": 1662031,
+      "pdf_pages": 2,
+      "extracted_pages": 2,
+      "pages_with_80_or_more_alnum": 2,
+      "pages_below_80_alnum": [],
+      "text_characters": 4837,
+      "replacement_characters": 0,
+      "private_use_characters": 0,
+      "glyph_defect_pages": {},
+      "page_origin": "digital",
+      "scanned_page_count": 0,
+      "scanned_pages": [],
+      "duplicate_text_pages": [],
+      "has_eof_marker": true,
+      "pdf_metadata": {
+        "producer": "iTextSharp™ 5.5.13.1 ©2000-2019 iText Group NV (AGPL-version)",
+        "creationdate": "Fri May 26 16:30:28 2023 UTC",
+        "moddate": "Fri May 26 16:35:09 2023 UTC"
+      },
+      "machine_flags": [],
+      "status": "staged",
+      "staged_name": "qco-protective-textiles-2023-05-1.pdf"
     }
   ]
 }
