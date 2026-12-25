@@ -487,7 +487,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Covers DoE orders up to April 2025; check those issued later. The GFR prevails over this Manual. The foreword is dated 20.06.2025.",
+      "notes": "Covers DoE orders up to April 2025; check those issued later. The GFR prevails over this Manual. The foreword is dated 20.06.2025. Changed since it was issued: para 3.8.1 on debarment (PDF p 75) by the order of 08.05.2026, and para 8.5.7 on abnormally low bids (PDF p 154) by the order of 09.11.2026. Read those paras with the orders.",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
@@ -722,7 +722,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "2/6/2026-PPD(i). s grounds for debarment under Rule 151: conviction under the labour codes, and failure to pay wages or social security dues that the buyer then had to pay. A buyer may debar for up to two years on that second ground; repeated cases can lead to debarment by all buyers for up to three years, on a DoE decision. The firm must first be heard. Report cases to GeM. The matching paras of the four DoE manuals change too.",
+      "notes": "Reference 2/6/2026-PPD(i). Adds grounds for debarment under Rule 151 of the GFR (pp 1-3): conviction under any of the four labour codes, and failure to pay wages or social security dues that the buyer then had to pay. A buyer may debar for up to two years on that second ground; repeated cases can lead to debarment by all buyers for up to three years, on a DoE decision. The firm must first be heard. Report cases to GeM (p 3). The matching paras of the four DoE manuals change too: Goods 3.7.1, Consultancy 3.8.1, Non-Consultancy 3.8.1 and Works 8.7.1 (p 3).",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
@@ -855,7 +855,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Bidders from countries sharing a land border with India may bid only if registered with the DPIIT committee; this has applied since 23.07.2020. From tenders issued after 01.04.2023 it also covers bidders, Indian ones included, with a specified technology transfer from such a country. Defence is a Category-I sensitive sector (Schedule I), so any technology counts. Put the clause in the tender and take the undertaking (Annexure III). Exempt: spares, consumables and AMC/CMC from the original maker or its authorised agent (Annexure II). No later order appears in the DoE listing reviewed on 2026-12-25.",
+      "notes": "Bidders from countries sharing a land border with India may bid only if registered with the DPIIT committee; this has applied since 23.07.2020 (p 1). From tenders issued after 01.04.2023 it also covers bidders, Indian ones included, with a specified technology transfer from such a country. Only transfers made on or after 23.07.2020 count (p 2, para 11). Defence is a Category-I sensitive sector (Schedule I, p 6), so any technology counts. The rule looks behind the bidder: it also covers subsidiaries, firms controlled from such a country, firms whose beneficial owner is there, their agents, and any joint venture with such a member (pp 2-3). Beneficial owner means more than 25 per cent of a company, or more than 15 per cent of a partnership (p 3). A firm that supplies finished goods from such a country is treated as an agent. A firm that only buys raw material or components there and makes other goods from them is not (p 3). Put the clause in the tender and take the undertaking (Annexure III, p 12). Exempt under Annexure II (p 11): (A) projects with international funding approved by the Department of Economic Affairs, which normally follow their own procurement guidelines; (B) purchases by Indian missions and government offices abroad; (C) bidders from countries to which India has given lines of credit or where it runs development projects, even if they share a land border; the current lists are on the Ministry of External Affairs website; (D) spares and essential service support such as AMC/CMC, including consumables for closed systems, from the original maker or its authorised agent. Check (C) before rejecting a bidder. No later order appears in the DoE listing reviewed on 2026-12-25.",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
@@ -981,7 +981,7 @@
           "source_type": "public_institution_mirror"
         }
       ],
-      "notes": "Latest located public copy, not proven latest; locate issuer-hosted original. Do not redistribute without permission. GeM reuse rights unverified; do not infer reuse permission from public posting. Binding terms of every GeM contract. Product or service terms (STC) and bid terms (ATC) override them. Changes in this version are marked in yellow.",
+      "notes": "Latest located public copy, not proven latest; locate issuer-hosted original. Do not redistribute without permission. GeM reuse rights unverified; do not infer reuse permission from public posting. Binding terms of every GeM contract. Product or service terms (STC) and bid terms (ATC) override them, but not always: a bid term or product term that asks an exempt seller for earnest money (EMD) goes against the GTC and is void (p 22, note 1). State bodies may ask MSEs for it (note 2); that does not help the Army. Changes in this version are marked in yellow.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
       "relations": [
@@ -1182,7 +1182,7 @@
           "source_type": "public_institution_mirror"
         }
       ],
-      "notes": "All earlier CVC guidelines on public procurement (72 circulars) are withdrawn; their content was merged in the DoE manuals released on 01.07.2022. Do not cite an older CVC tender circular; use the DoE manuals. Later CVC circular: 16.03.2026.",
+      "notes": "All earlier CVC guidelines on public procurement (72 circulars) are withdrawn; their content was merged in the DoE manuals released on 01.07.2022. Do not cite an older CVC tender circular; use the DoE manuals. Two later CVC circulars carry the date 16.03.2026. No. 02/03/26 only revises the value limits above which vigilance officers report contracts each quarter; it is not a tender rule (cvc-vigilance-manual-2026, pp 115-116). The other, on the updating of the procurement manuals, is listed as cvc-manuals-updation-2026-03 and has not been read.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 2,
       "effective_basis": "not_stated",
@@ -1301,10 +1301,10 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Mandatory for e-Governance systems, new or upgraded. The RFP must ask suppliers to consider open source software and to justify leaving it out. Compare open and closed source on capability, security, support and life-time cost. Exceptions need recorded justification (para 7).",
+      "notes": "Mandatory for e-Governance systems, new or upgraded (p 3). Open source software is the preferred option over closed source software (p 3, para 3; p 5, para 8(ii)). The RFP must ask suppliers to consider open source software as the preferred option and to justify leaving it out. Compare open and closed source on capability, strategic control, scalability, security, support and life-time cost (p 4). Exceptions need sufficient justification, for example when no open source product meets the need, in an urgent or strategic need, or when skills are lacking (p 4, para 7). The copy prints no date of issue or start.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 2,
-      "effective_basis": "not_checked",
+      "effective_basis": "not_stated",
       "reference_number": "F. No. 1(3)/2014-EG II"
     },
     {
@@ -1425,7 +1425,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Mainly for offices that do only repair works up to Rs 60 lakh themselves. MES and BRO may follow their own guidelines for larger works, but these must comply with the mandatory parts named in para 1.3: preference policies, global tenders, land border restriction and the general instructions of October 2021.",
+      "notes": "Mainly for offices that do only repair works up to Rs 60 lakh themselves. MES and BRO may follow their own guidelines for larger works, but these must comply with the mandatory parts named in para 1.3: preference policies, global tenders, land border restriction and the general instructions of October 2021. Changed since it was issued: para 8.7.1 on debarment (PDF p 231) by the order of 08.05.2026; paras 3.5.2 (PDF p 90) and 6.5.1-2 (PDF p 161), only cross-references, by the order of 18.06.2026; para 6.4.8 on abnormally low bids (PDF p 157) by the order of 09.11.2026. Read those paras with the orders.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 2,
       "rights_evidence_url": "https://doe.gov.in/website-policies",
@@ -1511,7 +1511,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "DoE encourages, but does not order, the use of the Producer Price Index in place of the Wholesale Price Index in price variation clauses of future contracts, once DPIIT publishes it. Until then WPI may still be used.",
+      "notes": "DoE encourages, but does not order, the use of the Producer Price Index in place of the Wholesale Price Index in price variation clauses of future contracts, once DPIIT publishes it. The memorandum does not say what to do until then. That WPI may still be used in the meantime is our inference.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
       "reference_number": "F.1/5/2026-PPD",
@@ -1674,7 +1674,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Adds one vaccine to the 127 drugs that may be bought by global tender below Rs 200 crore. The list itself is in the order of 09.08.2024; that relaxation runs till 31.03.2027. s one drug (live varicella vaccine) to the 127 that may be bought by global tender up to Rs 200 crore. The order of 09.08.2024 and its list are enclosed (pp 2-7). The relaxation runs till 31.03.2027.",
+      "notes": "Adds one drug, live varicella vaccine, to the 127 drugs that may be bought by global tender although the value is up to Rs 200 crore (p 1). The order of 09.08.2024 is enclosed (p 2) with its list of the 127 drugs (pp 3-10). The relaxation runs till 31.03.2027 (p 1); the enclosed order says 31.03.2027 or further orders (p 2), so check for a later order. The list pages are a poor scan: read the page image, not the text layer.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 3,
       "reference_number": "4/1/2023-PPD(pt.)",
@@ -1711,7 +1711,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "New GFR limits: without quotation Rs 50,000 (Rule 154); purchase committee Rs 5 lakh, only if not on GeM (155); GeM direct Rs 50,000 and lowest price Rs 10 lakh (149); limited tender Rs 50 lakh (162); repair works Rs 60 lakh (133). Check each against the 31.01.2026 consolidation. For Army cases check DPM 2025.",
+      "notes": "New GFR limits: without quotation Rs 50,000 (Rule 154); purchase committee Rs 5 lakh, only if not on GeM (155); GeM direct Rs 50,000 and lowest price Rs 10 lakh (149); limited tender Rs 50 lakh (162); repair works Rs 60 lakh (133). It also changes: works, open tender from Rs 10 lakh to Rs 60 lakh and limited tender below Rs 10 lakh (Rule 139, p 3); advertised tender from Rs 50 lakh (161, p 5); no purchase committee member reporting directly to another above Rs 50 lakh (173(xxii), p 7); consultancy, published call for interest above Rs 50 lakh (183, p 8); non-consultancy services, limited tender up to Rs 50 lakh and advertisement above it (201, p 9); disposal by advertised tender or auction above Rs 4 lakh residual value (218, pp 9-10). Check each against the 31.01.2026 consolidation. For Army cases check DPM 2025.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
       "reference_number": "F.1/3/2024-PPD",
@@ -1852,7 +1852,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "For service contracts over several years, the performance security may be reduced in step with the period left, where feasible. The tender must say so.",
+      "notes": "For service contracts over several years, the buyer may consider reducing the performance security in step with the period left, where feasible (para 4). If a lower or reducing security is chosen, the tender conditions may be modified to say so in future cases (para 5). It is a permission, not an order.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
       "reference_number": "F.1/6/2023-PPD",
@@ -2017,7 +2017,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Contract award details go on GeM or CPPP straight after award. For goods bought by commercial bodies for resale, they may be shared six months later. The resale exception is not for the Army.",
+      "notes": "Contract award details go on portals such as GeM straight after award (para 1). When a commercial body such as a public sector enterprise buys goods or services for resale, it must say so when it frames the tender. Only then may the award details be shared six months after the purchase is finalised (para 3). That this exception does not help an Army unit is our inference: the memorandum speaks of commercial organisations and does not name the Army.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 2,
       "reference_number": "F.6/5/2023-PPD",
@@ -2429,7 +2429,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Quality-weighted selection (QCBS) is limited: services up to Rs 10 crore with approval two levels up, or any case the Secretary declares Quality Oriented Procurement. Quality weight not above 30%. Also covers single bids, stalled works, 75% of a bill within 10 working days, and arbitration awards. Read with the 2024 amendment.",
+      "notes": "Quality-weighted selection (QCBS) for works and non-consultancy services is limited to two cases (pp 14-15, para 15.2). First, non-consultancy services of estimated value up to Rs 10 crore, taxes and option clause included. The approval comes from the authority two levels above the one competent to finalise the purchase, or the Secretary, whichever is lower. Second, any works or non-consultancy case that the Secretary declares a Quality Oriented Procurement. In both, the weight for quality must not exceed 30 per cent (p 15). Paragraph 15.2 does not cover consultancy, so do not apply its Rs 10 crore and 30 per cent limits to consultancy cases. Also covers single bids, stalled works, 75% of a bill within 10 working days, and arbitration awards. Read with the 2024 amendment.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
       "reference_number": "F.1/1/2021-PPD",
@@ -2588,7 +2588,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "How to ask for approval of a global tender up to Rs 200 crore. The proposal goes from the Ministry, with concurrence of the Financial Advisor and approval of its Secretary, to Secretary (Coordination), Cabinet Secretariat, who decides. Proposals sent directly by subordinate offices are not accepted. Needed first: a domestic open tender floated after 15.05.2020, talks with DPIIT or industry bodies, and a published procurement plan. Para 4.3: spares bought from the original maker on nomination are outside the bar. The e-mail addresses in it are old. For specialised research equipment used by educational and research institutes, the Secretary of the Ministry may approve (para 4.1).",
+      "notes": "How to ask for approval of a global tender up to Rs 200 crore. The proposal goes from the Ministry, with concurrence of the Financial Advisor and approval of its Secretary (p 1, para 3.1), to Secretary (Coordination), Cabinet Secretariat, who decides. The way of sending it has changed: since 5 May 2022 proposals go only through the online portal, where the agency files and its Ministry then approves or rejects (see cabsec-gte-portal-2022-05). So the e-mail route in para 3.3 and its addresses are out of date. The Ministry's approval is still needed: proposals sent on directly by subordinate offices are not accepted (p 1). Needed first (p 2, para 3.4): a domestic open tender floated after 15.05.2020, talks with DPIIT or industry bodies, and a published procurement plan. Para 4.3 (p 3): spares bought from the original maker on nomination are outside the bar. Research route (p 2, para 4.1): for specialised research equipment, its spares and consumables, for educational and research institutes, the Secretary of the Ministry may approve, if the conditions of Annexure II are met (pp 8-9). Among them: the head of the institution certifies a market assessment, and a global tender is issued only after no Indian maker is found. Before the tender the Dean (R&D) or a suitable authority certifies that the item is not available in India through GeM or other sources, that local alternatives are not suitable, and that nearby institutes do not have it. For the bodies named in the OM of 05.06.2025 the director may now approve (see doe-scientific-2025-06). The Covid relaxation in para 4.2 ended on 31.10.2021.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
       "reference_number": "F.4/1/2021-PPD",
@@ -2804,7 +2804,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Early procedure for sending global tender proposals each month. The later consolidated instructions of 03.08.2021 cover the same ground; use those first.",
+      "notes": "Early procedure for sending global tender proposals each month. The later consolidated instructions of 03.08.2021 cover the same ground; use those first. Do not send proposals by the e-mail route given here: since 5 May 2022 they go only through the online portal (cabsec-gte-portal-2022-05, p 3).",
       "applicability": "all_central_ministries_including_mod",
       "priority": 2,
       "reference_number": "F.20/1/2020-PPD",
@@ -2993,7 +2993,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Delivery within 20 days: block the full contract value. Longer delivery: block funds 20 days before delivery or on invoice, whichever is earlier. If funds are not found in 10 days, the seller may cancel without penalty. Delivery in March or later: block in the first week of April. Changes para 7A(iv) of the order of 23.01.2020.",
+      "notes": "Delivery period up to 20 days: block the full contract value (p 1). Longer delivery: block funds 20 days before delivery or on invoice, whichever is earlier. If funds are not found in 10 days, the seller may cancel without penalty. Delivery due before 1 March: block funds in that financial year. Delivery due in March or in the next financial year: blocking in the current year is optional, and it is mandatory in the first week of April of the next year (p 2, para 2(c)). Changes para 7A(iv) of the order of 23.01.2020.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 2,
       "reference_number": "F.6/18/2019-PPD",
@@ -3112,7 +3112,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Older text: ask the bidder for written clarification and price analysis before rejecting a very low bid. Its advice against fixing a percentage is out of date: see the OM of 09.11.2026 (30 per cent trigger for examination).",
+      "notes": "Older text: the buyer may ask the bidder for written clarification and price analysis of a very low bid, and may reject it if the bidder fails to show it can deliver at that price. This text is out of date on two points since the OM of 09.11.2026: a bid more than 30 per cent below the estimate must now be examined, and the advice against fixing a percentage no longer holds. See doe-alb-2026-11.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 2,
       "reference_number": "F.12/17/2019-PPD",
@@ -3392,7 +3392,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Order of preference for divisible items when L1 is neither MSE nor Class-I local: MSE first, then Class-I local supplier, then L1. For 50 units the example gives 13, 19 and 18. The body (para 4c(a)(iv)) can be read as giving the local supplier 12, not 19; state the method in the tender. It cites the MSE and Make in India Orders as they stood before later amendments.",
+      "notes": "Order of preference for divisible items when L1 is neither MSE nor Class-I local: MSE first, then Class-I local supplier, then L1 (p 2, para 4c(a)(iv)). A preferred firm gets a share only if its price is near L1 and it agrees to match the L1 price. The band is 15 per cent above L1 for an MSE and 20 per cent for a Class-I local supplier (p 4). If the first such firm refuses, the next one in the band may be asked. For 50 units the example gives 13, 19 and 18 (p 4). The body (para 4c(a)(iv)) can be read as giving the local supplier 12, not 19; state the method in the tender. It cites the MSE and Make in India Orders as they stood before later amendments.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
       "reference_number": "F.1/4/2021-PPD",
@@ -3830,7 +3830,7 @@
           "source_type": "government_mirror"
         }
       ],
-      "notes": "Full revised text of the 2017 Order; paras 2, 3, 5, 10 and 13 changed. Class-I needs 50 per cent local content, Class-II 20 per cent; margin of preference 20 per cent. Exempt: purchases below Rs 5 lakh, and spares, consumables of closed systems and maintenance contracts with the original maker. Not for tenders issued before 19.07.2024. Page numbers in this register refer to DPIIT's own copy (SHA-256 starting 39cd7b3e). The Delhi Government copy has a covering page, so its pages are one higher.",
+      "notes": "Full revised text of the 2017 Order; paras 2, 3, 5, 10 and 13 changed. Class-I needs at least 50 per cent local content and Class-II at least 20 per cent; the nodal ministry may set a higher figure for an item (p 5, para 5). Margin of preference 20 per cent (p 5, para 6). Who may bid (p 3, para 3): for items a ministry has notified as having enough local capacity, only Class-I suppliers. For other items, Class-I and Class-II. Non-local suppliers only in a global tender. Exempt (p 5): purchases of estimated value below Rs 5 lakh (para 4), and spares, consumables for closed systems and maintenance contracts with the original maker (para 4A). Para 4 overrides para 3, so the small-purchase exemption covers notified items too. Purchases must not be split to use it. For scientific equipment bought by scientific and research institutions the limit is Rs 50 lakh under the order of 08.07.2025 (dpiit-ppp-mii-2025-07). Not for tenders issued before 19.07.2024. Page numbers in this register refer to DPIIT's own copy (SHA-256 starting 39cd7b3e). The Delhi Government copy has a covering page, so its pages are one higher.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
       "reference_number": "P-45021/2/2017-PP (BE-II)",
@@ -3884,7 +3884,7 @@
           "id": "pharma-mii-pli-2024-10"
         }
       ],
-      "effective_evidence": "PDF p 2: dated 19.07.2024, immediate effect",
+      "effective_evidence": "PDF p 1 of DPIIT's own copy (p 2 of the Delhi copy): dated 19.07.2024, immediate effect",
       "effective_basis": "stated_in_document"
     },
     {
@@ -4011,7 +4011,7 @@
       "classification": "historical",
       "version": null,
       "issue_date": "2018-05-28",
-      "effective_date": null,
+      "effective_date": "2018-05-28",
       "currency_status": "superseded",
       "status": "staged",
       "rights_status": "pending_document_specific_review",
@@ -4021,7 +4021,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "First revision of the Make in India order. History only.",
+      "notes": "First revision of the Make in India order. History only. It took effect at once on 28.05.2018 (p 1).",
       "applicability": "all_central_ministries_including_mod",
       "priority": 3,
       "reference_number": "P-45021/2/2017-PP (BE-II)",
@@ -4030,7 +4030,9 @@
           "type": "superseded_by",
           "id": "dpiit-ppp-mii-2019-05"
         }
-      ]
+      ],
+      "effective_basis": "stated_in_document",
+      "effective_evidence": "PDF p 1: dated 28.05.2018, with immediate effect"
     },
     {
       "id": "ddp-mii-notification-2018-06",
@@ -4122,7 +4124,7 @@
           "source_type": "issuer_related"
         }
       ],
-      "notes": "This copy is the original 2012 text. Its 20 per cent figures are old: the amended Order sets 25 per cent. Micro and small firms within L1 + 15 per cent may match the lowest price. 358 items are reserved for them. Para 14 keeps weapon systems, missiles and the like outside the policy, and armament imports do not count towards the goal. The copy is dated 23 March 2012; the Gazette date and number are not confirmed.",
+      "notes": "This copy is the original 2012 text. Its 20 per cent figures are old: the 2018 amendment changed them all to 25 per cent. Price matching (p 4, para 6): a micro or small firm that quotes within L1 + 15 per cent may come down to the L1 price, but only when L1 is not itself a micro or small firm, and only for a share of the order: up to 20 per cent of the tendered value in this text, 25 per cent since 2018. If several such firms qualify, they share that portion in proportion. 358 items are reserved for micro and small firms (p 6). Para 14 keeps weapon systems, missiles and the like outside the policy, and armament imports do not count towards the goal. The copy is dated 23 March 2012; the Gazette date and number are not confirmed.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
       "relations": [
@@ -4276,7 +4278,7 @@
           "source_type": "government_mirror"
         }
       ],
-      "notes": "FAQ, not an order. It replaces the FAQ of 24.10.2016. It says traders and works contracts get no benefit, small firms are not exempt from performance security, and weapon systems are outside the policy.",
+      "notes": "FAQ, not an order. It replaces the FAQ of 24.10.2016. Answers 8 and 29 here are out of date: the FAQ of 25.03.2022 revised them (mse-faq-2022-03, p 1). Use that text for those two. It says traders and works contracts get no benefit, small firms are not exempt from performance security, and weapon systems are outside the policy.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
       "relations": [
@@ -5213,7 +5215,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Approval of the standing committee and the Secretary is needed only when an item is on GeM and the buyer still wants to buy outside it.",
+      "notes": "Approval of the standing committee and the Secretary is needed only when an item is on GeM and the buyer still wants to buy outside it in view of any compelling circumstances (p 1).",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
       "applicability": "all_central_ministries_including_mod",
       "priority": 2,
@@ -6646,7 +6648,7 @@
           "source_type": "public_institution_mirror"
         }
       ],
-      "notes": "**Not for Army units and formations.** Applies only to the bodies in para 2, which include DRDO and, in item (x), institutes under any Ministry that run post-graduate or doctoral courses or research. A Service institute of that kind should take IFA advice before using it. All others use the general limits in the OM of 10.07.2024, para 2 of which keeps this OM in force. The special power for repair works up to Rs 5 crore by nomination was given only up to 31.03.2025. It replaced the OMs of 01.09.2021, 24.09.2021, 03.12.2021 and 08.01.2024.",
+      "notes": "**Not for Army units and formations.** Applies only to the bodies in para 2, which include DRDO and, in item (x), institutes under any Ministry that run post-graduate or doctoral courses or research. A Service institute of that kind should take IFA advice before using it. All others use the general limits in the OM of 10.07.2024, para 2 of which keeps this OM in force. Limits for these bodies: Rs 1 lakh without quotation (Rule 154) and Rs 10 lakh by purchase committee (Rule 155), only when the item is not available on GeM (pp 3-4). For scientific equipment and consumables for research, the OM of 05.06.2025 has since raised them. The special power for repair works up to Rs 5 crore by nomination was given only up to 31.03.2025. It replaced the OMs of 01.09.2021, 24.09.2021, 03.12.2021 and 08.01.2024.",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
       "applicability": "other_organisation_comparative",
       "priority": 2,
@@ -6734,7 +6736,7 @@
           "source_type": "public_institution_mirror"
         }
       ],
-      "notes": "**Not for headquarters, formations and ordinary units.** Applies only to the bodies in para 2: these include DRDO, and institutes under any Ministry that run post-graduate or doctoral courses or research (para 2(x)). An Army institute of that kind should get its status confirmed by its IFA. Only for scientific equipment and consumables for research. Limits: Rs 2 lakh (Rule 154), Rs 25 lakh (155), Rs 1 crore (162). The OM is on pp 2-3 of a university notice.",
+      "notes": "**Not for headquarters, formations and ordinary units.** Applies only to the bodies in para 2: these include DRDO, and institutes under any Ministry that run post-graduate or doctoral courses or research (para 2(x)). An Army institute of that kind should get its status confirmed by its IFA. Only for scientific equipment and consumables for research. Vice-Chancellors and directors of these bodies may buy such equipment and consumables outside GeM (p 2, para 3(i)). Limits (p 3): Rs 2 lakh without quotation (Rule 154), Rs 25 lakh by purchase committee (155), Rs 1 crore by limited tender (162). They may also approve a global tender up to Rs 200 crore for these items, if satisfied that it is justified (p 3, para 3(iii)). The OM is on pp 2-3 of a university notice.",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
       "applicability": "other_organisation_comparative",
       "priority": 2,
@@ -7206,7 +7208,7 @@
           "source_type": "issuer_landing"
         }
       ],
-      "notes": "Financial powers of the Director General Resettlement. With IFA concurrence: miscellaneous and IT Rs 1 crore per transaction, publicity Rs 25 lakh, seminars and job fairs Rs 20 lakh per event, training full powers. Without IFA: Rs 2 lakh (publicity Rs 1 lakh). Higher cases go to JS (ESW). These replace the higher limits in DFPDS 2016. DFPDS 2026 (PDF p 43) keeps this letter in use. It replaced the MoD order of 13.07.2004. No start date is printed.",
+      "notes": "Financial powers of the Director General Resettlement. With IFA concurrence: miscellaneous and IT Rs 1 crore per transaction, publicity Rs 25 lakh, seminars and job fairs Rs 20 lakh per event, training full powers. Without IFA (p 3): Rs 2 lakh (publicity Rs 1 lakh), no power for training, and full power for legal charges at Law Ministry rates. Higher cases go to JS (ESW). These replace the higher limits in DFPDS 2016. DFPDS 2026 (PDF p 43) keeps this letter in use. It replaced the MoD order of 13.07.2004. No start date is printed.",
       "applicability": "army_direct",
       "priority": 2,
       "relations": [
@@ -7735,7 +7737,7 @@
           "source_type": "public_institution_mirror"
         }
       ],
-      "notes": "Reference D.O. No. 213/1/1/2021-CA.IV. From 5 May 2022 proposals for exemption from the Rs 200 crore global tender bar go only through the online portal. The agency that needs the tender files the proposal online, from a government e-mail address (p 6, paras 4.1 to 4.3). Its Ministry then examines it, and the Secretary or an authorised officer approves or rejects it (paras 5.1 to 5.3). The typed number is hand-corrected; the Goods Manual 2024 cites it as 213/2/1/2021-C.A.IV.",
+      "notes": "Reference D.O. No. 213/1/1/2021-CA.IV. From 5 May 2022 proposals for exemption from the Rs 200 crore global tender bar go only through the online portal (p 3, para 4). The agency that needs the tender files the proposal online, from a government e-mail address (p 6, paras 4.1 to 4.3). Its Ministry then examines it, and the Secretary or an authorised officer approves or rejects it (p 6, paras 5.1 to 5.3). That is not the end. An approved proposal goes on to DPIIT, which records its comments (p 7, para 7), and to the Department of Expenditure, which marks it recommended or not recommended, or sends it back (p 7, para 6). The Cabinet Secretariat takes it up after the Department of Expenditure's comments. The competent authority, Secretary (Coordination), decides after a meeting: approve, refuse, or send back for more information (p 8, para 8). Do not issue the global tender on the Ministry's approval alone. The agency can follow the status on the portal. The typed number is hand-corrected; the Goods Manual 2024 cites it as 213/2/1/2021-C.A.IV.",
       "applicability": "mod_secretariat_level",
       "priority": 2,
       "relations": [
@@ -7963,7 +7965,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Reference 18(2)/19/PPO-Notification/DP(Plg-MS). Supersedes all earlier DDP notifications, including the held 2018 one. 24 items may be bought only from Class-I suppliers: 8 for shipbuilding and 16 others, among them high-strength steel plates, an electric motor, cable assemblies, a modulator, springs and sealing rings (p 4). Check the part numbers before buying such spares. DPIIT also lists a DDP notification of 05.10.2020 (46 items in total) that was not found, so this list is incomplete.",
+      "notes": "Reference 18(2)/19/PPO-Notification/DP(Plg-MS). Supersedes all earlier DDP notifications, including the held 2018 ones. 24 items may be bought only from Class-I suppliers: 8 for shipbuilding and 16 others, among them high-strength steel plates, an electric motor, cable assemblies, a modulator, springs and sealing rings (p 4). Check the part numbers before buying such spares. Purchases below Rs 5 lakh are exempt. Para 3.2 (p 2) says \"irrespective of purchase value\", but para 3.1 (pp 1-2) keeps the small-purchase exemption of the DPIIT order, and para 4 of the 2024 DPIIT order (dpiit-ppp-mii-2024-07, p 5) applies despite its para 3. Do not split a purchase to use it. Para 4A there also exempts spares, consumables for closed systems and maintenance contracts with the original maker. DPIIT also lists a DDP notification of 05.10.2020 (46 items in total) that was not found, so this list is incomplete.",
       "applicability": "army_via_mod",
       "priority": 1,
       "relations": [
@@ -7997,7 +7999,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Important for Army vehicles and MT spares: petrol/diesel vehicles need 65% local content and 56 classes of components need 60%; only Class-I suppliers may bid, for purchases the parent order covers. The day is blank on the order (\"-10-2020\"); the DPIIT list gives 29.11.2020. Made under the 2020 parent order and not reissued under the 2024 order, but still on the DPIIT list of May 2025. The order names two and three wheelers, passenger and commercial vehicles; it does not mention combat vehicles. The parent order exempts purchases below Rs 5 lakh (para 4), and spares and consumables for closed systems and maintenance contracts with the original maker (para 4A): see dpiit-ppp-mii-2024-07, p 5 as printed. Do not split a purchase to use the first exemption.",
+      "notes": "Important for Army vehicles and MT spares: petrol/diesel vehicles need 65% local content and 56 classes of components need 60%; only Class-I suppliers may bid, for purchases the parent order covers. The day is blank on the order (\"-10-2020\"); the DPIIT list gives 29.11.2020. That list (dpiit-mii-notified-items, p 1) also names Heavy Industries orders of 29.12.2021 and 29.04.2025, 101 items in all. The register holds one of 29.04.2025, on industrial boilers (mhi-mii-boilers-2025-04). The one of 29.12.2021 is not held, so check whether it changes this order. Made under the 2020 parent order and not reissued under the 2024 order, but still on the DPIIT list of May 2025. The order names two and three wheelers, passenger and commercial vehicles; it does not mention combat vehicles. The parent order exempts purchases below Rs 5 lakh (para 4), and spares and consumables for closed systems and maintenance contracts with the original maker (para 4A): see dpiit-ppp-mii-2024-07, p 5 as printed. Do not split a purchase to use the first exemption.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
       "relations": [
@@ -8055,7 +8057,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Reference D-42011/4/2018-Genl.. Local content for ten groups, for example Buildtech 80, Packtech 80, Clothtech 80, Mobitech 50, Oeotech 60 (as printed). Protective textiles are not in the list, so do not quote it for combat clothing or bullet resistant jackets. It sets percentages only; it does not itself say Class-I only, although DPIIT lists it under para 3(a). It asks for an auditor certificate above Rs 1 crore, while the 2024 parent order says Rs 10 crore. A related order of 01.02.2019 was not found.",
+      "notes": "Reference D-42011/4/2018-Genl. Local content for ten groups, for example Buildtech 80, Packtech 80, Clothtech 80, Mobitech 50, Oeotech 60 (as printed). Protective textiles are not in the list, so do not quote it for combat clothing or bullet resistant jackets. It sets percentages only; it does not itself say Class-I only, although DPIIT lists it under para 3(a). It asks for an auditor certificate above Rs 1 crore, while the 2024 parent order says Rs 10 crore. A related order of 01.02.2019 was not found.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 2,
       "relations": [
@@ -8115,7 +8117,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Checklist for deciding whether an item is Class-I only. Covers telecom, chemicals, electronics, steel, power, textiles, medical devices, automobiles, defence, paper, cement and more. It is a DPIIT summary, not the legal text: open the ministry order itself. The document is undated; the date shown is the file creation month. Later orders (steel of December 2025, electronics of November 2026) are not in it. MeitY's only entry is one item notified on 27.03.2025; that order was not found.",
+      "notes": "Checklist for deciding whether an item is Class-I only. Covers telecom, chemicals, electronics, steel, power, textiles, medical devices, automobiles, defence, paper, cement and more. It is a DPIIT summary, not the legal text: open the ministry order itself. The parent order's exemptions apply to these items too: purchases below Rs 5 lakh (para 4), and spares, consumables for closed systems and maintenance contracts with the original maker (para 4A): see dpiit-ppp-mii-2024-07, p 5. Do not split a purchase to use the first one. The document is undated; the date shown is the file creation month. Later orders (steel of December 2025, electronics of November 2026) are not in it. MeitY's only entry is one item notified on 27.03.2025; that order was not found.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
       "relations": [
@@ -8193,7 +8195,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Reference P-45021/102/2019-BE-II-Part(1)(E-50310). A bidder offering an imported product is a non-local supplier and cannot use transport, insurance, installation, commissioning, training or after-sales support as local value addition. The notes to para 2 of the 2024 order do not repeat this rule on service costs. They exclude imported items bought through local resellers, and licence fees and royalties paid abroad. DPIIT has not said in words that this circular still applies.",
+      "notes": "Reference P-45021/102/2019-BE-II-Part(1)(E-50310). A bidder offering an imported product is a non-local supplier and cannot use transport, insurance, installation, commissioning, training or after-sales support as local value addition. The notes to para 2 of the 2024 order do not repeat this rule on service costs. They exclude imported items bought through local resellers, and licence fees and royalties paid abroad. The circular still applies: question 9 of DPIIT's questions and answers on the 2024 order repeats the rule and cites this circular by number and date (dpiit-ppp-mii-faq, p 4).",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
       "relations": [
@@ -8309,7 +8311,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Only announces the new web address of the PPP-MII grievance portal, pmiig.dpiit.gov.in. The order of 05.05.2021 that started the portal is attached.",
+      "notes": "Only announces the new web address of the PPP-MII grievance portal, pmiig.dpiit.gov.in. It says the order of 05.05.2021 that started the portal is enclosed, but in this copy the enclosure page is blank (p 2).",
       "applicability": "all_central_ministries_including_mod",
       "priority": 3,
       "effective_basis": "not_stated"
@@ -8571,7 +8573,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Reference W-43/1/2020-IPHW-MeitY. Mobile phones only from Class-I suppliers. Local content is worked out under the MeitY notification of 07.09.2020, which was not obtained. DPIIT's list shows one MeitY item notified on 27.03.2025, which was looked for and not found. It may replace this order, so check before relying on it.",
+      "notes": "Reference W-43/1/2020-IPHW-MeitY. Mobile phones only from Class-I suppliers, whatever the purchase value (p 2, para 5). Class-I means at least 50 per cent local content (p 2, para 3). The parent order exempts purchases below Rs 5 lakh (para 4), and spares, consumables for closed systems and maintenance contracts with the original maker (para 4A): see dpiit-ppp-mii-2024-07, p 5. That these exemptions reach this order is our reading: it is made under para 3(a) of the parent order, and para 4 overrides para 3. Do not split a purchase to use the first one. Local content is worked out under the MeitY notification of 07.09.2020, which was not obtained. DPIIT's list shows one MeitY item notified on 27.03.2025, which was looked for and not found. It may replace this order, so check before relying on it.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 2,
       "relations": [
@@ -8790,7 +8792,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Reference 11/05/2018-Coord.. Reported as replaced by an order of 16.11.2021 (210 items), which was not obtained. The 2020 order is written for bodies under the Power Ministry (para 10); check the 2021 text before using it for Army or MES electrical stores.",
+      "notes": "Reference 11/05/2018-Coord. Reported as replaced by an order of 16.11.2021 (210 items), which was not obtained. The 2020 order is written for bodies under the Power Ministry (para 10); check the 2021 text before using it for Army or MES electrical stores.",
       "applicability": "other_organisation_comparative",
       "priority": 3,
       "effective_basis": "not_stated"
@@ -8991,7 +8993,7 @@
           "source_type": "government_mirror"
         }
       ],
-      "notes": "Reference Act 27 of 2006. Sections 15 to 24 bind Government buyers: pay a micro or small supplier within the period agreed in writing, never beyond 45 days; late payment carries compound interest at three times the bank rate. This copy does not show the 2026 amendment or the Mediation Act changes to section 18. The Act date is the known assent date, not read by this lane from the file. Without a written agreement on time, payment falls due after 15 days from acceptance (section 2(b) and section 15).",
+      "notes": "Reference Act 27 of 2006. Sections 15 to 24 bind Government buyers: pay a micro or small supplier within the period agreed in writing, never beyond 45 days; late payment carries compound interest at three times the bank rate. This copy does not show the 2026 amendment or the Mediation Act changes to section 18. The Act is dated 16 June 2006 (p 3). Without a written agreement on time, payment falls due after 15 days from acceptance (section 2(b) and section 15).",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
       "relations": [
@@ -9462,7 +9464,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Reference 28(75)/2020-D(Res-1). For units hiring security guards through DGR: requisition three months ahead; sponsored agencies bid on GeM; wages follow the DGR wage notification; bidding is on service charge, up to 10%; contract not beyond two years; no earnest money as a rule, but the agency may be asked for a deposit, performance guarantee or bank guarantee up to 10% of one month's wage bill, taken in instalments from its service charge (p 7, para 11(d)). The guidelines describe the duty of public enterprises to use DGR; they do not clearly order Army units to do so. Read with the June 2021 corrigendum. The DESW page still describes the 2012 rules, which these replaced.",
+      "notes": "Reference 28(75)/2020-D(Res-1). For units hiring security guards through DGR: requisition at least three months ahead (p 6); sponsored agencies bid on GeM; wages follow the DGR wage notification; bidding is on service charge, up to 10%; contract not beyond two years (p 7); no earnest money as a rule, but the agency may be asked for a deposit, performance guarantee or bank guarantee up to 10% of one month's wage bill, taken in instalments from its service charge (p 7, para 11(d)). The guidelines describe the duty of public enterprises to use DGR; they do not clearly order Army units to do so. Read with the June 2021 corrigendum. The DESW page still describes the 2012 rules, which these replaced. DGR's sponsorship letter is valid for 90 days. It can be extended once by 45 days on written request; more, up to 90 days in all, needs approval in DGR (p 6, para 10(a)). Finish the selection within that time, or a new requisition is needed. The unit cannot extend the contract on its own; only DGR can. Doing so can lead to cancellation of the contract and removal of the agency from the panel (p 7, para 10(c)).",
       "applicability": "army_via_mod",
       "priority": 1,
       "relations": [
@@ -9490,7 +9492,7 @@
       "classification": "governing",
       "version": null,
       "issue_date": "2021-06-23",
-      "effective_date": null,
+      "effective_date": "2021-05-13",
       "currency_status": "latest_located",
       "status": "staged",
       "rights_status": "pending_document_specific_review",
@@ -9500,7 +9502,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Reference 28(75)/2020-D(Res-1). DGR sponsors at least three agencies (earlier wording: more than one), and the requisition may go through GeM or DGR. It deletes the line on updating wage rates on GeM (p 3), and the 10% ceiling on service charge may be reviewed by MoD, not DGR (p 4). Pages 1 to 6 were read; the forms after them were not.",
+      "notes": "Reference 28(75)/2020-D(Res-1). DGR sponsors at least three agencies (earlier wording: more than one), and the requisition may go through GeM or DGR. It deletes the line on updating wage rates on GeM (p 3), and the 10% ceiling on service charge may be reviewed by MoD, not DGR (p 4). Pages 1 to 6 were read; the forms after them were not. The changes apply from the date of the guidelines, 13.05.2021, not from the date of this corrigendum (p 1, para 2).",
       "applicability": "army_via_mod",
       "priority": 1,
       "relations": [
@@ -9509,7 +9511,8 @@
           "id": "dgr-security-guidelines-2021-05"
         }
       ],
-      "effective_basis": "not_stated"
+      "effective_basis": "stated_in_document",
+      "effective_evidence": "PDF p 1, para 2: amended from the date of issue of the guidelines, which are dated 13.05.2021"
     },
     {
       "id": "dgr-security-guidelines-2012-07",
@@ -9587,7 +9590,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Reference Act 37 of 2020. Offices of the Central Government are outside the Code, except for contract labour hired through a contractor where the Government is the principal employer. So manpower, conservancy and security contracts are covered. The contract labour part applies from 50 contract workers. If the contractor does not pay wages, the principal employer must. Replaces the Contract Labour Act 1970. In force from 21.11.2025. The Code itself says it starts on a date to be notified; DoE's order doe-wages-2026-05 (p 2) says it took effect on 21.11.2025. The contract labour part does not count the contractor's own regular staff who have increments and social security, and it does not apply to work that is only casual or intermittent.",
+      "notes": "Reference Act 37 of 2020. Offices of the Central Government are outside the Code, except for contract labour hired through a contractor where the Government is the principal employer. So manpower, conservancy and security contracts can be covered. The contract labour part applies in two ways (p 39, section 45(1)): to an establishment with 50 or more contract workers, and to a manpower supply contractor who has employed 50 or more. In both, any day of the past 12 months counts. So look at the contractor's total, not only at the workers in your unit: a unit with 10 guards may be covered. The part does not apply to an establishment where only casual or intermittent work is done (p 40, section 45(2)). The test is the establishment, not the single job. Work done for more than 120 days in the past 12 months is not intermittent. The part does not count the contractor's own regular staff who have increments and social security (p 4). A contractor to whom the part applies must have a licence (p 40, section 47). If a unit uses contract labour through a contractor who needs a licence and has none, that itself breaks the Code (p 42, section 54). If the contractor does not pay wages, the principal employer must, and may recover the money from the contractor (p 42, section 55(3)). Contract labour in core activities is prohibited, with three exceptions: the work is ordinarily done through contractors, it does not need full-time workers for most of the day, or there is a sudden rise in work with a time limit (pp 42-43, section 57). Replaces the Contract Labour Act 1970. In force from 21.11.2025. The Code itself says it starts on a date to be notified; DoE's order doe-wages-2026-05 (p 2) says it took effect on 21.11.2025.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
       "relations": [
@@ -9616,7 +9619,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Reference G.S.R. 345(E). Rules 85 to 95 cover contract labour: contractor licence from 50 workers, valid five years, security of Rs 1,000 a worker, equal conditions for the same work, provident fund membership. Replace references to the 1971 contract labour rules in tender formats. Rule 98: contract workers are paid by the seventh day after the wage period, by bank transfer.",
+      "notes": "Reference G.S.R. 345(E). Rules 85 to 95 cover contract labour: contractor licence from 50 workers, valid five years, security of Rs 1,000 a worker, equal conditions for the same work, provident fund membership. Replace references to the 1971 contract labour rules in tender formats. Rule 98: contract workers are paid by the seventh day after the wage period, by bank transfer. If the contractor does not pay within those seven days, the principal employer must pay the wages or the balance within fifteen days, and recover it from the contractor's dues or security deposit (p 203, rule 98(8)). When the contract workers work at the principal employer's premises, the principal employer must provide facilities such as toilet, washroom, drinking water, changing room, first aid box, canteen and creche (p 198, rule 86(1)(iii)).",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
       "relations": [
@@ -9699,7 +9702,7 @@
       "classification": "governing",
       "version": null,
       "issue_date": "2023-04-10",
-      "effective_date": "2023-10-07",
+      "effective_date": "2023-10-09",
       "currency_status": "listed_amended_later",
       "status": "staged",
       "rights_status": "pending_document_specific_review",
@@ -9709,7 +9712,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Reference S.O. 1707(E). The BIS Standard Mark is compulsory for bullet resistant jackets (IS 17051), ammunition and grenade pouches (IS 16726), three-point slings (IS 16725), rain ponchos (IS 17286), fire-fighter clothing and gloves. The order has no defence exemption, only exports. Start was reported as 07.10.2023 through S.O. 2332(E), not opened. Conflict to settle with quality staff: Army specifications may differ from the Indian Standard. It also covers curtains and drapes, protective clothing for industrial workers exposed to heat, limited flame spread clothing, high visibility warning clothes, and clothing for welding.",
+      "notes": "Reference S.O. 1707(E). The BIS Standard Mark is compulsory for bullet resistant jackets (IS 17051), ammunition and grenade pouches (IS 16726), three-point slings (IS 16725), rain ponchos (IS 17286), fire-fighter clothing and gloves. The order has no defence exemption, only exports. The order starts 180 days after it is published in the Gazette (p 3). The Gazette is dated 12.04.2023 (p 1), so by our count it starts on 09.10.2023. A start of 07.10.2023 is reported through S.O. 2332(E), which was not opened; that date is not in this document. The order also listed upholstered composites for non-domestic furniture (p 3, item 2); the order of September 2024 removed them. Conflict to settle with quality staff: Army specifications may differ from the Indian Standard. It also covers curtains and drapes, protective clothing for industrial workers exposed to heat, limited flame spread clothing, high visibility warning clothes, and clothing for welding.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
       "relations": [
@@ -9719,7 +9722,7 @@
         }
       ],
       "effective_basis": "stated_in_document",
-      "effective_evidence": "PDF p 3: 180 days after publication on 10.04.2023"
+      "effective_evidence": "PDF p 3: 180 days after publication; p 1: Gazette dated 12.04.2023; the date is our count. 07.10.2023 is only reported (S.O. 2332(E), not opened)"
     },
     {
       "id": "qco-protective-textiles-2024-09",
@@ -9830,7 +9833,7 @@
       "classification": "governing",
       "version": null,
       "issue_date": "2026-06-12",
-      "effective_date": "2026-06-12",
+      "effective_date": null,
       "currency_status": "latest_located",
       "status": "staged",
       "rights_status": "pending_document_specific_review",
@@ -9840,7 +9843,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Reference S.O. 3038(E). Old stock without the mark may be sold until 31.07.2027. A tender that needs the mark should say so and bar old stock. Read the main order for what counts as old stock: goods made or imported before that order began.",
+      "notes": "Reference S.O. 3038(E). Old stock without the mark may be sold until 31.07.2027. A tender that needs the mark should say so and bar old stock. Read the main order for what counts as old stock: goods made or imported before that order began. Start date not settled: the order starts on the date it is published in the Gazette (p 2). The Gazette is dated 12 June 2026 (p 1), but the file was digitally signed on 15 June 2026 (p 2). On either date it is now in force.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 2,
       "relations": [
@@ -9853,8 +9856,7 @@
           "id": "qco-footwear-leather-2024-08"
         }
       ],
-      "effective_basis": "stated_in_document",
-      "effective_evidence": "PDF p 2: takes effect on publication in the Gazette; the Gazette date is used"
+      "effective_basis": "not_stated"
     },
     {
       "id": "qco-footwear-rubber-2024-08",
@@ -10208,7 +10210,7 @@
           "source_type": "public_institution_mirror"
         }
       ],
-      "notes": "Reference 021/VGL/032; Circular No. 19/09/22. How CVC's technical examiners pick and examine contracts. Binds vigilance officers on reporting and time limits; for a buyer it is a guide to the records to keep. Its value limits for quarterly reports (pp 10-12) are out of date: the Vigilance Manual 2026 (PDF p 116) has goods at Rs 10 crore, civil works 15 crore, consultancy and other services 2 crore, medical equipment 2 crore. If none crosses the limit, the two largest are reported. Any contract may be examined; nomination, single-tender and proprietary contracts above the limits count too. Issued after the July 2022 withdrawal. The record list is written mainly for works. cvc.gov.in was not reachable, so current status could not be checked there.",
+      "notes": "Reference 021/VGL/032; Circular No. 19/09/22. How CVC's technical examiners pick and examine contracts. Binds vigilance officers on reporting and time limits; for a buyer it is a guide to the records to keep. Its value limits for quarterly reports (pp 10-12) are out of date: the Vigilance Manual 2026 (PDF p 116) has civil works at Rs 15 crore; electrical, mechanical, electronics, instrumentation and telecommunication works 5 crore; horticulture works 20 lakh; goods 10 crore; medical equipment 2 crore; medicines and vaccines 50 lakh; sale of goods, scrap or land 5 crore; consultancy services 2 crore; non-consultancy services 2 crore. If none in a category crosses the limit, the two largest are reported (PDF p 117). Any contract may be examined; nomination, single-tender and proprietary contracts above the limits count too. Issued after the July 2022 withdrawal. The record list is written mainly for works. cvc.gov.in was not reachable, so current status could not be checked there.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
       "effective_basis": "not_stated"
@@ -10306,7 +10308,7 @@
       "classification": "historical",
       "version": null,
       "issue_date": "2018-07-26",
-      "effective_date": null,
+      "effective_date": "2018-07-26",
       "currency_status": "superseded",
       "status": "staged",
       "rights_status": "pending_document_specific_review",
@@ -10316,7 +10318,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "History only: replaced by the notification of 25.08.2020. Mostly parts for vehicles and metro cars.",
+      "notes": "History only: replaced by the notification of 25.08.2020. Mostly parts for vehicles and metro cars. It took effect at once on 26.07.2018 (p 2, para 4).",
       "applicability": "all_central_ministries_including_mod",
       "priority": 3,
       "relations": [
@@ -10325,8 +10327,9 @@
           "id": "ddp-mii-notification-2020-08"
         }
       ],
-      "effective_basis": "not_stated",
-      "reference_number": "59011/8/2015-D(HAL-II)"
+      "effective_basis": "stated_in_document",
+      "reference_number": "59011/8/2015-D(HAL-II)",
+      "effective_evidence": "PDF p 2, para 4: takes effect immediately; the date of issue is used"
     }
   ]
 }

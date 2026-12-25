@@ -704,7 +704,6 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
-     "start date to be confirmed by a person",
      "open conflict: when-to-pay-security-agency",
      "cites an order not held or explained: 28(75)/2020-D(Res-I) of 2024-05-13",
      "no independent human review"
@@ -1314,6 +1313,7 @@
      "text not verified by a person",
      "start date to be confirmed by a person",
      "open conflict: debarment-list-portal",
+     "open conflict: false-local-content-debarment-circulation",
      "no independent human review"
     ]
    }
@@ -1352,6 +1352,7 @@
      "open conflict: emd-registered-firms",
      "open conflict: emergency-small-purchase-item-on-gem",
      "open conflict: erv-base-date",
+     "open conflict: gte-approving-authority",
      "open conflict: gte-drugs-exemption",
      "open conflict: handloom-share",
      "open conflict: indian-agent-registration",
@@ -1927,6 +1928,7 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
+     "open conflict: security-guard-performance-security",
      "no independent human review"
     ]
    }
@@ -2481,6 +2483,7 @@
      "text not verified by a person",
      "open conflict: class1-threshold-who-prescribes",
      "open conflict: closed-system-spares-vs-notified-items",
+     "open conflict: false-local-content-debarment-circulation",
      "open conflict: false-local-content-debarment-minimum",
      "open conflict: local-content-certificate-timing",
      "open conflict: mii-order-version-in-dpm",
@@ -2764,6 +2767,7 @@
      "currency unverified",
      "open conflict: arbitration-seat",
      "open conflict: arbitration-timing-and-appointment",
+     "open conflict: class1-threshold-who-prescribes",
      "open conflict: denial-clause-in-contract-form",
      "open conflict: deviation-from-standard-conditions",
      "open conflict: erv-base-date",
@@ -7053,6 +7057,7 @@
     "R3_assured": [
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
+     "start date to be confirmed by a person",
      "no independent human review"
     ]
    }
