@@ -87,6 +87,7 @@ class RegisterRules(unittest.TestCase):
             "no reviewer": lambda d, a, m: m["documents"][0].update(reviewer=" "),
             "proposer reviews own work": lambda d, a, m: m["documents"][0].update(reviewer="someone-else"),
             "automated reviewer": lambda d, a, m: m["documents"][0].update(reviewer="Claude"),
+            "reported permission without evidence": lambda d, a, m: doc(d).update(rights_status="permission_reported_by_project_owner_written_evidence_pending"),
             "rights unresolved": lambda d, a, m: doc(d).update(rights_status="permission_required_from_publisher_source_link_only"),
             "currency unverified": lambda d, a, m: doc(d).update(currency_status="unverified"),
             "path traversal": lambda d, a, m: m["documents"][0].update(publication_path="originals/../doc-a.pdf"),

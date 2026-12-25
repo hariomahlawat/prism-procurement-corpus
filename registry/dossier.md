@@ -305,13 +305,13 @@ Every document below comes from doe.gov.in. Its [website policy](https://doe.gov
 - Look at: Low Army priority; read with the 18.06.2026 correction.
 - Linked: amended_by `doe-works-amend-2026-06`; amended_by `doe-alb-2026-11`; amended_by `doe-gfr151-2026-05`
 
-## C. Most important for the Army, but not proposed
+## C. Most important for the Army: held, awaiting the written permission
 
-These cannot be admitted as files until the Ministry of Defence gives permission. The [MoD website policy](https://mod.gov.in/website-policy) requires prior permission for reproduction. They stay in the register as links.
+The [MoD website policy](https://mod.gov.in/website-policy) requires prior permission for reproduction. The project owner states that they have permission to use these documents. Before admission, the reviewer needs the letter itself, and must confirm that it covers public redistribution. The files match the live MoD copies, downloaded again on 25 December 2026; review of their content can start now.
 
 | Document | Checked | Look at |
 |---|---|---|
 | DPM 2025 Vol. I | 295 pages compared with OCR; 6 differing pages seen | p 4: the signed issue order is an image with no text layer. RFPs issued up to 31 Oct 2025 stay under DPM 2009. p 130: the QCBS formulas, including the 0.7 and 0.3 weights, are missing from the text layer. Odd pages: the header year runs into the page number ("20256"). |
 | DPM 2025 Vol. II | 222 pages compared with OCR; 5 differing pages seen | p 40 discounted cash flow example; p 52 Incoterms chart, an image; pp 133-134 price variation formulas, doubled characters. p 165 (DPMF 25): the published form itself prints "1.62345", "67" and "89" where a range or sum was evidently intended. |
 | DFPDS 2026, Army part | All 44 schedule pages seen and compared; 435 rows extracted | See `registry/evidence/dfpds-2026-army-extraction.json` for the traps: units, merged cells, multipliers in notes. |
-| DFPM 2026 | Machine checks only | Applies at Ministry level, not to Army competent financial authorities. |
+| DFPM 2026 | 94 pages compared with OCR; 6 seen | Part A is the Army part. Amounts are in crore, while DFPDS uses lakh. p 9 para 9: a value exactly on a limit falls to the lower CFA. p 13, 4.3(ii): the AS, DMA range prints as 60-500, against 250-500 in 4.3(i); check it against DFPDS. |

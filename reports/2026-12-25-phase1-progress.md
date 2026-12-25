@@ -7,7 +7,7 @@ For independent review. Scope: [Issue 1](https://github.com/hariomahlawat/prism-
 - The register has grown from 35 to **152 documents**. A PDF is held and checked by machine for **117** of them.
 - **25 documents are ready for an independent reviewer**, after a check of every page. Another 8 large ones are proposed but need a fuller review. See the [dossier](../registry/dossier.md).
 - **Nothing is admitted.** That needs a human reviewer who did not do this work.
-- **The core Army manuals can only be linked, not uploaded.** The Ministry of Defence requires written permission to reproduce its material.
+- **The core Army manuals are held and checked, but not uploaded.** The project owner states that they have permission to use DPM 2025, DFPDS 2026 and DFPM 2026. The written permission is needed before any public upload.
 - **The largest gap is CGDA**: the Defence Audit and Accounts Codes, the Army IFA manual and the financial advice circulars. Its website refused every connection from here.
 
 ## Findings that affect meaning
@@ -31,8 +31,8 @@ All figures are actual, produced by `python3 tools/summarise.py` from the regist
 | Documents with a PDF held | 117 |
 | Documents without a PDF | 35 |
 | Candidate addresses registered, all tried | 161 |
-| Download attempts, including retries | 176 |
-| Successful / failed attempts | 136 / 40 |
+| Download attempts, including retries | 180 |
+| Successful / failed attempts | 140 / 40 |
 | Addresses that never worked | 35 |
 | Different files held | 119 (6,841 pages) |
 | Files found identical at more than one address | 7 |
@@ -64,7 +64,7 @@ There is no estimate of how many relevant documents exist in total. MoD's lists 
 | Check | Result |
 |---|---|
 | `python3 -m unittest discover -s tests` | `Ran 24 tests ... OK` |
-| `python3 tools/validate_register.py` | `PASS: 152 discoveries; 176 candidate assessments; 0 admissions` |
+| `python3 tools/validate_register.py` | `PASS: 152 discoveries; 180 candidate assessments; 0 admissions` |
 | Earlier assessment rows unchanged | Yes, checked against commit `407f4d1` |
 | Original files downloaded again | Every file that could be fetched has the same SHA-256 as before |
 
@@ -78,6 +78,7 @@ Numbers in the PDF text were compared with a separate OCR reading. An unconfirme
 | Goods Manual 2024 | 392 | 7,737 | 7,247 |
 | DFPDS 2026, Army part (pp 12-63) | 52 | 1,290 | 1,272 |
 | DFPDS 2026, remaining pages | 186 | 4,670 | 4,621 |
+| DFPM 2026 | 94 | 2,375 | 2,347 |
 | DFPR 2024 | 140 | 2,053 | 1,620 |
 | Make in India order 2024 (a scan) | 10 | 155 | 151 |
 
@@ -95,7 +96,7 @@ DFPR is low mainly because 12 pages are printed sideways and boxed page numbers 
 
 ## Decisions taken
 
-- MoD manuals are links only. No PDF or full text has been uploaded anywhere.
+- MoD manuals stay out of public repositories until the written permission is on record. No PDF or full text has been uploaded anywhere.
 - Copies on document-sharing sites were not used, even where nothing else exists.
 - MoD's website blocks automated browsers. No attempt was made to get round that.
 - Failed and repeated downloads stay in the record.
@@ -110,7 +111,7 @@ DFPR is low mainly because 12 pages are printed sideways and boxed page numbers 
 
 ## Next steps
 
-1. **Project owner:** write to MoD for permission to reproduce DPM 2025, DFPDS 2026 and DFPM 2026.
+1. **Project owner:** supply the date, reference and scope of the MoD permission for DPM 2025, DFPDS 2026 and DFPM 2026. It must cover public redistribution before the files can go on Hugging Face.
 2. **Project owner or a colleague in India:** download the CGDA files, DPM 2009 and the GeM documents in a browser. The [gap register](../registry/gaps.md) lists them.
 3. **Independent reviewer:** start with part A of the dossier, ALB OM first.
 4. Finish page-by-page review of the GFR, Goods Manual and DFPR tables.

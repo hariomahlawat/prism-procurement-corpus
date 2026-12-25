@@ -12,8 +12,8 @@
       "issue_date": "2025-10-14",
       "effective_date": "2025-11-01",
       "currency_status": "unverified",
-      "status": "source_link_only",
-      "rights_status": "permission_required_from_publisher_source_link_only",
+      "status": "staged",
+      "rights_status": "permission_reported_by_project_owner_written_evidence_pending",
       "candidates": [
         {
           "url": "https://www.dodmod.gov.in/static/uploads/2026/02/456b1dbc0944cff23faf7d2329ac6194.pdf",
@@ -32,7 +32,7 @@
           "source_type": "government_mirror"
         }
       ],
-      "notes": "Check final signed issue order and transition provisions; inspect all relevant schedules. Effective date from the signed issue order (Vol. I PDF page 4, an image with no text layer).",
+      "notes": "Check final signed issue order and transition provisions; inspect all relevant schedules. Effective date from the signed issue order (Vol. I PDF page 4, an image with no text layer). 25 Dec 2026: the project owner states that they have permission to use this document. The written permission and its scope are not yet on record, so public upload stays blocked.",
       "applicability": "army_direct",
       "priority": 1,
       "rights_evidence_url": "https://mod.gov.in/website-policy",
@@ -57,8 +57,8 @@
       "issue_date": "2025-10-14",
       "effective_date": "2025-11-01",
       "currency_status": "unverified",
-      "status": "source_link_only",
-      "rights_status": "permission_required_from_publisher_source_link_only",
+      "status": "staged",
+      "rights_status": "permission_reported_by_project_owner_written_evidence_pending",
       "candidates": [
         {
           "url": "https://www.dodmod.gov.in/static/uploads/2026/02/576a971156942a33803448d8d9574163.pdf",
@@ -69,7 +69,7 @@
           "source_type": "government_mirror"
         }
       ],
-      "notes": "Forms and appendices. Confirm final, not draft. Effective date from the signed issue order (Vol. I PDF page 4, an image with no text layer).",
+      "notes": "Forms and appendices. Confirm final, not draft. Effective date from the signed issue order (Vol. I PDF page 4, an image with no text layer). 25 Dec 2026: the project owner states that they have permission to use this document. The written permission and its scope are not yet on record, so public upload stays blocked.",
       "applicability": "army_direct",
       "priority": 1,
       "rights_evidence_url": "https://mod.gov.in/website-policy",
@@ -90,8 +90,8 @@
       "issue_date": "2026-06-02",
       "effective_date": "2026-06-08",
       "currency_status": "unverified",
-      "status": "source_link_only",
-      "rights_status": "permission_required_from_publisher_source_link_only",
+      "status": "staged",
+      "rights_status": "permission_reported_by_project_owner_written_evidence_pending",
       "candidates": [
         {
           "url": "https://www.dodmod.gov.in/static/uploads/2026/06/b9ff6d3a4da17d96664dd2ee367a0ba0.pdf",
@@ -102,7 +102,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Financial schedules need independent row-by-row validation; historical DFPDS 2021 separate. The June and October 2026 uploads are byte-identical, so October is not a revision. No later amendment was found, but the MoD listing could not be read by machine.",
+      "notes": "Financial schedules need independent row-by-row validation; historical DFPDS 2021 separate. The June and October 2026 uploads are byte-identical, so October is not a revision. No later amendment was found, but the MoD listing could not be read by machine. 25 Dec 2026: the project owner states that they have permission to use this document. The written permission and its scope are not yet on record, so public upload stays blocked.",
       "applicability": "army_direct",
       "priority": 1,
       "rights_evidence_url": "https://mod.gov.in/website-policy",
@@ -123,15 +123,15 @@
       "issue_date": "2026-11-05",
       "effective_date": "2026-12-21",
       "currency_status": "unverified",
-      "status": "source_link_only",
-      "rights_status": "permission_required_from_publisher_source_link_only",
+      "status": "staged",
+      "rights_status": "permission_reported_by_project_owner_written_evidence_pending",
       "candidates": [
         {
           "url": "https://www.dodmod.gov.in/static/uploads/2026/12/8d8250563400edb4041f7a01bbdd1205.pdf",
           "source_type": "issuer"
         }
       ],
-      "notes": "Ministry-level delegation; verify applicability.",
+      "notes": "Ministry-level delegation; verify applicability. 25 Dec 2026: the project owner states that they have permission to use this document. The written permission and its scope are not yet on record, so public upload stays blocked. Amounts are in crore. Page 9 para 9: a value exactly on a limit falls to the lower CFA.",
       "applicability": "mod_secretariat_level",
       "priority": 2,
       "rights_evidence_url": "https://mod.gov.in/website-policy"

@@ -39,7 +39,7 @@ DoE OMs seen only as citations: F.20/42/2021-PPD of 20.05.2024, 18.07.2024 and 0
 
 | Publisher | Position | Effect |
 |---|---|---|
-| Ministry of Defence | [Policy](https://mod.gov.in/website-policy) requires prior permission by mail | Links only. Someone must write to MoD to change this |
+| Ministry of Defence | [Policy](https://mod.gov.in/website-policy) requires prior permission by mail. The project owner states that they have permission to use DPM 2025, DFPDS 2026 and DFPM 2026 | The files are held and checked. Public upload stays blocked until the written permission is on record and is shown to cover public redistribution. DPM 2009 and other MoD items: links only |
 | Department of Expenditure | [Policy](https://doe.gov.in/website-policies) allows accurate, acknowledged reproduction, except third-party material | Can be proposed, file by file |
 | CAG | [Policy](https://cag.gov.in/en/page-copyright), similar terms | Can be proposed, file by file |
 | DPIIT, MeitY, MSME, GeM, CVC, CGDA, CCI, CERT-In, DRDO | Not established for each file | Held |

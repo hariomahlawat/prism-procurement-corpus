@@ -669,6 +669,56 @@
    "finding": "Navy, Air Force and other pages outside the Army schedules. OCR dropped decimal points (3.5 read as 35) and misread figures; the text layer agrees with the image on the pages seen."
   },
   {
+   "document_id": "dfpm-2026",
+   "sha256": "ca29811d5896b86b94811f0b4b9481d146d40214759e1ee75ada67a93bf931f9",
+   "pages_compared": 94,
+   "numbers_in_text_layer": 2375,
+   "numbers_confirmed_by_ocr": 2347,
+   "pages_with_critical_word_difference": [
+    4,
+    84
+   ],
+   "pages_with_number_difference": [
+    1,
+    4,
+    6,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14,
+    15,
+    16,
+    19,
+    24,
+    29,
+    37,
+    40,
+    48,
+    54,
+    59,
+    70,
+    73,
+    77,
+    78,
+    82,
+    84,
+    86,
+    88,
+    90
+   ],
+   "pages_seen_as_images": [
+    4,
+    9,
+    13,
+    19,
+    24,
+    84
+   ],
+   "finding": "Text layer agrees with the image on the pages seen. Page 4, the foreword, is an image with no text layer."
+  },
+  {
    "document_id": "dfpr-2024",
    "sha256": "7fcbe7283f66175422d79cf005e49e6007ad6ae156bbf217d66a36f3d47c0fad",
    "pages_compared": 140,
