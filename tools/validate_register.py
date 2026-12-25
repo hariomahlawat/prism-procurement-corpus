@@ -158,6 +158,8 @@ def validate_relations(by_id):
 def validate_conflicts(conflicts, by_id, people):
     """Known contradictions between sources. Returns {document_id: open conflict ids}."""
     seen, blocking = set(), {}
+    waiting = conflicts.get("while_waiting") if isinstance(conflicts, dict) else None
+    need(waiting is None or (waiting.get("document_id") in by_id and waiting.get("pdf_page") and waiting.get("says")), "conflicts: while_waiting needs a registered document, a page and what it says")
     for c in records_of(conflicts, "conflicts", "conflicts", {1}):
         where = f"conflict {c.get('id')!r}"
         need(isinstance(c.get("id"), str) and c["id"] not in seen, f"{where}: missing or repeated id")
@@ -441,6 +443,9 @@ def validate(discovery, assessment, admitted, reviewers=None, rights_review=None
             resolvers.setdefault(c["document_id"], set()).add(same_name(c["accepted_by"]))
     if questions is not None:
         validate_questions(questions, by_id, attempts, conflicts, people)
+    held = {a["document_id"] for a in attempts if a["status"] == "staged"}
+    stale = sorted(i for i in held if by_id[i]["status"] == "discovered")
+    need(not stale, f"files are held but the status is still 'discovered': {stale}")
     validate_admitted(admitted, by_id, attempts, people, rights, today, open_conflicts, missing,
                       validate_checks(checks, by_id, attempts, people) if checks is not None else None, resolvers)
 

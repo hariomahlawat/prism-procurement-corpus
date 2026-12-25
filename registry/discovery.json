@@ -5028,7 +5028,7 @@
       "issue_date": "2019-07-09",
       "effective_date": null,
       "currency_status": "latest_located",
-      "status": "discovered",
+      "status": "staged",
       "rights_status": "pending_document_specific_review",
       "candidates": [
         {
@@ -7266,7 +7266,7 @@
       "issue_date": "2022-03-25",
       "effective_date": null,
       "currency_status": "latest_located",
-      "status": "discovered",
+      "status": "staged",
       "rights_status": "pending_document_specific_review",
       "candidates": [
         {

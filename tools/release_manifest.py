@@ -70,6 +70,18 @@ def check_relations(old_discovery, new_discovery):
             need((r["type"], r["id"]) in kept | explained, f"{d['id']}: link '{r['type']} {r['id']}' was removed without a relation_corrections entry")
 
 
+def check_open_points(old, new, name):
+    """A conflict, one of its sources, or a cited order may leave its register only with a reason in `removed`."""
+    def points(register):
+        if name == "conflicts":
+            return {c["id"] for c in register[name]} | {f"{c['id']}: {p['document_id']}" for c in register[name] for p in c["positions"]}
+        return {f"{c['document_id']}: {c['cited']}" for c in register[name]}
+    explained = {r.get("item") for r in new.get("removed", []) if r.get("reason")}
+    explained |= {p for p in points(old) if p.split(": ")[0] in explained}
+    lost = sorted(points(old) - points(new) - explained)
+    need(not lost, f"{name}: removed without a reason: {lost[:5]}")
+
+
 def verify(manifest, folder, expect_commit=None):
     need(isinstance(manifest, dict) and manifest.get("schema_version") == 1, "unsupported release manifest")
     need(COMMIT.fullmatch(str(manifest.get("source_commit"))), "source_commit missing")

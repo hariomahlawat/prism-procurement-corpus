@@ -220,6 +220,8 @@ class RegisterRules(unittest.TestCase):
         cite = lambda **k: lambda d, a, m, p, r, c, x, *y: x["citations"].append({"document_id": "doc-a", "cited": "OM 1", "pdf_pages": [2], "status": "missing", "reason": "not found", **k})
         self.refused("open conflicts not acknowledged", add())
         self.refused("only a registered reviewer can resolve", add(status="resolved", resolved_by="Claude", resolution="x", resolved_on="2026-02-01"))
+        self.refused("while_waiting", lambda d, a, m, p, r, c, *x: c.update(while_waiting={"document_id": "doc-a", "says": "go on"}))
+        self.refused("still 'discovered'", lambda d, *x: d["documents"][0].update(status="discovered"))
         self.refused("registered document, a page", add(positions=[{"document_id": "doc-a", "says": "x"}]))
         self.refused("read them again", lambda d, a, m, p, r, c, *x: (add()(d, a, m, p, r, c, *x), c.update(files={"doc-a": "b" * 64})))
         self.refused("neither registered nor explained", cite())
@@ -585,6 +587,9 @@ class Readiness(unittest.TestCase):
         text = readiness.conflict_list({"rule_first": ["y"], "conflicts": [c("x"), c("y")]}, docs)
         self.assertLess(text.index("Q y?"), text.index("Q x?"))
         self.assertEqual((text.count("Q x?"), text.count("Q y?")), (1, 1))
+        waiting = {"document_id": "a", "pdf_page": 27, "says": "You may go on."}
+        text = readiness.conflict_list({"while_waiting": waiting, "conflicts": [c("x")]}, docs)
+        self.assertLess(text.index("You may go on. Source: `a`, PDF p 27"), text.index("Q x?"))
         for first in (["nope"], ["x", "x"]):
             with self.assertRaisesRegex(RegisterError, "rule_first"):
                 readiness.conflict_list({"rule_first": first, "conflicts": [c("x")]}, docs)
@@ -756,6 +761,21 @@ class Releases(unittest.TestCase):
         for rows in ([{"n": 1}], [{"n": 2}, {"n": 1}], [{"n": 1}, {"n": 9}]):
             with self.assertRaises(RegisterError):
                 release_manifest.check_history(old, {"candidates": rows})
+
+    def test_conflicts_and_cited_orders_cannot_vanish_silently(self):
+        c = lambda i, *docs: {"id": i, "positions": [{"document_id": d} for d in docs]}
+        old = {"conflicts": [c("x", "a", "b"), c("y", "a")]}
+        check = lambda **new: release_manifest.check_open_points(old, new, "conflicts")
+        check(conflicts=[c("y", "a"), c("x", "b", "a", "c")])
+        check(conflicts=[c("x", "a", "b")], removed=[{"item": "y", "reason": "the page was misread"}])
+        check(conflicts=[c("x", "a"), c("y", "a")], removed=[{"item": "x: b", "reason": "different subject"}])
+        for new in ({"conflicts": [c("x", "a", "b")]}, {"conflicts": [c("x", "a"), c("y", "a")]}, {"conflicts": [c("x", "a", "b")], "removed": [{"item": "y"}]}):
+            with self.subTest(new=new), self.assertRaisesRegex(RegisterError, "without a reason"):
+                check(**new)
+        old = {"citations": [{"document_id": "a", "cited": "OM 1"}]}
+        release_manifest.check_open_points(old, old, "citations")
+        with self.assertRaisesRegex(RegisterError, "without a reason"):
+            release_manifest.check_open_points(old, {"citations": []}, "citations")
 
     def test_links_and_records_cannot_vanish_silently(self):
         old = {"documents": [{"id": "a", "relations": [{"type": "amends", "id": "b"}]}, {"id": "b"}]}
