@@ -1,0 +1,38 @@
+# Acquisition and admission protocol
+
+## 1. Discovery before acquisition
+
+Assign a stable document ID to a particular instrument and edition, not a search result. Record the title, issuer, issue/effective dates (separately), authority class, authoritative source page, candidate URLs, amendments and supersession links where established. Do not guess unknown values. Search the issuer's publication list and verify the signed issue order against the copy, then seek alternate official mirrors if the issuer copy is unavailable. Do not treat an older edition as an alternate copy of the current edition. No access-control bypass, personal/internal material or logged-in buyer resources.
+
+## 2. Candidate quality assessment
+
+Inspect available source page or preview, then HEAD when supported: URL, publisher, response status, type, stated length and edition. Stage only plausible public candidates. Some servers reject HEAD; GET may be necessary. Temporary files are not published. Preserve the exact downloaded bytes; record retrieval UTC timestamp, final URL, byte length, SHA-256, page count, encryption status and extraction diagnostics. Reject HTML/error pages, truncated files, malformed PDFs or mismatched editions. A public institutional mirror is secondary evidence; if no primary copy can be verified, flag it, not silently upgrade it.
+
+Compare candidate rendering and extraction. Prefer authenticated complete originals; then faithful digital mirrors; then readable scanned originals with high-quality verified OCR. Maintain a candidate comparison rationale, including failed URLs. Do not rely solely on density/character count: a PDF can be text-rich but have scrambled tables, missing glyphs, duplicated text or wrong column reading order.
+
+### Quality grades (assigned by reviewer only)
+- A+: issuer-hosted, authenticated, complete digital original with usable text.
+- A: authenticated complete digital copy from a trusted institutional mirror.
+- B: legible scan with verified usable OCR.
+- C: legible scan requiring verified OCR.
+- D: incomplete, unreliable, corrupted or illegible; quarantine.
+
+## 3. Page-level assurance
+
+Render cover, issue order, contents, first and final substantive pages, representative ordinary text and every critical financial schedule or table as applicable. Compare extracted text to the rendered original, including headings, clause numbering, footnotes, currencies, figures, units, row/column association, exceptions and continuation pages. Large documents need page-level completeness checks, not just a sample. For tables that cannot be faithfully extracted, retain original page and create a separately versioned, reviewer-checked representation; do not overwrite the original. Record inspection pages and results. Machine metrics are triage flags, not grades or admission.
+
+## 4. Admission gates (all mandatory)
+
+- **Public and rights:** publicly accessible, no restricted or personal/internal records; documented publisher reuse permission applying to that specific source and material; credit prominently; retain third-party exceptions. Otherwise publish only the source metadata/link, not the bytes or extracted full text.
+- **Authority:** identity, signed order where applicable, publisher, edition, effective date and scope validated, with archive/transition status.
+- **Completeness and quality:** all pages present, accurate text or separately verified OCR, critical tables independently checked.
+- **Currency:** amendment chain checked against issuer repositories; "current" never inferred merely from date; historical versions kept distinguishable. Unresolved authority conflicts are explicit.
+- **Provenance:** immutable source bytes + SHA-256, candidate selection rationale, retrieval timestamp, review record and approved destination path.
+
+No auto-promotion. A separate reviewer signs each decision. Unresolved records remain discovered, staged, quarantined or source-link-only. A documented manual exception cannot bypass public/rights/authenticity gates.
+
+## 5. Releases
+
+HF paths: originals/<category>/<document_id>.pdf, derived/<document_id>/ (if independently verified), manifests/admitted.json. No staged candidate PDFs on GitHub. Source records and review evidence are kept under registry/. Every public release pins Git and HF commit IDs, checks manifest hashes against uploaded files and distinguishes active, transitional and historical versions. Archive superseded documents; never overwrite past revisions. No model training or generated advice is part of acquisition.
+
+Re-run discovery periodically for amendments and changing GeM conditions. Store only public material eligible for redistribution. Do not apply any single licensing label to the source corpus; source-specific terms govern.

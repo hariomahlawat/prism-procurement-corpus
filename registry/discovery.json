@@ -1,0 +1,721 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-25",
+  "documents": [
+    {
+      "id": "dpm-2025-vol1",
+      "title": "Defence Procurement Manual 2025, Volume I",
+      "issuer": "Ministry of Defence (Finance)",
+      "category": "defence",
+      "classification": "governing",
+      "version": "2025",
+      "issue_date": "2025-10-14",
+      "effective_date": "2025-11-01",
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://mod.gov.in/sites/default/files/DPM-2025%20VOLUME-I.pdf",
+          "source_type": "issuer"
+        },
+        {
+          "url": "https://www.iitrpr.ac.in/drif/Info_Documents/DPM-2025%20VOLUME-I.pdf",
+          "source_type": "public_institution_mirror"
+        }
+      ],
+      "notes": "Check final signed issue order and transition provisions; inspect all relevant schedules."
+    },
+    {
+      "id": "dpm-2025-vol2",
+      "title": "Defence Procurement Manual 2025, Volume II",
+      "issuer": "Ministry of Defence (Finance)",
+      "category": "defence",
+      "classification": "governing",
+      "version": "2025",
+      "issue_date": "2025-10-14",
+      "effective_date": "2025-11-01",
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.dodmod.gov.in/static/uploads/2026/02/576a971156942a33803448d8d9574163.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Forms and appendices. Confirm final, not draft."
+    },
+    {
+      "id": "dfpds-2026",
+      "title": "Delegation of Financial Powers to Defence Services 2026",
+      "issuer": "Ministry of Defence (Finance)",
+      "category": "financial-powers",
+      "classification": "governing",
+      "version": "2026",
+      "issue_date": "2026-06-02",
+      "effective_date": "2026-06-08",
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.dodmod.gov.in/static/uploads/2026/06/b9ff6d3a4da17d96664dd2ee367a0ba0.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Financial schedules need independent row-by-row validation; historical DFPDS 2021 separate."
+    },
+    {
+      "id": "dfpm-2026",
+      "title": "Delegation of Financial Powers within Ministry of Defence 2026",
+      "issuer": "Ministry of Defence (Finance)",
+      "category": "financial-powers",
+      "classification": "governing",
+      "version": "2026",
+      "issue_date": "2026-11-05",
+      "effective_date": "2026-12-21",
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.dodmod.gov.in/static/uploads/2026/12/8d8250563400edb4041f7a01bbdd1205.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Ministry-level delegation; verify applicability."
+    },
+    {
+      "id": "gfr-2017-consolidated-2026-01",
+      "title": "General Financial Rules 2017, updated through 31 January 2026",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": "2026-01 consolidation",
+      "issue_date": null,
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/acts_rules_documents/GFRupdatedupto31012026.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Consolidated copy; later amendments separately recorded.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies"
+    },
+    {
+      "id": "dfpr-2024",
+      "title": "Delegation of Financial Powers Rules 2024",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": "2024",
+      "issue_date": null,
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "discovered",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Delegation_of_Financial_Powers_Rules_2024_Booklet.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Verify amended annexures and rules.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies"
+    },
+    {
+      "id": "doe-goods-2024",
+      "title": "Manual for Procurement of Goods, Second Edition 2024",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": "2024",
+      "issue_date": "2024-08-16",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "discovered",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Manual_Goods_2024.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Check amendments and defence-specific applicability.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies"
+    },
+    {
+      "id": "doe-consultancy-2025",
+      "title": "Manual for Procurement of Consultancy Services, Second Edition 2025",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": "2025",
+      "issue_date": "2025-08-18",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "discovered",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/MfPoCS_2025.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Check later amendments.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies"
+    },
+    {
+      "id": "doe-ncs-2025",
+      "title": "Manual for Procurement of Non-Consultancy Services 2025",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": "2025",
+      "issue_date": "2025-08-18",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/MfPoNCS_2025.pdf",
+          "source_type": "issuer"
+        },
+        {
+          "url": "https://doe.gov.in/files/manuals_documents/MfPoNCS2025.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Compare official copies, including hashes and page count.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies"
+    },
+    {
+      "id": "doe-alb-2026-11",
+      "title": "Amendment relating to Abnormally Low Bids in procurement manuals",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2026-11-09",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/OM2222026_09112026.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "F.2/22/2026-PPD; verify signed text, including applicability to each manual.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies"
+    },
+    {
+      "id": "doe-debarment-2026-05",
+      "title": "Guidelines on Debarment of Firms from Bidding - amendment",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2026-05-08",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "discovered",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/OM_262026ii_08052026.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "2/6/2026-PPD(ii).",
+      "rights_evidence_url": "https://doe.gov.in/website-policies"
+    },
+    {
+      "id": "doe-gfr151-2026-05",
+      "title": "Amendment in GFR Rule 151 regarding debarment",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2026-05-08",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "discovered",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/OM_262026i_08052026.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "2/6/2026-PPD(i).",
+      "rights_evidence_url": "https://doe.gov.in/website-policies"
+    },
+    {
+      "id": "doe-force-majeure-2026-04",
+      "title": "Force Majeure Clause",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2026-04-29",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "discovered",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/OM132026_29042026.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "1/3/2026-PPD; check exact title and applicability.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies"
+    },
+    {
+      "id": "doe-project-management-amendment-2024",
+      "title": "Amendment in General Instructions on Procurement and Project Management",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2024-03-08",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "discovered",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Amendment_in_General_Instructions_on_Procurement_and_Project_Management.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Acquire underlying 2021 instruction separately.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies"
+    },
+    {
+      "id": "doe-rule144xi-order4",
+      "title": "Restrictions under GFR Rule 144(xi), Public Procurement Order No. 4",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": null,
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "discovered",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://www.doe.gov.in/files/circulars_document/Order_Public_Procurement_No_4_Restrictions_under_Rule_144_xi_of_the_General_Financial_Rules_GFRs_2017.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Check subsequent modifications.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies"
+    },
+    {
+      "id": "doe-gte",
+      "title": "Global Tender Enquiry order F.12/17/2019-PPD",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": null,
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "discovered",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/procurement-policy-division/GTE.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Verify date and later exemptions.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies"
+    },
+    {
+      "id": "gem-handbook",
+      "title": "GeM Handbook",
+      "issuer": "Government e-Marketplace",
+      "category": "gem",
+      "classification": "operational",
+      "version": null,
+      "issue_date": null,
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "discovered",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://assets-bg.gem.gov.in/resources/pdf/GeM_handbook.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Confirm edition and rights; platform updates independently."
+    },
+    {
+      "id": "gem-gtc-4-v129",
+      "title": "General Terms and Conditions on GeM 4.0 Version 1.29",
+      "issuer": "Government e-Marketplace",
+      "category": "gem",
+      "classification": "operational",
+      "version": "1.29",
+      "issue_date": "2026-03-25",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://iiserbpr.ac.in/uploads/file_upload/GeM%20Latest%20Guidelines%20Mar%202026.pdf",
+          "source_type": "public_institution_mirror"
+        }
+      ],
+      "notes": "Latest located public copy, not proven latest; locate issuer-hosted original. Do not redistribute without permission. GeM reuse rights unverified; do not infer reuse permission from public posting."
+    },
+    {
+      "id": "defence-audit-code-2022",
+      "title": "Defence Audit Code 2022",
+      "issuer": "CGDA",
+      "category": "audit",
+      "classification": "governing",
+      "version": "2022",
+      "issue_date": null,
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "discovered",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://cgda.nic.in/audit/Defence%20Audit%20Code%202022.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Confirm currency and publication terms."
+    },
+    {
+      "id": "defence-accounts-code-2025",
+      "title": "Defence Accounts Code 2025",
+      "issuer": "CGDA",
+      "category": "audit",
+      "classification": "governing",
+      "version": "2025",
+      "issue_date": null,
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "discovered",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://cgda.nic.in/accounts/DAC2025.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Confirm currency and publication terms."
+    },
+    {
+      "id": "ifa-army-manual",
+      "title": "IFA Manual (Army)",
+      "issuer": "CGDA",
+      "category": "audit",
+      "classification": "historical",
+      "version": null,
+      "issue_date": null,
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "discovered",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://cgda.nic.in/ifa/manuals/army.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Historical procedural examples, not current governing authority without verification."
+    },
+    {
+      "id": "ifa-financial-advice-2016-17-02",
+      "title": "Financial Advice Circular No. 02 (2016-17)",
+      "issuer": "CGDA",
+      "category": "audit",
+      "classification": "advisory",
+      "version": null,
+      "issue_date": "2016-09-27",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "discovered",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://cgda.nic.in/ifa/circulars/IFA_01_29092016.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Historical financial advice cases."
+    },
+    {
+      "id": "ifa-financial-advice-2016-17-03",
+      "title": "Financial Advice Circular No. 03 (2016-17)",
+      "issuer": "CGDA",
+      "category": "audit",
+      "classification": "advisory",
+      "version": null,
+      "issue_date": "2016-09-27",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "discovered",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://cgda.nic.in/ifa/circulars/IFA29092016.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Historical financial advice cases."
+    },
+    {
+      "id": "ifa-financial-advice-2015-16",
+      "title": "Financial Advice Circulars 2015-16 (candidate compilation)",
+      "issuer": "CGDA",
+      "category": "audit",
+      "classification": "advisory",
+      "version": null,
+      "issue_date": null,
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "discovered",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://cgda.nic.in/ifa/circulars/ifa15102015.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Split only after verifying actual circular numbers and boundaries."
+    },
+    {
+      "id": "cvc-cte-common-irregularities-2002",
+      "title": "Common Irregularities/Lapses Observed in Stores/Purchase Contracts",
+      "issuer": "CVC Chief Technical Examiner's Organisation",
+      "category": "audit",
+      "classification": "advisory",
+      "version": null,
+      "issue_date": "2002-01-15",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "discovered",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://wrdarunachal.nic.in/assets/documents/guidelines/CVC%20Guidelines.pdf",
+          "source_type": "public_institution_mirror"
+        }
+      ],
+      "notes": "Historical risk-identification reference; not current standalone authority."
+    },
+    {
+      "id": "cvc-withdrawal-2022",
+      "title": "CVC circular 14/07/22 on procurement manuals",
+      "issuer": "Central Vigilance Commission",
+      "category": "audit",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2022-07-11",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "discovered",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://asi.nic.in/admin/circular/downloadPdf/70",
+          "source_type": "public_institution_mirror"
+        }
+      ],
+      "notes": "Check withdrawal/assimilation of historical guidance."
+    },
+    {
+      "id": "cag-compliance-auditing",
+      "title": "Compliance Auditing Guidelines",
+      "issuer": "Comptroller and Auditor General of India",
+      "category": "audit",
+      "classification": "advisory",
+      "version": null,
+      "issue_date": null,
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "discovered",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://cag.gov.in/uploads/cms_pages_files/Compliance-Auditing-Guidelines-05fa53889d457c0-54795260.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Confirm edition."
+    },
+    {
+      "id": "cci-diagnostic-toolkit",
+      "title": "Diagnostic Toolkit for Public Procurement",
+      "issuer": "Competition Commission of India",
+      "category": "reference",
+      "classification": "advisory",
+      "version": null,
+      "issue_date": null,
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "discovered",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://cci.gov.in/images/whatsnew/en/diagnostic-toolkit-for-public-procurement1747723682.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Check edition and rights."
+    },
+    {
+      "id": "drdo-procurement-2025",
+      "title": "DRDO Procurement Manual 2025",
+      "issuer": "DRDO",
+      "category": "comparative",
+      "classification": "comparative",
+      "version": "2025",
+      "issue_date": null,
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "discovered",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://drdo.gov.in/drdo/en/documents/form-and-manual/drdo-procurement-manual-2025",
+          "source_type": "issuer_landing"
+        }
+      ],
+      "notes": "Comparative, not governing other organisations."
+    },
+    {
+      "id": "drdo-tot-2025",
+      "title": "DRDO Policy for Transfer of Technology 2025",
+      "issuer": "DRDO",
+      "category": "comparative",
+      "classification": "comparative",
+      "version": "2025",
+      "issue_date": null,
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "discovered",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://drdo.gov.in/drdo/sites/default/files/acts_and_policies/DRDO_ToT_Policy2025.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Comparative only."
+    },
+    {
+      "id": "meity-oss-policy",
+      "title": "Policy on Adoption of Open Source Software for Government of India",
+      "issuer": "MeitY",
+      "category": "ict",
+      "classification": "governing",
+      "version": null,
+      "issue_date": null,
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "discovered",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.meity.gov.in/static/uploads/2024/05/policy_on_adoption_of_oss.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Verify scope, amendments and specific application."
+    },
+    {
+      "id": "meity-pppmii-advisory",
+      "title": "MeitY electronics procurement advisory W/56/2025-IPHW",
+      "issuer": "MeitY",
+      "category": "ict",
+      "classification": "governing",
+      "version": null,
+      "issue_date": null,
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "discovered",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.meity.gov.in/static/uploads/2025/12/99fa90b15b47c123de3888709549f3d6.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Verify exact title, issue date and scope."
+    },
+    {
+      "id": "dpiit-ppp-mii",
+      "title": "Public Procurement (Preference to Make in India) Order 2017 and revisions",
+      "issuer": "DPIIT",
+      "category": "preferences",
+      "classification": "governing",
+      "version": null,
+      "issue_date": null,
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "discovered",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.dpiit.gov.in/ministry/about-us/details/Title%3DPublic-Procurement-%28Preference-to-Make-in-India%29-Order%2C-2017-ITMwETMtQWa",
+          "source_type": "issuer_landing"
+        }
+      ],
+      "notes": "Separate each verified revision and notification."
+    },
+    {
+      "id": "msme-public-procurement",
+      "title": "Public Procurement Policy for MSEs Order 2012 and amendments",
+      "issuer": "Ministry of MSME",
+      "category": "preferences",
+      "classification": "governing",
+      "version": null,
+      "issue_date": null,
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "discovered",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://dcmsme.gov.in/pppm.htm.aspx",
+          "source_type": "issuer_landing"
+        }
+      ],
+      "notes": "Acquire specific Gazette orders and FAQ as separate records."
+    },
+    {
+      "id": "adb-ird-sop-2023",
+      "title": "ADB SOP No. 012151/GS/ADB/TRC/Academia dated 03 Mar 2023",
+      "issuer": "Army Design Bureau",
+      "category": "defence",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2023-03-03",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "not_located",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [],
+      "notes": "Referenced by DFPDS 2026. No authenticated public copy located. No internal access or upload."
+    }
+  ]
+}
