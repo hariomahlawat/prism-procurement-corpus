@@ -572,6 +572,28 @@ class Questions(unittest.TestCase):
 
 
 class Readiness(unittest.TestCase):
+    def test_topic_map_cannot_hide_a_gap_a_rule_or_a_conflict(self):
+        def check(change=lambda t, d, c: None, held=True):
+            topic = {"id": "t", "priority": 0, "topic": "Who?", "main": ["a"], "other": ["b"], "conflicts": ["x"], "gap": None}
+            d = [{"id": i, "classification": "governing", "currency_status": "latest_located"} for i in "ab"]
+            c = [{"id": "x", "status": "open"}]
+            change(topic, d, c)
+            readiness.check_coverage({"topics": [topic]}, {"documents": d}, {"conflicts": c}, [{"document_id": "a", "sha256": "1" if held else None}])
+        check()
+        check(lambda t, d, c: t.update(gap="Not held"), held=False)
+        with self.assertRaisesRegex(SystemExit, "gap must be stated"):
+            check(held=False)
+        for reason, change in (("not registered", lambda t, d, c: t["other"].append("zz")),
+                               ("listed twice", lambda t, d, c: t["other"].append("a")),
+                               ("replaced or has ended", lambda t, d, c: d[0].update(currency_status="superseded")),
+                               ("empty gap", lambda t, d, c: t.update(gap=" ")),
+                               ("priority from 0 to 2", lambda t, d, c: t.update(main=[])),
+                               ("under no topic: b", lambda t, d, c: t.update(other=[])),
+                               ("conflicts under no topic: x", lambda t, d, c: t.update(conflicts=[])),
+                               ("not open", lambda t, d, c: c[0].update(status="resolved"))):
+            with self.subTest(reason), self.assertRaisesRegex(SystemExit, reason):
+                check(change)
+
     def test_issuer_copy_is_preferred_to_a_later_mirror(self):
         rows = [{"n": 1, "source_type": "issuer"}, {"n": 2, "source_type": "issuer"}, {"n": 3, "source_type": "government_mirror"}]
         self.assertEqual(validate_register.current_file(rows)["n"], 2)
