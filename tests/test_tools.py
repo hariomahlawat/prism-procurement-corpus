@@ -80,7 +80,7 @@ def linked(d, kind="amended_by", **changes):
     first = d["documents"][0]
     first.setdefault("relations", []).append({"type": kind, "id": "doc-b"})
     d["documents"].append(document(id="doc-b", issue_date="2026-01-10", effective_date="2026-01-10",
-                                   relations=[{"type": validate_register.INVERSE[kind], "id": "doc-a"}], **changes))
+                                   relations=[{"type": validate_register.INVERSE[kind], "id": "doc-a"}], **{"status": "discovered", **changes}))
 
 
 class RegisterRules(unittest.TestCase):

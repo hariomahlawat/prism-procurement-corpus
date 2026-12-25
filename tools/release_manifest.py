@@ -100,6 +100,7 @@ def main():
             print(json.dumps(build(args.commit, json.loads(args.previous.read_text()) if args.previous else None), indent=2))
         else:
             print(f"PASS: {verify(json.loads(args.manifest.read_text()), args.dir, args.expect_commit)} files match")
+            print("NOT CHECKED: README.md, .gitattributes and the .git folder. The owner must read README.md before approving a release.")
     except RegisterError as e:
         sys.exit(f"FAIL: {e}")
 

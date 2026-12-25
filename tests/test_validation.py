@@ -18,6 +18,12 @@ class ValidationTests(unittest.TestCase):
     def test_current_register(self):
         validate(self.d,self.a,self.m,*self.extra)
 
+    def test_staged_without_a_held_file_rejected(self):
+        i = next(d["id"] for d in self.d["documents"] if d["status"] == "staged")
+        self.a["candidates"] = [c for c in self.a["candidates"] if c["document_id"] != i]
+        with self.assertRaisesRegex(AssertionError, "no file is held"):
+            validate(self.d,self.a,self.m)
+
     def test_duplicate_documents_rejected(self):
         self.d["documents"].append(copy.deepcopy(self.d["documents"][0]))
         with self.assertRaises(AssertionError):

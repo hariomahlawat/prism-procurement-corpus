@@ -58,4 +58,4 @@ The system must show the reader every open conflict, later amendment, clarificat
 python3 tools/release_manifest.py build --commit FULL_40_CHARACTER_COMMIT > release.json
 ```
 
-`verify` fails if the copy holds any file that the manifest does not list, apart from `release.json`, `README.md` and `.gitattributes`. It reads only committed files, pins the Git revision and lists the SHA-256 of each file and the planned destination. While nothing is admitted, a release can hold **details and source links only**. Building the manifest is not approval. The owner approves the upload, and only after PR 2 is merged.
+`verify` fails if the copy holds any file that the manifest does not list, apart from `release.json`, `README.md` and `.gitattributes`. Those and the `.git` folder are **not checked**, so the owner must read `README.md` before approving. It reads only committed files, pins the Git revision and lists the SHA-256 of each file and the planned destination. While nothing is admitted, a release can hold **details and source links only**. Building the manifest is not approval. The owner approves the upload, and only after PR 2 is merged.

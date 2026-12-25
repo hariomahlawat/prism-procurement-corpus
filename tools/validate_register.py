@@ -317,6 +317,9 @@ def validate_assessment(assessment, by_id):
         else:
             need(a.get("error"), f"{i}: failure without reason")
             need("sha256" not in a, f"{i}: failed attempt carries a hash")
+    held = {a["document_id"] for a in rows if a["status"] == "staged"}
+    for i, d in by_id.items():
+        need(d["status"] != "staged" or i in held, f"{i}: status is staged but no file is held")
     return rows
 
 

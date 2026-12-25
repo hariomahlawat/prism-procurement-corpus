@@ -4,11 +4,11 @@ For independent review. Updated the same day after [independent assurance](https
 
 ## Result
 
-- The register has grown from 35 to **199 documents**. A PDF is held and checked by machine for **159** of them.
-- **19 documents are proposed for human review**, and 6 more are on hold until a named point is settled. Another 8 large ones need a fuller review. See the [dossier](../registry/dossier.md). None is ready to admit: each still needs verified text, a rights decision and a registered human reviewer.
+- The register has grown from 35 to **312 documents**. A PDF is held and checked by machine for **271** of them.
+- **19 documents are proposed for human review**, and 6 more wait until a named point is settled. Another 8 large ones need a fuller review. See the [dossier](../registry/dossier.md). None is ready to admit: each still needs verified text, a rights decision and a registered human reviewer.
 - **Nothing is admitted.**
+- **[Coverage by buying question](../registry/readiness.md)** lists 32 topics with their main rules, recorded conflicts and gaps.
 - **The core Army manuals are held and checked, but not uploaded.** The project owner states that government agencies may use DPM 2025, DFPDS 2026 and DFPM 2026. They are for use only and will not be redistributed.
-- **New from the Defence Accounts Department:** DPM 2009, DFPDS 2016, the Defence Account Code 2014 and an old Army IFA manual, from the CDA Guwahati site. All are historical.
 - **The largest gap is still CGDA**: the current audit and accounts codes, the financial advice circulars, and whatever replaced the IFA Manual 2020, which CGDA lists as withdrawn. cgda.nic.in refused every connection from here.
 
 ## Findings that affect meaning
@@ -22,7 +22,9 @@ For independent review. Updated the same day after [independent assurance](https
 7. **DFPDS 2026, Army schedules.** All 44 schedule pages were compared by eye with the extracted tables, 435 rows, and the values agree. Every cell was then read again by OCR. Some rows still mislead if read alone: in Schedule 20 the officer is printed only in a heading, and the powers of the VCOAS and the annual ceilings are only in notes; a few values are years or percentages, not lakh; some ceilings are in crore while the table is in lakh; and some multipliers appear only in notes.
 8. **Goods Manual 2024.** Footnote numbers run into years in the PDF text ("2012" and note 142 become "2012142").
 9. **Buying outside GeM.** Exceptions given in 2020 (screenshots, urgency, no internet) ended on 11.06.2021. The 2020 OMs still read as if they applied.
-10. **Higher limits for scientific ministries.** Three OMs raise GFR and GeM limits for named bodies, including DRDO. GeM direct purchase is Rs 1,00,000 for them and Rs 50,000 for the Army. The higher figure must not be quoted for an Army case.
+10. **Higher limits for scientific bodies.** Three OMs raise GFR and GeM limits for named bodies, including DRDO, and for institutes under any Ministry that run post-graduate courses or research. GeM direct purchase is Rs 1,00,000 for them and Rs 50,000 for others. Headquarters, formations and ordinary units must not use the higher figure; a Service institute should ask its IFA first.
+11. **DFPR 2024 is not an Army power.** Rule 21(2)(b) says the Rules do not apply to spending from Defence Services Estimates. Use DFPDS and DFPM.
+12. **Emergency purchase** (DPM Vol. I, p 47). Only for Indian goods, unless Raksha Mantri approves an exception, whatever the value.
 
 ## Counts
 
@@ -30,33 +32,33 @@ All figures are actual, produced by `python3 tools/summarise.py` from the regist
 
 | Measure | Count |
 |---|---:|
-| Documents registered | 199 (35 before) |
-| Documents with a PDF held | 159 |
-| Documents without a PDF | 40 |
-| Candidate addresses registered, all tried | 208 |
-| Download attempts, including retries | 227 |
-| Successful / failed attempts | 183 / 44 |
-| Addresses that never worked | 39 |
-| Different files held | 161 (8,764 pages) |
-| Files found identical at more than one address | 8 |
+| Documents registered | 312 (35 before) |
+| Documents with a PDF held | 271 |
+| Documents without a PDF | 41 |
+| Candidate addresses registered, all tried | 327 |
+| Download attempts, including retries | 352 |
+| Successful / failed attempts | 303 / 49 |
+| Addresses that never worked | 41 |
+| Different files held | 277 (12,633 pages) |
+| Files found identical at more than one address | 9 |
 | Proposed for review | 27 (19 page-checked, 8 large) |
-| On hold | 11 |
+| On hold | 25 |
 | Independently verified admissions | **0** |
 
 ### Coverage
 
 | Subject | Registered | PDF held |
 |---|---:|---:|
-| Defence manuals and orders | 12 | 4 |
-| Financial powers | 5 | 3 |
-| Finance Ministry rules, manuals and OMs | 121 | 119 |
-| Purchase preference (Make in India, MSE) | 16 | 12 |
-| Audit, accounts, IFA, CVC, CAG | 32 | 16 |
-| GeM | 7 | 1 |
-| ICT | 3 | 3 |
-| Comparative and reference | 3 | 1 |
+| Defence manuals and orders | 14 | 6 |
+| Financial powers | 12 | 8 |
+| Finance Ministry rules, manuals and OMs | 147 | 146 |
+| Purchase preference (Make in India, MSE) | 54 | 50 |
+| Audit, accounts, IFA, CVC, CAG | 41 | 25 |
+| GeM | 8 | 2 |
+| ICT | 15 | 15 |
+| Reference and comparative | 21 | 19 |
 
-By reach: 32 documents apply directly to the Army (18 held), 10 reach it through MoD or CGDA (none held), and 149 bind all central ministries, including MoD (135 held).
+By reach: 43 documents apply directly to the Army (29 held), 17 reach it through MoD or CGDA (5 held), and 232 bind or advise all central ministries, including MoD (219 held).
 
 There is no estimate of how many relevant documents exist in total. MoD's lists could not be read in full, so completeness is unknown.
 
@@ -64,23 +66,23 @@ There is no estimate of how many relevant documents exist in total. MoD's lists 
 
 | Check | Result |
 |---|---|
-| `python3 -m unittest discover -s tests` | `Ran 43 tests ... OK` |
-| `python3 tools/validate_register.py` | `PASS: 199 discoveries; 227 candidate assessments; 0 admissions; 0 registered reviewers; 11 on hold` |
-| Earlier assessment rows unchanged | Yes, checked against `main` (13 rows) and commit `597dda5` (180 rows) |
+| `python3 -m unittest discover -s tests` | `Ran 66 tests ... OK` |
+| `python3 tools/validate_register.py` | `PASS: 312 discoveries; 352 candidate assessments; 0 admissions; 0 registered reviewers; 25 on hold; 32 open conflicts` |
+| Earlier assessment rows unchanged | Yes, checked against `main` (13 rows) and the last pushed commit (352 rows) |
 | Original files downloaded again | Every file that could be fetched has the same SHA-256 as before |
 
 Numbers and meaning-bearing words (not, except, shall, lakh and similar) in the PDF text were compared, in order, with a separate OCR reading. This is stricter than the first run, which ignored order. An unconfirmed item means "look", not "wrong".
 
 | Document | Pages | Numbers confirmed | Words confirmed |
 |---|---:|---:|---:|
-| DPM 2025 Vol. I | 295 | 3,492 of 3,643 | 8,888 of 8,905 |
-| DPM 2025 Vol. II | 222 | 2,740 of 3,039 | 6,738 of 6,952 |
-| GFR consolidation | 175 | 2,571 of 2,754 | 7,499 of 7,699 |
-| Goods Manual 2024 | 392 | 7,229 of 7,737 | 17,193 of 17,362 |
-| DFPDS 2026, whole file | 238 | 5,887 of 5,960 | 3,619 of 3,634 |
-| DFPM 2026 | 94 | 2,346 of 2,375 | 984 of 985 |
-| DFPR 2024 | 140 | 1,602 of 2,053 | 3,004 of 3,240 |
-| Make in India order 2024 (a scan) | 10 | 148 of 155 | 442 of 442 |
+| DPM 2025 Vol. I | 295 | 3,492 of 3,643 | 9,329 of 9,346 |
+| DPM 2025 Vol. II | 222 | 2,740 of 3,039 | 7,074 of 7,312 |
+| GFR consolidation | 175 | 2,571 of 2,754 | 7,679 of 7,889 |
+| Goods Manual 2024 | 392 | 7,229 of 7,737 | 17,770 of 17,943 |
+| DFPDS 2026, whole file | 238 | 5,887 of 5,960 | 3,679 of 3,694 |
+| DFPM 2026 | 94 | 2,346 of 2,375 | 986 of 987 |
+| DFPR 2024 | 140 | 1,602 of 2,053 | 3,091 of 3,379 |
+| Make in India order 2024 (a scan) | 10 | 148 of 155 | 456 of 456 |
 
 DFPR is low mainly because 12 pages are printed sideways and boxed page numbers were missed. In the first run, after rotating those 12 pages, every rupee and percentage limit was confirmed. Two-column pages in the GFR also score lower, because the two readings take the columns in a different order. Details: [`registry/evidence/`](../registry/evidence/).
 
@@ -90,9 +92,9 @@ DFPR is low mainly because 12 pages are printed sideways and boxed page numbers 
 
 - **CGDA** (13): connection reset. About 36 other Defence Accounts sites did not answer either. DRDO, Indian Air Force and Indian Railways behaved the same way.
 - **MoD** (8): 404 on old addresses, mostly DPM 2009 and DFPDS 2021.
-- **MSME** (5): incomplete security certificate. Certificate checks were left on.
+- **MSME** (4): incomplete security certificate. Certificate checks were left on.
 - **GeM** file host (4): its server says it blocks access from this country. This was not worked around.
-- The remaining addresses are single failures; see `registry/assessment.json`.
+- The remaining 12 are on 11 other sites; see `registry/assessment.json`.
 
 ## Decisions taken
 
@@ -105,7 +107,7 @@ DFPR is low mainly because 12 pages are printed sideways and boxed page numbers 
 ## Remaining risks
 
 - An amendment to DPM 2025 or DFPDS 2026 may exist and not have been found.
-- 92 records have no confirmed currency.
+- 104 records have no confirmed currency.
 - All page checks here were made by an automated assessor and may share its mistakes.
 - The two OCR readings use one engine, so they can agree and both be wrong.
 
@@ -116,6 +118,6 @@ DFPR is low mainly because 12 pages are printed sideways and boxed page numbers 
 3. **Project owner:** name a human reviewer, and decide on reuse and on officials' personal details. The reviewer then starts with part A of the dossier.
 4. Finish page-by-page review of the GFR, Goods Manual and DFPR tables.
 5. Get a finance ruling on performance security, abnormally low bids, and MSE with Make in India for defence cases.
-6. **After this PR is merged:** build the release manifest from the merged commit with `python3 tools/release_manifest.py build --commit <commit>` and update the Hugging Face registers to match. They still show the 35-document version. They were left alone because these records have not been reviewed, and the register files were too large for the connector available in this session.
+6. **After this PR is merged:** build the release manifest from the merged commit with `python3 tools/release_manifest.py build --commit <commit>` and update the Hugging Face registers to match. They still show the 35-document version, and stay so until the owner approves an upload.
 
 No application work was started.

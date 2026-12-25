@@ -182,4 +182,7 @@ Each finding was checked on its page before anything was changed. All were right
 | (own), high | Global tenders: the exception in the rule, the deciding authority and the limits of the 2021 clarification added | Corrected in three records |
 | (own), high | `dpm-2025-vol1` states which manual governs a running case; `doe-force-majeure-2026-04` states the cause test | Corrected |
 | (own) | The debarment order of 08.05.2026 says the four DoE manuals are deemed amended. The link is now `amends`, not `clarifies` | Corrected |
+| **E-3**, high | The emergency rule says again that only Indian goods may be bought this way unless Raksha Mantri approves (DPM Vol. I, p 47, para 2.8.1) | Corrected |
+| E-4 | The CVC Master Circulars file was fetched in batch 8. The validator now refuses `staged` when no file is held, with a negative test | Corrected |
+| E-5 | `release_manifest.py verify` prints what it does not check, and `OFFLINE.md` tells the owner to read `README.md` first | Corrected |
 | WP-D | `coverage.json` maps 32 buying questions to their sources, conflicts and gaps. The check fails if a current rule or an open conflict is left out, or a gap is hidden | New |

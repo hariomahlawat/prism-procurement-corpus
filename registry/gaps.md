@@ -33,7 +33,7 @@ DoE orders seen only as citations: F.7/10/2021-PPD of 08.06.2021 (replaced by Or
 
 The [DoE list](https://doe.gov.in/orders-circulars/459) had 207 entries on 25 December 2026. 118 entries are registered, 10 have the same bytes as a registered document, 10 repeat another entry, and **69 are not registered**: training notices, closed consultations and settlement schemes, ended medical exemptions, replaced manuals and matters outside Army revenue procurement. Until the second check (finding C-1), most of these had been sorted by title alone, although this page said otherwise, and five orders were wrongly left out. The opening text of every unregistered entry has now been read. Three were left open and are now settled on the advice of the independent check: entry 83 repeats entry 84, 187 is left out, and 200 is registered as background. Every entry, with its result and reason, is in [`doe-circulars-list-2026-12-25.json`](evidence/doe-circulars-list-2026-12-25.json). The decisions are automated and can be reversed.
 
-The list is itself incomplete. Three OMs for scientific ministries (F.20/42/2021-PPD of 20.05.2024, July 2024 and 05.06.2025) are not on it and came from other public bodies' sites. **Their higher limits apply to DRDO and the bodies they name, not to the Army.**
+The list is itself incomplete. Three OMs for scientific ministries (F.20/42/2021-PPD of 20.05.2024, July 2024 and 05.06.2025) are not on it and came from other public bodies' sites. **Their higher limits apply to DRDO and the bodies they name, and to institutes under any Ministry that run post-graduate courses or research. They do not apply to Army headquarters, formations and ordinary units.**
 
 ## 2. Latest version not certain
 
