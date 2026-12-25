@@ -237,3 +237,4 @@ Answers the 18 points found at `e3592dd`. The assessor compared each one with it
 | G-9 | S.O. 2332(E) was found on the BIS website and is held as `qco-protective-textiles-2023-05`. It sets the start at 07.10.2023, so the count of 180 days was wrong and is removed | Closed, for recheck |
 | G-12 to G-17 | Six passages corrected | Closed, for recheck |
 | G-18 | Five citation rows now give page 1 | Closed, for recheck |
+| H-1 (raised at `6dc171f`) | The Works note now gives PDF pp 231-236 for the reprinted debarment guidelines. Para 8.7.2 ends on p 236, just before para 8.8 | Closed, for recheck |
