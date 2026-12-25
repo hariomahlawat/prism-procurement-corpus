@@ -1,0 +1,230 @@
+{
+ "schema_version": 1,
+ "date": "2026-12-25",
+ "assessor": "automated research agents; not an independent review",
+ "note": "What was seen on the pages of the documents added in work package B, and where a fact about an older record came from. No publisher text is copied.",
+ "documents": [
+  {
+   "document_id": "defence-works-procedure-2020-amend-2026-06",
+   "sha256": "eea669793237e02dd6b04e91c82613a1099ec541ff1e1053241b7ffda00d8db0",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "DGDE covering letter, File 751/20/L/DE/Misc/10 Vol-V, handwritten day appears to be 17, July 2026"
+    },
+    {
+     "page": 2,
+     "what_was_seen": "MoD D(Lands) ID 369/SO(II)/D(Lands)/2022 (Pt-2) dated 07.07.2026"
+    },
+    {
+     "page": 3,
+     "what_was_seen": "MoD letter dated 24 June 2026; sanction of the President; para 2 effective from date of issue; para 3 continuation of MoD ID 231(7)/2025/DFPDS/Budget-II dated 03.06.2026"
+    },
+    {
+     "page": 5,
+     "what_was_seen": "Appendix D, Rs lakh, order: without IFA authorised/special, with IFA authorised/special. COAS 500/40/15000/600; QMG -/-/9000/450; GOC-in-C 300/10/10000/500; Corps or Area Cdr and Cat A Comdt (Lt Gen) 150/6/5000/225; Div Cdr and equivalents 100/2/3000/150; Stn Cdr of rank Brig, Bde, RR Sectors 30/1/1000/50; CO/OC below Brig 10/1/250/15"
+    },
+    {
+     "page": 6,
+     "what_was_seen": "Notes: no splitting; mixed authorised and special works go to the CFA for special works; RR Force revenue works limit"
+    },
+    {
+     "page": 7,
+     "what_was_seen": "Appendix J demolition, Rs lakh: COAS 1500, CISC 1200, GOC-in-C 750, Corps/Area/Cat A (Lt Gen) 500; Integrated Finance concurrence needed"
+    },
+    {
+     "page": 8,
+     "what_was_seen": "blank"
+    }
+   ]
+  },
+  {
+   "document_id": "dfpds-2021",
+   "seen": [
+    {
+     "page": "echs-financial-instructions-2022-23 p 2",
+     "what_was_seen": "MoD (Finance) letter No. 231(7)/2020/DFPDS/Budget-II dated 07 Sep 2021"
+    }
+   ]
+  },
+  {
+   "document_id": "dfpds-2026",
+   "seen": [
+    {
+     "page": 12,
+     "what_was_seen": "F No 231(7)/2026/DFPDS Desk/Bud-II, 02/06/2026; paras 1, 3, 4"
+    }
+   ]
+  },
+  {
+   "document_id": "dfpm-2015",
+   "seen": [
+    {
+     "page": "dfpm-2026 p 8",
+     "what_was_seen": "Office Order CoordA-103 dated 20.04.2015"
+    }
+   ]
+  },
+  {
+   "document_id": "dfpm-2018",
+   "seen": [
+    {
+     "page": "dfpm-2026 p 8",
+     "what_was_seen": "partially amended November 2018"
+    }
+   ]
+  },
+  {
+   "document_id": "dfpm-2026",
+   "seen": [
+    {
+     "page": 8,
+     "what_was_seen": "F No 231(7)/2026/DFPM/Bud-II, 05.11.2026; supersedes DFPM-2015/18 from 21.12.2026"
+    }
+   ]
+  },
+  {
+   "document_id": "doe-conferences-2018-05",
+   "sha256": "c3808dcbc8b776b00502b4f14907ee3b04473dc2ef7acb18ff483e83adab276f",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "No.19(36)/E.Coord/2018, 30th May 2018; only proposals above Rs 40 lakh go to the Department of Expenditure"
+    },
+    {
+     "page": 2,
+     "what_was_seen": "Para 4: domestic proposals up to Rs 40 lakh decided by the Ministry with its Financial Adviser; proposals to be sent one month ahead"
+    },
+    {
+     "page": 3,
+     "what_was_seen": "Five-star hotels banned with stated exceptions; no ex post facto approval; six earlier OMs superseded; immediate effect; signed 30/5/18"
+    }
+   ]
+  },
+  {
+   "document_id": "dpm-2025-vol1",
+   "seen": [
+    {
+     "page": "Vol I p 4",
+     "what_was_seen": "No. MoD(Fin)/12(1)/Bud-I/2025, 14.10.2025; effective 01.11.2025"
+    }
+   ]
+  },
+  {
+   "document_id": "dpm-2025-vol2",
+   "seen": [
+    {
+     "page": "Vol I p 4",
+     "what_was_seen": "No. MoD(Fin)/12(1)/Bud-I/2025, 14.10.2025; effective 01.11.2025"
+    }
+   ]
+  },
+  {
+   "document_id": "echs-financial-instructions-2022-23",
+   "sha256": "eed35e9817a665aa2bdd69b0c9f7228f2c8c174a217a2a7ae179c9d227cba3a5",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "25 Mar 2022 (day handwritten); references DFPDS 2016, Schedule 24 of ASP of DFPDS 2021, DPM 2009"
+    },
+    {
+     "page": 2,
+     "what_was_seen": "Para 5: MoD (Finance) letter No. 231(7)/2020/DFPDS/Budget-II dated 07 Sep 2021"
+    },
+    {
+     "page": 3,
+     "what_was_seen": "MoD letter of 09 Jul 2019 used for online medical bills; 04 Aug 2014 letter for manual bills and ALC medicine"
+    },
+    {
+     "page": 33,
+     "what_was_seen": "CGDA IFA Wing letter dated 14.02.2017 seen at low resolution"
+    }
+   ]
+  },
+  {
+   "document_id": "mod-br-streamlining-2022-02",
+   "sha256": "b49e7d9feb9a192e18c3e0fdd930217ab6d2ab57e8676161fefe4cf90c44ca78",
+   "seen": [
+    {
+     "page": 2,
+     "what_was_seen": "MoD (BR) letter, 3rd February 2022; MoD (Fin/BR) ID 257/Fin/BRS/22"
+    },
+    {
+     "page": 4,
+     "what_was_seen": "Civil works sanction, revised: CE up to 50 cr, ADGBR up to 100 cr, DGBR up to 200 cr, Defence Secretary up to 300 cr, RM up to 500 cr, RM and FM up to 1000 cr, CCS beyond; annual procurement plan for vehicles, equipment and plant approved by JS(BR)"
+    }
+   ]
+  },
+  {
+   "document_id": "mod-desw-dgr-powers-2018-05",
+   "sha256": "5d3407a49437d23fe0d314c3406672c2a20ab376f39af002fb8a6bd89ed523e6",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "No.28(166) 2016/D (Res-I), 31st May 2018, addressed to DGR; For/Read amendment; DGR may delegate up to Rs 1 lakh to officers not below ADG rank in DRZs"
+    },
+    {
+     "page": 2,
+     "what_was_seen": "Supersedes MoD order 1918/BUD/DGR/Adm/170/I&C/D(Res) dated 13 July 2004; MoD(Fin/Pension) U.O. 32(11)2015/Fin/Pen dated 7.5.2018"
+    },
+    {
+     "page": 3,
+     "what_was_seen": "Schedule of seven heads, without and with IFA: contingent 2 lakh / 1 crore; training nil / full; IT 2 lakh / 1 crore (through GeM); publicity 1 lakh / 25 lakh; seminar or job fair 2 lakh / 20 lakh; legal charges full / nil; time-barred claims nil / full"
+    }
+   ]
+  },
+  {
+   "document_id": "mod-echs-2019-07",
+   "seen": [
+    {
+     "page": "listing",
+     "what_was_seen": "Payment and Re-imbursement of Medical expenses under ECHS: Processing of Online Bills by Bill Processing Agency (BPA). Dated 09.07.2019"
+    }
+   ]
+  },
+  {
+   "document_id": "mod-echs-alc-drugs-2025-04",
+   "sha256": "4f686102b8506398a6c6bf499b45cf39e0257f2408ee4ca6161324ca0656769d",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "ECHS letter B/49762/AG/ECHS/Medicine Policy, 30 Apr 2025"
+    },
+    {
+     "page": 3,
+     "what_was_seen": "MoD/DoESW corrigendum, New Delhi, 28 April 2025 (day handwritten): para 23 ceilings raised to Rs 10/6/4 lakh per month for Type A&B/C/D"
+    },
+    {
+     "page": 4,
+     "what_was_seen": "MoD(Fin/Pen) ID 10(03)/2016/FIN/Pen dated 24.09.2024"
+    },
+    {
+     "page": 7,
+     "what_was_seen": "MoD corrigendum of 30 June 2022: 5/3/2 lakh"
+    },
+    {
+     "page": 11,
+     "what_was_seen": "Powers under 24(3)/03/US(WE)/D(Res)(i) of 08 Sep 2003 as amended by 25(01)/2014 of 04 Aug 2014: Lt Col/Col 1 lakh, Brig 2 lakh, Maj Gen 3 lakh without consultation; Dy MD 5, MD ECHS 10, JS ESW 25 lakh, Secy ESW above 25 lakh with IFA"
+    },
+    {
+     "page": 14,
+     "what_was_seen": "MoD letter 22D(01)/2016/WE/D(Res-I) dated 22 August 2017"
+    }
+   ]
+  },
+  {
+   "document_id": "mod-echs-hiring-2021-08",
+   "sha256": "2c28d075e10a53ec806c3f332783b7ed5478e1dc51a66337669f440912e937bc",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "12th August 2021 (day handwritten). Per property per annum: GOC-in-C 5 lakh; Area/Sub Area Cdr 3 lakh; Station Cdr 2 lakh; above 5 lakh to the Ministry"
+    },
+    {
+     "page": 2,
+     "what_was_seen": "Signed copy list, All PCsDA/CsDA"
+    }
+   ]
+  }
+ ]
+}

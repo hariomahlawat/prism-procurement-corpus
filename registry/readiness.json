@@ -352,6 +352,38 @@
      "reuse not confirmed",
      "currency unverified",
      "start date to be confirmed by a person",
+     "amendments not yet admitted or marked: defence-works-procedure-2020-amend-2026-06",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "defence-works-procedure-2020-amend-2026-06",
+   "priority": 1,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "army_direct",
+   "category": "financial-powers",
+   "sha256": "eea669793237e02dd6b04e91c82613a1099ec541ff1e1053241b7ffda00d8db0",
+   "pages": 8,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "cites an order not held or explained: 231(7)/2025/DFPDS/Budget-II of 2026-06-03",
+     "cites an order not held or explained: 63/Fin(Works-II)/2026 of 2026-06-16",
      "no independent human review"
     ]
    }
@@ -382,6 +414,16 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "currency unverified",
+     "open conflict: amc-period",
+     "open conflict: mod-funded-organisations-limits",
+     "open conflict: public-relations-grant-limits",
+     "cites an order not held or explained: 75681 ADG Mov(Budget)/1277/D(QS)/2006 of 2006-03-27",
+     "cites an order not held or explained: AO 03/2010/DGFAMS (as printed)",
+     "cites an order not held or explained: MoD letter on security systems of 2003-10-15",
+     "cites an order not held or explained: 7109/18/DPR/SP-MoD of 2018-10-09",
+     "cites an order not held or explained: 25(01)/2014/US(WE)/D(Res)-Part-I of 2014-08-04",
+     "cites an order not held or explained: DoPT OM of 2014-09-23",
+     "cites an order not held or explained: Classification Handbook (CGDA)",
      "no independent human review"
     ]
    }
@@ -2062,10 +2104,13 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "currency unverified",
+     "open conflict: amc-period",
      "open conflict: debarment-text-in-dpm",
      "open conflict: gem-availability-report-exception",
      "open conflict: mii-order-version-in-dpm",
      "open conflict: performance-security-rate",
+     "cites an order not held or explained: 50(9)/2010-PI-IV of 2013-12-10",
+     "cites an order not held or explained: MoD SOP on Emergency Procurement (undated)",
      "no independent human review"
     ]
    }
@@ -2097,6 +2142,16 @@
      "text not verified by a person",
      "currency unverified",
      "open conflict: mii-order-version-in-dpm",
+     "cites an order not held or explained: F.7/10/2021-PPD of 2021-06-08",
+     "cites an order not held or explained: 231(9)/2016/B.II of 2017-07-05",
+     "cites an order not held or explained: Addendum of 2017-07-26 to MoD (Finance) ID 231(9)/2016/B.II",
+     "cites an order not held or explained: Addendum of 2017-08-08 to MoD (Finance) ID 231(9)/2016/B.II",
+     "cites an order not held or explained: Addendum of 2017-12-06 to MoD (Finance) ID 231(9)/2016/B.II",
+     "cites an order not held or explained: Addendum of 2018-03-07 to MoD (Finance) ID 231(9)/2016/B.II",
+     "cites an order not held or explained: Addendum of 2018-05-17 to MoD (Finance) ID 231(9)/2016/B.II",
+     "cites an order not held or explained: 231(7)/2021/DFPDS/Budget-II of 2022-03-08",
+     "cites an order not held or explained: 231(9)/2016/B-II(Pt.) of 2024-01-04",
+     "cites an order not held or explained: 334774/DoLA/AMRD/2019 of 2020-03-31",
      "no independent human review"
     ]
    }
@@ -3185,6 +3240,13 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "currency unverified",
+     "open conflict: mod-funded-organisations-limits",
+     "open conflict: public-relations-grant-limits",
+     "cites an order not held or explained: CCS delegation for works",
+     "cites an order not held or explained: DoE OM of 2016-08-05",
+     "cites an order not held or explained: MoD ID letter of 2026-04-09",
+     "cites an order not held or explained: 8/4/2018/-O2P(Pt) of 2025-05-21",
+     "cites an order not held or explained: 8/4/2018/-O2P(Pt) of 2025-07-30",
      "no independent human review"
     ]
    }
@@ -3450,6 +3512,40 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
+     "start date to be confirmed by a person",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "doe-conferences-2018-05",
+   "priority": 2,
+   "classification": "governing",
+   "currency_status": "unverified",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "financial-powers",
+   "sha256": "c3808dcbc8b776b00502b4f14907ee3b04473dc2ef7acb18ff483e83adab276f",
+   "pages": 3,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer",
+     "text not verified by a person",
+     "currency unverified",
      "start date to be confirmed by a person",
      "no independent human review"
     ]
@@ -4901,6 +4997,37 @@
    }
   },
   {
+   "document_id": "mod-desw-dgr-powers-2018-05",
+   "priority": 2,
+   "classification": "governing",
+   "currency_status": "unverified",
+   "applicability": "army_direct",
+   "category": "financial-powers",
+   "sha256": "5d3407a49437d23fe0d314c3406672c2a20ab376f39af002fb8a6bd89ed523e6",
+   "pages": 3,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "currency unverified",
+     "start date to be confirmed by a person",
+     "no independent human review"
+    ]
+   }
+  },
+  {
    "document_id": "mod-dma-gsii-2022-10",
    "priority": 2,
    "classification": "governing",
@@ -4988,6 +5115,36 @@
      "no file held",
      "reuse not confirmed",
      "currency unverified",
+     "start date to be confirmed by a person",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "mod-echs-alc-drugs-2025-04",
+   "priority": 2,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "army_direct",
+   "category": "defence",
+   "sha256": "4f686102b8506398a6c6bf499b45cf39e0257f2408ee4ca6161324ca0656769d",
+   "pages": 44,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
      "start date to be confirmed by a person",
      "no independent human review"
     ]
@@ -6233,6 +6390,35 @@
    }
   },
   {
+   "document_id": "echs-financial-instructions-2022-23",
+   "priority": 3,
+   "classification": "historical",
+   "currency_status": "expired",
+   "applicability": "army_direct",
+   "category": "defence",
+   "sha256": "eed35e9817a665aa2bdd69b0c9f7228f2c8c174a217a2a7ae179c9d227cba3a5",
+   "pages": 34,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "no independent human review"
+    ]
+   }
+  },
+  {
    "document_id": "gem-gtc-4-v128",
    "priority": 3,
    "classification": "historical",
@@ -6287,6 +6473,66 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "currency unverified",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "mod-br-streamlining-2022-02",
+   "priority": 3,
+   "classification": "comparative",
+   "currency_status": "unverified",
+   "applicability": "other_organisation_comparative",
+   "category": "financial-powers",
+   "sha256": "b49e7d9feb9a192e18c3e0fdd930217ab6d2ab57e8676161fefe4cf90c44ca78",
+   "pages": 22,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "on hold: Outside Army revenue procurement unless the owner decides that Border Roads material is in scope. A dark photographed scan of several letters.",
+     "currency unverified",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "mod-echs-hiring-2021-08",
+   "priority": 3,
+   "classification": "historical",
+   "currency_status": "expired",
+   "applicability": "army_direct",
+   "category": "financial-powers",
+   "sha256": "2c28d075e10a53ec806c3f332783b7ed5478e1dc51a66337669f440912e937bc",
+   "pages": 2,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
      "no independent human review"
     ]
    }

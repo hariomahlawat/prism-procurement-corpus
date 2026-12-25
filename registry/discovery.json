@@ -32,7 +32,7 @@
           "source_type": "government_mirror"
         }
       ],
-      "notes": "Check final signed issue order and transition provisions; inspect all relevant schedules. Effective date from the signed issue order (Vol. I PDF page 4, an image with no text layer). 25 Dec 2026: the project owner states that government agencies may use this document and that the project will not redistribute it. The file is held privately; only its details and source link are published.",
+      "notes": "Reference MoD(Fin)/12(1)/Bud-I/2025. Check final signed issue order and transition provisions; inspect all relevant schedules. Effective date from the signed issue order (Vol. I PDF page 4, an image with no text layer). 25 Dec 2026: the project owner states that government agencies may use this document and that the project will not redistribute it. The file is held privately; only its details and source link are published.",
       "applicability": "army_direct",
       "priority": 1,
       "rights_evidence_url": "https://mod.gov.in/website-policy",
@@ -87,7 +87,7 @@
           "source_type": "government_mirror"
         }
       ],
-      "notes": "Forms and appendices. Confirm final, not draft. Effective date from the signed issue order (Vol. I PDF page 4, an image with no text layer). 25 Dec 2026: the project owner states that government agencies may use this document and that the project will not redistribute it. The file is held privately; only its details and source link are published.",
+      "notes": "Reference MoD(Fin)/12(1)/Bud-I/2025. Forms and appendices. Confirm final, not draft. Effective date from the signed issue order (Vol. I PDF page 4, an image with no text layer). 25 Dec 2026: the project owner states that government agencies may use this document and that the project will not redistribute it. The file is held privately; only its details and source link are published.",
       "applicability": "army_direct",
       "priority": 1,
       "rights_evidence_url": "https://mod.gov.in/website-policy",
@@ -95,6 +95,10 @@
         {
           "type": "companion",
           "id": "dpm-2025-vol1"
+        },
+        {
+          "type": "supersedes",
+          "id": "dpm-2009"
         }
       ],
       "effective_evidence": "Issue order in Vol. I, PDF p 4",
@@ -122,7 +126,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Financial schedules need independent row-by-row validation; historical DFPDS 2021 separate. The June and October 2026 uploads are byte-identical, so October is not a revision. No later amendment was found, but the MoD listing could not be read by machine. 25 Dec 2026: the project owner states that government agencies may use this document and that the project will not redistribute it. The file is held privately; only its details and source link are published.",
+      "notes": "Reference 231(7)/2026/DFPDS Desk/Bud-II. Financial schedules need independent row-by-row validation; historical DFPDS 2021 separate. The June and October 2026 uploads are byte-identical, so October is not a revision. No later amendment was found, but the MoD listing could not be read by machine. 25 Dec 2026: the project owner states that government agencies may use this document and that the project will not redistribute it. The file is held privately; only its details and source link are published.",
       "applicability": "army_direct",
       "priority": 1,
       "rights_evidence_url": "https://mod.gov.in/website-policy",
@@ -158,6 +162,22 @@
         {
           "type": "references",
           "id": "mod-echs-2019-07"
+        },
+        {
+          "type": "companion",
+          "id": "defence-works-procedure-2020-amend-2026-06"
+        },
+        {
+          "type": "references",
+          "id": "mod-desw-dgr-powers-2018-05"
+        },
+        {
+          "type": "companion",
+          "id": "mod-echs-alc-drugs-2025-04"
+        },
+        {
+          "type": "references",
+          "id": "doe-conferences-2018-05"
         }
       ],
       "effective_evidence": "PDF p 12: takes effect from 08/06/2026 except where specifically stated",
@@ -181,7 +201,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Ministry-level delegation; verify applicability. 25 Dec 2026: the project owner states that government agencies may use this document and that the project will not redistribute it. The file is held privately; only its details and source link are published. Amounts are in crore. Page 9 para 9: a value exactly on a limit falls to the lower CFA.",
+      "notes": "Reference 231(7)/2026/DFPM/Bud-II. Ministry-level delegation; verify applicability. 25 Dec 2026: the project owner states that government agencies may use this document and that the project will not redistribute it. The file is held privately; only its details and source link are published. Amounts are in crore. Page 9 para 9: a value exactly on a limit falls to the lower CFA.",
       "applicability": "mod_secretariat_level",
       "priority": 2,
       "rights_evidence_url": "https://mod.gov.in/website-policy",
@@ -195,6 +215,10 @@
         {
           "type": "supersedes",
           "id": "dfpm-2018"
+        },
+        {
+          "type": "references",
+          "id": "doe-conferences-2018-05"
         }
       ]
     },
@@ -4490,6 +4514,10 @@
         {
           "type": "referenced_by",
           "id": "dfpds-2026"
+        },
+        {
+          "type": "amended_by",
+          "id": "defence-works-procedure-2020-amend-2026-06"
         }
       ],
       "effective_basis": "not_checked"
@@ -4876,6 +4904,10 @@
         {
           "type": "amended_by",
           "id": "dpm-2009-amendment-1-2015"
+        },
+        {
+          "type": "superseded_by",
+          "id": "dpm-2025-vol2"
         }
       ],
       "effective_evidence": "PDF p 9: in force from 1 April 2009. A search index says Amendment I moved this to 1 June 2009; that amendment has not been read",
@@ -5981,6 +6013,10 @@
         {
           "type": "superseded_by",
           "id": "dfpds-2021"
+        },
+        {
+          "type": "amended_by",
+          "id": "mod-desw-dgr-powers-2018-05"
         }
       ]
     },
@@ -6314,7 +6350,7 @@
       "issue_date": "2021-09-07",
       "status": "not_located",
       "candidates": [],
-      "notes": "In force until DFPDS 2026 took effect on 08.06.2026. Needed to judge sanctions given in between. Only a document-sharing copy was found; not used.",
+      "notes": "Reference 231(7)/2020/DFPDS/Budget-II. In force until DFPDS 2026 took effect on 08.06.2026. Needed to judge sanctions given in between. Only a document-sharing copy was found; not used.",
       "relations": [
         {
           "type": "superseded_by",
@@ -6369,8 +6405,8 @@
     {
       "id": "dfpm-2015",
       "title": "Delegation of Financial Powers to Ministry of Defence 2015",
-      "issue_date": "2015",
-      "notes": "Named as superseded in the DFPM 2026 order, PDF p 8. No copy found.",
+      "issue_date": "2015-04-20",
+      "notes": "Reference CoordA-103. Named as superseded in the DFPM 2026 order, PDF p 8. No copy found.",
       "issuer": "Ministry of Defence",
       "category": "financial-powers",
       "classification": "historical",
@@ -6386,13 +6422,17 @@
         {
           "type": "superseded_by",
           "id": "dfpm-2026"
+        },
+        {
+          "type": "amended_by",
+          "id": "dfpm-2018"
         }
       ]
     },
     {
       "id": "dfpm-2018",
       "title": "Delegation of Financial Powers to Ministry of Defence 2018",
-      "issue_date": "2018",
+      "issue_date": "2018-11",
       "notes": "Named as superseded in the DFPM 2026 order, PDF p 8. No copy found.",
       "issuer": "Ministry of Defence",
       "category": "financial-powers",
@@ -6409,6 +6449,10 @@
         {
           "type": "superseded_by",
           "id": "dfpm-2026"
+        },
+        {
+          "type": "amends",
+          "id": "dfpm-2015"
         }
       ]
     },
@@ -6634,6 +6678,233 @@
       "priority": 2,
       "effective_basis": "not_stated",
       "relations": []
+    },
+    {
+      "id": "defence-works-procedure-2020-amend-2026-06",
+      "title": "Amendment to Appendix D (Powers of Acceptance of Necessity and Administrative Approval) and Appendix J (Power for Demolition of Buildings) in Defence Works Procedure 2020",
+      "issuer": "Ministry of Defence, D(Works-I)",
+      "category": "financial-powers",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2026-06-24",
+      "effective_date": "2026-06-24",
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://cdnbbsr.s3waas.gov.in/s30f46c64b74a6c964c674853a89796c8e/uploads/2026/07/20260716677748637.pdf",
+          "source_type": "issuer_related"
+        },
+        {
+          "url": "https://dgde.gov.in/en/document/amendment-to-appendix-d-powers-of-acceptance-of-necessity-aon-and-administrative-approval-aa-and-appendix-j-power-for-demolition-of-buildings-in-defence-works-procedure-2020-reg/",
+          "source_type": "issuer_landing"
+        }
+      ],
+      "notes": "Reference 1(6)/2015/D(Works-I). Gives the current works powers that DFPDS 2026 ASP Schedule 12 leaves to the Defence Works Procedure. Amounts are in Rs lakh; authorised and special works have separate columns, with and without IFA concurrence. Published by the Directorate General Defence Estates (MoD) with its own covering letter. Traps: the letter itself prints 1(6)/2015, both covering letters print 1(6)/2025; the text layer is unusable for figures, so read the page image; the last table row (row 14) is cut off at the foot of the scan; the base Defence Works Procedure 2020 is still not obtained.",
+      "applicability": "army_direct",
+      "priority": 1,
+      "relations": [
+        {
+          "type": "amends",
+          "id": "defence-works-procedure-2020"
+        },
+        {
+          "type": "companion",
+          "id": "dfpds-2026"
+        }
+      ],
+      "rights_evidence_url": "https://dgde.gov.in/en/website-policies/",
+      "effective_basis": "stated_in_document",
+      "effective_evidence": "PDF p 3, para 2: effective from the date of issue"
+    },
+    {
+      "id": "mod-desw-dgr-powers-2018-05",
+      "title": "Amendment to Ser No 16.1 para 4 of Note of Army Schedule of Powers 16 under DFPDS-2016 for exercising financial powers to Director General Resettlement",
+      "issuer": "Ministry of Defence, Department of Ex-Servicemen Welfare",
+      "category": "financial-powers",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2018-05-31",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://desw.gov.in/sites/default/files/Res-I-31.5.2018.pdf",
+          "source_type": "issuer"
+        },
+        {
+          "url": "https://desw.gov.in/en/resettlement-sanctions",
+          "source_type": "issuer_landing"
+        }
+      ],
+      "notes": "Reference 28(166)/2016/D(Res-I). DFPDS 2026 (PDF p 43) points to this letter for the powers of the Director General Resettlement, so it closes a gap in registry/gaps.md section 1 (which says no public copy was found). It was written as an amendment to DFPDS 2016. The issuer prints the number without a slash after (166). No effective date is stated.",
+      "applicability": "army_direct",
+      "priority": 2,
+      "relations": [
+        {
+          "type": "amends",
+          "id": "dfpds-2016"
+        },
+        {
+          "type": "referenced_by",
+          "id": "dfpds-2026"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "mod-echs-alc-drugs-2025-04",
+      "title": "Modification of procedure for procurement of drugs and consumables for ECHS (Corrigendum), with Central Organisation ECHS letter of 30 April 2025 and earlier letters",
+      "issuer": "Ministry of Defence, Department of Ex-Servicemen Welfare / Central Organisation ECHS",
+      "category": "defence",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2025-04-28",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.echs.gov.in/assets/med_sec/MODIFICATION%20OF%20PROCEDURE%20FOR%20PROCUREMENT%20OF%20DRUGS%20AND%20CONSUMABLES%20FOR%20EX-SERVICEMEN%20UNDER%20ECHS.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference 22D(01)/2016/US(WE)/D(Res). The complete chain for local purchase of medicines by ECHS polyclinics from Authorised Local Chemists: MoD letters of 22.08.2017, 30.06.2022 and 28.04.2025 with the ECHS instructions. DFPDS 2026 Schedule 24 note 9 (PDF p 63) leaves this subject to MoD letter 25(01)/2014/US(WE)/D(Res)-Part-I of 04.08.2014; page 11 here reproduces that letter's powers (the letter itself was not obtained). Trap: only the 2025 monthly ceilings (Type A and B 10 lakh, C 6 lakh, D 4 lakh) are current; pages 5 to 16 carry older, lower ceilings. Pages 18 onward are an old, closed CGHS tender format of 2016 enclosed as a model.",
+      "applicability": "army_direct",
+      "priority": 2,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "dfpds-2026"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "mod-echs-hiring-2021-08",
+      "title": "Delegation of powers for hiring of immovable properties for ECHS Polyclinics at Non-Military Stations",
+      "issuer": "Ministry of Defence, Department of Ex-Servicemen Welfare",
+      "category": "financial-powers",
+      "classification": "historical",
+      "version": null,
+      "issue_date": "2021-08-12",
+      "effective_date": "2021-07-15",
+      "currency_status": "expired",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://desw.gov.in/sites/default/files/2021-08.12-We.pdf",
+          "source_type": "issuer"
+        },
+        {
+          "url": "https://www.desw.gov.in/echs--sanctions?page=0",
+          "source_type": "issuer_landing"
+        }
+      ],
+      "notes": "Reference 25(02)/2019/WE/D(Res). Historical. Valid from 15.07.2021 for two years, or until the DFPDS revision then under way was finalised, or until the polyclinic building was built, whichever was earlier, so 14.07.2023 is only the latest possible end date (computed). DFPDS 2026 p 63 note 8 now points to a letter of 25 Jul 2024 on the same file number, which was not found. Do not use these figures for a current case.",
+      "applicability": "army_direct",
+      "priority": 3,
+      "relations": [],
+      "valid_until": "2023-07-14",
+      "effective_basis": "stated_in_document",
+      "effective_evidence": "PDF p 1: from 15.07.2021 for two years, or earlier on revision of DFPDS"
+    },
+    {
+      "id": "echs-financial-instructions-2022-23",
+      "title": "Financial Instructions for Allotment and Expenditure under Major Head 2076, 4076 Minor Head 107 (ECHS Financial Document FY 2022-23)",
+      "issuer": "Central Organisation ECHS, Integrated HQ of MoD (Army)",
+      "category": "defence",
+      "classification": "historical",
+      "version": null,
+      "issue_date": "2022-03-25",
+      "effective_date": null,
+      "currency_status": "expired",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.echs.gov.in/assets/p_fc_sec/FINANCIAL%20INSTRUCTION%202022-23.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference B/49791/Bud Gen/AG/ECHS. Yearly instruction, now expired; useful as evidence. Page 2 confirms the number and date of DFPDS 2021. Annexes carry a DGFP clarification on part outsourcing (01.10.2021) and CGDA IFA Wing letter IFA/17/Vol.II of 14.02.2017 (scan partly blackened). valid_until is the end of the financial year, not a printed date.",
+      "applicability": "army_direct",
+      "priority": 3,
+      "relations": [],
+      "valid_until": "2023-03-31",
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "doe-conferences-2018-05",
+      "title": "Guidelines to be followed for holding of Conferences/Workshops/Seminars, etc. (Domestic and International)",
+      "issuer": "Ministry of Finance, Department of Expenditure, E.Coord Branch",
+      "category": "financial-powers",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2018-05-30",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://cdnbbsr.s3waas.gov.in/s316026d60ff9b54410b3435b403afd226/uploads/2024/02/202402021908974258.pdf",
+          "source_type": "government_mirror"
+        },
+        {
+          "url": "https://panchayat.gov.in/document/doe-om-dated-30th-may-2018-guidelines-to-be-followed-for-holding-of-conferences-workshops-seminars-etc-domestic-and-international/",
+          "source_type": "government_mirror"
+        }
+      ],
+      "notes": "Reference 19(36)/E.Coord/2018. Cited in DFPDS 2026 (PDF pp 49, 98, 145, 177, 220) and DFPM 2026 (pp 21, 35, 49, 61, 74), so it limits the seminar and conference rows; closes a gap listed in registry/gaps.md. Copy is from the Ministry of Panchayati Raj site. A search result suggests a DoE OM of 27.03.2025 changed the advance-notice period; the only link found returned 404, so currency is not confirmed.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "relations": [
+        {
+          "type": "referenced_by",
+          "id": "dfpds-2026"
+        },
+        {
+          "type": "referenced_by",
+          "id": "dfpm-2026"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "mod-br-streamlining-2022-02",
+      "title": "Streamlining of procedures in BRO, with Annexure I (revised powers) and later BRO circulars of February to March 2022",
+      "issuer": "Ministry of Defence (BR Wing), D(BR-I)",
+      "category": "financial-powers",
+      "classification": "comparative",
+      "version": null,
+      "issue_date": "2022-02-03",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://bro.gov.in/frontend/images/policy/2_Streamlining%20of%20Procedures%20in%20BRO__4151909195-5.pdf.pdf",
+          "source_type": "issuer_related"
+        },
+        {
+          "url": "https://bro.gov.in/policy/6",
+          "source_type": "issuer_landing"
+        }
+      ],
+      "notes": "Reference 04/696/2015/D&P (BR-I). Border Roads Organisation only: road works and movement powers, not Army revenue procurement. The file is a bundle of several letters, including MoRTH ones. Dark photographed scan with no text layer.",
+      "applicability": "other_organisation_comparative",
+      "priority": 3,
+      "relations": [],
+      "rights_evidence_url": "https://bro.gov.in/copyright-policy",
+      "hold": "Outside Army revenue procurement unless the owner decides that Border Roads material is in scope. A dark photographed scan of several letters.",
+      "effective_basis": "not_stated"
     }
   ]
 }

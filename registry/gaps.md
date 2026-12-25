@@ -22,7 +22,9 @@ Each gap states what is missing, why it matters to an Army buyer or IFA, and wha
 | DFPDS 2021 and its amendments | `dfpds-2021`, `dfpds-2021-amend-04` | MoD addresses return 404; only a document-sharing copy was found, not used | Needed for sanctions given between 2021 and June 2026 |
 | Performance security OM of 29.12.2023 | `doe-perf-security-2023-12` | Named and replaced by the OM of 01.01.2024; not on the DoE list | History only |
 
-Also cited in DFPDS 2026, with no public copy found and not registered as separate documents: MoD letters 75681 ADG Mov(Budget)/1277/D(QS)/2006 (27.03.2006); 7109/18/DPR/SP-MoD (09.10.2018); 28(166)/2016/D(Res-I) (31.05.2018); 25(01)/2014/US(WE)/D(Res)-Part-I (04.08.2014); 15(14)Misc/2017-D(GS.II) (04.05.2018); 278038/Doc/R&D Proj/SOP/1933-C (29.12.2003); a letter of 15.10.2003 on security systems; and MoF 19(36)/E.Coord/2018 (30.05.2018).
+Also cited in DFPDS 2026, with no public copy found and not registered as separate documents: MoD letters 75681 ADG Mov(Budget)/1277/D(QS)/2006 (27.03.2006); 7109/18/DPR/SP-MoD (09.10.2018); 25(01)/2014/US(WE)/D(Res)-Part-I (04.08.2014); 15(14)Misc/2017-D(GS.II) (04.05.2018); 278038/Doc/R&D Proj/SOP/1933-C (29.12.2003); and a letter of 15.10.2003 on security systems. Two others named here earlier have since been found: `mod-desw-dgr-powers-2018-05` and `doe-conferences-2018-05`. The powers in the letter of 04.08.2014 are reproduced in `mod-echs-alc-drugs-2025-04` (p 11). Every cited order checked so far, with its position, is in [`citations.json`](citations.json).
+
+**Army works powers.** DFPDS Schedule 12 has no table. The current powers are in `defence-works-procedure-2020-amend-2026-06` (p 5, a poor scan: read the image). The Defence Works Procedure 2020 itself is still missing because mes.gov.in does not connect.
 
 DoE OM seen only as a citation: F.7/10/2021-PPD of 08.06.2021.
 

@@ -124,6 +124,63 @@
    "effect": "The DPM of 2025 prints an exception that DoE had ended in 2021. A buyer who relies on it may be questioned in audit.",
    "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
    "status": "open"
+  },
+  {
+   "id": "amc-period",
+   "question": "Is there a limit on the period of a maintenance contract (AMC or CMC)?",
+   "positions": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 213,
+     "says": "Para 9.6.5: up to five years at a time, or longer if included in the main procurement. An extension may not take the combined period past five years."
+    },
+    {
+     "document_id": "dfpds-2026",
+     "pdf_page": 14,
+     "says": "Guideline para 3.9: no limit of years, if the total value is within the CFA's powers."
+    }
+   ],
+   "effect": "DFPDS 2026 is the later document, but the DPM holds the procedure. The registers do not decide this.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "mod-funded-organisations-limits",
+   "question": "What may the Joint Secretary and Director sanction for organisations directly under MoD that spend Army money?",
+   "positions": [
+    {
+     "document_id": "dfpds-2026",
+     "pdf_page": 42,
+     "says": "Schedule 14.1 note 2: JS Rs 2 lakh without IFA and Rs 300 lakh with. Director or Deputy Secretary Rs 0.50 lakh without and Rs 4 lakh with."
+    },
+    {
+     "document_id": "dfpm-2026",
+     "pdf_page": 19,
+     "says": "Schedule 14.3 note 2: JS Rs 5 lakh without finance and Rs 1000 lakh with. Director or Deputy Secretary Rs 1 lakh without."
+    }
+   ],
+   "effect": "The DFPM applies from 21.12.2026, after the DFPDS of 08.06.2026.",
+   "refer_to": "MoD (Finance/Budget): DFPDS 2026 guideline para 12, PDF p 16",
+   "status": "open"
+  },
+  {
+   "id": "public-relations-grant-limits",
+   "question": "What may the ADG (M&C) or Spokesperson of MoD sanction without finance consultation, and how much may be delegated?",
+   "positions": [
+    {
+     "document_id": "dfpds-2026",
+     "pdf_page": 43,
+     "says": "Schedule 14.1 note 3: Rs 2 lakh without IFA, Rs 60 lakh with. May delegate up to Rs 1 lakh."
+    },
+    {
+     "document_id": "dfpm-2026",
+     "pdf_page": 19,
+     "says": "Schedule 14.4: Rs 10 lakh without finance, Rs 60 lakh with. May delegate up to Rs 3 lakh."
+    }
+   ],
+   "effect": "Same officer and same MoD letter of 09.10.2018, different limits.",
+   "refer_to": "MoD (Finance/Budget): DFPDS 2026 guideline para 12, PDF p 16",
+   "status": "open"
   }
  ]
 }

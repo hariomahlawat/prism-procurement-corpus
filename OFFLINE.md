@@ -1,0 +1,61 @@
+# Keeping and importing the documents offline
+
+For the project owner, or a person the owner authorises. Nothing here publishes a file or grants permission to share one.
+
+## 1. What is where
+
+| Item | Place |
+|---|---|
+| Details, links, hashes, checks | This repository |
+| The PDFs | Bundles handed to the owner privately. Listed in [`registry/preservation.json`](registry/preservation.json) |
+| Permanent storage | **Not chosen yet.** The owner must name it |
+| Admitted documents | None |
+
+[`registry/readiness.md`](registry/readiness.md) shows which records have a file and what blocks each one.
+
+## 2. Check your copy of the bundles
+
+Needs Python 3.11 or later. No network is used.
+
+```sh
+python3 tools/check_preserved.py /path/to/private/folder
+```
+
+The folder may hold the zip bundles or the PDFs from them. Every file is compared by SHA-256. A missing or altered file is named, and the command fails. Do this after every copy to new storage, and keep two copies in different places.
+
+## 3. Get a document again, or get a missing one
+
+```sh
+python3 -m pip install -r requirements.txt
+python3 tools/stage_candidates.py DOCUMENT_ID --out staging --report registry/assessment.json
+```
+
+- Run it on a machine that is allowed to use the public internet. It opens only registered HTTPS addresses.
+- `staging/` is ignored by Git. Never commit a PDF.
+- Each attempt is added to the assessment history. Compare the new hash with the old one: a different hash means the publisher changed the file, and it must be reviewed as a new version.
+- Some sites refuse automated tools or connections from abroad. **Do not work around a block.** Open the source link in a normal browser, save the file into the private folder, and record who fetched it, when, and from which address.
+- Do not collect restricted papers, account-only downloads or live tender files.
+
+## 4. Before an offline system may import anything
+
+All of these must be true. None can be skipped by a tool.
+
+1. The bundles are complete: section 2 passes.
+2. `python3 tools/validate_register.py` passes on the exact Git commit being used.
+3. The release manifest matches the copy: `python3 tools/release_manifest.py verify release.json --dir COPY --expect-commit COMMIT`.
+4. The owner has named the storage and has decided on officials' contact details.
+5. A named reviewer is in `registry/reviewers.json` and has admitted each document used as current text.
+6. The test questions in `registry/questions.json` have answers agreed by that reviewer.
+
+The system must carry over, for every document: `classification`, `currency_status`, `effective_date`, `valid_until`, `hold`, `applicability`, `relations`, and open conflicts. Without them an old or withdrawn rule looks the same as a current one.
+
+- **MoD manuals** (DPM 2025, DFPDS 2026, DFPM 2026): use only. Never copy them into a public repository, release or shared folder.
+- **Search text** must be labelled "for finding only", with its page number and, for scans, "OCR, not verified".
+
+## 5. Build a proposed release
+
+```sh
+python3 tools/release_manifest.py build --commit FULL_40_CHARACTER_COMMIT > release.json
+```
+
+It reads only committed files, pins the Git revision and lists the SHA-256 of each file and the planned destination. While nothing is admitted, a release can hold **details and source links only**. Building the manifest is not approval. The owner approves the upload, and only after PR 2 is merged.

@@ -1,4 +1,382 @@
 {
  "schema_version": 1,
- "citations": []
+ "citations": [
+  {
+   "document_id": "dfpds-2026",
+   "cited": "75681 ADG Mov(Budget)/1277/D(QS)/2006 of 2006-03-27",
+   "subject": "Movement powers",
+   "pdf_pages": [
+    21
+   ],
+   "status": "missing",
+   "reason": "No public copy found from this environment"
+  },
+  {
+   "document_id": "dfpds-2026",
+   "cited": "AO 03/2010/DGFAMS (as printed)",
+   "subject": "Army Order",
+   "pdf_pages": [
+    26
+   ],
+   "status": "missing",
+   "reason": "Not yet searched for"
+  },
+  {
+   "document_id": "dfpds-2026",
+   "cited": "MoD letter on security systems of 2003-10-15",
+   "subject": "MoD letter on security systems",
+   "pdf_pages": [
+    27
+   ],
+   "status": "missing",
+   "reason": "No public copy found from this environment"
+  },
+  {
+   "document_id": "dfpds-2026",
+   "cited": "15(14)Misc/2017-D(GS.II) of 2018-05-04",
+   "subject": "R&D; replaced",
+   "pdf_pages": [
+    34
+   ],
+   "status": "obsolete",
+   "reason": "Cited only to say that its para 5 is superseded (PDF p 34). The rest of the letter has not been seen"
+  },
+  {
+   "document_id": "dfpds-2026",
+   "cited": "278038/Doc/R&D Proj/SOP/1933-C/D(GS-II) of 2003-12-29",
+   "subject": "R&D; replaced",
+   "pdf_pages": [
+    34
+   ],
+   "status": "obsolete",
+   "reason": "Cited only to say that para 8 of its Appendix A is superseded (PDF p 34). The rest of the letter has not been seen"
+  },
+  {
+   "document_id": "dfpds-2026",
+   "cited": "7109/18/DPR/SP-MoD of 2018-10-09",
+   "subject": "Publicity; also DFPM p 19",
+   "pdf_pages": [
+    43
+   ],
+   "status": "missing",
+   "reason": "No public copy found from this environment"
+  },
+  {
+   "document_id": "dfpds-2026",
+   "cited": "28(166)/2016/D(Res-I) of 2018-05-31",
+   "subject": "DGR powers",
+   "pdf_pages": [
+    43
+   ],
+   "status": "registered",
+   "registered_id": "mod-desw-dgr-powers-2018-05"
+  },
+  {
+   "document_id": "dfpds-2026",
+   "cited": "19(36)/E.Coord/2018 of 2018-05-30",
+   "subject": "Conferences and seminars; also DFPM pp 21, 35, 49, 61, 74",
+   "pdf_pages": [
+    49,
+    98,
+    145,
+    177,
+    220
+   ],
+   "status": "registered",
+   "registered_id": "doe-conferences-2018-05"
+  },
+  {
+   "document_id": "dfpds-2026",
+   "cited": "25(01)/2014/US(WE)/D(Res)-Part-I of 2014-08-04",
+   "subject": "ECHS ALC medicine and manual bills",
+   "pdf_pages": [
+    63
+   ],
+   "status": "missing",
+   "reason": "No public copy found from this environment"
+  },
+  {
+   "document_id": "dfpds-2026",
+   "cited": "HQ IDS Financial Policy 05/2024 of 2024-03-14",
+   "subject": "HQ IDS",
+   "pdf_pages": [
+    171
+   ],
+   "status": "out_of_scope",
+   "reason": "HQ IDS internal policy, not Army"
+  },
+  {
+   "document_id": "dfpds-2026",
+   "cited": "DoPT OM of 2014-09-23",
+   "subject": "not read further",
+   "pdf_pages": [
+    218
+   ],
+   "status": "missing",
+   "reason": "Not yet searched for"
+  },
+  {
+   "document_id": "dfpds-2026",
+   "cited": "Classification Handbook (CGDA)",
+   "subject": "Accounting heads",
+   "pdf_pages": [
+    13
+   ],
+   "status": "missing",
+   "reason": "Not yet searched for"
+  },
+  {
+   "document_id": "dfpm-2026",
+   "cited": "Office Order CoordA-103 of 2015-04-20",
+   "subject": "DFPM 2015",
+   "pdf_pages": [
+    8
+   ],
+   "status": "registered",
+   "registered_id": "dfpm-2015"
+  },
+  {
+   "document_id": "dfpm-2026",
+   "cited": "Partial amendment of DFPM of 2018-11",
+   "subject": "Partial amendment of DFPM",
+   "pdf_pages": [
+    8
+   ],
+   "status": "registered",
+   "registered_id": "dfpm-2018"
+  },
+  {
+   "document_id": "dfpm-2026",
+   "cited": "CCS delegation for works",
+   "subject": "CCS delegation for works",
+   "pdf_pages": [
+    17,
+    36,
+    50,
+    66
+   ],
+   "status": "missing",
+   "reason": "Not yet searched for"
+  },
+  {
+   "document_id": "dfpm-2026",
+   "cited": "DoE OM of 2016-08-05",
+   "subject": "Appraisal and approval of schemes",
+   "pdf_pages": [
+    23
+   ],
+   "status": "missing",
+   "reason": "Not yet searched for"
+  },
+  {
+   "document_id": "dfpm-2026",
+   "cited": "MoD ID letter of 2026-04-09",
+   "subject": "Contract approval after EAS",
+   "pdf_pages": [
+    88
+   ],
+   "status": "missing",
+   "reason": "Not yet searched for"
+  },
+  {
+   "document_id": "dfpm-2026",
+   "cited": "8/4/2018/-O2P(Pt) of 2025-05-21",
+   "subject": "MoD (Fin/Bud)",
+   "pdf_pages": [
+    92
+   ],
+   "status": "missing",
+   "reason": "Not yet searched for"
+  },
+  {
+   "document_id": "dfpm-2026",
+   "cited": "8/4/2018/-O2P(Pt) of 2025-07-30",
+   "subject": "MoD (Fin/Bud)",
+   "pdf_pages": [
+    92
+   ],
+   "status": "missing",
+   "reason": "Not yet searched for"
+  },
+  {
+   "document_id": "dpm-2025-vol1",
+   "cited": "50(9)/2010-PI-IV of 2013-12-10",
+   "subject": "Department of Pharmaceuticals OM",
+   "pdf_pages": [
+    41
+   ],
+   "status": "missing",
+   "reason": "Not yet searched for"
+  },
+  {
+   "document_id": "dpm-2025-vol1",
+   "cited": "G.S.R. 381(E) of 2000-05-03",
+   "subject": "FEMA Current Account Rules",
+   "pdf_pages": [
+    283
+   ],
+   "status": "out_of_scope",
+   "reason": "Foreign exchange law, not a procurement rule"
+  },
+  {
+   "document_id": "dpm-2025-vol1",
+   "cited": "MoD SOP on Emergency Procurement (undated)",
+   "subject": "MoD SOP on Emergency Procurement (undated)",
+   "pdf_pages": [
+    47
+   ],
+   "status": "missing",
+   "reason": "Not yet searched for"
+  },
+  {
+   "document_id": "dpm-2025-vol1",
+   "cited": "MSE order gazette of 2012-03-23",
+   "subject": "MSE order gazette",
+   "pdf_pages": [
+    56
+   ],
+   "status": "registered",
+   "registered_id": "mse-order-2012"
+  },
+  {
+   "document_id": "dpm-2025-vol2",
+   "cited": "F.7/10/2021-PPD of 2021-06-08",
+   "subject": "DoE",
+   "pdf_pages": [
+    8
+   ],
+   "status": "missing",
+   "reason": "Not yet searched for"
+  },
+  {
+   "document_id": "dpm-2025-vol2",
+   "cited": "P-45021/2/2017-B.E.-II of 2017-06-15",
+   "subject": "Original PPP-MII order",
+   "pdf_pages": [
+    21
+   ],
+   "status": "obsolete",
+   "reason": "First issue of the Make in India order, since replaced; the current text is dpiit-ppp-mii-2024-07"
+  },
+  {
+   "document_id": "dpm-2025-vol2",
+   "cited": "231(9)/2016/B.II of 2017-07-05",
+   "subject": "MoD (Finance) ID: post-contract management delegated to Service HQs",
+   "pdf_pages": [
+    41
+   ],
+   "status": "missing",
+   "reason": "Not yet searched for"
+  },
+  {
+   "document_id": "dpm-2025-vol2",
+   "cited": "Addendum of 2017-07-26 to MoD (Finance) ID 231(9)/2016/B.II",
+   "subject": "MoD (Finance) ID: post-contract management delegated to Service HQs",
+   "pdf_pages": [
+    41
+   ],
+   "status": "missing",
+   "reason": "Not yet searched for"
+  },
+  {
+   "document_id": "dpm-2025-vol2",
+   "cited": "Addendum of 2017-08-08 to MoD (Finance) ID 231(9)/2016/B.II",
+   "subject": "MoD (Finance) ID: post-contract management delegated to Service HQs",
+   "pdf_pages": [
+    41
+   ],
+   "status": "missing",
+   "reason": "Not yet searched for"
+  },
+  {
+   "document_id": "dpm-2025-vol2",
+   "cited": "Addendum of 2017-12-06 to MoD (Finance) ID 231(9)/2016/B.II",
+   "subject": "MoD (Finance) ID: post-contract management delegated to Service HQs",
+   "pdf_pages": [
+    41
+   ],
+   "status": "missing",
+   "reason": "Not yet searched for"
+  },
+  {
+   "document_id": "dpm-2025-vol2",
+   "cited": "Addendum of 2018-03-07 to MoD (Finance) ID 231(9)/2016/B.II",
+   "subject": "MoD (Finance) ID: post-contract management delegated to Service HQs",
+   "pdf_pages": [
+    41
+   ],
+   "status": "missing",
+   "reason": "Not yet searched for"
+  },
+  {
+   "document_id": "dpm-2025-vol2",
+   "cited": "Addendum of 2018-05-17 to MoD (Finance) ID 231(9)/2016/B.II",
+   "subject": "MoD (Finance) ID: post-contract management delegated to Service HQs",
+   "pdf_pages": [
+    41
+   ],
+   "status": "missing",
+   "reason": "Not yet searched for"
+  },
+  {
+   "document_id": "dpm-2025-vol2",
+   "cited": "231(7)/2021/DFPDS/Budget-II of 2022-03-08",
+   "subject": "MoD (Finance) ID: post-contract management delegated to Service HQs",
+   "pdf_pages": [
+    41
+   ],
+   "status": "missing",
+   "reason": "Not yet searched for"
+  },
+  {
+   "document_id": "dpm-2025-vol2",
+   "cited": "231(9)/2016/B-II(Pt.) of 2024-01-04",
+   "subject": "MoD (Finance) ID: post-contract management delegated to Service HQs",
+   "pdf_pages": [
+    41
+   ],
+   "status": "missing",
+   "reason": "Not yet searched for"
+  },
+  {
+   "document_id": "dpm-2025-vol2",
+   "cited": "334774/DoLA/AMRD/2019 of 2020-03-31",
+   "subject": "AMRCD OM",
+   "pdf_pages": [
+    44
+   ],
+   "status": "missing",
+   "reason": "Not yet searched for"
+  },
+  {
+   "document_id": "dpm-2025-vol2",
+   "cited": "A.P. (DIR Series) Circular 15 of 2003-09-17",
+   "subject": "RBI",
+   "pdf_pages": [
+    53
+   ],
+   "status": "out_of_scope",
+   "reason": "RBI foreign exchange circular, not a procurement rule"
+  },
+  {
+   "document_id": "defence-works-procedure-2020-amend-2026-06",
+   "cited": "231(7)/2025/DFPDS/Budget-II of 2026-06-03",
+   "subject": "MoD ID the letter continues",
+   "pdf_pages": [
+    3
+   ],
+   "status": "missing",
+   "reason": "Not yet searched for"
+  },
+  {
+   "document_id": "defence-works-procedure-2020-amend-2026-06",
+   "cited": "63/Fin(Works-II)/2026 of 2026-06-16",
+   "subject": "MoD (Finance) U.O.",
+   "pdf_pages": [
+    3
+   ],
+   "status": "missing",
+   "reason": "Not yet searched for"
+  }
+ ]
 }

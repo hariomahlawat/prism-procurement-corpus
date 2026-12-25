@@ -91,11 +91,13 @@ From the extended report: E3, E10, E11 and E12 are done, and the gates asked for
 
 | # | What changed | State |
 |---|---|---|
-| E1 | `general_rules` in the DFPDS evidence file holds nine rules from PDF pp 14-16, with the single-tender halving first in the warnings. A test fails if either is removed. The rest of pp 10-19 and DFPM pp 8-9 are with lane B1 | Partly done |
+| E1 | `general_rules` in the DFPDS evidence file holds nine rules from PDF pp 14-16, with the single-tender halving first in the warnings. A test fails if either is removed. `general-rules-2026-12-25.json` adds 75 rules from DFPDS, DFPM and DPM; five of them were read as text only | Done |
 | E2, E4, E6, E7 | Recorded in `registry/conflicts.json` with pages and who decides. Each blocks admission of the documents it names | Recorded; **needs a ruling** |
 | (own) | **New conflict.** DPM 2025 para 5.2.1(f) (PDF p 85) still allows a tender outside GeM without the availability report when the need is urgent and GeM is down. DoE ended that exception on 11.06.2021 | Recorded; **needs a ruling** |
+| (own) | **Three more conflicts:** the AMC period (DPM p 213, DFPDS p 14), limits for organisations directly under MoD, and limits for public relations (DFPDS pp 42-43, DFPM p 19) | Recorded; **needs a ruling** |
 | E8 | The old reference is in the gap register and `precedence-2026-12-25.json` gives the referral route | Done, except the annexes of Volume II |
 | E19 | Order of precedence recorded from DFPDS para 5 and DPM paras 1.5 to 1.7: `registry/evidence/precedence-2026-12-25.json` | Done |
 | E20 | Eight test questions with draft answers, pages and pass conditions in `registry/questions.json`. The validator checks each page and refuses a question that uses both sides of a conflict without naming it | Drafted; **a named officer must agree the answers** |
 | E3, E10, E11, E12, E17, E18 | See batch 2 | Done |
-| E5, E9, E13 to E16 | In lanes B1 to B3 | Open |
+| E9 | `registry/citations.json` started with 37 orders cited by DPM, DFPDS, DFPM and the works amendment. 26 are still missing and are listed as such | Partly done; GFR and Goods Manual citations are with lane B2 |
+| E5, E13 to E16 | In lanes B2 and B3 | Open |

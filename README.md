@@ -20,6 +20,9 @@ A public-source reference corpus for Indian government revenue procurement, with
 - [Review notes](registry/review_notes.md)
 - [Rights review](registry/rights_review.json) and [registered reviewers](registry/reviewers.json) (both still await people)
 - [Preservation list](registry/preservation.json): every held file and its SHA-256
+- [Readiness by release level](registry/readiness.md): what blocks each document
+- [Known conflicts between sources](registry/conflicts.json) and [test questions](registry/questions.json)
+- [Keeping and importing the documents offline](OFFLINE.md)
 - [Inspection tool](tools/inspect_pdf.py)
 
 Public accessibility is a necessary but insufficient condition for redistribution. No restricted/internal documents, account-only downloads or live procurement files are admitted. **Personal details:** official memoranda carry the names, signatures, office telephone numbers and email addresses of the officials who issued them. The project owner has not yet decided whether to publish them as issued or redact them, and no such file can be admitted until that is recorded. Source permissions are checked per document. No procurement advice is released by this repository.
