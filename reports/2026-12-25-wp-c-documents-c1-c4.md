@@ -32,7 +32,7 @@ Four sub-agents read separate documents. I then viewed both sides of every High 
 | P-5 | High | V2 p109, 9(c): force majeure termination after 90 days | V2 p119, 12(e): after 6 months | One form, two triggers |
 | P-6 | High | V1 p161, 6.20.2: 14 days to give force majeure notice (sub-agent viewed) | V2 p119, 12(c): 10 days | A valid claim refused as late |
 | P-7 | High | V2 p112: the Denial Clause is paragraph 16 of the standard conditions | V2 p139: the contract form imports paragraphs 1 to 15 only | Clause left out of the contract |
-| P-8 | High | V1 p153, 6.15.2: liquidated damages on a price that includes GST | V2 p199, 9.1: excludes taxes, yet cites 6.15.2 | Different amount |
+| P-8 | Medium (was High) | V1 p153, 6.15.2: liquidated damages on a price that includes GST | V2 p199, 9.1: excludes taxes, yet cites 6.15.2 | Different amount. **Corrected 25 Dec:** this is DPMF 40, the contract form for ship and submarine refits, so it rarely affects an Army case |
 | P-9 | High | V1 p88, 5.4.1: open tender above ₹50 lakh for goods and services | V1 p266, 12.13.2: advertise non-consultancy services above ₹10 lakh | Two thresholds. GFR 201 now says ₹50 lakh |
 | P-10 | High | V1 p261, 12.5.9(d): the CFA approves single-source consultancy | Same page, (g): prior approval of the Secretary and Vice Chief | Wrong authority if (d) is quoted alone |
 | P-11 | Medium | V1 p128, 5.31.6(b): quality-and-cost selection only for ICT, consultancy and refit | V1 p271, 12.14.5: also allowed for non-consultancy services | Reader wrongly told it is barred |
@@ -41,7 +41,7 @@ Four sub-agents read separate documents. I then viewed both sides of every High 
 **DPM against wider rules**
 
 - **Consultancy (High):** DPM asks for an advertised expression of interest above ₹25 lakh (V1 p256). GFR 183 now says ₹50 lakh. DPM is the stricter one.
-- **Arbitration (High):** 6.19.1 (V1 p159) sets no value limit. The DoE order of 03.06.2024 normally limits arbitration to disputes under ₹10 crore.
+- **Arbitration (High):** 6.19.1 (V1 p159) sets no value limit. The DoE order of 03.06.2024 normally limits arbitration to disputes under ₹10 crore. **Added 25 Dec:** 6.19.4(d) (V1 p160) refers dispute resolution to the DoE Goods Manual, which has the same ₹10 crore norm (Goods p251). So the DPM may already carry it in.
 - **Debarment (High, sub-agent viewed):** DPM sets at least five years for some grounds (V1 p60). GFR 151 sets lower maximums.
 - **Which prevails:** DPM 1.7.1 (V1 p27, text only) lets a CFA continue under DPM while a variance is clarified. Do not assume GFR wins.
 
