@@ -698,6 +698,17 @@ class PrivateStaging(unittest.TestCase):
         for remote in ({}, {path: ("2" * 64, 5)}, {path: ("1" * 64, 6)}, {path: (None, 5)}):
             self.assertEqual(stage_private.compare(entries, remote), [path])
 
+    def test_small_remote_file_is_downloaded_and_hashed(self):
+        with tempfile.TemporaryDirectory() as d:
+            small = Path(d, "small")
+            small.write_bytes(b"abc")
+            item = lambda path, lfs, size: type("File", (), {"path": path, "lfs": lfs, "size": size})()
+            big = type("Lfs", (), {"sha256": "1" * 64, "size": 9})()
+            api = type("Api", (), {"list_repo_tree": lambda self, *a, **k: [item("a.pdf", None, 3), item("b.pdf", big, 9), item("m.json", None, 2)],
+                                   "hf_hub_download": lambda self, *a, **k: str(small)})()
+            found = stage_private.listing(api, self.storage["staging"], "x")
+        self.assertEqual(found, {"a.pdf": ("ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad", 3), "b.pdf": ("1" * 64, 9), "m.json": (None, 2)})
+
     def test_public_dataset_stops_the_tool(self):
         api = lambda private: type("Api", (), {"repo_info": lambda self, *a, **k: type("Info", (), {"private": private, "sha": "x"})()})()
         self.assertEqual(stage_private.private_info(api(True), self.storage["staging"]).sha, "x")

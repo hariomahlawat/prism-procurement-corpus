@@ -88,9 +88,21 @@ def private_info(api, staging):
     return info
 
 
-def listing(api, staging, revision=None):
-    items = api.list_repo_tree(staging["repository"], repo_type=staging["type"], recursive=True, revision=revision)
-    return {i.path: ((i.lfs.sha256, i.lfs.size) if i.lfs else (None, i.size)) for i in items if hasattr(i, "size")}
+def listing(api, staging, revision):
+    """{path: (sha256, bytes)}. The site gives no SHA-256 for small files, so those PDFs are downloaded and hashed."""
+    name, kind, found = staging["repository"], staging["type"], {}
+    with tempfile.TemporaryDirectory() as d:
+        for i in api.list_repo_tree(name, repo_type=kind, recursive=True, revision=revision):
+            if not hasattr(i, "size"):
+                continue
+            if i.lfs:
+                found[i.path] = (i.lfs.sha256, i.lfs.size)
+            elif i.path.endswith(".pdf"):
+                f = api.hf_hub_download(name, i.path, repo_type=kind, revision=revision, local_dir=d)
+                found[i.path] = (digest(f), Path(f).stat().st_size)
+            else:
+                found[i.path] = (None, i.size)
+    return found
 
 
 def upload(entries, storage, folder, limit):
@@ -100,8 +112,7 @@ def upload(entries, storage, folder, limit):
     local = {digest(f): f for f in sorted(Path(folder).rglob("*.pdf"))}
     absent = [e["path"] for e in entries if e["sha256"] not in local]
     need(not absent, f"not in {folder}: {absent[:5]}")
-    private_info(api, staging)
-    wrong = set(compare(entries, listing(api, staging)))
+    wrong = set(compare(entries, listing(api, staging, private_info(api, staging).sha)))
     todo = [e for e in entries if e["path"] in wrong][:limit]
     batch, size = [], 0
     for n, e in enumerate(todo, 1):
@@ -115,7 +126,7 @@ def upload(entries, storage, folder, limit):
             need(not bad, f"uploaded files do not match: {bad[:5]}")
             print(f"batch of {len(batch)} files, {size} bytes: hashes match at {done.oid}", flush=True)
             batch, size = [], 0
-    remote = listing(api, staging)
+    remote = listing(api, staging, private_info(api, staging).sha)
     missing = compare(entries, remote)
     if missing:
         print(f"{len(missing)} files still to upload")
