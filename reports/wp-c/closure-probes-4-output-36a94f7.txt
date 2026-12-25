@@ -1,0 +1,48 @@
+MUST BE ACCEPTED
+  Goods Manual, all valid: ACCEPTED
+  DPM Vol I, all valid: ACCEPTED
+  GFR consolidation, amendments marked: ACCEPTED
+MUST BE REFUSED
+  reviewer is a tool: refused: doe-goods-2024: reviewer 'Gemini' is not in registry/reviewers.json
+  reviewer not registered: refused: doe-goods-2024: reviewer 'C Person' is not in registry/reviewers.json
+  no proposer: refused: doe-goods-2024: proposed_by missing
+  self-review, other case: refused: doe-goods-2024: reviewer is the proposer
+  page count 999: refused: doe-goods-2024: page count 999 does not match the assessed file (392)
+  review date 2001: refused: doe-goods-2024: review date 2001-01-01 is before retrieval (2026-12-25) or in the future
+  review date 2099: refused: doe-goods-2024: review date 2099-01-01 is before retrieval (2026-12-25) or in the future
+  unrelated rights URL: refused: doe-goods-2024: rights evidence is not the page recorded for this document
+  rights unknown: refused: doe-goods-2024: unknown rights_status 'unknown'
+  on hold: refused: doe-goods-2024: on hold: x
+  no rights approval: refused: doe-goods-2024: no approved per-file rights review
+  a gate missing: refused: doe-goods-2024: gates
+  rights approved by proposer: refused: doe-goods-2024: the proposer approved the rights review
+  amendments checked by proposer: refused: doe-goods-2024: the proposer checked the amendments
+  no amendment check: refused: doe-goods-2024: amendment chain not checked by a registered reviewer
+  amendments neither admitted nor marked: refused: gfr-2017-consolidated-2026-01: amended by doe-gfr-rule310-2026-05, which is neither admitted with it nor marked against the affected paragraphs
+  reviewer found fewer amendments: refused: gfr-2017-consolidated-2026-01: amendments found by the reviewer differ from the register (['doe-gfr-rule310-2026-05', 'doe-gfr151-2026-05'])
+  no start date: refused: doe-goods-2024.effective_from: full date (YYYY-MM-DD) required, got None
+  start 1800: refused: doe-goods-2024: effective_from is implausible or differs from the register
+  start 2031: refused: doe-goods-2024: effective_from is implausible or differs from the register
+  month 13: refused: doe-goods-2024.effective_from: impossible date 2026-13-01
+  start differs from register: refused: dpm-2025-vol1: effective_from is implausible or differs from the register
+  one-way link: refused: doe-goods-2024: 'supersedes doe-works-2025' has no matching 'superseded_by' on doe-works-2025
+  two documents supersede each other: refused: doe-goods-2024: superseded_by another document but classified as governing
+  registered conflict left out: refused: dpm-2025-vol1: open conflicts not acknowledged: ['amc-period', 'arbitration-value-limit', 'consultancy-eoi-limit', 'debarment-period', 'debarment-text-in-dpm', 'deviation
+  open conflict not acknowledged: refused: dpm-2025-vol1: open conflicts not acknowledged: ['p-1']
+  conflict resolved by a tool: refused: conflict 'p-1': only a registered reviewer can resolve a conflict
+  missing cited order: refused: dpm-2025-vol1: cites orders that are neither registered nor explained: ['x']
+  future Annexure I admitted: refused: dfpr-annexure1-2026-06: not yet in force
+  restricted book: refused: cvc-vigilance-manual-2026: carries the marking 'All rights reserved; no reproduction without the prior written permission of the Central Vigilance Commission (PDF p 7)' a
+  conflicts never checked: refused: dpm-2025-vol1: conflicts not checked for this file by a registered reviewer other than the proposer
+  cited orders never checked: refused: gfr-2017-consolidated-2026-01: citations not checked for this file by a registered reviewer other than the proposer
+  conflicts checked only by a tool: refused: dpm-2025-vol1: conflicts not checked for this file by a registered reviewer other than the proposer
+  conflicts checked only by the proposer: refused: dpm-2025-vol1: conflicts not checked for this file by a registered reviewer other than the proposer
+  check made on another file: refused: check 'conflicts' of 'dpm-2025-vol1': not a file held for a registered document
+  conflict resolved by the proposer: refused: dpm-2025-vol1: the proposer resolved a conflict or accepted a missing order that involves it
+  affected paragraphs filled with a blank: refused: gfr-2017-consolidated-2026-01: affected paragraphs for doe-gfr-rule310-2026-05 must be a list of real paragraph references
+  amendment check source is not the issuer: refused: doe-goods-2024: amendment check did not use the issuer's site or the listing page on record
+  ended provision not marked: refused: doe-scientific-2024-05: Note to Rule 133(3) ended on 2025-03-31 and is not marked
+QUESTIONABLE IF ACCEPTED
+  amendment link removed on both sides: ACCEPTED
+  affected paragraph is a bare number: ACCEPTED
+  scan verified by proposer: refused: doe-goods-2024: the proposer verified the text
