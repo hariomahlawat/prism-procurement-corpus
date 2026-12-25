@@ -1,0 +1,206 @@
+{
+ "schema_version": 1,
+ "date": "2026-12-25",
+ "assessor": "automated; not an independent review",
+ "finding": "17 places where the consolidation of 31.01.2026 differs from GFR 2017 as first issued without a footnote that explains it. Rules 158 and 206 matter most: Rule 158 now points to Rule 140, which is about works, and is probably a printing error.",
+ "method": "The text copy of the original on the CDA Guwahati site was compared with the consolidation. Rules 158, 159 and 206 were checked on the DoE scan. The appendices and forms were not compared.",
+ "documents": [
+  {
+   "document_id": "gfr-2017",
+   "sha256": "5f41d83604a9222b8773e2d93acd2a1ffad12cc12c3309007e30b3e4c4e13a7d"
+  },
+  {
+   "document_id": "gfr-2017-consolidated-2026-01",
+   "sha256": "7f9fb511b47360ecd3c08280c885bdfe5113cb9b583b5b74a38ec419f1cccfb6"
+  }
+ ],
+ "changes": [
+  {
+   "rule": "158",
+   "original_pdf_page": 44,
+   "consolidated_pdf_page": 37,
+   "original": "Except in cases covered under Rule 154, 155, and 156(1)",
+   "consolidated": "154 and 155",
+   "footnoted": false,
+   "first_seen_in": "31.12.2023",
+   "kind": "substantive cross-reference",
+   "source_order": "No order located; follows deletion of Rule 156 by OM 02.04.2019"
+  },
+  {
+   "rule": "158",
+   "original_pdf_page": 44,
+   "consolidated_pdf_page": 37,
+   "original": "the powers referred to in Rule 147",
+   "consolidated": "Rule 140",
+   "footnoted": false,
+   "first_seen_in": "31.12.2023",
+   "kind": "probable printing error: Rule 140 is about works",
+   "source_order": "No order located"
+  },
+  {
+   "rule": "206",
+   "original_pdf_page": 56,
+   "consolidated_pdf_page": 51,
+   "original": "Rule 135 to Rule 176",
+   "consolidated": "Rule 142 to Rule 176",
+   "footnoted": false,
+   "first_seen_in": "31.12.2023",
+   "kind": "substantive cross-reference",
+   "source_order": "No order located"
+  },
+  {
+   "rule": "151(i)(b)",
+   "original_pdf_page": 42,
+   "consolidated_pdf_page": 35,
+   "original": "the Indian Penal Code",
+   "consolidated": "Bharatiya Nyaya Sanhita",
+   "footnoted": false,
+   "first_seen_in": "31.01.2025",
+   "kind": "substantive; Rule 151 since replaced by OM 08.05.2026",
+   "source_order": "No order located"
+  },
+  {
+   "rule": "149 opening, (ii), (iii)",
+   "original_pdf_page": 41,
+   "consolidated_pdf_page": 34,
+   "original": "DGS&D hosts GeM and certifies suppliers",
+   "consolidated": "GeM SPV does so",
+   "footnoted": false,
+   "first_seen_in": "not established",
+   "kind": "unmarked in this edition",
+   "source_order": "OM F.1/26/2018-PPD of 02.04.2019"
+  },
+  {
+   "rule": "149(i) Note",
+   "original_pdf_page": 41,
+   "consolidated_pdf_page": 34,
+   "original": "no note",
+   "consolidated": "Note: automobiles may be bought without any ceiling",
+   "footnoted": false,
+   "first_seen_in": "31.07.2023 edition had a footnote; missing here",
+   "kind": "substantive",
+   "source_order": "OM F.6/17/2021-PPD of 18.01.2022; repeated in OM 10.07.2024"
+  },
+  {
+   "rule": "159(i)",
+   "original_pdf_page": 44,
+   "consolidated_pdf_page": 37,
+   "original": "Central Public Procurement Portal (CPPP)",
+   "consolidated": "GeM- Central Public Procurement Portal (GeM-CPPP)",
+   "footnoted": false,
+   "first_seen_in": "31.01.2025",
+   "kind": "substantive: names a different portal",
+   "source_order": "No order located"
+  },
+  {
+   "rule": "161(i)",
+   "original_pdf_page": 45,
+   "consolidated_pdf_page": 38,
+   "original": "Advertisement on CPPP and on GeM",
+   "consolidated": "Advertisement on GeM and GeM-CPPP",
+   "footnoted": "bracketed, but no marker of its own",
+   "first_seen_in": "31.01.2025 for GeM-CPPP",
+   "kind": "partly sourced",
+   "source_order": "OM 10.07.2024 prints CPPP, not GeM-CPPP"
+  },
+  {
+   "rule": "161(ii)",
+   "original_pdf_page": 45,
+   "consolidated_pdf_page": 38,
+   "original": "CPPP",
+   "consolidated": "GeM-CPPP",
+   "footnoted": false,
+   "first_seen_in": "31.01.2025",
+   "kind": "substantive",
+   "source_order": "No order located"
+  },
+  {
+   "rule": "173(xviii)",
+   "original_pdf_page": 51,
+   "consolidated_pdf_page": 45,
+   "original": "mentioned in the CPPP",
+   "consolidated": "on the GeM-CPPP",
+   "footnoted": false,
+   "first_seen_in": "31.01.2025",
+   "kind": "substantive",
+   "source_order": "No order located"
+  },
+  {
+   "rule": "196",
+   "original_pdf_page": 55,
+   "consolidated_pdf_page": 50,
+   "original": "Central Public Procurement Portal",
+   "consolidated": "GeM-CPPP",
+   "footnoted": false,
+   "first_seen_in": "31.01.2025",
+   "kind": "substantive",
+   "source_order": "No order located"
+  },
+  {
+   "rule": "162(i)",
+   "original_pdf_page": 45,
+   "consolidated_pdf_page": 39,
+   "original": "Apart from CPPP, the organisations should publish the tender enquiries on the Department's or Ministry's web site",
+   "consolidated": "An organisation having its own website should also publish all its advertised tender enquiries on the website",
+   "footnoted": "yes, but the printed words differ from the cited OM",
+   "first_seen_in": "not established",
+   "kind": "footnoted, wording mismatch",
+   "source_order": "OM 10.07.2024 reads: Apart from GeM, the organisations should publish ... on the Department's or Ministry's web site"
+  },
+  {
+   "rule": "173(i)(e)-(i)",
+   "original_pdf_page": 49,
+   "consolidated_pdf_page": 44,
+   "original": "letter (e) printed twice, list ends at (h)",
+   "consolidated": "re-lettered (a) to (i)",
+   "footnoted": false,
+   "first_seen_in": "not established",
+   "kind": "editorial: old citations to 173(i)(f) onward shift by one",
+   "source_order": null
+  },
+  {
+   "rule": "173(i)(c)",
+   "original_pdf_page": 49,
+   "consolidated_pdf_page": 44,
+   "original": "which may required to be met",
+   "consolidated": "which may be required to be met",
+   "footnoted": false,
+   "first_seen_in": "not established",
+   "kind": "editorial",
+   "source_order": null
+  },
+  {
+   "rule": "141",
+   "original_pdf_page": 39,
+   "consolidated_pdf_page": 32,
+   "original": "crore",
+   "consolidated": "crores",
+   "footnoted": false,
+   "first_seen_in": "31.01.2025",
+   "kind": "editorial",
+   "source_order": null
+  },
+  {
+   "rule": "150",
+   "original_pdf_page": 42,
+   "consolidated_pdf_page": 35,
+   "original": "fulfil",
+   "consolidated": "fulfill",
+   "footnoted": false,
+   "first_seen_in": "not established",
+   "kind": "editorial",
+   "source_order": null
+  },
+  {
+   "rule": "153(ii)",
+   "original_pdf_page": 43,
+   "consolidated_pdf_page": 36,
+   "original": "Development Act, 2006",
+   "consolidated": "Development Ad, 2006",
+   "footnoted": false,
+   "first_seen_in": "31.01.2023",
+   "kind": "printing error",
+   "source_order": null
+  }
+ ]
+}

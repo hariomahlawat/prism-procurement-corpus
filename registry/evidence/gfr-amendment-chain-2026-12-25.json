@@ -1,0 +1,535 @@
+{
+ "schema_version": 1,
+ "date": "2026-12-25",
+ "assessor": "automated; not an independent review",
+ "documents": [
+  {
+   "document_id": "gfr-2017-consolidated-2026-01",
+   "sha256": "7f9fb511b47360ecd3c08280c885bdfe5113cb9b583b5b74a38ec419f1cccfb6"
+  }
+ ],
+ "chain": [
+  {
+   "rule": "133(1)",
+   "amending_order": "F.1/3/2024-PPD",
+   "date": "2024-07-10",
+   "register_id": "doe-gfr-amend-2024-07",
+   "consolidated_pdf_page": 30,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": "Rs 60 lakh"
+  },
+  {
+   "rule": "133(2)",
+   "amending_order": "F.1/3/2024-PPD",
+   "date": "2024-07-10",
+   "register_id": "doe-gfr-amend-2024-07",
+   "consolidated_pdf_page": 30,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": "Rs 60 lakh"
+  },
+  {
+   "rule": "133(3)",
+   "amending_order": "F.1/3/2024-PPD",
+   "date": "2024-07-10",
+   "register_id": "doe-gfr-amend-2024-07",
+   "consolidated_pdf_page": 30,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": "Rs 60 lakh"
+  },
+  {
+   "rule": "133(3) Note",
+   "amending_order": "F.20/42/2021-PPD",
+   "date": "2024-05-20",
+   "register_id": "doe-scientific-2024-05",
+   "consolidated_pdf_page": 30,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": "Scientific bodies only; printed as valid to 31.03.2025"
+  },
+  {
+   "rule": "139(iv)",
+   "amending_order": "F.1/3/2024-PPD",
+   "date": "2024-07-10",
+   "register_id": "doe-gfr-amend-2024-07",
+   "consolidated_pdf_page": 32,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": null
+  },
+  {
+   "rule": "139(v)",
+   "amending_order": "F.1/3/2024-PPD",
+   "date": "2024-07-10",
+   "register_id": "doe-gfr-amend-2024-07",
+   "consolidated_pdf_page": 32,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": null
+  },
+  {
+   "rule": "144(xi)",
+   "amending_order": "F.7/10/2021-PPD",
+   "date": "2023-02-23",
+   "register_id": "doe-rule144xi-amend-2023-02",
+   "consolidated_pdf_page": 34,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": null
+  },
+  {
+   "rule": "147",
+   "amending_order": "F.1/26/2018-PPD",
+   "date": "2019-04-02",
+   "register_id": "doe-gfr-amend-2019-04",
+   "consolidated_pdf_page": 34,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": null
+  },
+  {
+   "rule": "148",
+   "amending_order": "F.1/26/2018-PPD",
+   "date": "2019-04-02",
+   "register_id": "doe-gfr-amend-2019-04",
+   "consolidated_pdf_page": 34,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": null
+  },
+  {
+   "rule": "149(i)",
+   "amending_order": "F.1/3/2024-PPD",
+   "date": "2024-07-10",
+   "register_id": "doe-gfr-amend-2024-07",
+   "consolidated_pdf_page": 34,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": null
+  },
+  {
+   "rule": "149(i)",
+   "amending_order": "F.20/42/2021-PPD",
+   "date": "2024-07-18",
+   "register_id": "doe-scientific-2024-07",
+   "consolidated_pdf_page": 34,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": "Scientific bodies only. The register gives only 2024-07; the CSIR copy shows 12 hand-corrected to 18.07.2024"
+  },
+  {
+   "rule": "149(ii)",
+   "amending_order": "F.1/3/2024-PPD",
+   "date": "2024-07-10",
+   "register_id": "doe-gfr-amend-2024-07",
+   "consolidated_pdf_page": "34-35",
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": null
+  },
+  {
+   "rule": "149(iii)",
+   "amending_order": "F.1/3/2024-PPD",
+   "date": "2024-07-10",
+   "register_id": "doe-gfr-amend-2024-07",
+   "consolidated_pdf_page": 35,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": null
+  },
+  {
+   "rule": "149(i) automobiles",
+   "amending_order": "F.1/26/2018-PPD",
+   "date": "2021-08-09",
+   "register_id": "doe-gem-automobiles-2021-08",
+   "consolidated_pdf_page": 34,
+   "basis": "order itself; no footnote in the 31.01.2026 consolidation",
+   "note": "Rs 30 lakh ceiling, removed in 2022"
+  },
+  {
+   "rule": "149(i) automobiles",
+   "amending_order": "F.6/17/2021-PPD",
+   "date": "2022-01-18",
+   "register_id": "doe-gem-automobiles-2022-01 (proposed)",
+   "consolidated_pdf_page": 34,
+   "basis": "order itself; no footnote in the 31.01.2026 consolidation",
+   "note": "No ceiling"
+  },
+  {
+   "rule": "149(i) automobiles",
+   "amending_order": "F.1/3/2024-PPD",
+   "date": "2024-07-10",
+   "register_id": "doe-gfr-amend-2024-07",
+   "consolidated_pdf_page": 34,
+   "basis": "order itself; no footnote in the 31.01.2026 consolidation",
+   "note": "Repeats the no-ceiling note"
+  },
+  {
+   "rule": "150(i)",
+   "amending_order": "F.1/26/2018-PPD",
+   "date": "2019-04-02",
+   "register_id": "doe-gfr-amend-2019-04",
+   "consolidated_pdf_page": 35,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": null
+  },
+  {
+   "rule": "150(v)",
+   "amending_order": "F.1/26/2018-PPD",
+   "date": "2019-04-02",
+   "register_id": "doe-gfr-amend-2019-04",
+   "consolidated_pdf_page": 35,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": null
+  },
+  {
+   "rule": "151(ii), (iii)",
+   "amending_order": "F.1/20/2018-PPD",
+   "date": "2021-11-02",
+   "register_id": "doe-debarment-2021",
+   "consolidated_pdf_page": 35,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": "Then replaced, see next row"
+  },
+  {
+   "rule": "151",
+   "amending_order": "OM 08.05.2026 (number not in register)",
+   "date": "2026-05-08",
+   "register_id": "doe-gfr151-2026-05",
+   "consolidated_pdf_page": 35,
+   "basis": "order itself",
+   "note": "Later than the consolidation"
+  },
+  {
+   "rule": "152",
+   "amending_order": "F.26/2/2016-PPD",
+   "date": "2017-07-25",
+   "register_id": "doe-gfr-rule152-2017-07",
+   "consolidated_pdf_page": 36,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": null
+  },
+  {
+   "rule": "153(i)",
+   "amending_order": "F.10/2/2019-PPD(Pt.)",
+   "date": "2020-02-17",
+   "register_id": "doe-gfr-rule153-2020-02",
+   "consolidated_pdf_page": 36,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": null
+  },
+  {
+   "rule": "154",
+   "amending_order": "F.1/3/2024-PPD",
+   "date": "2024-07-10",
+   "register_id": "doe-gfr-amend-2024-07",
+   "consolidated_pdf_page": 36,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": null
+  },
+  {
+   "rule": "154",
+   "amending_order": "F.20/42/2021-PPD",
+   "date": "2025-06-05",
+   "register_id": "doe-scientific-2025-06",
+   "consolidated_pdf_page": 36,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": "Scientific bodies only"
+  },
+  {
+   "rule": "154",
+   "amending_order": "6/1/2018-PPD",
+   "date": "2018-01-19",
+   "register_id": "doe-gem-rule149-2018-01",
+   "consolidated_pdf_page": 36,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": "Cited within the text"
+  },
+  {
+   "rule": "154",
+   "amending_order": "F.1/26/2018-PPD",
+   "date": "2019-04-02",
+   "register_id": "doe-gfr-amend-2019-04",
+   "consolidated_pdf_page": 36,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": "GeM availability words"
+  },
+  {
+   "rule": "155",
+   "amending_order": "F.1/3/2024-PPD",
+   "date": "2024-07-10",
+   "register_id": "doe-gfr-amend-2024-07",
+   "consolidated_pdf_page": 36,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": null
+  },
+  {
+   "rule": "155",
+   "amending_order": "F.20/42/2021-PPD",
+   "date": "2025-06-05",
+   "register_id": "doe-scientific-2025-06",
+   "consolidated_pdf_page": 36,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": "Scientific bodies only"
+  },
+  {
+   "rule": "155",
+   "amending_order": "6/1/2018-PPD",
+   "date": "2018-01-19",
+   "register_id": "doe-gem-rule149-2018-01",
+   "consolidated_pdf_page": 36,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": "Cited within the text"
+  },
+  {
+   "rule": "155 certificate",
+   "amending_order": "F.1/20/2018-PPD",
+   "date": "2021-11-02",
+   "register_id": "doe-debarment-2021",
+   "consolidated_pdf_page": 37,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": null
+  },
+  {
+   "rule": "156",
+   "amending_order": "F.1/26/2018-PPD",
+   "date": "2019-04-02",
+   "register_id": "doe-gfr-amend-2019-04",
+   "consolidated_pdf_page": 37,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": "Deleted"
+  },
+  {
+   "rule": "159(iv)",
+   "amending_order": "F.1/26/2018-PPD",
+   "date": "2019-04-02",
+   "register_id": "doe-gfr-amend-2019-04",
+   "consolidated_pdf_page": 37,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": "Deleted"
+  },
+  {
+   "rule": "160(iii)",
+   "amending_order": "F.1/26/2018-PPD",
+   "date": "2019-04-02",
+   "register_id": "doe-gfr-amend-2019-04",
+   "consolidated_pdf_page": 38,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": "Deleted"
+  },
+  {
+   "rule": "161(i)",
+   "amending_order": "F.1/3/2024-PPD",
+   "date": "2024-07-10",
+   "register_id": "doe-gfr-amend-2024-07",
+   "consolidated_pdf_page": 38,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": null
+  },
+  {
+   "rule": "161(i)",
+   "amending_order": "F.20/42/2021-PPD",
+   "date": "2025-06-05",
+   "register_id": "doe-scientific-2025-06",
+   "consolidated_pdf_page": 38,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": "Scientific bodies only"
+  },
+  {
+   "rule": "161(iv)",
+   "amending_order": "F.12/17/2019-PPD",
+   "date": "2020-05-15",
+   "register_id": "doe-gte-rule-2020-05",
+   "consolidated_pdf_page": 38,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": null
+  },
+  {
+   "rule": "162",
+   "amending_order": "F.1/3/2024-PPD",
+   "date": "2024-07-10",
+   "register_id": "doe-gfr-amend-2024-07",
+   "consolidated_pdf_page": 39,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": null
+  },
+  {
+   "rule": "162",
+   "amending_order": "F.20/42/2021-PPD",
+   "date": "2025-06-05",
+   "register_id": "doe-scientific-2025-06",
+   "consolidated_pdf_page": 39,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": "Scientific bodies only"
+  },
+  {
+   "rule": "170(i)",
+   "amending_order": "F.20/2/2014-PPD(Pt.)",
+   "date": "2017-07-25",
+   "register_id": "doe-rule170-2017-07",
+   "consolidated_pdf_page": 42,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": null
+  },
+  {
+   "rule": "170(i)",
+   "amending_order": "F.1/1/2022-PPD",
+   "date": "2022-02-02",
+   "register_id": "doe-surety-bonds-2022-02",
+   "consolidated_pdf_page": 42,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": null
+  },
+  {
+   "rule": "170(i)",
+   "amending_order": "F.1/4/2022-PPD",
+   "date": "2022-08-05",
+   "register_id": "doe-epbg-2022-08",
+   "consolidated_pdf_page": 42,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": null
+  },
+  {
+   "rule": "170(ii)",
+   "amending_order": "F.1/2/2022-PPD",
+   "date": "2022-04-01",
+   "register_id": "doe-bid-security-return-2022-04",
+   "consolidated_pdf_page": 42,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": null
+  },
+  {
+   "rule": "171(i)",
+   "amending_order": "F.1/2/2023-PPD",
+   "date": "2024-01-01",
+   "register_id": "doe-perf-security-2024-01",
+   "consolidated_pdf_page": 42,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": "Performance security 3 to 5 per cent"
+  },
+  {
+   "rule": "171(i)",
+   "amending_order": "F.1/1/2022-PPD",
+   "date": "2022-02-02",
+   "register_id": "doe-surety-bonds-2022-02",
+   "consolidated_pdf_page": 43,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": null
+  },
+  {
+   "rule": "171(i)",
+   "amending_order": "F.1/4/2022-PPD",
+   "date": "2022-08-05",
+   "register_id": "doe-epbg-2022-08",
+   "consolidated_pdf_page": 43,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": null
+  },
+  {
+   "rule": "173(xv)",
+   "amending_order": "F.1/26/2018-PPD",
+   "date": "2019-04-02",
+   "register_id": "doe-gfr-amend-2019-04",
+   "consolidated_pdf_page": 45,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": "Deleted"
+  },
+  {
+   "rule": "173(xxii)",
+   "amending_order": "F.1/3/2024-PPD",
+   "date": "2024-07-10",
+   "register_id": "doe-gfr-amend-2024-07",
+   "consolidated_pdf_page": 46,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": null
+  },
+  {
+   "rule": "174(iv)",
+   "amending_order": "F.1/26/2018-PPD",
+   "date": "2019-04-02",
+   "register_id": "doe-gfr-amend-2019-04",
+   "consolidated_pdf_page": 46,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": "Deleted"
+  },
+  {
+   "rule": "183(i)",
+   "amending_order": "F.1/3/2024-PPD",
+   "date": "2024-07-10",
+   "register_id": "doe-gfr-amend-2024-07",
+   "consolidated_pdf_page": 48,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": null
+  },
+  {
+   "rule": "183(ii)",
+   "amending_order": "F.1/3/2024-PPD",
+   "date": "2024-07-10",
+   "register_id": "doe-gfr-amend-2024-07",
+   "consolidated_pdf_page": 48,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": null
+  },
+  {
+   "rule": "201(i)",
+   "amending_order": "F.1/3/2024-PPD",
+   "date": "2024-07-10",
+   "register_id": "doe-gfr-amend-2024-07",
+   "consolidated_pdf_page": 50,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": null
+  },
+  {
+   "rule": "201(ii)",
+   "amending_order": "F.1/3/2024-PPD",
+   "date": "2024-07-10",
+   "register_id": "doe-gfr-amend-2024-07",
+   "consolidated_pdf_page": 50,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": null
+  },
+  {
+   "rule": "218(i)",
+   "amending_order": "F.1/3/2024-PPD",
+   "date": "2024-07-10",
+   "register_id": "doe-gfr-amend-2024-07",
+   "consolidated_pdf_page": 54,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": null
+  },
+  {
+   "rule": "218(ii)",
+   "amending_order": "F.1/3/2024-PPD",
+   "date": "2024-07-10",
+   "register_id": "doe-gfr-amend-2024-07",
+   "consolidated_pdf_page": 54,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": null
+  },
+  {
+   "rule": "224(2) Note 2",
+   "amending_order": "14(37)/2015-E.II.A",
+   "date": "2024-07-12",
+   "register_id": null,
+   "consolidated_pdf_page": 57,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": "Reference moved to Rule 11 of the delegation rules; separate order not found"
+  },
+  {
+   "rule": "225(xiii)",
+   "amending_order": "F.1/26/2018-PPD",
+   "date": "2019-04-02",
+   "register_id": "doe-gfr-amend-2019-04",
+   "consolidated_pdf_page": 59,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": "Contracts of Rs 25 lakh and above go to audit"
+  },
+  {
+   "rule": "227A",
+   "amending_order": "F.1/9/2021-PPD",
+   "date": "2021-10-29",
+   "register_id": "doe-rule227a-2021",
+   "consolidated_pdf_page": 61,
+   "basis": "footnote in the 31.01.2026 consolidation",
+   "note": "Inserted"
+  },
+  {
+   "rule": "310",
+   "amending_order": "OM 05.05.2026 (number not in register)",
+   "date": "2026-05-05",
+   "register_id": "doe-gfr-rule310-2026-05",
+   "consolidated_pdf_page": null,
+   "basis": "order itself",
+   "note": "Later than the consolidation; land and buildings"
+  }
+ ]
+}

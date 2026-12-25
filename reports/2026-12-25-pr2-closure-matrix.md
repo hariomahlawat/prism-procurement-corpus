@@ -117,3 +117,14 @@ From the extended report: E3, E10, E11 and E12 are done, and the gates asked for
 | P-1 to P-12, DPM against wider rules, F-3, G-1, G-2, G-4 | Each side read again on its page before recording: 17 more conflicts, 26 in all. P-5 is wider than reported: Vol I para 6.20.5 also says 90 days | Recorded; **each needs a ruling** |
 | F-1, F-2 | Effects of the notes, and the Next Higher CFA rule, are in `general-rules-2026-12-25.json` | Closed as records |
 | F-5, F-6 | The extraction tool now refuses any file or page range other than the checked Army schedules (DFPDS PDF pp 20-63) | Closed, for recheck |
+
+## Research lanes B2 and B4, batch 6
+
+| Finding | Correction | Status |
+|---|---|---|
+| C-7, E13 | The original GFR 2017 **is** on the DoE list; our record said it was not. Both the DoE scan and a text copy are now held (208 pages). It took effect on 08.03.2017, not on the preface date of 11.02.2017 (`doe-gfr-2017-om-2017-03`) | Closed, for recheck |
+| E5 | Compared with the original. 17 unexplained differences are in `gfr-2017-unmarked-changes-2026-12-25.json`. Rule 158 now points to Rule 140, probably a printing error. The full amendment chain is in `gfr-amendment-chain-2026-12-25.json` | Closed as a record; appendices and forms were not compared |
+| E9 | The whole text of 12 core documents was searched for dated orders. Every hit is registered, explained or listed as missing in `citations.json` | Closed as a record; undated citations are not captured |
+| E2 | The full Make in India chain, with ministry lists, is in `make-in-india-chain-2026-12-25.json` | Closed as a record |
+| (own) | `doe-gem-automobiles-2021-08` was shown as current. The order of 18.01.2022 removed its Rs 30 lakh limit, so it is now marked replaced | Corrected |
+| (own) | When several files are held, the inventory now relies on the issuer's copy before a later mirror | Corrected |

@@ -15,7 +15,7 @@ import collections
 import json
 import sys
 
-from validate_register import REGISTERS, RIGHTS_ADMISSIBLE, ROOT, load, validate
+from validate_register import REGISTERS, RIGHTS_ADMISSIBLE, ROOT, current_file, load, validate
 
 LEVELS = ("R1_link", "R1_copy", "R2_search", "R3_assured")
 RULES = {"governing", "operational"}
@@ -23,7 +23,7 @@ RULES = {"governing", "operational"}
 
 def assess(d, files, rights, conflicts, missing, by_id, checked):
     staged = files.get(d["id"], [])
-    latest = staged[-1] if staged else None
+    latest = current_file(staged)
     link, copy, search, assured = [], [], [], []
     if not d["candidates"]:
         link.append("no source address")
@@ -84,7 +84,7 @@ def inventory(registers):
     checked = {(c["document_id"], c["sha256"], c["subject"]) for c in checks["checks"]}
     rows = []
     for d in sorted(by_id.values(), key=lambda d: (d["priority"], d["id"])):
-        latest = files[d["id"]][-1] if files.get(d["id"]) else {}
+        latest = current_file(files.get(d["id"])) or {}
         rows.append({"document_id": d["id"], "priority": d["priority"], "classification": d["classification"], "currency_status": d["currency_status"],
                      "applicability": d["applicability"], "category": d["category"], "sha256": latest.get("sha256"), "pages": latest.get("pdf_pages"),
                      "page_origin": latest.get("page_origin"), "blockers": assess(d, files, rights, open_conflicts, missing, by_id, checked)})

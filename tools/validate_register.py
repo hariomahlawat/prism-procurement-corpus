@@ -421,6 +421,11 @@ def validate(discovery, assessment, admitted, reviewers=None, rights_review=None
                       validate_checks(checks, by_id, attempts, people) if checks is not None else None, resolvers)
 
 
+def current_file(rows):
+    """The file to rely on when several were fetched: the issuer's own copy before a mirror, then the latest."""
+    return max(enumerate(rows), key=lambda n: (n[1].get("source_type") in {"issuer", "issuer_related"}, n[0]))[1] if rows else None
+
+
 def load(name, root=ROOT):
     def unique(pairs):
         keys = [k for k, _ in pairs]
@@ -442,7 +447,11 @@ def main():
     r = {n: load(n, root) for n in REGISTERS}
     validate(*r.values())
     documents = r["discovery"]["documents"]
-    held = {a["document_id"]: a["sha256"] for a in r["assessment"]["candidates"] if a["status"] == "staged"}
+    files = {}
+    for a in r["assessment"]["candidates"]:
+        if a["status"] == "staged":
+            files.setdefault(a["document_id"], []).append(a)
+    held = {i: current_file(rows)["sha256"] for i, rows in files.items()}
     rules = [d["id"] for d in documents if d["classification"] in {"governing", "operational"}]
     compared = {s: {c["document_id"] for c in r["checks"]["checks"] if c["subject"] == s and held.get(c["document_id"]) == c["sha256"]} for s in CHECK_SUBJECTS}
     print(f"PASS: {len(documents)} discoveries; {len(r['assessment']['candidates'])} candidate assessments; {len(r['admitted']['documents'])} admissions; "

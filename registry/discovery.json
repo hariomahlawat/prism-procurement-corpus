@@ -85,6 +85,10 @@
         {
           "url": "https://indianairforce.gov.in/Resources/pdf/indigenisation/DPM_2025_VOLUME_II.pdf",
           "source_type": "government_mirror"
+        },
+        {
+          "url": "https://www.dmamod.gov.in/static/uploads/2026/02/bf9dc67141e069fa67ee30ad025608c3.pdf",
+          "source_type": "issuer_related"
         }
       ],
       "notes": "Reference MoD(Fin)/12(1)/Bud-I/2025. Forms and appendices. Confirm final, not draft. Effective date from the signed issue order (Vol. I PDF page 4, an image with no text layer). 25 Dec 2026: the project owner states that government agencies may use this document and that the project will not redistribute it. The file is held privately; only its details and source link are published.",
@@ -304,6 +308,38 @@
         {
           "type": "consolidates",
           "id": "doe-debarment-2021"
+        },
+        {
+          "type": "supersedes",
+          "id": "gfr-2017-consolidated-2023-01"
+        },
+        {
+          "type": "supersedes",
+          "id": "gfr-2017-consolidated-2023-07"
+        },
+        {
+          "type": "supersedes",
+          "id": "gfr-2017-consolidated-2023-12"
+        },
+        {
+          "type": "supersedes",
+          "id": "gfr-2017-consolidated-2024-07"
+        },
+        {
+          "type": "supersedes",
+          "id": "gfr-2017-consolidated-2025-01"
+        },
+        {
+          "type": "supersedes",
+          "id": "gfr-2017-consolidated-2025-07"
+        },
+        {
+          "type": "companion",
+          "id": "doe-vehicle-scrapping-2022-12"
+        },
+        {
+          "type": "consolidates",
+          "id": "doe-gfr-contingency-fund-2022-05"
         }
       ],
       "effective_basis": "not_checked",
@@ -777,22 +813,26 @@
       "title": "GeM Handbook",
       "issuer": "Government e-Marketplace",
       "category": "gem",
-      "classification": "operational",
+      "classification": "historical",
       "version": null,
-      "issue_date": null,
+      "issue_date": "2018-07",
       "effective_date": null,
-      "currency_status": "unverified",
-      "status": "discovered",
+      "currency_status": "historical_report",
+      "status": "source_link_only",
       "rights_status": "pending_document_specific_review",
       "candidates": [
+        {
+          "url": "https://www.svc.ac.in/SVC_MAIN/Policy/GeM_handbook.pdf",
+          "source_type": "public_institution_mirror"
+        },
         {
           "url": "https://assets-bg.gem.gov.in/resources/pdf/GeM_handbook.pdf",
           "source_type": "issuer"
         }
       ],
-      "notes": "Confirm edition and rights; platform updates independently.",
+      "notes": "Settles the edition: the handbook is of July 2018. It describes how GeM was set up. Its limits and procedures predate the 2019 and 2024 GFR changes and GTC 4.0; do not cite it as a current rule. The issuer address was not reachable, so this copy was not compared with it. Read by a research lane on 25.12.2026, but the registered download was refused (403), so no file is held.",
       "applicability": "all_central_ministries_including_mod",
-      "priority": 1,
+      "priority": 3,
       "effective_basis": "not_checked"
     },
     {
@@ -1424,7 +1464,13 @@
       "reference_number": "2/6/2026-PPD",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
       "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
-      "effective_basis": "not_checked"
+      "effective_basis": "not_checked",
+      "relations": [
+        {
+          "type": "companion",
+          "id": "wages-central-rules-2026"
+        }
+      ]
     },
     {
       "id": "doe-gte-medical-devices-2025-02",
@@ -2400,6 +2446,22 @@
         {
           "type": "consolidates",
           "id": "doe-gte-proposals-2020-10"
+        },
+        {
+          "type": "consolidates",
+          "id": "doe-gte-spares-2020-10"
+        },
+        {
+          "type": "companion",
+          "id": "cabsec-gte-portal-2022-05"
+        },
+        {
+          "type": "companion",
+          "id": "doe-gte-recommendations-2023"
+        },
+        {
+          "type": "consolidates",
+          "id": "doe-gte-research-2021-01"
         }
       ],
       "ended_provisions": [
@@ -2535,6 +2597,14 @@
         {
           "type": "companion",
           "id": "doe-gte-medical-devices-2024-06"
+        },
+        {
+          "type": "companion",
+          "id": "doe-gte-spares-2020-10"
+        },
+        {
+          "type": "companion",
+          "id": "doe-gte-semiconductor-2022-04"
         }
       ],
       "hold": "Read the later exemptions and consolidated instructions with it; which of them still apply has not been settled.",
@@ -2610,11 +2680,11 @@
       "title": "Amendment in Rule 149 - Procurement of Automobiles through GeM",
       "issuer": "Department of Expenditure",
       "category": "finance",
-      "classification": "governing",
+      "classification": "historical",
       "version": null,
       "issue_date": "2021-08-09",
       "effective_date": null,
-      "currency_status": "unverified",
+      "currency_status": "superseded",
       "status": "staged",
       "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
       "candidates": [
@@ -2629,7 +2699,13 @@
       "reference_number": "F.1/26/2018-PPD",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
       "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=11",
-      "effective_basis": "not_stated"
+      "effective_basis": "not_stated",
+      "relations": [
+        {
+          "type": "superseded_by",
+          "id": "doe-gem-automobiles-2022-01"
+        }
+      ]
     },
     {
       "id": "doe-gem-outside-2021-06",
@@ -3060,7 +3136,13 @@
       "reference_number": "F.20/2/2014-PPD(pt)",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
       "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=17",
-      "effective_basis": "not_checked"
+      "effective_basis": "not_checked",
+      "relations": [
+        {
+          "type": "companion",
+          "id": "startup-definition-2026-02"
+        }
+      ]
     },
     {
       "id": "doe-rule170-2017-07",
@@ -3397,15 +3479,24 @@
       "title": "General Financial Rules 2017 (base instrument)",
       "issuer": "Department of Expenditure",
       "category": "finance",
-      "classification": "governing",
+      "classification": "historical",
       "version": null,
       "issue_date": "2017-02-11",
-      "effective_date": "2017-02-11",
-      "currency_status": "unverified",
-      "status": "not_located",
+      "effective_date": "2017-03-08",
+      "currency_status": "superseded",
+      "status": "staged",
       "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
-      "candidates": [],
-      "notes": "Relation anchor for amendment OMs. Current text is assessed through the 31.01.2026 consolidation; the 2017 original was not found on the current issuer listing.",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/GFR2017_0_11zon_1.pdf",
+          "source_type": "issuer"
+        },
+        {
+          "url": "https://www.cdaguwahati.gov.in/pages/books/GFR%202017.pdf",
+          "source_type": "government_mirror"
+        }
+      ],
+      "notes": "The original text. Use it only to see what a rule said before amendment; for current work use the 31.01.2026 consolidation and later orders. The register says this was not on the DoE list; it is, on https://doe.gov.in/orders-circulars/31 (E.II(A) list, dated there 03/07/2017). The DoE file is a scan without text. The CDA Guwahati copy has text (sha256 5f41d83604a9222b8773e2d93acd2a1ffad12cc12c3309007e30b3e4c4e13a7d, 208 pages, saved as gfr-2017-original.pdf) and was used for the comparison. The two copies were compared on PDF pages 44 and 56 only. Keep existing amended_by relations. The register now calls this record governing; the lead should decide whether to keep that, since the validator bars governing for a superseded text.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
       "rights_evidence_url": "https://doe.gov.in/website-policies",
@@ -3469,10 +3560,46 @@
         {
           "type": "amended_by",
           "id": "doe-gfr-rule153-2020-02"
+        },
+        {
+          "type": "companion",
+          "id": "doe-gfr-2017-om-2017-03"
+        },
+        {
+          "type": "consolidated_in",
+          "id": "gfr-2017-consolidated-2023-01"
+        },
+        {
+          "type": "consolidated_in",
+          "id": "gfr-2017-consolidated-2023-07"
+        },
+        {
+          "type": "consolidated_in",
+          "id": "gfr-2017-consolidated-2023-12"
+        },
+        {
+          "type": "consolidated_in",
+          "id": "gfr-2017-consolidated-2024-07"
+        },
+        {
+          "type": "consolidated_in",
+          "id": "gfr-2017-consolidated-2025-01"
+        },
+        {
+          "type": "consolidated_in",
+          "id": "gfr-2017-consolidated-2025-07"
+        },
+        {
+          "type": "amended_by",
+          "id": "doe-gem-automobiles-2022-01"
+        },
+        {
+          "type": "amended_by",
+          "id": "doe-gfr-contingency-fund-2022-05"
         }
       ],
       "effective_basis": "stated_in_document",
-      "effective_evidence": "Rule 1 as printed in the consolidation (gfr-2017-consolidated-2026-01): they come into force at once. The date is the date of issue."
+      "effective_evidence": "doe-gfr-2017-om-2017-03, PDF p 1: with immediate effect, 08.03.2017"
     },
     {
       "id": "dpiit-ppp-mii-2024-07",
@@ -3488,6 +3615,10 @@
       "rights_status": "pending_document_specific_review",
       "candidates": [
         {
+          "url": "https://www.dpiit.gov.in/static/uploads/2025/07/458478309ccf301ceb58f63d02646f42.pdf",
+          "source_type": "issuer"
+        },
+        {
           "url": "https://www.dot.gov.in/static/uploads/2026/05/2dcea4c9d16dac8330428634a661b440.pdf",
           "source_type": "government_mirror"
         },
@@ -3496,7 +3627,7 @@
           "source_type": "government_mirror"
         }
       ],
-      "notes": "Partial modification of 2020 text; no DPIIT-hosted copy located.",
+      "notes": "Reference P-45021/2/2017-PP (BE-II)-Part(4)Vol.II. Partial modification of 2020 text; no DPIIT-hosted copy located.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
       "reference_number": "P-45021/2/2017-PP (BE-II)",
@@ -3520,6 +3651,34 @@
         {
           "type": "companion",
           "id": "ddp-mii-notification-2018-06"
+        },
+        {
+          "type": "indexed_by",
+          "id": "dpiit-mii-notified-items"
+        },
+        {
+          "type": "companion",
+          "id": "dpiit-ppp-mii-faq"
+        },
+        {
+          "type": "companion",
+          "id": "dpiit-mii-services-value-2021-03"
+        },
+        {
+          "type": "companion",
+          "id": "dpiit-mii-scope-2022-11"
+        },
+        {
+          "type": "companion",
+          "id": "dpiit-mii-committee-17-2024-11"
+        },
+        {
+          "type": "companion",
+          "id": "dpiit-uk-class2-2026-07"
+        },
+        {
+          "type": "companion",
+          "id": "pharma-mii-pli-2024-10"
         }
       ],
       "effective_evidence": "PDF p 2: dated 19.07.2024, immediate effect",
@@ -3567,6 +3726,10 @@
         {
           "type": "supersedes",
           "id": "dpiit-ppp-mii-2020-06"
+        },
+        {
+          "type": "companion",
+          "id": "dpiit-mii-committee-16-2024-04"
         }
       ],
       "effective_basis": "not_stated"
@@ -3671,11 +3834,11 @@
       "title": "DDP notification on local content for defence products under PPP-MII",
       "issuer": "Department of Defence Production",
       "category": "preferences",
-      "classification": "governing",
+      "classification": "historical",
       "version": null,
       "issue_date": "2018-06-29",
       "effective_date": "2018-06-29",
-      "currency_status": "unverified",
+      "currency_status": "superseded",
       "status": "staged",
       "rights_status": "pending_document_specific_review",
       "candidates": [
@@ -3691,6 +3854,10 @@
         {
           "type": "companion",
           "id": "dpiit-ppp-mii-2024-07"
+        },
+        {
+          "type": "superseded_by",
+          "id": "ddp-mii-notification-2020-08"
         }
       ],
       "effective_evidence": "PDF p 5: takes effect immediately; the date of issue is used",
@@ -3701,11 +3868,11 @@
       "title": "MeitY PPP-MII notification - cellular mobile phones",
       "issuer": "MeitY",
       "category": "preferences",
-      "classification": "governing",
+      "classification": "historical",
       "version": null,
       "issue_date": "2018-08-01",
       "effective_date": "2018-08-01",
-      "currency_status": "unverified",
+      "currency_status": "superseded",
       "status": "staged",
       "rights_status": "pending_document_specific_review",
       "candidates": [
@@ -3718,7 +3885,13 @@
       "applicability": "all_central_ministries_including_mod",
       "priority": 3,
       "effective_evidence": "PDF p 3, para 4: takes effect immediately; the date of issue is used",
-      "effective_basis": "stated_in_document"
+      "effective_basis": "stated_in_document",
+      "relations": [
+        {
+          "type": "superseded_by",
+          "id": "meity-mii-mobile-2021-03"
+        }
+      ]
     },
     {
       "id": "mse-order-2012",
@@ -3777,6 +3950,10 @@
         {
           "type": "companion",
           "id": "mse-faq-2022-03"
+        },
+        {
+          "type": "companion",
+          "id": "msme-traders-2021-07"
         }
       ],
       "effective_evidence": "PDF p 3: in force from 1 April 2012",
@@ -4164,6 +4341,10 @@
         {
           "type": "supersedes",
           "id": "gem-incident-management-2024-04"
+        },
+        {
+          "type": "companion",
+          "id": "gem-im-buyer-manual-2018"
         }
       ]
     },
@@ -4211,7 +4392,17 @@
       "notes": "Cover date 09.07.2025; issuer listing shows a different date for the earlier version.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
-      "listing_evidence_url": "https://www.cert-in.org.in/guidelinesgovtentities.jsp"
+      "listing_evidence_url": "https://www.cert-in.org.in/guidelinesgovtentities.jsp",
+      "relations": [
+        {
+          "type": "companion",
+          "id": "certin-govt-security-guidelines"
+        },
+        {
+          "type": "companion",
+          "id": "certin-oem-guidelines-2026-06"
+        }
+      ]
     },
     {
       "id": "dap-2026",
@@ -6258,7 +6449,7 @@
       "category": "finance",
       "classification": "governing",
       "version": null,
-      "issue_date": "2024-07",
+      "issue_date": "2024-07-18",
       "effective_date": null,
       "currency_status": "unverified",
       "status": "staged",
@@ -6939,6 +7130,2506 @@
       "rights_evidence_url": "https://bro.gov.in/copyright-policy",
       "hold": "Outside Army revenue procurement unless the owner decides that Border Roads material is in scope. A dark photographed scan of several letters.",
       "effective_basis": "not_stated"
+    },
+    {
+      "id": "doe-gfr-2017-om-2017-03",
+      "title": "OM bringing the General Financial Rules 2017 into effect",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "historical",
+      "version": null,
+      "issue_date": "2017-03-08",
+      "effective_date": "2017-03-08",
+      "currency_status": "historical_report",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/OM_GFR2017.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference F.No.14(3)/2015-EII(A). Fixes the start date: GFR 2017 took effect at once from the OM of 8 March 2017, not from the preface date of 11.02.2017. DoE lists this file under a wrong date (03/11/2014).",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "gfr-2017"
+        }
+      ],
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "effective_basis": "stated_in_document",
+      "effective_evidence": "PDF p 1: with immediate effect, 08.03.2017"
+    },
+    {
+      "id": "gfr-2017-consolidated-2023-01",
+      "title": "General Financial Rules 2017, compilation updated up to 31.01.2023",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "historical",
+      "version": "up to 31.01.2023",
+      "issue_date": "2023-02-14",
+      "effective_date": null,
+      "currency_status": "superseded",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Compilation_of_amendments_in_GFR_2017_upto_31_01_2023_2.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Old edition. Use it only to show what the rules said when an older case was sanctioned; never for a new case. Issue date is the DoE listing date.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "relations": [
+        {
+          "type": "consolidates",
+          "id": "gfr-2017"
+        },
+        {
+          "type": "superseded_by",
+          "id": "gfr-2017-consolidated-2026-01"
+        }
+      ],
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "gfr-2017-consolidated-2023-07",
+      "title": "General Financial Rules 2017, compilation updated up to 31.07.2023",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "historical",
+      "version": "up to 31.07.2023",
+      "issue_date": "2023-08-14",
+      "effective_date": null,
+      "currency_status": "superseded",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Compilation_of_amendments_in_GFRs_2017_upto_31_07_2023_1_0.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Old edition. Use it only to show what the rules said when an older case was sanctioned; never for a new case. Prints a footnote for the automobile order of 18.01.2022, though with the wrong file number (F.6/17/2018-PPD). Issue date is the DoE listing date.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "relations": [
+        {
+          "type": "consolidates",
+          "id": "gfr-2017"
+        },
+        {
+          "type": "superseded_by",
+          "id": "gfr-2017-consolidated-2026-01"
+        }
+      ],
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "gfr-2017-consolidated-2023-12",
+      "title": "General Financial Rules 2017, compilation updated up to 31.12.2023",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "historical",
+      "version": "up to 31.12.2023",
+      "issue_date": "2023-12-31",
+      "effective_date": null,
+      "currency_status": "superseded",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Compilation_of_amendments_in_GFR_2017_English_upto_31_12_2023_Final.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Old edition. Use it only to show what the rules said when an older case was sanctioned; never for a new case. First edition in which Rules 158 and 206 carry changed cross-references without a footnote. Issue date is the DoE listing date.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "relations": [
+        {
+          "type": "consolidates",
+          "id": "gfr-2017"
+        },
+        {
+          "type": "superseded_by",
+          "id": "gfr-2017-consolidated-2026-01"
+        }
+      ],
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "gfr-2017-consolidated-2024-07",
+      "title": "General Financial Rules 2017, compilation updated up to 31.07.2024",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "historical",
+      "version": "up to 31.07.2024",
+      "issue_date": "2024-08-07",
+      "effective_date": null,
+      "currency_status": "superseded",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/FInal_GFR_upto_31_07_2024.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Old edition. Use it only to show what the rules said when an older case was sanctioned; never for a new case. First edition with the raised limits of 10.07.2024 and the E.II(A) order of 12.07.2024. Issue date is the DoE listing date.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "relations": [
+        {
+          "type": "consolidates",
+          "id": "gfr-2017"
+        },
+        {
+          "type": "superseded_by",
+          "id": "gfr-2017-consolidated-2026-01"
+        }
+      ],
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "gfr-2017-consolidated-2025-01",
+      "title": "General Financial Rules 2017, compilation updated up to 31.01.2025",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "historical",
+      "version": "up to 31.01.2025",
+      "issue_date": "2025-05-28",
+      "effective_date": null,
+      "currency_status": "superseded",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Bi-annualcompilation.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Old edition. Use it only to show what the rules said when an older case was sanctioned; never for a new case. First edition that writes GeM-CPPP for CPPP and Bharatiya Nyaya Sanhita for Indian Penal Code, both without a footnote. Issue date is the DoE listing date.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "relations": [
+        {
+          "type": "consolidates",
+          "id": "gfr-2017"
+        },
+        {
+          "type": "superseded_by",
+          "id": "gfr-2017-consolidated-2026-01"
+        }
+      ],
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "gfr-2017-consolidated-2025-07",
+      "title": "General Financial Rules 2017, compilation updated up to 31.07.2025",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "historical",
+      "version": "up to 31.07.2025",
+      "issue_date": "2025-09-19",
+      "effective_date": null,
+      "currency_status": "superseded",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/UpdatedGFR31July2025_0.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Old edition. Use it only to show what the rules said when an older case was sanctioned; never for a new case. Issue date is the DoE listing date.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "relations": [
+        {
+          "type": "consolidates",
+          "id": "gfr-2017"
+        },
+        {
+          "type": "superseded_by",
+          "id": "gfr-2017-consolidated-2026-01"
+        }
+      ],
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "doe-gem-automobiles-2022-01",
+      "title": "Purchase of automobiles through GeM without a ceiling (Rule 149)",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2022-01-18",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.mha.gov.in/files/documents/ProcurementAutomobiles_25102022.pdf",
+          "source_type": "government_mirror"
+        }
+      ],
+      "notes": "Reference F.6/17/2021-PPD. Lets a buyer purchase automobiles directly on GeM without any value ceiling. It overtakes the Rs 30 lakh ceiling of the 09.08.2021 order, which should be marked superseded. The same note is kept in Rule 149(i) by the OM of 10.07.2024, so that OM is the safer citation. Sanction powers under DFPDS 2026 and vehicle authorisation still apply. DoE compilations of 2023 misprint the number as F.6/17/2018-PPD.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "relations": [
+        {
+          "type": "amends",
+          "id": "gfr-2017"
+        },
+        {
+          "type": "supersedes",
+          "id": "doe-gem-automobiles-2021-08"
+        }
+      ],
+      "hold": "Found on the MHA site, not on the DoE list.",
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "doe-gte-spares-2020-10",
+      "title": "Global tender limit does not apply to spares bought from the maker on nomination",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2020-10-29",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.csir.res.in/sites/default/files/2023-10/Relaxation%20on%20Global%20Enquiry%20%28GTE%29%20under%20Rule%20161%28iv%29%20of%20GFR%202017.pdf",
+          "source_type": "public_institution_mirror"
+        }
+      ],
+      "notes": "Reference F.12/17/2019-PPD. Useful for keeping equipment running. The Rs 200 crore bar on global tenders does not apply when spares for equipment or plant are bought on nomination from the original equipment maker, equipment supplier or part maker, because no competitive tender is invited. It does not justify the single-source choice itself: that still needs its own approval. Repeated at para 4.3 of the OM of 03.08.2021.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "doe-gte-rule-2020-05"
+        },
+        {
+          "type": "consolidated_in",
+          "id": "doe-gte-consolidated-2021-08"
+        }
+      ],
+      "hold": "Copy on the CSIR site, not on the DoE list.",
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "cabsec-gte-portal-2022-05",
+      "title": "Global tender proposals only through the GTE portal (with user manual)",
+      "issuer": "Cabinet Secretariat",
+      "category": "finance",
+      "classification": "operational",
+      "version": null,
+      "issue_date": "2022-05-02",
+      "effective_date": "2022-05-05",
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.csir.res.in/sites/default/files/2023-05/GTE-PORTAL.pdf",
+          "source_type": "public_institution_mirror"
+        }
+      ],
+      "notes": "Reference D.O. No. 213/1/1/2021-CA.IV. From 5 May 2022 proposals for exemption from the Rs 200 crore global tender bar go only through the online portal. The Ministry submits; a unit supplies the facts. The typed number is hand-corrected; the Goods Manual 2024 cites it as 213/2/1/2021-C.A.IV.",
+      "applicability": "mod_secretariat_level",
+      "priority": 2,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "doe-gte-consolidated-2021-08"
+        },
+        {
+          "type": "companion",
+          "id": "doe-gte-recommendations-2023"
+        }
+      ],
+      "hold": "CSIR copy; not confirmed whether the portal or address has changed since. Contains names of officials.",
+      "effective_basis": "stated_in_document",
+      "effective_evidence": "PDF p 3: proposals only through the portal from 5 May 2022"
+    },
+    {
+      "id": "doe-gte-recommendations-2023",
+      "title": "Cabinet Secretariat recommendations on global tender proposals (eight DoE OMs, January to July 2023)",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2023-07-12",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.csir.res.in/sites/default/files/2023-08/GTE-Cab-Sec-General-Recommendations-July-2023.pdf",
+          "source_type": "public_institution_mirror"
+        }
+      ],
+      "notes": "Reference F.4/1/2023-PPD. What a global tender proposal must contain, in eight OMs dated 27.01, 27.02, 07.03, 16.03, 13.04, 12.05, 04.07 and 12.07.2023. Examples: five years of past purchases; submit by 30 September for use in the same year; re-tendering needs no fresh approval if the first tender notice went out within three months of approval; a domestic tender older than one year makes the proposal lapse; no restrictive conditions against local firms. MoD submits, but units must supply the evidence. One date (15 September 2023) was for that year only.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "doe-gte-consolidated-2021-08"
+        },
+        {
+          "type": "companion",
+          "id": "cabsec-gte-portal-2022-05"
+        }
+      ],
+      "hold": "CSIR copy; not on the DoE list. Contains officials' names, telephone numbers and email addresses. Some scans carry eOffice file marks. The register may prefer one record per OM.",
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "doe-gte-semiconductor-2022-04",
+      "title": "Global tenders for semiconductor equipment and publicly funded fabs",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "historical",
+      "version": null,
+      "issue_date": "2022-04-01",
+      "effective_date": null,
+      "currency_status": "expired",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://icar.org.in/sites/default/files/Circulars/relaxation-on-global-tender-01.pdf",
+          "source_type": "public_institution_mirror"
+        }
+      ],
+      "notes": "Reference F.4/1/2022-PPD-II. Expired one-year relaxation for semiconductor work. No ordinary Army use. The Goods Manual 2024 says it was extended to 31.03.2025 by an OM of 23.03.2023, which was not found.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "doe-gte-rule-2020-05"
+        }
+      ],
+      "valid_until": "2023-03-31",
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "doe-gte-research-2021-01",
+      "title": "Global tenders for specialised research equipment in educational and research institutes",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "comparative",
+      "version": null,
+      "issue_date": "2021-01-08",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.iitk.ac.in/centralstores/data/MOF_OM_dated_08.01.2021.pdf",
+          "source_type": "public_institution_mirror"
+        }
+      ],
+      "notes": "Reference F.20/45/2020-PPD. Not for ordinary Army buying. The Secretary concerned may approve global tenders for specialised research equipment, but only for educational and research institutes.",
+      "applicability": "other_organisation_comparative",
+      "priority": 3,
+      "relations": [
+        {
+          "type": "consolidated_in",
+          "id": "doe-gte-consolidated-2021-08"
+        }
+      ],
+      "hold": "IIT Kanpur copy; not on the DoE list.",
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "doe-vehicle-scrapping-2022-12",
+      "title": "Scrapping policy for condemned vehicles of Ministries and Departments",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2022-12-09",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Scrapping_policy_for_condemned_vehicle_of_Ministries_%26_Departments_of_GoI.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference 01(18)/2022-E.II(A). Condemned government vehicles, or those 15 years old, whichever is earlier, may only be scrapped at a Registered Vehicle Scrapping Facility. They may not be auctioned. An exception needs approval at Joint Secretary level or above, with reasons. The OM does not say how it applies to Army operational or specialist vehicles; ask before relying on it for those. It refers to the repealed 1978 delegation rules.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "gfr-2017-consolidated-2026-01"
+        }
+      ],
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "hold": "Later MoRTH procedure and amendments were not checked.",
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "doe-gfr-contingency-fund-2022-05",
+      "title": "Amendment to GFR Rule 67(4) and Appendix 6 (Contingency Fund of India Rules)",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2022-05-06",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/Amendment_in_GFR%2067%284%29_Appendix_6_Contingency_Fund_of_India_Rules.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference F.No.08(18)/2021-E.IIA. Budget rule on advances from the Contingency Fund. Kept only to complete the amendment chain; no use in a purchase case.",
+      "applicability": "mod_secretariat_level",
+      "priority": 3,
+      "relations": [
+        {
+          "type": "amends",
+          "id": "gfr-2017"
+        },
+        {
+          "type": "consolidated_in",
+          "id": "gfr-2017-consolidated-2026-01"
+        }
+      ],
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "gem-im-buyer-manual-2018",
+      "title": "GeM incident management user manual for buyers, version 2",
+      "issuer": "Government e-Marketplace",
+      "category": "gem",
+      "classification": "historical",
+      "version": "2.0",
+      "issue_date": "2018",
+      "effective_date": null,
+      "currency_status": "historical_report",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.hrmsfci.in/aps/Purchase/incident-management-user-manual-for-buyer-v2.pdf",
+          "source_type": "public_institution_mirror"
+        }
+      ],
+      "notes": "Reference GeM/2018/IM-Manual-Buyer/2.0. Old screen guide for raising incidents. Penalties and time limits now come from the incident management policy, not from this.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "gem-incident-management-2026-06"
+        }
+      ],
+      "hold": "Food Corporation of India copy.",
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "ddp-mii-notification-2020-08",
+      "title": "PPP-MII: defence items with sufficient local capacity (25.08.2020)",
+      "issuer": "Department of Defence Production",
+      "category": "preferences",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2020-08-25",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.dpiit.gov.in/static/uploads/2025/07/b03fb99bc213b4bd2bdf238c07aeecd4.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference 18(2)/19/PPO-Notification/DP(Plg-MS). Supersedes all earlier DDP notifications, including the held 2018 one. 24 items, mostly shipbuilding, may be bought only from Class-I suppliers. Little of it touches Army stores directly. DPIIT also lists a DDP notification of 05.10.2020 (46 items in total) that was not found, so this list is incomplete.",
+      "applicability": "army_via_mod",
+      "priority": 1,
+      "relations": [
+        {
+          "type": "supersedes",
+          "id": "ddp-mii-notification-2018-06"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "mhi-mii-automobile-2020",
+      "title": "PPP-MII: automobiles and automotive components, Class-I only",
+      "issuer": "Department of Heavy Industry",
+      "category": "preferences",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2020-10",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.dpiit.gov.in/static/uploads/2025/07/74633e5056ad0a88a3daf0c59970a26b.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Important for Army vehicles and MT spares: petrol/diesel vehicles need 65% local content and 56 classes of components need 60%; only Class-I suppliers may bid at any value. The day is blank on the order (\"-10-2020\"); the DPIIT list gives 29.11.2020. Made under the 2020 parent order and not reissued under the 2024 order, but still on the DPIIT list of May 2025. The order names two and three wheelers, passenger and commercial vehicles; it does not mention combat vehicles.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "relations": [
+        {
+          "type": "referenced_by",
+          "id": "dpiit-mii-notified-items"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "mhi-mii-boilers-2025-04",
+      "title": "PPP-MII: industrial boilers (steam generators)",
+      "issuer": "Ministry of Heavy Industries",
+      "category": "preferences",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2025-04-29",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.dpiit.gov.in/static/uploads/2025/07/bd5d95649befc0e1d56802b136a73e8e.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference F.No.16(4)/2018-HEI-(Part-1)(E-15608). Applies when a unit or MES buys industrial boilers. Low volume for the Army.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "relations": [
+        {
+          "type": "referenced_by",
+          "id": "dpiit-mii-notified-items"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "textiles-mii-technical-textiles-2019-10",
+      "title": "PPP-MII: minimum local content for technical textiles (23.10.2019)",
+      "issuer": "Ministry of Textiles",
+      "category": "preferences",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2019-10-23",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.dpiit.gov.in/static/uploads/2025/07/4f3149df5f5fc28a3c718f0425e34ea6.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference D-42011/4/2018-Genl.. Local content for ten groups, for example Buildtech 80, Packtech 80, Clothtech 80, Mobitech 50, Oeotech 60 (as printed). Protective textiles are not in the list, so do not quote it for combat clothing or bullet resistant jackets. It sets percentages only; it does not itself say Class-I only, although DPIIT lists it under para 3(a). It asks for an auditor certificate above Rs 1 crore, while the 2024 parent order says Rs 10 crore. A related order of 01.02.2019 was not found.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "relations": [
+        {
+          "type": "referenced_by",
+          "id": "dpiit-mii-notified-items"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "dpiit-mii-paper-2021-02",
+      "title": "PPP-MII: paper, Class-I only (04.02.2021)",
+      "issuer": "Department for Promotion of Industry and Internal Trade",
+      "category": "preferences",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2021-02-04",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.dpiit.gov.in/static/uploads/2025/07/91b2819cc65772ae5039581a27541fce.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference P-20028/19/2018-PAPER. Everyday stationery purchases: only Class-I suppliers at any value. Local content: writing/printing 80, copier 75, art paper 50, art card 50, kraft 60, newsprint 50, security paper 70.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "relations": [
+        {
+          "type": "referenced_by",
+          "id": "dpiit-mii-notified-items"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "dpiit-mii-notified-items",
+      "title": "Consolidated list of ministry notifications under para 3(a) of PPP-MII",
+      "issuer": "Department for Promotion of Industry and Internal Trade",
+      "category": "preferences",
+      "classification": "advisory",
+      "version": null,
+      "issue_date": "2025-05",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.dpiit.gov.in/static/uploads/2025/07/6bbe53aa99290914aa144bf4752c9d38.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Checklist for deciding whether an item is Class-I only. Covers telecom, chemicals, electronics, steel, power, textiles, medical devices, automobiles, defence, paper, cement and more. It is a DPIIT summary, not the legal text: open the ministry order itself. The document is undated; the date shown is the file creation month. Later orders (steel of December 2025, electronics of November 2026) are not in it.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "relations": [
+        {
+          "type": "references",
+          "id": "mhi-mii-automobile-2020"
+        },
+        {
+          "type": "references",
+          "id": "mhi-mii-boilers-2025-04"
+        },
+        {
+          "type": "references",
+          "id": "textiles-mii-technical-textiles-2019-10"
+        },
+        {
+          "type": "references",
+          "id": "dpiit-mii-paper-2021-02"
+        },
+        {
+          "type": "index_of",
+          "id": "dpiit-ppp-mii-2024-07"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "dpiit-ppp-mii-faq",
+      "title": "DPIIT questions and answers on the PPP-MII Order dated 19.07.2024",
+      "issuer": "Department for Promotion of Industry and Internal Trade",
+      "category": "preferences",
+      "classification": "advisory",
+      "version": null,
+      "issue_date": null,
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.dpiit.gov.in/static/uploads/2025/07/6f141a4672d60570a4542963c8448d78.pdf",
+          "source_type": "issuer"
+        },
+        {
+          "url": "https://www.dpiit.gov.in/static/uploads/2025/07/8583e876591c96cacf45805f5f0cf705.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Nineteen answers that settle common tender doubts: the order covers all items, not only notified ones; AMC, transport, installation and training do not count as local content; non-local suppliers may bid only in global tenders; exactly 50% or 20% qualifies; future declarations are not accepted; para 14 exemption is tender-specific and at most one year. Undated. A second DPIIT copy with small differences exists.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "dpiit-ppp-mii-2024-07"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "dpiit-mii-services-value-2021-03",
+      "title": "PPP-MII clarification: imported products and service value (04.03.2021)",
+      "issuer": "Department for Promotion of Industry and Internal Trade",
+      "category": "preferences",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2021-03-04",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.dpiit.gov.in/static/uploads/2025/07/bd5a3101981a27bdffa20b972e886fb7.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference P-45021/102/2019-BE-II-Part(1)(E-50310). A bidder offering an imported product is a non-local supplier and cannot use transport, insurance, installation, commissioning, training or after-sales support as local value addition. The 2024 order keeps the same rule in its notes to para 2.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "dpiit-ppp-mii-2024-07"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "dpiit-mii-scope-2022-11",
+      "title": "PPP-MII clarification: scope and electronic products (23.11.2022)",
+      "issuer": "Department for Promotion of Industry and Internal Trade",
+      "category": "preferences",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2022-11-23",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.dpiit.gov.in/static/uploads/2025/07/918fa5be01303c3a71f5f0117cbb862b.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference P-45021/37/2018-BE-II(E-21196). Confirms PPP-MII covers every procurement. The MeitY calculation method applies only to the electronic products MeitY has notified (13 at that date); all other goods use the definition in the order.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "dpiit-ppp-mii-2024-07"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "dpiit-mii-committee-17-2024-11",
+      "title": "PPP-MII Standing Committee, 17th meeting (05.11.2024), minutes",
+      "issuer": "Department for Promotion of Industry and Internal Trade",
+      "category": "preferences",
+      "classification": "advisory",
+      "version": null,
+      "issue_date": "2024-11-13",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.dpiit.gov.in/static/uploads/2025/07/faf544ec114d605bcb8a24ef1f25d4f9.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Shows that ministries were asked to reissue their item lists to match the 2024 order with HSN codes, and that imports must go through GFR Rule 161(iv), not para 14. Useful evidence that several 2020-21 lists are old. Minutes, not an order.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "dpiit-ppp-mii-2024-07"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "dpiit-mii-committee-16-2024-04",
+      "title": "PPP-MII Standing Committee, 16th meeting, minutes (OM 09.04.2024)",
+      "issuer": "Department for Promotion of Industry and Internal Trade",
+      "category": "preferences",
+      "classification": "historical",
+      "version": null,
+      "issue_date": "2024-04-09",
+      "effective_date": null,
+      "currency_status": "historical_report",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.dpiit.gov.in/static/uploads/2025/07/56f9bf88686e9e9ec82fa8c19e5e2f59.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Records that the Department of Military Affairs had not issued its own para 3(a) list and was asked to. No such list was found later. Pre-dates the 2024 order.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "dpiit-ppp-mii-2020-09"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "dpiit-mii-grievance-2021-09",
+      "title": "PPP-MII grievance portal (07.09.2021)",
+      "issuer": "Department for Promotion of Industry and Internal Trade",
+      "category": "preferences",
+      "classification": "operational",
+      "version": null,
+      "issue_date": "2021-09-07",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.dpiit.gov.in/static/uploads/2025/07/5418f0cc1cd12c6988512b751d1b9f21.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Tells buyers to answer complaints made through the PPP-MII grievance portal.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "relations": [],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "dpiit-uk-class2-2026-07",
+      "title": "PPP-MII: treatment of UK suppliers under the India-UK trade agreement (07.07.2026)",
+      "issuer": "Department for Promotion of Industry and Internal Trade",
+      "category": "preferences",
+      "classification": "advisory",
+      "version": null,
+      "issue_date": "2026-07-07",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.dpiit.gov.in/static/uploads/2026/07/b072f10c80f1c4b87a741f831bb55dd0.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference P-45014/8/2022-BE-II. Not for Army purchases. It treats UK suppliers with 20% UK content as Class-II only for the entities named in Annex 15A of the agreement. The Ministry of Defence is not one of the 51 named entities.",
+      "applicability": "other_organisation_comparative",
+      "priority": 2,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "dpiit-ppp-mii-2024-07"
+        },
+        {
+          "type": "companion",
+          "id": "india-uk-ceta-annex-15a"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "india-uk-ceta-annex-15a",
+      "title": "India-UK trade agreement, Annex 15A: government procurement schedule of India",
+      "issuer": "Governments of India and the United Kingdom",
+      "category": "preferences",
+      "classification": "comparative",
+      "version": null,
+      "issue_date": null,
+      "effective_date": "2026-07-15",
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/687fb8c8f2ecaeb756d0e265/uk-india-ceta-annex-15ai-government-procurement-schedules-schedule-of-india.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Evidence that the UK concession does not reach the Army: the Ministry of Defence is absent from the entity list, and defence and MSE preferences are excluded.",
+      "applicability": "other_organisation_comparative",
+      "priority": 3,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "dpiit-uk-class2-2026-07"
+        }
+      ],
+      "effective_basis": "stated_in_document",
+      "effective_evidence": "Entry into force of the agreement, 15.07.2026"
+    },
+    {
+      "id": "dpiit-land-border-format-2023-04",
+      "title": "Revised registration format for bidders from countries sharing a land border (28.04.2023)",
+      "issuer": "Department for Promotion of Industry and Internal Trade",
+      "category": "preferences",
+      "classification": "operational",
+      "version": null,
+      "issue_date": "2023-04-28",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.dpiit.gov.in/static/uploads/2025/07/906e64d3eb0a2d33ca2f1129b4bdbcbf.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference P-45021/112/2020-PP (BE-II) (E-43780). Form filled by the bidder, not the buyer. Useful for checking that a bidder has the right registration. A DPIIT FAQ of October 2026 is reported but was not opened.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "relations": [],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "steel-dmisp-policy-2025-12",
+      "title": "Domestically Manufactured Iron and Steel Products Policy, revised 2025",
+      "issuer": "Ministry of Steel",
+      "category": "preferences",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2025-12-17",
+      "effective_date": null,
+      "currency_status": "listed_amended_later",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://steel.gov.in/sites/default/files/2025-12/Revised%20DMISP%20Policy%202025%2017.12.2025.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference G.S.R. 904(E). Binds every ministry, department and their contractors, so it reaches Army stores and MES works. Steel products in Appendix A may come only from domestic sources when steel in a contract exceeds Rs 5 lakh, item by item. No global tender for these products. Every bidder gives Form-1. Foreign certification needs prior approval of the Steel Ministry committee. Valid five years. Read with the August and October 2026 amendments.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "relations": [
+        {
+          "type": "amended_by",
+          "id": "steel-dmisp-amend-2026-10"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "steel-dmisp-amend-2026-10",
+      "title": "DMI&SP Policy amendment, 14.10.2026",
+      "issuer": "Ministry of Steel",
+      "category": "preferences",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2026-10-14",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://steel.gov.in/sites/default/files/2026-10/Amendment%20DMISP%20policy%202026_1.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference G.S.R. 888(E). Pipes, tubes and pipe fittings (HS 7304 to 7307) must now be melted and poured in India; 50% value addition is no longer enough. It mentions an earlier amendment of 7 August 2026, reported as G.S.R. 720(E), which was not opened; reports say it did the same for most other steel articles.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "relations": [
+        {
+          "type": "amends",
+          "id": "steel-dmisp-policy-2025-12"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "dot-mii-2024-10",
+      "title": "PPP-MII: telecom products, Class-I only (21.10.2024)",
+      "issuer": "Department of Telecommunications",
+      "category": "preferences",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2024-10-21",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.dpiit.gov.in/static/uploads/2025/07/7300dc147f59dc8ea78ab2d43c63ae18.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference F.No.18-10/2017-IP. 36 telecom items (routers, switches, Wi-Fi, encryption and firewall equipment, software radios, satellite phones and others) only from Class-I suppliers with 50 to 65% local content. Follow TEC specifications. The ministry invited comments on a review in June 2025; no later order was found.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "relations": [
+        {
+          "type": "supersedes",
+          "id": "dot-mii-2021-08"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "dot-mii-2021-08",
+      "title": "PPP-MII: telecom products (31.08.2021)",
+      "issuer": "Department of Telecommunications",
+      "category": "preferences",
+      "classification": "historical",
+      "version": null,
+      "issue_date": "2021-08-31",
+      "effective_date": null,
+      "currency_status": "superseded",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.dpiit.gov.in/static/uploads/2025/07/4274d19311c60fea1c8ac2f0ea315283.pdf",
+          "source_type": "issuer"
+        },
+        {
+          "url": "https://www.dpiit.gov.in/static/uploads/2025/07/b0bed8b43dcd05d808696d71a002d30d.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference 18-10/2017-IP. For tenders issued before the October 2024 notification only.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "relations": [
+        {
+          "type": "superseded_by",
+          "id": "dot-mii-2024-10"
+        },
+        {
+          "type": "supersedes",
+          "id": "dot-mii-2018-08"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "dot-mii-2018-08",
+      "title": "PPP-MII: telecom products (29.08.2018)",
+      "issuer": "Department of Telecommunications",
+      "category": "preferences",
+      "classification": "historical",
+      "version": null,
+      "issue_date": "2018-08-29",
+      "effective_date": null,
+      "currency_status": "superseded",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.dpiit.gov.in/static/uploads/2025/07/f551fcf05effdcddb9756c53313cc1b7.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference 18-10/2017-IP. Old list, kept only for history.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "relations": [
+        {
+          "type": "superseded_by",
+          "id": "dot-mii-2021-08"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "meity-mii-mobile-2021-03",
+      "title": "PPP-MII: cellular mobile phones, Class-I only (09.03.2021)",
+      "issuer": "Ministry of Electronics and Information Technology",
+      "category": "preferences",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2021-03-09",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.dpiit.gov.in/static/uploads/2025/07/96ce0f77db2d539858406190a5f381a6.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference W-43/1/2020-IPHW-MeitY. Mobile phones only from Class-I suppliers. Local content is worked out under the MeitY notification of 07.09.2020, which was not obtained.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "relations": [
+        {
+          "type": "supersedes",
+          "id": "meity-mii-mobile-2018-08"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "meity-mii-electronics-2017-09",
+      "title": "PPP-MII: electronic products (14.09.2017)",
+      "issuer": "Ministry of Electronics and Information Technology",
+      "category": "preferences",
+      "classification": "historical",
+      "version": null,
+      "issue_date": "2017-09-14",
+      "effective_date": null,
+      "currency_status": "superseded",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.dpiit.gov.in/static/uploads/2025/07/fc4ab1f155bb64bc0b9a848b058e62fa.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference F.No.33(1)/2017-IPHW. Do not use. Replaced by the notification of 07.09.2020 (not obtained). For six products a new method notified on 20.11.2026 takes over about May 2027.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "relations": [],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "meity-mii-cyber-2018-07",
+      "title": "PPP-MII: cyber security products (02.07.2018)",
+      "issuer": "Ministry of Electronics and Information Technology",
+      "category": "preferences",
+      "classification": "historical",
+      "version": null,
+      "issue_date": "2018-07-02",
+      "effective_date": null,
+      "currency_status": "superseded",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.dpiit.gov.in/static/uploads/2025/07/a2243b925eacf5e116e0e3f43630a8b2.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference 1(10)/2017-CLES. Replaced by the order of 06.12.2019, which was not obtained; MeitY reported in 2024-25 that a further revision was in progress. It shows the basic idea: the local supplier must own the intellectual property.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "relations": [],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "meity-model-specs-2021-08",
+      "title": "Model technical specifications for desktops, laptops and tablets (27.08.2021)",
+      "issuer": "Ministry of Electronics and Information Technology",
+      "category": "ict",
+      "classification": "advisory",
+      "version": null,
+      "issue_date": "2021-08-27",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.dpiit.gov.in/static/uploads/2025/07/d7ed8773ee6ce7e8a8d02fff2508c2a9.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference W-43/4/2020-IPHW. Vendor-neutral starting point for a specification. The hardware levels are from 2021 and are dated; update them to need. No later version was found.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "relations": [],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "pharma-mii-devices-2021-02",
+      "title": "PPP-MII: 135 medical devices, Class-I only (16.02.2021)",
+      "issuer": "Department of Pharmaceuticals",
+      "category": "preferences",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2021-02-16",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://pharma-dept.gov.in/sites/default/files/Order%20dated%2016.02.2021%20regarding%20items%20having%20sufficient%20local%20capacity%20and%20local%20competition%20as%20per%20Para%203%28a%29%20of%20revised%20Public%20Procurement%20%28Preference%20to%20Make%20in%20India%29%20Order%20dated%2016.09.2020.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference 31026/36/2016-MD. Medical buyers: laboratory kits and other listed devices only from Class-I suppliers. The manufacturers list is indicative only. A later change is known or likely but is not registered.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "pharma-mii-devices-2021-03"
+        },
+        {
+          "type": "companion",
+          "id": "pharma-mii-guidelines-2021-02"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "pharma-mii-devices-2021-03",
+      "title": "PPP-MII: 19 more medical devices, Class-I only (25.03.2021)",
+      "issuer": "Department of Pharmaceuticals",
+      "category": "preferences",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2021-03-25",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://pharma-dept.gov.in/sites/default/files/Order%20dated%2025.03.2021%20regarding%20items%20having%20sufficient%20local%20capacity%20and%20local%20competition%20as%20per%20Para%203%28a%29%20of%20revised%20Public%20Procurement%20%28Preference%20to%20Make%20in%20India%29%20Order%20dated%2016.09.2020.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference 31026/36/2016-MD. Adds 19 devices to the February 2021 list. Scanned copy.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "pharma-mii-devices-2021-02"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "pharma-mii-guidelines-2021-02",
+      "title": "PPP-MII guidelines for medical devices (16.02.2021)",
+      "issuer": "Department of Pharmaceuticals",
+      "category": "preferences",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2021-02-16",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://pharma-dept.gov.in/sites/default/files/Revised%20Guidelines%20dated%2016.02.2021%20for%20implementing%20the%20provisions%20of%20revised%20Public%20Procurement%20Order%20dated%2016.09.2020%2C%20related%20to%20procurement%20of%20Goods%20and%20Services%20in%20Medical%20Devices%20.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference 31026/36/2016-MD. For medical devices a Class-II supplier needs more than 25% local content, not the general 20%. Only page 1 was read.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "pharma-mii-devices-2021-02"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "pharma-mii-pli-2024-10",
+      "title": "PPP-MII: PLI manufacturers deemed Class-II (Pharmaceuticals, October 2024)",
+      "issuer": "Department of Pharmaceuticals",
+      "category": "preferences",
+      "classification": "historical",
+      "version": null,
+      "issue_date": "2024-10-17",
+      "effective_date": null,
+      "currency_status": "expired",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://pharma-dept.gov.in/sites/default/files/PPO%20DOP17oct2024.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Deemed status ran only to 31.03.2025. No extension was found, so do not accept it now without checking. The date comes from the file name and listing.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "dpiit-ppp-mii-2024-07"
+        }
+      ],
+      "valid_until": "2025-03-31",
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "power-mii-order-2020-07",
+      "title": "PPP-MII: power sector (28.07.2020)",
+      "issuer": "Ministry of Power",
+      "category": "preferences",
+      "classification": "historical",
+      "version": null,
+      "issue_date": "2020-07-28",
+      "effective_date": null,
+      "currency_status": "superseded",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.dpiit.gov.in/static/uploads/2025/07/eb651d3ed0b30b61498c7172abe4c295.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference 11/05/2018-Coord.. Reported as replaced by an order of 16.11.2021 (210 items), which was not obtained. The 2020 order is written for bodies under the Power Ministry (para 10); check the 2021 text before using it for Army or MES electrical stores.",
+      "applicability": "other_organisation_comparative",
+      "priority": 3,
+      "relations": [],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "msme-classification-2020-06",
+      "title": "MSME classification and Udyam registration (26.06.2020)",
+      "issuer": "Ministry of Micro, Small and Medium Enterprises",
+      "category": "preferences",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2020-06-26",
+      "effective_date": "2020-07-01",
+      "currency_status": "listed_amended_later",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://udyamregistration.gov.in/docs/220191.pdf",
+          "source_type": "issuer_related"
+        }
+      ],
+      "notes": "Reference S.O. 2119(E). Basis for checking that a bidder is a micro or small enterprise. The money limits in it are out of date: use the March 2025 limits.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "relations": [
+        {
+          "type": "amended_by",
+          "id": "msme-classification-2025-03"
+        },
+        {
+          "type": "amended_by",
+          "id": "msme-reclassification-2022-10"
+        }
+      ],
+      "effective_basis": "stated_in_document",
+      "effective_evidence": "PDF p 5: from 01.07.2020"
+    },
+    {
+      "id": "msme-classification-2025-03",
+      "title": "Revised MSME investment and turnover limits (21.03.2025)",
+      "issuer": "Ministry of Micro, Small and Medium Enterprises",
+      "category": "preferences",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2025-03-21",
+      "effective_date": "2025-04-01",
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://udyamregistration.gov.in/docs/261838_220191.pdf",
+          "source_type": "issuer_related"
+        }
+      ],
+      "notes": "Reference S.O. 1364(E). Current limits, investment/turnover in Rs crore: micro 2.5/10, small 25/100, medium 125/500. Purchase preference is for micro and small only. The file also contains S.O. 2119(E).",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "relations": [
+        {
+          "type": "amends",
+          "id": "msme-classification-2020-06"
+        }
+      ],
+      "effective_basis": "stated_in_document",
+      "effective_evidence": "PDF p 2: from 01.04.2025"
+    },
+    {
+      "id": "msme-reclassification-2022-10",
+      "title": "MSME benefits kept for three years after moving up a class (18.10.2022)",
+      "issuer": "Ministry of Micro, Small and Medium Enterprises",
+      "category": "preferences",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2022-10-18",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://udyamregistration.gov.in/docs/239737.pdf",
+          "source_type": "issuer_related"
+        }
+      ],
+      "notes": "Reference S.O. 4926(E). An enterprise that grows out of the small class keeps non-tax benefits of its old class for three years. Do not reject MSE preference only because the certificate now shows a higher class; check the date of change.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "relations": [
+        {
+          "type": "amends",
+          "id": "msme-classification-2020-06"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "msme-traders-2021-07",
+      "title": "Retail and wholesale traders on Udyam (02.07.2021)",
+      "issuer": "Ministry of Micro, Small and Medium Enterprises",
+      "category": "preferences",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2021-07-02",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://udyamregistration.gov.in/docs/OM_regarding_inclusion_of_Traders02072021.pdf",
+          "source_type": "issuer_related"
+        }
+      ],
+      "notes": "Reference 5/2(2)/2021-E/P&G/Policy. Traders may register on Udyam, but their benefit is limited to priority sector lending. A Udyam certificate held as a trader therefore gives no MSE purchase preference. A reported OM of 01.09.2021 on delayed payment for traders was not opened.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "mse-order-2012"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "msme-udyam-nic-2020-12",
+      "title": "Activities not covered by Udyam registration (01.12.2020)",
+      "issuer": "Ministry of Micro, Small and Medium Enterprises",
+      "category": "preferences",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2020-12-01",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://udyamregistration.gov.in/docs/OM_NIC_01.12.2020.pdf",
+          "source_type": "issuer_related"
+        }
+      ],
+      "notes": "Reference 5/2(1)/2020/E-P&G/Policy. Confirms that vehicle maintenance and repair (codes 45200 and 45403) may be registered as an MSME activity, which matters for repair contracts. A later change is known or likely but is not registered.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "relations": [],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "msme-udyam-assist-2023-03",
+      "title": "Udyam Assist certificate (20.03.2023)",
+      "issuer": "Ministry of Micro, Small and Medium Enterprises",
+      "category": "preferences",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2023-03-20",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://udyamregistration.gov.in/docs/SO1296.pdf",
+          "source_type": "issuer_related"
+        }
+      ],
+      "notes": "Reference S.O. 1296(E). An Udyam Assist certificate equals a Udyam certificate only for priority sector lending. Do not accept it by itself for MSE purchase preference.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "relations": [],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "msmed-act-2006",
+      "title": "Micro, Small and Medium Enterprises Development Act, 2006",
+      "issuer": "Parliament of India",
+      "category": "preferences",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2006",
+      "effective_date": null,
+      "currency_status": "listed_amended_later",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://andamannicobar.gov.in/admin-pannel/pressupload/1774441204_THE%20MICRO,%20SMALL%20AND%20MEDIUM%20ENTERPRISES%20DEVELOPMENT%20ACT,%202006.pdf",
+          "source_type": "government_mirror"
+        }
+      ],
+      "notes": "Reference Act 27 of 2006. Sections 15 to 24 bind Government buyers: pay a micro or small supplier within the agreed period, never beyond 45 days; late payment carries compound interest at three times the bank rate. This copy does not show the 2026 amendment or the Mediation Act changes to section 18. The Act date is the known assent date, not read by this lane from the file.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "relations": [
+        {
+          "type": "amended_by",
+          "id": "msmed-amendment-act-2026"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "msmed-amendment-act-2026",
+      "title": "MSMED (Amendment) Act, 2026",
+      "issuer": "Parliament of India",
+      "category": "preferences",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2026-08-13",
+      "effective_date": "2026-10-15",
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.msme.gov.in/static/uploads/2026/09/96a576af2b06519ec2f248c310fcfdfb.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference Act 16 of 2026. Payment of MSME invoices through TReDS is compulsory for central public sector enterprises; other bodies only if notified. No notification naming the Army or departments was found. Recovery of awards as land revenue and new time limits are in sections 8 to 10. The Ministry said on 21.12.2026 that sections 2-7, 11 and 13-17 started on 15.10.2026 and section 12 on 15.12.2026; sections 8 to 10 are not in that list.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "relations": [
+        {
+          "type": "amends",
+          "id": "msmed-act-2006"
+        }
+      ],
+      "effective_basis": "stated_in_document",
+      "effective_evidence": "Ministry statement of 21.12.2026: sections 2-7, 11 and 13-17 from 15.10.2026. Sections 8 to 10 are not in that list"
+    },
+    {
+      "id": "startup-definition-2026-02",
+      "title": "Definition of startup (04.02.2026)",
+      "issuer": "Department for Promotion of Industry and Internal Trade",
+      "category": "preferences",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2026-02-04",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.dpiit.gov.in/static/uploads/2026/02/119e52e2a36f652215a32c3ccc5f9c66.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference G.S.R. 108(E). Current test for who is a startup when relaxing prior turnover and experience: up to 10 years old and turnover not above Rs 200 crore; deep tech up to 20 years and Rs 300 crore; co-operative societies included. Replaces G.S.R. 127(E) of 19.02.2019. DPIIT recognition is still needed. The relaxation itself comes from GFR Rule 173(i) and the Department of Expenditure memoranda.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "doe-startup-2017-07"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "certin-directions-2022-04",
+      "title": "CERT-In directions on cyber incidents, logs and time (28.04.2022)",
+      "issuer": "Indian Computer Emergency Response Team",
+      "category": "ict",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2022-04-28",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference 20(3)/2022-CERT-In. Binds Government organisations and service providers. Put into IT and cloud contracts: incident report within 6 hours, logs kept 180 days in India, time synchronisation.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "certin-audit-policy-2025-07"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "certin-govt-security-guidelines",
+      "title": "CERT-In guidelines on information security practices for government entities",
+      "issuer": "Indian Computer Emergency Response Team",
+      "category": "ict",
+      "classification": "advisory",
+      "version": null,
+      "issue_date": null,
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.cert-in.org.in/PDF/guidelinesgovtentities.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Section 8 gives contract points for vendors: security requirements in the contract, right to audit, vendor audit report and a software bill of materials. The date was not found in the part read.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "certin-sbom-v2"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "certin-audit-policy-2025-07",
+      "title": "Comprehensive Cyber Security Audit Policy Guidelines, version 1.0",
+      "issuer": "Indian Computer Emergency Response Team",
+      "category": "ict",
+      "classification": "advisory",
+      "version": "1.0",
+      "issue_date": "2025-07-25",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.cert-in.org.in/PDF/Comprehensive_Cyber_Security_Audit_Policy_Guidelines.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "For buying audit services and software: ask for secure-by-design in tenders and include follow-up audits in the scope.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "certin-directions-2022-04"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "certin-oem-guidelines-2026-06",
+      "title": "CERT-In guidelines for equipment makers and technology providers on AI-speed vulnerabilities",
+      "issuer": "Indian Computer Emergency Response Team",
+      "category": "ict",
+      "classification": "advisory",
+      "version": "1.0",
+      "issue_date": "2026-06-10",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://cert-in.org.in/PDF/OEM_and_Technology_Providers_Guidelines.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Addressed to vendors, not buyers. Useful for patching and bill-of-materials clauses.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "certin-sbom-v2"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "meity-cloud-procurement-guidelines",
+      "title": "Guidelines for Procurement of Cloud Services (MeghRaj)",
+      "issuer": "Ministry of Electronics and Information Technology",
+      "category": "ict",
+      "classification": "advisory",
+      "version": null,
+      "issue_date": null,
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.meity.gov.in/static/uploads/2026/03/fea54ec9e544c77abbdb48d0f1da6264.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "States that it is advisory. Covers buying direct, through a managed service provider or a system integrator, payment, exit and bid formats. Buy only empanelled services. Undated; the web address shows March 2026. Army data classification rules come first.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "meity-cloud-empanelment-2026-07"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "meity-cloud-empanelment-2026-07",
+      "title": "Application for empanelment of cloud services (July 2026)",
+      "issuer": "Ministry of Electronics and Information Technology",
+      "category": "ict",
+      "classification": "operational",
+      "version": null,
+      "issue_date": "2026-07",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.meity.gov.in/static/uploads/2026/07/c3cbbbbe793deb83de3b3d7151aa94c3.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "For cloud companies, not buyers. Shows what an empanelled provider has been checked for. Read in part only.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "meity-cloud-procurement-guidelines"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "meity-cctv-circular-2026-02",
+      "title": "CCTV: one security test report for registration and PPP-MII (04.02.2026)",
+      "issuer": "Ministry of Electronics and Information Technology",
+      "category": "ict",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2026-02-04",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.meity.gov.in/static/uploads/2026/02/afe91e025f946da8829e0a92154c1a34.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference W-18/26/2025-IPHW. Government CCTV must meet the essential security requirements. The STQC report issued for compulsory registration is accepted under PPP-MII. A security certificate says nothing about local content, so ask for the local content declaration separately. The base notification S.O. 1119(E) of 06.03.2024 was not obtained.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "meity-cctv-components-2026-12"
+        },
+        {
+          "type": "companion",
+          "id": "stqc-cctv-supply-chain-guidance"
+        },
+        {
+          "type": "companion",
+          "id": "stqc-cctv-series-2024"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "meity-cctv-components-2026-12",
+      "title": "CCTV: changing parts in certified cameras (10.12.2026)",
+      "issuer": "Ministry of Electronics and Information Technology",
+      "category": "ict",
+      "classification": "operational",
+      "version": null,
+      "issue_date": "2026-12-10",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.meity.gov.in/static/uploads/2026/12/3a4bea4f612ecc37446bffd548797810.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference W-43/11/2021-IPHW. A maker cannot change the main processor, security chips or board layout of a certified camera. Useful at inspection: ask that the model and firmware match the certificate.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "meity-cctv-circular-2026-02"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "stqc-cctv-supply-chain-guidance",
+      "title": "STQC guidance on supply chain checks for CCTV cameras",
+      "issuer": "STQC Directorate",
+      "category": "ict",
+      "classification": "advisory",
+      "version": null,
+      "issue_date": null,
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://stqc.gov.in/sites/default/files/2024-08/Guidance%20on%20Supply%20Chain%20Security%20Aspects%20-%20CCTV%20certification.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Explains what laboratories check about trusted parts. Undated; the web address shows August 2024.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "meity-cctv-circular-2026-02"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "stqc-cctv-series-2024",
+      "title": "STQC product series rules for CCTV cameras (F07, issue 01)",
+      "issuer": "STQC Directorate",
+      "category": "ict",
+      "classification": "advisory",
+      "version": "Issue 01",
+      "issue_date": null,
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.stqc.gov.in/sites/default/files/2024-12/Product%20Series%20gudelines_PPO_CRO_F07.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference STQC/IoTSCS/F07. Shows which models one test report can cover. Check that the offered model is named.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "meity-cctv-circular-2026-02"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "dot-trusted-sources-2021-03",
+      "title": "Telecom trusted sources: action by licensees (30.03.2021)",
+      "issuer": "Department of Telecommunications",
+      "category": "ict",
+      "classification": "comparative",
+      "version": null,
+      "issue_date": "2021-03-30",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.dot.gov.in/static/uploads/2026/05/c7396429754934254ff7d55e5640ccca.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference 20-1236/2021-AS-I. Binds telecom licence holders, not Army buyers of telecom stores. From 15.06.2021 licensees may connect only trusted products. An Army network linked through a licensee may meet this rule indirectly.",
+      "applicability": "other_organisation_comparative",
+      "priority": 3,
+      "relations": [],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "ewaste-rules-2022",
+      "title": "E-Waste (Management) Rules, 2022",
+      "issuer": "Ministry of Environment, Forest and Climate Change",
+      "category": "reference",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2022-11-02",
+      "effective_date": "2023-04-01",
+      "currency_status": "listed_amended_later",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://moef.gov.in/uploads/2022/11/E-Waste-Management-Rules-2022.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference G.S.R. 801(E). An entity that used 1,000 or more listed electrical or electronic units in a year is a bulk consumer and may hand e-waste only to a registered producer, refurbisher or recycler. An ordinary scrap auction to an unregistered buyer is therefore unsafe. The defence exemption covers hazardous substance limits in making equipment, not disposal. Three other amendments (2023 twice, 2024) could not be opened.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "relations": [
+        {
+          "type": "amended_by",
+          "id": "ewaste-amend-2024-03"
+        }
+      ],
+      "effective_basis": "stated_in_document",
+      "effective_evidence": "PDF p 21: from 01.04.2023"
+    },
+    {
+      "id": "ewaste-amend-2024-03",
+      "title": "E-Waste (Management) Amendment Rules, 2024",
+      "issuer": "Ministry of Environment, Forest and Climate Change",
+      "category": "reference",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2024-03-08",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://moef.gov.in/uploads/2024/03/E-Waste%20(Management)%20Amendment%20Rules,%208th%20March%202024.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference G.S.R. 164(E). Changes the meaning of dismantler and the certificate trading rules. Nothing new for a disposing unit. A Third Amendment of 2024 is listed but was not opened. A later change is known or likely but is not registered.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "relations": [
+        {
+          "type": "amends",
+          "id": "ewaste-rules-2022"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "dgr-security-guidelines-2021-05",
+      "title": "Guidelines for DGR empanelled ex-servicemen security services (13.05.2021)",
+      "issuer": "Department of Ex-Servicemen Welfare",
+      "category": "reference",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2021-05-13",
+      "effective_date": null,
+      "currency_status": "listed_amended_later",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://desw.gov.in/sites/default/files/2021.05.13--Res-I.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference 28(75)/2020-D(Res-1). For units hiring security guards through DGR: requisition three months ahead; sponsored agencies bid on GeM; wages follow the DGR wage notification; bidding is on service charge, up to 10%; contract not beyond two years; no earnest money. The guidelines describe the duty of public enterprises to use DGR; they do not clearly order Army units to do so. Read with the June 2021 corrigendum. The DESW page still describes the 2012 rules, which these replaced.",
+      "applicability": "army_via_mod",
+      "priority": 1,
+      "relations": [
+        {
+          "type": "amended_by",
+          "id": "dgr-security-corrigendum-2021-06"
+        },
+        {
+          "type": "supersedes",
+          "id": "dgr-security-guidelines-2012-07"
+        },
+        {
+          "type": "supersedes",
+          "id": "dgr-security-guidelines-2013-01"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "dgr-security-corrigendum-2021-06",
+      "title": "Corrigendum to DGR security services guidelines (23.06.2021)",
+      "issuer": "Department of Ex-Servicemen Welfare",
+      "category": "reference",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2021-06-23",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://desw.gov.in/sites/default/files/2021..06.23--res--I_0.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference 28(75)/2020-D(Res-1). DGR sponsors at least three agencies (earlier wording: more than one), and the requisition may go through GeM or DGR. Pages 1 to 3 were read; the rest was not.",
+      "applicability": "army_via_mod",
+      "priority": 1,
+      "relations": [
+        {
+          "type": "amends",
+          "id": "dgr-security-guidelines-2021-05"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "dgr-security-guidelines-2012-07",
+      "title": "DGR security services guidelines (09.07.2012)",
+      "issuer": "Department of Ex-Servicemen Welfare",
+      "category": "reference",
+      "classification": "historical",
+      "version": null,
+      "issue_date": "2012-07-09",
+      "effective_date": null,
+      "currency_status": "superseded",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://desw.gov.in/sites/default/files/Security%20Agencies%20Guidelines%20dated%209%20july%202012_0_0.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference 28(3)/2012-D(Res-I). Do not use. Replaced in 2021; still found on the web and quoted.",
+      "applicability": "army_via_mod",
+      "priority": 3,
+      "relations": [
+        {
+          "type": "superseded_by",
+          "id": "dgr-security-guidelines-2021-05"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "dgr-security-guidelines-2013-01",
+      "title": "DGR security services guidelines with amendments of 16.01.2013",
+      "issuer": "Department of Ex-Servicemen Welfare",
+      "category": "reference",
+      "classification": "historical",
+      "version": null,
+      "issue_date": "2013-01-16",
+      "effective_date": null,
+      "currency_status": "superseded",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://desw.gov.in/sites/default/files/MoD_OM_January_2013_Guidelines_for_functioning_.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference 28(3)/2012-D(Res-I). Do not use. Replaced in 2021.",
+      "applicability": "army_via_mod",
+      "priority": 3,
+      "relations": [
+        {
+          "type": "superseded_by",
+          "id": "dgr-security-guidelines-2021-05"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "osh-code-2020",
+      "title": "Occupational Safety, Health and Working Conditions Code, 2020",
+      "issuer": "Parliament of India",
+      "category": "reference",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2020",
+      "effective_date": "2025-11-21",
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.labour.gov.in/static/uploads/2025/07/36fcfa5d8e6b9145e282bf7b950d6c47.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference Act 37 of 2020. Offices of the Central Government are outside the Code, except for contract labour hired through a contractor where the Government is the principal employer. So manpower, conservancy and security contracts are covered. The contract labour part applies from 50 contract workers. If the contractor does not pay wages, the principal employer must. Replaces the Contract Labour Act 1970. In force from 21.11.2025.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "osh-central-rules-2026"
+        }
+      ],
+      "effective_basis": "stated_in_document",
+      "effective_evidence": "Start notified for 21.11.2025; found by the research lane, to be confirmed by a person"
+    },
+    {
+      "id": "osh-central-rules-2026",
+      "title": "Occupational Safety, Health and Working Conditions (Central) Rules, 2026",
+      "issuer": "Ministry of Labour and Employment",
+      "category": "reference",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2026-05-08",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.labour.gov.in/static/uploads/2026/05/ee246f790cad0b8e99c3828f34fa09a6.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference G.S.R. 345(E). Rules 85 to 95 cover contract labour: contractor licence from 50 workers, valid five years, security of Rs 1,000 a worker, equal conditions for the same work, provident fund membership. Replace references to the 1971 contract labour rules in tender formats.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "osh-code-2020"
+        },
+        {
+          "type": "companion",
+          "id": "labour-codes-faq-2026-10"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "wages-central-rules-2026",
+      "title": "Code on Wages (Central) Rules, 2026",
+      "issuer": "Ministry of Labour and Employment",
+      "category": "reference",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2026-05-08",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.labour.gov.in/static/uploads/2026/05/6eb0c35ba63b776487a025e5123b6b12.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference G.S.R. 343(E). Replaces the Minimum Wages (Central) Rules 1950, Payment of Bonus Rules 1975 and others. Old Act and rule names in service contracts need correction. A corrigendum of 15.07.2026 is reported but was not opened.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "doe-wages-2026-05"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "labour-codes-faq-2026-10",
+      "title": "FAQs on the four Labour Codes and Central Rules (as on 25.10.2026)",
+      "issuer": "Ministry of Labour and Employment",
+      "category": "reference",
+      "classification": "advisory",
+      "version": null,
+      "issue_date": "2026-10-25",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.labour.gov.in/static/uploads/2026/11/da640b1558a315e81e22ce5ac12f463f.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Plain answers for service contracts: contractor pays wages within 7 days, principal employer within 15 days if he fails; security, conservancy, canteen and housekeeping are not core work, so contract labour is allowed; allowances above 50% count as wages. Guidance, not law.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "osh-central-rules-2026"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "qco-protective-textiles-2022",
+      "title": "Protective Textiles (Quality Control) Order, 2022",
+      "issuer": "Ministry of Textiles",
+      "category": "reference",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2023-04-10",
+      "effective_date": null,
+      "currency_status": "listed_amended_later",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.bis.gov.in/wp-content/uploads/2023/04/Protective-textiles-QCO-1.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference S.O. 1707(E). The BIS Standard Mark is compulsory for bullet resistant jackets (IS 17051), ammunition and grenade pouches (IS 16726), three-point slings (IS 16725), rain ponchos (IS 17286), fire-fighter clothing and gloves. The order has no defence exemption, only exports. Start was reported as 07.10.2023 through S.O. 2332(E), not opened. Conflict to settle with quality staff: Army specifications may differ from the Indian Standard.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "relations": [
+        {
+          "type": "amended_by",
+          "id": "qco-protective-textiles-2024-09"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "qco-protective-textiles-2024-09",
+      "title": "Protective Textiles QCO amendment (11.09.2024)",
+      "issuer": "Ministry of Textiles",
+      "category": "reference",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2024-09-11",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.bis.gov.in/wp-content/uploads/2024/09/Protective-Textiles-QCO-amendment-2024.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference S.O. 3896(E). Removes only item 2, furniture upholstery composites. Bullet resistant jackets stay covered.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "relations": [
+        {
+          "type": "amends",
+          "id": "qco-protective-textiles-2022"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "qco-footwear-leather-2024-03",
+      "title": "Footwear made from Leather and other Materials (Quality Control) Order, 2024",
+      "issuer": "Department for Promotion of Industry and Internal Trade",
+      "category": "reference",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2024-03-15",
+      "effective_date": "2024-08-01",
+      "currency_status": "listed_amended_later",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://bis.gov.in/wp-content/uploads/2024/03/Footwear-made-from-Leather-and-other-Materials-QCO-2024.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference S.O. 1421(E). The Standard Mark is compulsory for high ankle tactical boots with PU-rubber sole (IS 17012), canvas boots and shoes, safety boots, sports shoes and shoes for services. Micro and small makers are exempt, so do not reject them only for lacking the mark unless the tender itself needs it. No defence exemption is written.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "relations": [
+        {
+          "type": "amended_by",
+          "id": "qco-footwear-leather-2024-08"
+        },
+        {
+          "type": "amended_by",
+          "id": "qco-footwear-leather-2026-06"
+        },
+        {
+          "type": "companion",
+          "id": "qco-transition-2026-06"
+        }
+      ],
+      "effective_basis": "stated_in_document",
+      "effective_evidence": "PDF p 3: from 01.08.2024"
+    },
+    {
+      "id": "qco-footwear-leather-2024-08",
+      "title": "Leather footwear QCO amendment (30.08.2024)",
+      "issuer": "Department for Promotion of Industry and Internal Trade",
+      "category": "reference",
+      "classification": "historical",
+      "version": null,
+      "issue_date": "2024-08-30",
+      "effective_date": null,
+      "currency_status": "superseded",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.bis.gov.in/wp-content/uploads/2024/09/Footwear-made-from-Leather-and-other-Materials-QCO.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference S.O. 3700(E). Allowed old unmarked stock to be sold to 31.07.2026. That date has since been changed to 31.07.2027.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "relations": [
+        {
+          "type": "amends",
+          "id": "qco-footwear-leather-2024-03"
+        },
+        {
+          "type": "superseded_by",
+          "id": "qco-footwear-leather-2026-06"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "qco-footwear-leather-2026-06",
+      "title": "Leather footwear QCO amendment (12.06.2026)",
+      "issuer": "Department for Promotion of Industry and Internal Trade",
+      "category": "reference",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2026-06-12",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.bis.gov.in/wp-content/uploads/2026/06/Footwear-made-from-Leather-and-other-Material-Quality-Control-Amendment-Order-2026.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference S.O. 3038(E). Old stock without the mark may be sold until 31.07.2027. A tender that needs the mark should say so and bar old stock.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "relations": [
+        {
+          "type": "amends",
+          "id": "qco-footwear-leather-2024-03"
+        },
+        {
+          "type": "supersedes",
+          "id": "qco-footwear-leather-2024-08"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "qco-footwear-rubber-2024-08",
+      "title": "Rubber and polymer footwear QCO amendment (30.08.2024)",
+      "issuer": "Department for Promotion of Industry and Internal Trade",
+      "category": "reference",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2024-08-30",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.bis.gov.in/wp-content/uploads/2024/09/Footwear-made-from-All-Rubber-and-all-Polymeric-Material-and-its-QCO.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference S.O. 3701(E). Covers gum boots and similar items through the main order S.O. 1422(E), which was not obtained. The old-stock date in this amendment (31.07.2026) is reported as extended to 31.07.2027. A later change is known or likely but is not registered.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "relations": [],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "qco-helmet-police-2023-10",
+      "title": "Helmet for Police Force, Civil Defence and Personal Protection (Quality Control) Order, 2023",
+      "issuer": "Department for Promotion of Industry and Internal Trade",
+      "category": "reference",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2023-10-23",
+      "effective_date": null,
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://bis.gov.in/wp-content/uploads/2023/10/Helmet-for-Police-Force-Civil-Defence-Personal-Protection-QCO-2023.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference S.O. 4649(E). Compulsory mark for non-metal helmets for firemen, civil defence and police, and industrial safety helmets (IS 2925). It does not cover ballistic or combat helmets.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "relations": [],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "qco-transition-2026-06",
+      "title": "Transition Facilitation (Quality Control) Order, 2026",
+      "issuer": "Department for Promotion of Industry and Internal Trade",
+      "category": "reference",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2026-06-25",
+      "effective_date": "2026-06-25",
+      "currency_status": "latest_located",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.bis.gov.in/wp-content/uploads/2026/06/Notification-of-Transition-Facilitation-Quality-Control-Order-2026.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference S.O. 3417(E). For ten product orders, including footwear and PPE footwear, furniture and air conditioners, DPIIT may let a named company supply under a different BIS licence (Scheme II). Ask such a bidder for the permission letter. Indian Standards still apply. Runs five years. Textiles are not in the schedule.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 2,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "qco-footwear-leather-2024-03"
+        }
+      ],
+      "effective_basis": "stated_in_document",
+      "effective_evidence": "PDF p 5: from publication, 25.06.2026"
     }
   ]
 }

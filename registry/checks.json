@@ -60,7 +60,7 @@
   },
   {
    "document_id": "dpiit-ppp-mii-2024-07",
-   "sha256": "c9fac3b538306ce85c9ffa22acb8cb4e91a4fc12e1389c82c95435e1a60105c7",
+   "sha256": "39cd7b3ea841d0e3c948ca577d860afc402b09c8401f37659798f9ec3b5de114",
    "subject": "conflicts",
    "checked_by": "automated",
    "checked_on": "2026-12-25",
@@ -105,6 +105,62 @@
    "checked_by": "automated",
    "checked_on": "2026-12-25",
    "scope": "Whole text searched for file numbers and dates of orders."
+  },
+  {
+   "document_id": "gfr-2017-consolidated-2026-01",
+   "sha256": "7f9fb511b47360ecd3c08280c885bdfe5113cb9b583b5b74a38ec419f1cccfb6",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Whole text searched for dated orders. Orders cited without a date were not looked for."
+  },
+  {
+   "document_id": "doe-goods-2024",
+   "sha256": "351b1f6f4cde096e5be83a9e331ca0fa25c0ceda91596c2b4db6a028aaef3b4c",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Whole text searched for dated orders. Orders cited without a date were not looked for."
+  },
+  {
+   "document_id": "doe-works-2025",
+   "sha256": "bfa6a7b80e253594b638119868cea34a3c7ee1135c5744588cb9655dd5955c87",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Whole text searched for dated orders. Orders cited without a date were not looked for."
+  },
+  {
+   "document_id": "doe-consultancy-2025",
+   "sha256": "31caec8d7ae51762a61a408f4393d717ebe55a98140214d0e42fcf04f30b0bf0",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Whole text searched for dated orders. Orders cited without a date were not looked for."
+  },
+  {
+   "document_id": "doe-ncs-2025",
+   "sha256": "0fa8bf9d0c1e8511df565e6c5f5958b62b842c700f4bc7bac18c43bc5011ecad",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Whole text searched for dated orders. Orders cited without a date were not looked for."
+  },
+  {
+   "document_id": "gem-gtc-4-v129",
+   "sha256": "6e1e97a8f9baf8f5a4b993ba3a422fc17d5ddd8ca193b92609b84678fae8edf8",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Whole text searched for dated orders. Orders cited without a date were not looked for."
+  },
+  {
+   "document_id": "dpiit-ppp-mii-2024-07",
+   "sha256": "39cd7b3ea841d0e3c948ca577d860afc402b09c8401f37659798f9ec3b5de114",
+   "subject": "citations",
+   "checked_by": "automated",
+   "checked_on": "2026-12-25",
+   "scope": "Whole text searched for dated orders. Orders cited without a date were not looked for."
   }
  ]
 }

@@ -235,8 +235,8 @@
   {
    "document_id": "ddp-mii-notification-2018-06",
    "priority": 1,
-   "classification": "governing",
-   "currency_status": "unverified",
+   "classification": "historical",
+   "currency_status": "superseded",
    "applicability": "all_central_ministries_including_mod",
    "category": "preferences",
    "sha256": "1db143d248e4bddfddae615cfce78572e1ac1544a36d82df150f1770b58849a3",
@@ -257,7 +257,36 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
-     "currency unverified",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "ddp-mii-notification-2020-08",
+   "priority": 1,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "army_via_mod",
+   "category": "preferences",
+   "sha256": "1f8e4fba37ca26023843fead537d7abf2f8ba73c04f4905317d4f9ca1f7b1bd7",
+   "pages": 4,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "start date to be confirmed by a person",
      "never compared with other sources for conflicts",
      "never searched for cited orders",
      "no independent human review"
@@ -494,6 +523,71 @@
    }
   },
   {
+   "document_id": "dgr-security-corrigendum-2021-06",
+   "priority": 1,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "army_via_mod",
+   "category": "reference",
+   "sha256": "2e603b3f3c4e6108109de538b8f033d25e1908ab6001038e16dbebb5f9e218ec",
+   "pages": 25,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "dgr-security-guidelines-2021-05",
+   "priority": 1,
+   "classification": "governing",
+   "currency_status": "listed_amended_later",
+   "applicability": "army_via_mod",
+   "category": "reference",
+   "sha256": "b5f659bfbc08c996ebcf12ca022da2330c7523f874326fa2c5baf53746976e42",
+   "pages": 28,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "amendments not yet admitted or marked: dgr-security-corrigendum-2021-06",
+     "no independent human review"
+    ]
+   }
+  },
+  {
    "document_id": "doe-alb-2026-11",
    "priority": 1,
    "classification": "governing",
@@ -611,8 +705,18 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "start date to be confirmed by a person",
+     "cites an order not held or explained: F.6/2/2023-PPD of 2023-01-13",
+     "cites an order not held or explained: F.20/2/2014-PPD(Pt.) of 2016-09-29",
+     "cites an order not held or explained: DoE OM on e-publishing of 2012-03-05",
+     "cites an order not held or explained: 10/3/2012-PPC of 2014-01-09",
+     "cites an order not held or explained: CVC Circular 04/06/23 of 2023-06-14",
+     "cites an order not held or explained: 3-25/2020-E.IIIA of 2020-12-09",
+     "cites an order not held or explained: 10(13)/2022-EG-II of 2022-08-25",
+     "cites an order not held or explained: P-45021/121/2018-(B.E.-II) of 2019-06-20",
+     "cites an order not held or explained: W-43/6/2020-IPHW of 2024-02-24",
+     "cites an order not held or explained: 21(6)/2016-MA of 2016-05-26",
+     "cites an order not held or explained: Minutes of the 14th Standing Committee of 2022-09-20",
      "never compared with other sources for conflicts",
-     "never searched for cited orders",
      "amendments not yet admitted or marked: doe-alb-2026-11, doe-gfr151-2026-05",
      "no independent human review"
     ]
@@ -808,6 +912,42 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "doe-gem-automobiles-2022-01",
+   "priority": 1,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "finance",
+   "sha256": "0fbd2a9d2a366f18fa2965c0770bd2b22a74ad8114461580c4db4e1b04351e62",
+   "pages": 2,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer",
+     "text not verified by a person",
+     "on hold: Found on the MHA site, not on the DoE list.",
      "start date to be confirmed by a person",
      "never compared with other sources for conflicts",
      "never searched for cited orders",
@@ -1066,7 +1206,15 @@
      "start date to be confirmed by a person",
      "open conflict: mii-order-version-in-goods-manual",
      "open conflict: secretary-contract-powers",
-     "never searched for cited orders",
+     "cites an order not held or explained: 50(9)/2010-PI-IV of 2013-12-10",
+     "cites an order not held or explained: 21(6)/2016-MA of 2016-05-26",
+     "cites an order not held or explained: F.20/2/2014-PPD(Pt.) of 2016-09-29",
+     "cites an order not held or explained: DoE OM on e-publishing of 2012-03-05",
+     "cites an order not held or explained: 10/3/2012-PPC of 2014-01-09",
+     "cites an order not held or explained: CVC Circular 04/06/23 of 2023-06-14",
+     "cites an order not held or explained: SC-18013/1/2013-ASO-I of 2015-09-08",
+     "cites an order not held or explained: F.4/1/2022-PPD of 2022-08-29",
+     "cites an order not held or explained: Minutes of the 14th Standing Committee of 2022-09-20",
      "amendments not yet admitted or marked: doe-alb-2026-11, doe-gfr151-2026-05",
      "no independent human review"
     ]
@@ -1271,6 +1419,42 @@
    }
   },
   {
+   "document_id": "doe-gte-spares-2020-10",
+   "priority": 1,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "finance",
+   "sha256": "93acd861af64a9d28738087a1568c388738487450cd183fe64f85470ac0b1630",
+   "pages": 2,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer",
+     "text not verified by a person",
+     "on hold: Copy on the CSIR site, not on the DoE list.",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
    "document_id": "doe-hospitality-2017-10",
    "priority": 1,
    "classification": "governing",
@@ -1458,8 +1642,15 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "start date to be confirmed by a person",
+     "cites an order not held or explained: F.6/2/2023-PPD of 2023-01-13",
+     "cites an order not held or explained: F.20/2/2014-PPD(Pt.) of 2016-09-29",
+     "cites an order not held or explained: DoE OM on e-publishing of 2012-03-05",
+     "cites an order not held or explained: 10/3/2012-PPC of 2014-01-09",
+     "cites an order not held or explained: CVC Circular 04/06/23 of 2023-06-14",
+     "cites an order not held or explained: F.6/1/2023-PPD of 2023-01-06",
+     "cites an order not held or explained: 21(6)/2016-MA of 2016-05-26",
+     "cites an order not held or explained: Minutes of the 14th Standing Committee of 2022-09-20",
      "never compared with other sources for conflicts",
-     "never searched for cited orders",
      "amendments not yet admitted or marked: doe-alb-2026-11, doe-gfr151-2026-05",
      "no independent human review"
     ]
@@ -1956,6 +2147,128 @@
    }
   },
   {
+   "document_id": "doe-vehicle-scrapping-2022-12",
+   "priority": 1,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "finance",
+   "sha256": "d9257a3b213a375bc113909751e733770f1a3b0babf490ca9b565c2dc51e0ae9",
+   "pages": 1,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "on hold: Later MoRTH procedure and amendments were not checked.",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "dot-mii-2024-10",
+   "priority": 1,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "preferences",
+   "sha256": "0d797b6cc301091035eef9a4e08d3e439f98d6449ccfe0c16147a5c1c06b958c",
+   "pages": 21,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "dpiit-mii-notified-items",
+   "priority": 1,
+   "classification": "advisory",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "preferences",
+   "sha256": "47ecc03a5ae6cd5ceac6ca6666faa5819b896fece3c86986fb29c56eeec576e6",
+   "pages": 2,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "dpiit-mii-services-value-2021-03",
+   "priority": 1,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "preferences",
+   "sha256": "b13e5628b65f6018354efa4dc61008e335f5eaed9a3626acbb30cb27f5e02af3",
+   "pages": 1,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
    "document_id": "dpiit-ppp-mii",
    "priority": 1,
    "classification": "governing",
@@ -2025,30 +2338,26 @@
    "currency_status": "latest_located",
    "applicability": "all_central_ministries_including_mod",
    "category": "preferences",
-   "sha256": "c9fac3b538306ce85c9ffa22acb8cb4e91a4fc12e1389c82c95435e1a60105c7",
+   "sha256": "39cd7b3ea841d0e3c948ca577d860afc402b09c8401f37659798f9ec3b5de114",
    "pages": 10,
    "page_origin": "scanned",
    "blockers": {
     "R1_link": [],
     "R1_copy": [
      "reuse not confirmed",
-     "no approved rights and personal-details review for this file",
-     "held from a mirror, not the issuer"
+     "no approved rights and personal-details review for this file"
     ],
     "R2_search": [
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
-     "held from a mirror, not the issuer",
      "scanned file: text is wholly or partly OCR and must be labelled so"
     ],
     "R3_assured": [
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
-     "held from a mirror, not the issuer",
      "text not verified by a person",
      "open conflict: mii-order-version-in-dpm",
      "open conflict: mii-order-version-in-goods-manual",
-     "never searched for cited orders",
      "amendments not yet admitted or marked: dpiit-ppp-mii-2025-07",
      "no independent human review"
     ]
@@ -2082,6 +2391,33 @@
      "start date to be confirmed by a person",
      "never compared with other sources for conflicts",
      "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "dpiit-ppp-mii-faq",
+   "priority": 1,
+   "classification": "advisory",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "preferences",
+   "sha256": "97debeb80ec149e9d31e9d923492834bb87966193edf736f7ebf07333e38c426",
+   "pages": 7,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
      "no independent human review"
     ]
    }
@@ -2273,6 +2609,36 @@
    }
   },
   {
+   "document_id": "ewaste-rules-2022",
+   "priority": 1,
+   "classification": "governing",
+   "currency_status": "listed_amended_later",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "reference",
+   "sha256": "d03f8744bc79d67a94b06e1020537e93d15572b0cf1d575cb32b76c89f30a5fb",
+   "pages": 38,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "amendments not yet admitted or marked: ewaste-amend-2024-03",
+     "no independent human review"
+    ]
+   }
+  },
+  {
    "document_id": "gem-gtc-4-v129",
    "priority": 1,
    "classification": "operational",
@@ -2300,39 +2666,8 @@
      "held from a mirror, not the issuer",
      "currency unverified",
      "start date to be confirmed by a person",
+     "cites an order not held or explained: W-43/4/2019-IPHW of 2020-09-07",
      "never compared with other sources for conflicts",
-     "never searched for cited orders",
-     "no independent human review"
-    ]
-   }
-  },
-  {
-   "document_id": "gem-handbook",
-   "priority": 1,
-   "classification": "operational",
-   "currency_status": "unverified",
-   "applicability": "all_central_ministries_including_mod",
-   "category": "gem",
-   "sha256": null,
-   "pages": null,
-   "page_origin": null,
-   "blockers": {
-    "R1_link": [
-     "address never opened from here"
-    ],
-    "R1_copy": [
-     "no file held",
-     "reuse not confirmed"
-    ],
-    "R2_search": [
-     "no file held",
-     "reuse not confirmed"
-    ],
-    "R3_assured": [
-     "no file held",
-     "reuse not confirmed",
-     "currency unverified",
-     "start date to be confirmed by a person",
      "no independent human review"
     ]
    }
@@ -2428,30 +2763,28 @@
   {
    "document_id": "gfr-2017",
    "priority": 1,
-   "classification": "governing",
-   "currency_status": "unverified",
+   "classification": "historical",
+   "currency_status": "superseded",
    "applicability": "all_central_ministries_including_mod",
    "category": "finance",
-   "sha256": null,
-   "pages": null,
-   "page_origin": null,
+   "sha256": "3f0ba7da7c89afeaeff68c334dad3737ec316105a15bd44695758c7b79668041",
+   "pages": 208,
+   "page_origin": "scanned",
    "blockers": {
-    "R1_link": [
-     "no source address"
-    ],
+    "R1_link": [],
     "R1_copy": [
-     "no file held",
-     "reuse not confirmed"
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
     ],
     "R2_search": [
-     "no file held",
-     "reuse not confirmed"
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
     ],
     "R3_assured": [
-     "no file held",
      "reuse not confirmed",
-     "currency unverified",
-     "amendments not yet admitted or marked: doe-bid-security-return-2022-04, doe-epbg-2022-08, doe-gfr-amend-2019-04, doe-gfr-amend-2024-07, doe-gfr-rule152-2017-07, doe-gfr-rule153-2020-02, doe-gfr-rule310-2026-05, doe-gfr151-2026-05, doe-gte-rule-2020-05, doe-perf-security-2024-01, doe-rule144xi-amend-2023-02, doe-rule170-2017-07, doe-rule227a-2021, doe-surety-bonds-2022-02",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
      "no independent human review"
     ]
    }
@@ -2485,7 +2818,7 @@
      "open conflict: non-consultancy-open-tender-limit",
      "open conflict: performance-security-rate",
      "open conflict: purchase-order-without-contract-limit",
-     "never searched for cited orders",
+     "cites an order not held or explained: 14(37)/2015-E.II.A of 2024-07-12",
      "contains a provision that has ended: Note to Rule 133(3) (2025-03-31)",
      "amendments not yet admitted or marked: doe-gfr-rule310-2026-05, doe-gfr151-2026-05",
      "no independent human review"
@@ -2698,6 +3031,68 @@
    }
   },
   {
+   "document_id": "meity-cctv-circular-2026-02",
+   "priority": 1,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "ict",
+   "sha256": "19a2bb4a93a3c8e18b32f3a8f5ab5433390823838dcb1bded5420c9a58b6e679",
+   "pages": 2,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "mhi-mii-automobile-2020",
+   "priority": 1,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "preferences",
+   "sha256": "db0d59137647c3619eb39e347da181ca21d373eabdb6fabea75133aad26b8ae1",
+   "pages": 4,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
    "document_id": "mse-faq-2022",
    "priority": 1,
    "classification": "advisory",
@@ -2892,6 +3287,65 @@
    }
   },
   {
+   "document_id": "msme-classification-2020-06",
+   "priority": 1,
+   "classification": "governing",
+   "currency_status": "listed_amended_later",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "preferences",
+   "sha256": "e3e6ddbc244b4128fdf017972720b885b40b2804074aa4f6c604801a3331b138",
+   "pages": 7,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "amendments not yet admitted or marked: msme-classification-2025-03, msme-reclassification-2022-10",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "msme-classification-2025-03",
+   "priority": 1,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "preferences",
+   "sha256": "45310e54698781d38330b825f591d6a56611e9f1710fe96cf665631e4f62ad55",
+   "pages": 9,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
    "document_id": "msme-public-procurement",
    "priority": 1,
    "classification": "governing",
@@ -2918,6 +3372,407 @@
      "reuse not confirmed",
      "currency unverified",
      "start date to be confirmed by a person",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "msme-reclassification-2022-10",
+   "priority": 1,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "preferences",
+   "sha256": "8897db9664d051e8e7bb1857f33aa0c5057f040f7570ae23fe974298d8ded78a",
+   "pages": 2,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "msme-traders-2021-07",
+   "priority": 1,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "preferences",
+   "sha256": "1ac4d2bdcc92018459c13e9d5e2ad3b3a142647ef772d5c9ed4056f8f29d37f4",
+   "pages": 6,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "msmed-act-2006",
+   "priority": 1,
+   "classification": "governing",
+   "currency_status": "listed_amended_later",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "preferences",
+   "sha256": "2ecd1527ad2f91b591c1e4f38ae4b0133e85eb8d4a47179274828b8879115697",
+   "pages": 13,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "amendments not yet admitted or marked: msmed-amendment-act-2026",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "msmed-amendment-act-2026",
+   "priority": 1,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "preferences",
+   "sha256": "b3f0dd79c46e32af3c0e5b497c90d0bfe5d943352b15c664f1b3a40707fde1e2",
+   "pages": 8,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "osh-central-rules-2026",
+   "priority": 1,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "reference",
+   "sha256": "e70b1398caedc1f28f0e135bbed9fd942d5435669eeffdef04ef2050b3665fae",
+   "pages": 318,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "osh-code-2020",
+   "priority": 1,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "reference",
+   "sha256": "9ce8f68b88f725fbce4fadfb45d9ddc3ed7a5f59d92a2ebd3d5bd7ebb1c83891",
+   "pages": 86,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "qco-footwear-leather-2024-03",
+   "priority": 1,
+   "classification": "governing",
+   "currency_status": "listed_amended_later",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "reference",
+   "sha256": "720694f0d2988e2f127c9d7d807d33f1fab55e40d43dc3fc810121d881b7bebd",
+   "pages": 4,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "amendments not yet admitted or marked: qco-footwear-leather-2024-08, qco-footwear-leather-2026-06",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "qco-protective-textiles-2022",
+   "priority": 1,
+   "classification": "governing",
+   "currency_status": "listed_amended_later",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "reference",
+   "sha256": "468fec962a71a0b354ace42d060642069a10d69efd89ac95f2623e884a652875",
+   "pages": 4,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "amendments not yet admitted or marked: qco-protective-textiles-2024-09",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "startup-definition-2026-02",
+   "priority": 1,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "preferences",
+   "sha256": "0abeaeaa40c732e837c5d0604cb13378678e0731eb411c95f644f1970192fe45",
+   "pages": 10,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "steel-dmisp-amend-2026-10",
+   "priority": 1,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "preferences",
+   "sha256": "a65811e30bed21749fe842602c431d5d9d3ecba19858a76a52a7557902934353",
+   "pages": 2,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "steel-dmisp-policy-2025-12",
+   "priority": 1,
+   "classification": "governing",
+   "currency_status": "listed_amended_later",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "preferences",
+   "sha256": "c56993f83440898d5a74dda8a6d69e18d43ff2ab8a66983d261fe7c60c65875e",
+   "pages": 55,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "amendments not yet admitted or marked: steel-dmisp-amend-2026-10",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "wages-central-rules-2026",
+   "priority": 1,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "reference",
+   "sha256": "39fd8e7c94ea7515c285f1a5e35fe77697adce4a0f557fe0f1393bb82d9b91aa",
+   "pages": 69,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "cabsec-gte-portal-2022-05",
+   "priority": 2,
+   "classification": "operational",
+   "currency_status": "latest_located",
+   "applicability": "mod_secretariat_level",
+   "category": "finance",
+   "sha256": "e88959520d34b391a01fe758102eb1e58254974e96c8e28df3ced85965c6f139",
+   "pages": 9,
+   "page_origin": "mixed",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer",
+     "mixed file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer",
+     "text not verified by a person",
+     "on hold: CSIR copy; not confirmed whether the portal or address has changed since. Contains names of officials.",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
      "no independent human review"
     ]
    }
@@ -3055,6 +3910,92 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "currency unverified",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "certin-audit-policy-2025-07",
+   "priority": 2,
+   "classification": "advisory",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "ict",
+   "sha256": "ad2b9b38d5af8e1c55d450f7122059d65546bf7be904ba5ace59cbd1fcc3bc09",
+   "pages": 69,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "certin-directions-2022-04",
+   "priority": 2,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "ict",
+   "sha256": "202c2f3953d792dcfb3ecb3634fc82ab75437ee596de89b8d59a211e8e42431f",
+   "pages": 8,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "certin-govt-security-guidelines",
+   "priority": 2,
+   "classification": "advisory",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "ict",
+   "sha256": "bca0e5b8ac45f20fd5f41977634dbdaf6c0b7d7185feddabda0d8170e1a513d5",
+   "pages": 76,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
      "no independent human review"
     ]
    }
@@ -3895,8 +4836,8 @@
   {
    "document_id": "doe-gem-automobiles-2021-08",
    "priority": 2,
-   "classification": "governing",
-   "currency_status": "unverified",
+   "classification": "historical",
+   "currency_status": "superseded",
    "applicability": "all_central_ministries_including_mod",
    "category": "finance",
    "sha256": "7f93250d78faebd9f7a29e8808065ad614083384dcc137cf608694ca3d5bf15d",
@@ -3917,10 +4858,6 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
-     "currency unverified",
-     "start date to be confirmed by a person",
-     "never compared with other sources for conflicts",
-     "never searched for cited orders",
      "no independent human review"
     ]
    }
@@ -4020,6 +4957,35 @@
      "start date to be confirmed by a person",
      "never compared with other sources for conflicts",
      "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "doe-gfr-2017-om-2017-03",
+   "priority": 2,
+   "classification": "historical",
+   "currency_status": "historical_report",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "finance",
+   "sha256": "5212dd6a602cf0f6ba877e851336da9f08986e4890758afec8ede5e5ceb1f8ca",
+   "pages": 1,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
      "no independent human review"
     ]
    }
@@ -4347,6 +5313,42 @@
      "never compared with other sources for conflicts",
      "never searched for cited orders",
      "amendments not yet admitted or marked: doe-gte-drugs-2024-08",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "doe-gte-recommendations-2023",
+   "priority": 2,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "finance",
+   "sha256": "69619e5374d2e0d989d9a713c2fe80ab2da7d7e6ba187d7c7ba0d8dece6cf82d",
+   "pages": 42,
+   "page_origin": "mixed",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer",
+     "mixed file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer",
+     "text not verified by a person",
+     "on hold: CSIR copy; not on the DoE list. Contains officials' names, telephone numbers and email addresses. Some scans carry eOffice file marks. The register may prefer one record per OM.",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
      "no independent human review"
     ]
    }
@@ -5027,8 +6029,13 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
+     "cites an order not held or explained: F.6/2/2023-PPD of 2023-01-13",
+     "cites an order not held or explained: F.20/2/2014-PPD(Pt.) of 2016-09-29",
+     "cites an order not held or explained: F.1(26)-E.II(A)/66 of 1967-01-04",
+     "cites an order not held or explained: 24(35)/PF-II/2012 of 2016-08-05",
+     "cites an order not held or explained: CVC Circular 04/06/23 of 2023-06-14",
+     "cites an order not held or explained: Minutes of the 14th Standing Committee of 2022-09-20",
      "never compared with other sources for conflicts",
-     "never searched for cited orders",
      "amendments not yet admitted or marked: doe-alb-2026-11, doe-gfr151-2026-05, doe-works-amend-2026-06",
      "no independent human review"
     ]
@@ -5043,6 +6050,70 @@
    "category": "finance",
    "sha256": "8ea11b2d2f01d0ced508b81a85bca3df573cee080df9ddd4526ec79c6aba0c27",
    "pages": 1,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "dpiit-mii-paper-2021-02",
+   "priority": 2,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "preferences",
+   "sha256": "e77e08e6e89e431e35d7deeba3d05b2c81389765d79731908412a8a734ae242d",
+   "pages": 2,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "dpiit-mii-scope-2022-11",
+   "priority": 2,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "preferences",
+   "sha256": "eea664a76ac1983cc3737520bebe172730f0f81ee8c26eb56c35da7fe6a5511d",
+   "pages": 2,
    "page_origin": "scanned",
    "blockers": {
     "R1_link": [],
@@ -5096,6 +6167,35 @@
    }
   },
   {
+   "document_id": "dpiit-uk-class2-2026-07",
+   "priority": 2,
+   "classification": "advisory",
+   "currency_status": "latest_located",
+   "applicability": "other_organisation_comparative",
+   "category": "preferences",
+   "sha256": "02257ea83c8ca1169e70e5b50642e78f7d2dff115e7c2ba895598f850cf17b25",
+   "pages": 4,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "no independent human review"
+    ]
+   }
+  },
+  {
    "document_id": "gem-overview-2025-11",
    "priority": 2,
    "classification": "operational",
@@ -5127,6 +6227,33 @@
    }
   },
   {
+   "document_id": "gfr-2017-consolidated-2024-07",
+   "priority": 2,
+   "classification": "historical",
+   "currency_status": "superseded",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "finance",
+   "sha256": "9a705ae712470d44b062ebbe91467b00e3b7a5e28a6b8dc3991998fd4370c9c7",
+   "pages": 177,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "no independent human review"
+    ]
+   }
+  },
+  {
    "document_id": "ifa-saransh-2017-01",
    "priority": 2,
    "classification": "advisory",
@@ -5151,6 +6278,150 @@
     "R3_assured": [
      "no file held",
      "reuse not confirmed",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "labour-codes-faq-2026-10",
+   "priority": 2,
+   "classification": "advisory",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "reference",
+   "sha256": "f6837ef4696609ccf20221dcf48fc83d135029d313147367c8fe2f9bd72ea90d",
+   "pages": 59,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "meity-cloud-procurement-guidelines",
+   "priority": 2,
+   "classification": "advisory",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "ict",
+   "sha256": "d149decc80a4d2b3eec7ecdd1cb983ca1898f22db2e42806135cf99de666ffc5",
+   "pages": 59,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "meity-mii-cyber-2018-07",
+   "priority": 2,
+   "classification": "historical",
+   "currency_status": "superseded",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "preferences",
+   "sha256": "8649d21b71e23a2a876cb5fceaa3594f635f6153f6bab7f0461a252c1434742c",
+   "pages": 6,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "meity-mii-mobile-2021-03",
+   "priority": 2,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "preferences",
+   "sha256": "73ac00e811570f0c05815d41003beb4de0d7e69cf8868957a4d997b54fd9ce10",
+   "pages": 6,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "meity-model-specs-2021-08",
+   "priority": 2,
+   "classification": "advisory",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "ict",
+   "sha256": "3d2dd17cc589a70332ab2ac8bfbe904d5ddd1220439be7b8154b38fe4beb61d2",
+   "pages": 6,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
      "no independent human review"
     ]
    }
@@ -5407,6 +6678,313 @@
    }
   },
   {
+   "document_id": "msme-udyam-assist-2023-03",
+   "priority": 2,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "preferences",
+   "sha256": "e870f33b79834eb7cfdf73960adc1b697af2e0314abffa0a653a0216129e5b12",
+   "pages": 1,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "pharma-mii-devices-2021-02",
+   "priority": 2,
+   "classification": "governing",
+   "currency_status": "unverified",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "preferences",
+   "sha256": "83b719b5a0c0658b2d2d5141bd1e38c40a54f7970c4285740ec84c52516327be",
+   "pages": 56,
+   "page_origin": "mixed",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "mixed file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "currency unverified",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "pharma-mii-devices-2021-03",
+   "priority": 2,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "preferences",
+   "sha256": "e485f87f8dbd34ce8544237bb0076c14fe6aa539ad11b0d29cf5a57a174a8f1d",
+   "pages": 12,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "pharma-mii-guidelines-2021-02",
+   "priority": 2,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "preferences",
+   "sha256": "a9b6eaba6b81ad8c2d29667391c8d8cd2978fea6dbc6e98693fecd26317f5b25",
+   "pages": 3,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "qco-footwear-leather-2026-06",
+   "priority": 2,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "reference",
+   "sha256": "905b16193ac61dc3bf0782dc9b703c035e6b06a1aef23fe054a6f5035bfc1d07",
+   "pages": 2,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "qco-helmet-police-2023-10",
+   "priority": 2,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "reference",
+   "sha256": "3a0abdaa91b05b1c563706bbaa56f06d9c9b953a59f8c0f8454e99c1b92f4ce3",
+   "pages": 3,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "qco-protective-textiles-2024-09",
+   "priority": 2,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "reference",
+   "sha256": "05f7d4f557eeceb70541f8877bd31f9bb3cdb7204daa3e64847488d6bef9f92d",
+   "pages": 2,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "qco-transition-2026-06",
+   "priority": 2,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "reference",
+   "sha256": "74747115815219db3f76e0a4efbed9316a531e9f73e2cf4a5af413657509c3ab",
+   "pages": 6,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "textiles-mii-technical-textiles-2019-10",
+   "priority": 2,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "preferences",
+   "sha256": "ee199c0ae2860d0dcecfd87451def445f1042b2261d1f0fd49093cfd2c479f6b",
+   "pages": 3,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "certin-oem-guidelines-2026-06",
+   "priority": 3,
+   "classification": "advisory",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "ict",
+   "sha256": "137d933fe49f9bf0f1e95ccb896873ad56116649469922cbd4a647e270d82b7a",
+   "pages": 12,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "no independent human review"
+    ]
+   }
+  },
+  {
    "document_id": "cgda-dfpds-2015-05",
    "priority": 3,
    "classification": "advisory",
@@ -5609,6 +7187,60 @@
      "start date to be confirmed by a person",
      "never compared with other sources for conflicts",
      "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "dgr-security-guidelines-2012-07",
+   "priority": 3,
+   "classification": "historical",
+   "currency_status": "superseded",
+   "applicability": "army_via_mod",
+   "category": "reference",
+   "sha256": "0e2a4e399c983268509dae8113dd2517c93459649a5f26ef678385820ace178b",
+   "pages": 13,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "dgr-security-guidelines-2013-01",
+   "priority": 3,
+   "classification": "historical",
+   "currency_status": "superseded",
+   "applicability": "army_via_mod",
+   "category": "reference",
+   "sha256": "9dc3ff1fbe78fcb6c380914a4d1c144fe630e60e7011829f3ce857f760d776f3",
+   "pages": 7,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
      "no independent human review"
     ]
    }
@@ -5847,6 +7479,38 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "doe-gfr-contingency-fund-2022-05",
+   "priority": 3,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "mod_secretariat_level",
+   "category": "finance",
+   "sha256": "8c0f45575102d9d4a4076487397c1f2f7e72c14cde5b2cfcb39ed0dc2c967207",
+   "pages": 3,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
      "no independent human review"
     ]
    }
@@ -6147,6 +7811,71 @@
     "R3_assured": [
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "doe-gte-research-2021-01",
+   "priority": 3,
+   "classification": "comparative",
+   "currency_status": "latest_located",
+   "applicability": "other_organisation_comparative",
+   "category": "finance",
+   "sha256": "4094196040c342c900a902ed8a16132702dcffaced6cf2a92920aca3a2da30cc",
+   "pages": 3,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer",
+     "text not verified by a person",
+     "on hold: IIT Kanpur copy; not on the DoE list.",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "doe-gte-semiconductor-2022-04",
+   "priority": 3,
+   "classification": "historical",
+   "currency_status": "expired",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "finance",
+   "sha256": "cfeae2b2c620a0b644324ac626ec28e22474784de9b7c90af6313fb164623eb3",
+   "pages": 2,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer",
      "text not verified by a person",
      "no independent human review"
     ]
@@ -6511,6 +8240,215 @@
    }
   },
   {
+   "document_id": "dot-mii-2018-08",
+   "priority": 3,
+   "classification": "historical",
+   "currency_status": "superseded",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "preferences",
+   "sha256": "d97ed6a642c43c315ea6a355da6b921e66d1e9678f3ab43d4b7abcb65bdddaeb",
+   "pages": 12,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "dot-mii-2021-08",
+   "priority": 3,
+   "classification": "historical",
+   "currency_status": "superseded",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "preferences",
+   "sha256": "6fcf2d566b5ed9eb18d6bd5f9ff32b0334dd79df22387a7a34bd607284499066",
+   "pages": 6,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "dot-trusted-sources-2021-03",
+   "priority": 3,
+   "classification": "comparative",
+   "currency_status": "latest_located",
+   "applicability": "other_organisation_comparative",
+   "category": "ict",
+   "sha256": "d95b0eacbdeda3ac50ed2d5acc74e5467ceaebe6fe8f8200b06d47f65266a261",
+   "pages": 3,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "dpiit-land-border-format-2023-04",
+   "priority": 3,
+   "classification": "operational",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "preferences",
+   "sha256": "9b1971cc089196aae1c77244ddab2b3367ddee827e9c2072efc4c6a3fe01313e",
+   "pages": 20,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "dpiit-mii-committee-16-2024-04",
+   "priority": 3,
+   "classification": "historical",
+   "currency_status": "historical_report",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "preferences",
+   "sha256": "9041651d1ec5ab0c9b9130090bf29784a35f1f8d2d49b6ec63c252169dd1e4e9",
+   "pages": 28,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "dpiit-mii-committee-17-2024-11",
+   "priority": 3,
+   "classification": "advisory",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "preferences",
+   "sha256": "9ef7659fd00e6e8ab0292d4ff9b2abc83e0b2015e9d83e0e8294c549da079416",
+   "pages": 20,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "dpiit-mii-grievance-2021-09",
+   "priority": 3,
+   "classification": "operational",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "preferences",
+   "sha256": "38bb5d5bbd87e7e09c97f47c79a7a167db7d4e00b910785bfcf801b9403e663d",
+   "pages": 2,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
    "document_id": "dpiit-ppp-mii-2018-05",
    "priority": 3,
    "classification": "historical",
@@ -6658,6 +8596,37 @@
    }
   },
   {
+   "document_id": "ewaste-amend-2024-03",
+   "priority": 3,
+   "classification": "governing",
+   "currency_status": "unverified",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "reference",
+   "sha256": "e15a599fd195bc4ad69a5d64134d22366228e2dd0a8d0953d7a76aba175689e0",
+   "pages": 3,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "currency unverified",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
    "document_id": "gem-gtc-4-v128",
    "priority": 3,
    "classification": "historical",
@@ -6687,10 +8656,325 @@
    }
   },
   {
+   "document_id": "gem-handbook",
+   "priority": 3,
+   "classification": "historical",
+   "currency_status": "historical_report",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "gem",
+   "sha256": null,
+   "pages": null,
+   "page_origin": null,
+   "blockers": {
+    "R1_link": [
+     "address never opened from here"
+    ],
+    "R1_copy": [
+     "no file held",
+     "reuse not confirmed"
+    ],
+    "R2_search": [
+     "no file held",
+     "reuse not confirmed"
+    ],
+    "R3_assured": [
+     "no file held",
+     "reuse not confirmed",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "gem-im-buyer-manual-2018",
+   "priority": 3,
+   "classification": "historical",
+   "currency_status": "historical_report",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "gem",
+   "sha256": "eae5683f136443f42df30b8c1a363c6dd5aa5ad6efe91073ab8ba466437e5cdb",
+   "pages": 15,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer",
+     "on hold: Food Corporation of India copy.",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "gfr-2017-consolidated-2023-01",
+   "priority": 3,
+   "classification": "historical",
+   "currency_status": "superseded",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "finance",
+   "sha256": "4e0ef53c601f902819fc592f8f7f0efe2d345a8d838d31fa4ceba1faf9db4b07",
+   "pages": 176,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "gfr-2017-consolidated-2023-07",
+   "priority": 3,
+   "classification": "historical",
+   "currency_status": "superseded",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "finance",
+   "sha256": "8a1e139261460082897ab2f8f63810b1b5f17d5186606779de1aca55c02d9eb5",
+   "pages": 176,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "gfr-2017-consolidated-2023-12",
+   "priority": 3,
+   "classification": "historical",
+   "currency_status": "superseded",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "finance",
+   "sha256": "cfd2bd2ac66a9d697fa7a57df7fa59977ccde8445fad8676947c0ba89beb5f84",
+   "pages": 174,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "gfr-2017-consolidated-2025-01",
+   "priority": 3,
+   "classification": "historical",
+   "currency_status": "superseded",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "finance",
+   "sha256": "f84f108e2a52fa4766ea08c89b330aef7d6050b2e79a0861679e0d6c2eb6ccac",
+   "pages": 195,
+   "page_origin": "mixed",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "mixed file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "gfr-2017-consolidated-2025-07",
+   "priority": 3,
+   "classification": "historical",
+   "currency_status": "superseded",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "finance",
+   "sha256": "91e5fb4fdc15ea9e2ab08a8ecf4fe57869666f24cc858aa7c0bf3f9c5144ea7b",
+   "pages": 176,
+   "page_origin": "mixed",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "mixed file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "india-uk-ceta-annex-15a",
+   "priority": 3,
+   "classification": "comparative",
+   "currency_status": "latest_located",
+   "applicability": "other_organisation_comparative",
+   "category": "preferences",
+   "sha256": "46301259ed0ff8dbf3d0aaf5c5a53716470921de9c1a5684a5fe31b9fce7dd4d",
+   "pages": 14,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "meity-cctv-components-2026-12",
+   "priority": 3,
+   "classification": "operational",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "ict",
+   "sha256": "71a9a564013199b518aea0e86568e865d68d5de114c40b50ece481dda1a95b1f",
+   "pages": 3,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "meity-cloud-empanelment-2026-07",
+   "priority": 3,
+   "classification": "operational",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "ict",
+   "sha256": "ee4457332e7d1e2c7a8127c9a0a946c719090de93b1610b7033cd4c63e312349",
+   "pages": 164,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "meity-mii-electronics-2017-09",
+   "priority": 3,
+   "classification": "historical",
+   "currency_status": "superseded",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "preferences",
+   "sha256": "f07fb7d4b004a093bc27059d8d12657ab17e757e5ad8e1f64c0426168c56ff8d",
+   "pages": 22,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "no independent human review"
+    ]
+   }
+  },
+  {
    "document_id": "meity-mii-mobile-2018-08",
    "priority": 3,
-   "classification": "governing",
-   "currency_status": "unverified",
+   "classification": "historical",
+   "currency_status": "superseded",
    "applicability": "all_central_ministries_including_mod",
    "category": "preferences",
    "sha256": "5ca1e3a321efc61d2f5ad0d333c459e3bb5865be8d9fcd3a99982cd5ed8f2d64",
@@ -6711,7 +8995,36 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
-     "currency unverified",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "mhi-mii-boilers-2025-04",
+   "priority": 3,
+   "classification": "governing",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "preferences",
+   "sha256": "182d431983709cd51dc9e490e96ebc8ef4029a4423155baf0aee00031b0b5ef4",
+   "pages": 4,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "start date to be confirmed by a person",
      "never compared with other sources for conflicts",
      "never searched for cited orders",
      "no independent human review"
@@ -6774,6 +9087,209 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "msme-udyam-nic-2020-12",
+   "priority": 3,
+   "classification": "governing",
+   "currency_status": "unverified",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "preferences",
+   "sha256": "bc1cee52e8fe2764bc0aa3e100d0dfd623db35480073c60f38a37c7d0b40712c",
+   "pages": 1,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "currency unverified",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "pharma-mii-pli-2024-10",
+   "priority": 3,
+   "classification": "historical",
+   "currency_status": "expired",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "preferences",
+   "sha256": "a17abb929f23d9777f6958d4f7e725ba34cd28d4203d599ab3d5a22d7b775bd5",
+   "pages": 24,
+   "page_origin": "mixed",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "mixed file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "power-mii-order-2020-07",
+   "priority": 3,
+   "classification": "historical",
+   "currency_status": "superseded",
+   "applicability": "other_organisation_comparative",
+   "category": "preferences",
+   "sha256": "c64b7e72190e0861e6476d50f40d55e55806018a8663b179a7ab4f180fa7a483",
+   "pages": 16,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "qco-footwear-leather-2024-08",
+   "priority": 3,
+   "classification": "historical",
+   "currency_status": "superseded",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "reference",
+   "sha256": "e0056551f195966d8db8d8750b30430dfad5e9eb5246ac3a8fc630dc530d4ae3",
+   "pages": 2,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "qco-footwear-rubber-2024-08",
+   "priority": 3,
+   "classification": "governing",
+   "currency_status": "unverified",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "reference",
+   "sha256": "388015467b5a9d5bc4eebb55e24b0cb3ca11d58b167e881c4913ceb14476e9b4",
+   "pages": 2,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "currency unverified",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "stqc-cctv-series-2024",
+   "priority": 3,
+   "classification": "advisory",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "ict",
+   "sha256": "0ad1f87923739941872271f29fc2ddcc14b8727be244fbfe7680940a7bab8cb5",
+   "pages": 2,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "stqc-cctv-supply-chain-guidance",
+   "priority": 3,
+   "classification": "advisory",
+   "currency_status": "latest_located",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "ict",
+   "sha256": "152fb2a45f5bdb4e4e6e5f5185cfdf0f33b77ebcf8303eb9bfb45ad9040da6c3",
+   "pages": 4,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
      "no independent human review"
     ]
    }

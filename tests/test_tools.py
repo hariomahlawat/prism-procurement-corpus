@@ -555,6 +555,11 @@ class Questions(unittest.TestCase):
 
 
 class Readiness(unittest.TestCase):
+    def test_issuer_copy_is_preferred_to_a_later_mirror(self):
+        rows = [{"n": 1, "source_type": "issuer"}, {"n": 2, "source_type": "issuer"}, {"n": 3, "source_type": "government_mirror"}]
+        self.assertEqual(validate_register.current_file(rows)["n"], 2)
+        self.assertIsNone(validate_register.current_file([]))
+
     def blockers(self, change=lambda *parts: None):
         parts = registers()
         change(*parts)
