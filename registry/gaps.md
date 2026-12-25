@@ -27,7 +27,7 @@ Also cited in DFPDS 2026, with no public copy found and not registered as separa
 
 DoE orders seen only as citations: F.7/10/2021-PPD of 08.06.2021 (replaced by Order No. 4 of 23.02.2023); F.4/1/2022-PPD of 29.08.2022 (global tenders for IT hardware and software); F.6/2/2023-PPD of 13.01.2023 (when goods are handled as works); 14(37)/2015-E.II.A of 12.07.2024 (who may sign contracts).
 
-**Make in India, MSE, IT and product orders.** Not obtained: MeitY orders of 06.12.2019 (cyber security), 07.09.2020 (electronics), 06.03.2024 (CCTV) and 20.11.2026 (IT products, starting about May 2027); the second DDP list of 05.10.2020; the Power order of 16.11.2021; the steel amendment of 07.08.2026; the DPIIT clarification of 20.06.2019; MeitY's model tender documents; three e-waste amendments; and the KVIC, handloom and TRIFED circulars. Certificate errors on eGazette, dcmsme, CPCB and one DPIIT site caused most of these. TLS checks were not switched off.
+**Make in India, MSE, IT and product orders.** Not obtained: MeitY orders of 06.12.2019 (cyber security), 07.09.2020 (electronics), 06.03.2024 (CCTV) and 20.11.2026 (IT products, starting about May 2027); the MeitY circular W-43/11/2021-IPHW of 26.11.2025 on CCTV software; the second DDP list of 05.10.2020; the Power order of 16.11.2021; the steel amendment of 07.08.2026; the DPIIT clarification of 20.06.2019; MeitY's model tender documents; three e-waste amendments; and the KVIC, handloom and TRIFED circulars. Certificate errors on eGazette, dcmsme, CPCB and one DPIIT site caused most of these. TLS checks were not switched off.
 
 ### Coverage of the DoE circulars list
 

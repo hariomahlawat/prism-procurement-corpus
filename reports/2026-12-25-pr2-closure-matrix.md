@@ -191,7 +191,7 @@ Each finding was checked on its page before anything was changed. All were right
 
 | Finding | Correction | Status |
 |---|---|---|
-| (own) | All 156 current rules with a file held were compared with others on the same subject. 54 new conflicts were found, making 86 open. For most, the deciding quotes were checked a second time against the page text; the other quotes rest on the reading of one sub-agent. Large manuals were compared on the topic pages only | New, for check |
+| (own) | All 156 current rules with a file held were compared with others on the same subject. 54 new conflicts were found, making 86 open. The same automated assessor then compared the deciding statements with the page text and found none wrong. No person has checked them. Large manuals were compared on the topic pages only | New, for check |
 | (own) | [`registry/conflicts.md`](../registry/conflicts.md) lists them for a person to rule on, with 20 to settle first | New |
 | (own) | The same 156 rules have now been searched for dated orders that they cite. 76 cited orders are still not found | New, for check |
 | (own) | A page number could point into an older copy of a document. `conflicts.json` and `questions.json` now name the file by SHA-256, and the validator refuses them if a different file is relied on. Two negative tests | New |
