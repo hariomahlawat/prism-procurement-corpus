@@ -115,5 +115,6 @@ DFPR is low mainly because 12 pages are printed sideways and boxed page numbers 
 3. **Independent reviewer:** start with part A of the dossier, ALB OM first.
 4. Finish page-by-page review of the GFR, Goods Manual and DFPR tables.
 5. Decide the performance security question and the status of the Rule 144(xi) clarification of 09.06.2021.
+6. **After this PR is merged:** build the release manifest from the merged commit with `python3 tools/release_manifest.py build --commit <commit>` and update the Hugging Face registers to match. They still show the 35-document version. They were left alone because these records have not been reviewed, and the register files were too large for the connector available in this session.
 
 No application work was started.
