@@ -1,0 +1,129 @@
+{
+ "schema_version": 1,
+ "decided_by": "project owner",
+ "decided_on": "2026-12-25",
+ "decision": "The dataset is private and is the staging store for acquired files. Staging is not admission, release or publication.",
+ "staging": {
+  "repository": "hariomahlawat/prism-procurement-corpus",
+  "type": "dataset",
+  "folder": "staging",
+  "must_be_private": true,
+  "never_public": "Hugging Face keeps deleted files in a repository's history. Once files are staged there, this dataset must never be made public. A public release needs a different, clean dataset."
+ },
+ "rule": "A file may be stored only if it came from a host whose own policy, read on the date given, allows copying without asking first, and its issuer is one that the policy covers. Anything else stays out.",
+ "publishers": [
+  {
+   "name": "Department of Expenditure",
+   "hosts": ["doe.gov.in"],
+   "issuers": ["Department of Expenditure", "Ministry of Finance, Department of Expenditure"],
+   "policy_url": "https://doe.gov.in/en/website-policies",
+   "checked_on": "2026-12-25",
+   "storage": "allowed",
+   "terms": "Free copying in any format without asking first, if accurate, not misleading and acknowledged. Third-party material is excluded."
+  },
+  {
+   "name": "Comptroller and Auditor General of India",
+   "hosts": ["cag.gov.in", "d1jmc0u14z2tmp.cloudfront.net"],
+   "issuers": ["Comptroller and Auditor General of India", "Director General of Audit, Defence Services"],
+   "policy_url": "https://cag.gov.in/en/page-copyright",
+   "checked_on": "2026-12-25",
+   "storage": "allowed",
+   "terms": "Free copying if accurate, not misleading and acknowledged. Third-party material is excluded. cag.gov.in serves its files from the cloudfront.net address."
+  },
+  {
+   "name": "Controller of Defence Accounts, Guwahati",
+   "hosts": ["cdaguwahati.gov.in", "www.cdaguwahati.gov.in"],
+   "issuers": ["CGDA", "Defence Accounts Department", "Department of Expenditure"],
+   "policy_url": "https://cdaguwahati.gov.in/pages/copyrightpolicy.html",
+   "checked_on": "2026-12-25",
+   "storage": "allowed",
+   "terms": "May be downloaded without asking first, if reproduced accurately, not misleading and acknowledged. Third-party material is excluded, so MoD manuals on this site are not covered."
+  },
+  {
+   "name": "Ministry of Defence",
+   "hosts": ["mod.gov.in", "www.mod.gov.in", "www.dodmod.gov.in", "www.dmamod.gov.in"],
+   "issuers": [],
+   "policy_url": "https://mod.gov.in/website-policy",
+   "checked_on": "2026-12-25",
+   "storage": "permission_needed",
+   "terms": "Copying needs permission by mail first. The owner also keeps the use-only manuals out of cloud storage."
+  },
+  {
+   "name": "Department of Ex-Servicemen Welfare",
+   "hosts": ["desw.gov.in", "www.desw.gov.in"],
+   "issuers": [],
+   "policy_url": "https://desw.gov.in/en/node/19",
+   "checked_on": "2026-12-25",
+   "storage": "permission_needed",
+   "terms": "Copying needs permission by mail first."
+  },
+  {
+   "name": "Department of Defence Production",
+   "hosts": ["www.ddpmod.gov.in"],
+   "issuers": [],
+   "policy_url": "https://www.ddpmod.gov.in/en/website-policy",
+   "checked_on": "2026-12-25",
+   "storage": "permission_needed",
+   "terms": "Copying needs permission by mail first."
+  },
+  {
+   "name": "Competition Commission of India",
+   "hosts": ["cci.gov.in"],
+   "issuers": [],
+   "policy_url": "https://cci.gov.in/contents/copyright",
+   "checked_on": "2026-12-25",
+   "storage": "permission_needed",
+   "terms": "Copying needs permission by mail first."
+  },
+  {
+   "name": "STQC",
+   "hosts": ["www.stqc.gov.in", "stqc.gov.in"],
+   "issuers": [],
+   "policy_url": "https://www.stqc.gov.in/en/copyright-policy",
+   "checked_on": "2026-12-25",
+   "storage": "permission_needed",
+   "terms": "Copying needs permission by mail first."
+  },
+  {
+   "name": "Ministry of Steel",
+   "hosts": ["steel.gov.in"],
+   "issuers": [],
+   "policy_url": "https://steel.gov.in/website-policies",
+   "checked_on": "2026-12-25",
+   "storage": "permission_needed",
+   "terms": "No copying, in part or in full, without permission."
+  },
+  {
+   "name": "Department of Telecommunications",
+   "hosts": ["dot.gov.in", "www.dot.gov.in"],
+   "issuers": [],
+   "policy_url": "https://dot.gov.in/node/195",
+   "checked_on": "2026-12-25",
+   "storage": "permission_needed",
+   "terms": "Copying needs permission by mail first. Read in a search result; the page was not opened."
+  },
+  {
+   "name": "Ministry of Environment, Forest and Climate Change",
+   "hosts": ["moef.gov.in"],
+   "issuers": [],
+   "policy_url": "https://moef.gov.in/copyright-policy",
+   "checked_on": "2026-12-25",
+   "storage": "unclear",
+   "terms": "The page prints three policies that contradict each other."
+  },
+  {
+   "name": "Bureau of Indian Standards",
+   "hosts": ["www.bis.gov.in", "bis.gov.in"],
+   "issuers": ["Bureau of Indian Standards"],
+   "policy_url": "https://www.bis.gov.in/copyright-policy/?lang=en",
+   "checked_on": "2026-12-25",
+   "storage": "allowed",
+   "terms": "Free copying if accurate, not misleading and acknowledged. Third-party material is excluded, and the orders held from this site were issued by other ministries."
+  }
+ ],
+ "exclusions": [
+  {"document_id": "defence-accounts-code-2014", "reason": "Marked for the use of the Defence Accounts Department only"},
+  {"document_id": "dad-office-manual-part2-2014", "reason": "Marked for the use of the Defence Accounts Department, with a copyright line"},
+  {"document_id": "cvc-ip-sop-2021-06", "reason": "Page 1 prints home addresses and personal email addresses"}
+ ]
+}

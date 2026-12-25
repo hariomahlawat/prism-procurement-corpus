@@ -24,6 +24,7 @@ import extract_power_schedules as schedules
 import inspect_pdf
 import readiness
 import release_manifest
+import stage_private
 import stage_candidates
 import summarise
 import validate_register
@@ -655,6 +656,58 @@ class Counts(unittest.TestCase):
         got = summarise.counts({"documents": docs}, {"candidates": attempts}, {"documents": []})
         self.assertEqual((got["unique_files_held"], got["unique_pages_held"], got["files_served_identically_at_more_than_one_url"]), (1, 4, 1))
         self.assertEqual((got["instruments_without_a_file"], got["candidate_urls_never_retrieved"], got["failed_attempts"]), (1, 1, 2))
+
+
+class PrivateStaging(unittest.TestCase):
+    def setUp(self):
+        self.policy = {"name": "Office", "hosts": ["office.gov.in"], "issuers": ["Office"], "policy_url": "https://office.gov.in/policy", "checked_on": "2026-12-25", "terms": "free", "storage": "allowed"}
+        self.storage = {"staging": {"folder": "staging", "repository": "a/b", "type": "dataset", "must_be_private": True}, "publishers": [self.policy], "exclusions": []}
+        self.doc = {"id": "a", "title": "A", "issuer": "Office", "version": None, "issue_date": None, "classification": "governing", "currency_status": "unverified", "rights_status": "pending"}
+        self.row = {"document_id": "a", "status": "staged", "sha256": "1" * 64, "final_url": "https://office.gov.in/a.pdf", "retrieved_at_utc": "2026-12-25"}
+        self.entry = {"document_id": "a", "sha256": "1" * 64, "bytes": 5, "pages": 1, "file": "a.pdf", "rights_status": "pending"}
+
+    def plan(self):
+        return stage_private.plan({"documents": [self.doc]}, {"candidates": [self.row]}, {"entries": [self.entry]}, self.storage)
+
+    def test_only_a_file_covered_by_an_open_policy_may_be_stored(self):
+        allowed, kept_out = self.plan()
+        self.assertEqual(([e["path"] for e in allowed], kept_out), (["staging/originals/a.pdf"], {}))
+        for target, key, value in ((self.doc, "rights_status", "use_only_no_redistribution"), (self.entry, "rights_status", "permission_required_x"), (self.doc, "issuer", "Ministry of Defence"),
+                                   (self.row, "final_url", "https://mirror.example/a.pdf"), (self.row, "final_url", "https://office.gov.in.evil.example/a.pdf"),
+                                   (self.policy, "storage", "permission_needed"), (self.policy, "storage", "unclear"), (self.storage, "exclusions", [{"document_id": "a", "reason": "marked"}])):
+            with self.subTest(key=key, value=value):
+                saved, target[key] = target[key], value
+                self.assertEqual(self.plan()[0], [])
+                target[key] = saved
+
+    def test_incomplete_policy_evidence_rejected(self):
+        for key, value in (("terms", ""), ("checked_on", ""), ("policy_url", "http://x"), ("storage", "yes")):
+            with self.subTest(key=key), self.assertRaises(RegisterError):
+                self.storage["publishers"] = [{**self.policy, key: value}]
+                self.plan()
+
+    def test_file_without_a_download_record_rejected(self):
+        self.row["sha256"] = "2" * 64
+        with self.assertRaisesRegex(RegisterError, "download record"):
+            self.plan()
+
+    def test_missing_or_altered_remote_file_is_named(self):
+        entries, _ = self.plan()
+        path = entries[0]["path"]
+        self.assertEqual(stage_private.compare(entries, {path: ("1" * 64, 5)}), [])
+        for remote in ({}, {path: ("2" * 64, 5)}, {path: ("1" * 64, 6)}, {path: (None, 5)}):
+            self.assertEqual(stage_private.compare(entries, remote), [path])
+
+    def test_public_dataset_stops_the_tool(self):
+        api = lambda private: type("Api", (), {"repo_info": lambda self, *a, **k: type("Info", (), {"private": private, "sha": "x"})()})()
+        self.assertEqual(stage_private.private_info(api(True), self.storage["staging"]).sha, "x")
+        for private in (False, None):
+            with self.assertRaisesRegex(RegisterError, "not private"):
+                stage_private.private_info(api(private), self.storage["staging"])
+
+    def test_staging_dataset_cannot_be_the_release_destination(self):
+        staging = json.loads((ROOT / "registry" / "storage.json").read_text())["staging"]["repository"]
+        self.assertNotIn(staging.lower(), str(release_manifest.DESTINATION).lower())
 
 
 class Releases(unittest.TestCase):

@@ -18,7 +18,9 @@ from validate_register import REGISTERS, ROOT, RegisterError, need, validate
 
 FILES = {**{f"registry/{n}.json": f"manifests/{n}.json" for n in REGISTERS}, "registry/review_notes.md": "registry/review_notes.md",
          **{f"registry/{n}": f"registry/{n}" for n in ("gaps.md", "conflicts.md", "readiness.md", "readiness.json", "preservation.json")}}
-DESTINATION = "https://huggingface.co/datasets/hariomahlawat/prism-procurement-corpus"
+# The owner made hariomahlawat/prism-procurement-corpus the private staging store. Its history keeps every staged
+# file, so it can never be the public release. The owner has not chosen a public destination yet.
+DESTINATION = None
 LEVELS = {False: "R1 link: details and source links only; no document file or text", True: "admitted originals, with details and source links"}
 ALLOWED_EXTRA = {"release.json", "README.md", ".gitattributes"}  # the manifest, and the page and settings of the dataset site
 COMMIT = re.compile(r"[0-9a-f]{40}")
@@ -36,10 +38,12 @@ def build(commit, previous=None, root=ROOT):
     registers = [json.loads(blobs[f"registry/{n}.json"]) for n in REGISTERS]
     validate(*registers)
     d, a, m = registers[:3]
+    staging = json.loads((ROOT / "registry" / "storage.json").read_text())["staging"]["repository"]
+    need(DESTINATION is None or staging.lower() not in DESTINATION.lower(), "the private staging dataset cannot be a release destination")
     if previous:
         check_history(previous, a)
     return {"schema_version": 1, "source_commit": commit, "status": "proposed; the project owner must approve before upload",
-            "destination": DESTINATION, "release_level": LEVELS[bool(m["documents"])],
+            "destination": DESTINATION or "not chosen; it must not be the private staging dataset", "release_level": LEVELS[bool(m["documents"])],
             "files": [{"path": FILES[p], "source_path": p, "bytes": len(b), "sha256": hashlib.sha256(b).hexdigest()} for p, b in blobs.items()],
             "originals": [{"path": x["publication_path"], "sha256": x["sha256"]} for x in m["documents"]],
             "counts": {"discoveries": len(d["documents"]), "assessments": len(a["candidates"]), "admissions": len(m["documents"])}}
