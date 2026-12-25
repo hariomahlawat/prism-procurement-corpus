@@ -19,6 +19,76 @@
    ]
   },
   {
+   "document_id": "cag-army-11-2024-press",
+   "sha256": "81395e1b32ef5c274998c8a296bfb7d035e01b31257a5a034c7d3ab2e7c31b54",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Heading and date 17 December 2024"
+    },
+    {
+     "page": 4,
+     "what_was_seen": "Item 7: Rs 8,400 against Rs 4,500, extra Rs 80.72 lakh (page viewed as image)"
+    }
+   ]
+  },
+  {
+   "document_id": "cag-army-13-2018-press",
+   "sha256": "4f91522d0033979ff5305301b889d771438b71e0e2bc05ee9bcc73c10a34089e",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Heading, date 07 August 2018, para 2.1"
+    },
+    {
+     "page": 2,
+     "what_was_seen": "Para 2.2, Rs 4.56 crore"
+    }
+   ]
+  },
+  {
+   "document_id": "cag-army-16-2019-press",
+   "sha256": "9e95cef6a0c66b2e227bbbbaa8572c485ec3d890732a2c361ab2b5e28deb4247",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Date 03 February 2020 and Chapter 2 summary"
+    },
+    {
+     "page": 2,
+     "what_was_seen": "Banned ammunition, Rs 39.04 crore"
+    }
+   ]
+  },
+  {
+   "document_id": "cag-army-36-2016",
+   "sha256": "e083db08e48734b9c19ad444f56d0f4aa4615c391551a17d1f071e3597b45256",
+   "seen": [
+    {
+     "page": 2,
+     "what_was_seen": "Title page: report number, subject, year ended March 2016"
+    },
+    {
+     "page": 48,
+     "what_was_seen": "Para 4.1.2 delays of 725 to 2,551 days; para 4.1.3 15,240 overdue indents"
+    },
+    {
+     "page": 53,
+     "what_was_seen": "Para 4.5 spares list, Rs 1,400.85 crore contract (page viewed as image)"
+    }
+   ]
+  },
+  {
+   "document_id": "cag-army-38-2016",
+   "sha256": "1749be1a11c417b0e4f81328cf9057eb64fb5b0747d0504e16286d569201d98d",
+   "seen": [
+    {
+     "page": 59,
+     "what_was_seen": "Para 5.1.3: procurement officer also vigilance officer"
+    }
+   ]
+  },
+  {
    "document_id": "certin-audit-policy-2025-07",
    "sha256": "ad2b9b38d5af8e1c55d450f7122059d65546bf7be904ba5ace59cbd1fcc3bc09",
    "seen": [
@@ -71,6 +141,64 @@
    ]
   },
   {
+   "document_id": "cvc-cte-intensive-exam-2022",
+   "sha256": "fccdd677445fa998f37456f2ce7d3a71a5006def24bad59af72d2b9fd5d0f7db",
+   "seen": [
+    {
+     "page": 2,
+     "what_was_seen": "Number 021/VGL/032, date 05.09.2022, Circular 19/09/22 (viewed as image; digits of the number are faint)"
+    },
+    {
+     "page": 10,
+     "what_was_seen": "Reporting limits by type of contract (viewed as image)"
+    },
+    {
+     "page": 12,
+     "what_was_seen": "Para (i): nomination, single tender, OEM and PAC contracts to be reported"
+    },
+    {
+     "page": 35,
+     "what_was_seen": "Time schedule for reports and replies"
+    },
+    {
+     "page": 42,
+     "what_was_seen": "List of documents kept ready for inspection"
+    }
+   ]
+  },
+  {
+   "document_id": "cvc-ip-sop-2021-06",
+   "sha256": "34392c0c0f536dbd6cae99941ca92be2f8ec412d05a5543a048cf6f1abc8491b",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Education Ministry memorandum enclosing the circular"
+    },
+    {
+     "page": 3,
+     "what_was_seen": "Number 015/VGL/091, 03.06.2021, Circular 06/05/21; supersedes 02/01/2017"
+    }
+   ]
+  },
+  {
+   "document_id": "cvc-ip-sop-2023-06",
+   "sha256": "d1266021d3bce199286831f7454765070e56619b67d578acceffc7807ff316ce",
+   "seen": [
+    {
+     "page": 1,
+     "what_was_seen": "Number 015/VGL/091, date 14.06.2023, Circular 04/06/23, supersession of 05/01/22 (viewed as image)"
+    },
+    {
+     "page": 4,
+     "what_was_seen": "Para 2.6: IEM role advisory, advice not binding (OCR)"
+    },
+    {
+     "page": 8,
+     "what_was_seen": "Mediation by IEMs, not more than five meetings (OCR)"
+    }
+   ]
+  },
+  {
    "document_id": "ddp-mii-notification-2020-08",
    "sha256": "1f8e4fba37ca26023843fead537d7abf2f8ba73c04f4905317d4f9ca1f7b1bd7",
    "seen": [
@@ -106,7 +234,7 @@
     },
     {
      "page": 6,
-     "what_was_seen": "Notes: no splitting; mixed authorised and special works go to the CFA for special works; RR Force revenue works limit"
+     "what_was_seen": "Notes: no splitting. A project with authorised and special works goes to the CFA for special works when the special items together exceed the first CFA's power for special items (note 5). RR Force revenue works limit"
     },
     {
      "page": 7,
@@ -1038,6 +1166,42 @@
     {
      "page": 39,
      "what_was_seen": "Section 45, limit of 50"
+    }
+   ]
+  },
+  {
+   "document_id": "pac-ls17-55",
+   "sha256": "139cf6420cda04ede4e5698d1ca0862196e373ea37631af1debb53aa99930ef1",
+   "seen": [
+    {
+     "page": 2,
+     "what_was_seen": "Title page: presented and laid 14.12.2022 (viewed as image)"
+    },
+    {
+     "page": 61,
+     "what_was_seen": "Paras 2.11-2.14, tender mode for rations (viewed as image)"
+    },
+    {
+     "page": 62,
+     "what_was_seen": "Paras 2.16-2.18, local purchase (viewed as image)"
+    },
+    {
+     "page": 84,
+     "what_was_seen": "Part II, recommendations begin (OCR)"
+    }
+   ]
+  },
+  {
+   "document_id": "pac-ls17-82",
+   "sha256": "96fa48d179f257dcb9bc07271c9053bb160eaafa38d1a08e4f3f5e16f47c2d69",
+   "seen": [
+    {
+     "page": 2,
+     "what_was_seen": "Title page: presented and laid 18.12.2023"
+    },
+    {
+     "page": 17,
+     "what_was_seen": "Ministry reply on the Empowered Committee"
     }
    ]
   },

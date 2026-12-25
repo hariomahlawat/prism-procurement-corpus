@@ -37,6 +37,8 @@ jobs:
         run: python -O tools/validate_register.py
       - name: Readiness inventory matches the registers
         run: python3 tools/readiness.py --check
+      - name: Every held file is in the preservation list
+        run: python tools/check_preserved.py --list
       - name: Assessment history is append-only and nothing private is tracked
         env:
           BASE: ${{ github.event.pull_request.base.sha || github.event.before }}

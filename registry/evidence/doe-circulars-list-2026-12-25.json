@@ -4,12 +4,12 @@
  "read_on": "2026-12-25",
  "entries_read": 207,
  "summary": {
-  "registered": 117,
-  "not registered": 70,
+  "registered": 118,
+  "not registered": 69,
   "same bytes as another entry": 10,
   "same bytes as a registered document": 10
  },
- "note": "The opening text of every unregistered entry (text layer, or OCR of its first two pages) was read on 2026-12-25, and each has its own reason. Annexures were not read. \"Not registered\" is an automated decision; the owner can reverse it.",
+ "note": "The opening text of every unregistered entry (text layer, or OCR of its first two pages) was read on 2026-12-25, and each has its own reason. Annexures were not read. \"Not registered\" is an automated decision; the owner can reverse it. Entries 83, 187 and 200 were settled after the independent check.",
  "entries": [
   {
    "entry": 1,
@@ -802,7 +802,7 @@
    "listed_date": "11/01/2023",
    "url": "https://doe.gov.in/files/circulars_document/Push_Button_Procurement_2.pdf",
    "result": "not registered",
-   "reason": "push-button procurement on GeM: limit raised to Rs 5 lakh. LEFT OPEN: whether the scheme still runs is being checked",
+   "reason": "same order as entry 84 (doe-pbp-2023-01), posted twice; confirmed by the independent check",
    "sha256_of_unregistered_file": "6eb33443c6717a7d01efdb924c5cb4c5fd9238526b3740f04f6a9d2197139193"
   },
   {
@@ -1801,7 +1801,7 @@
    "listed_date": "24/08/2016",
    "url": "https://doe.gov.in/files/circulars_document/Recommendation_EMC24082016.pdf",
    "result": "not registered",
-   "reason": "e-procurement systems to be certified by STQC (2016). LEFT OPEN: useful background for audit of portals, not a rule for a buyer",
+   "reason": "e-procurement systems to be certified by STQC (2016): binds the owners of portals, not a buyer; left out on the advice of the independent check",
    "sha256_of_unregistered_file": "207af4f9a4548b1828dda5fd95dc83b9d882469fdaf7ec8c38c01f61943b8fe5"
   },
   {
@@ -1929,9 +1929,9 @@
    "listed_subject": "Implementation of Court Order dated 13.4.12, passed by the Hon'ble Delhi High Court in WP(C) No. 2092/2012",
    "listed_date": "30/04/2013",
    "url": "https://doe.gov.in/files/circulars_document/court_order.pdf",
-   "result": "not registered",
-   "reason": "Delhi High Court order of 13.04.2012: tell a party the reasons when its tender is rejected or documents are refused. LEFT OPEN: a court order, for a legal reviewer",
-   "sha256_of_unregistered_file": "57f546f148c5f0a1d9ae88f6df3e3dd754e953013163254ad1aac6feccaac334"
+   "result": "registered",
+   "document_id": "doe-court-order-rejection-2013-04",
+   "sha256": "57f546f148c5f0a1d9ae88f6df3e3dd754e953013163254ad1aac6feccaac334"
   },
   {
    "entry": 201,

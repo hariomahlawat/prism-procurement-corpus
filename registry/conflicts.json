@@ -159,7 +159,7 @@
      "says": "Schedule 14.3 note 2: JS Rs 5 lakh without finance and Rs 1000 lakh with. Director or Deputy Secretary Rs 1 lakh without."
     }
    ],
-   "effect": "The DFPM applies from 21.12.2026, after the DFPDS of 08.06.2026.",
+   "effect": "The DFPM applies from 21.12.2026, after the DFPDS of 08.06.2026. DFPM para 2 (p 8) says that it supersedes powers delegated by separate orders to MoD authorities within its scope. That points to the DFPM figures, but it does not name DFPDS 2026.",
    "refer_to": "MoD (Finance/Budget): DFPDS 2026 guideline para 12, PDF p 16",
    "status": "open"
   },
@@ -178,7 +178,7 @@
      "says": "Schedule 14.4: Rs 10 lakh without finance, Rs 60 lakh with. May delegate up to Rs 3 lakh."
     }
    ],
-   "effect": "Same officer and same MoD letter of 09.10.2018, different limits.",
+   "effect": "Same officer and same MoD letter of 09.10.2018, different limits. DFPM para 2 (p 8) says that it supersedes powers delegated by separate orders to MoD authorities within its scope. That points to the DFPM figures, but it does not name DFPDS 2026.",
    "refer_to": "MoD (Finance/Budget): DFPDS 2026 guideline para 12, PDF p 16",
    "status": "open"
   },
@@ -318,10 +318,10 @@
     {
      "document_id": "dpm-2025-vol2",
      "pdf_page": 199,
-     "says": "Works contract form, Article 9.1: excluding taxes and duties, though it cites para 6.15.2."
+     "says": "DPMF 40, the contract form for refits and repairs of ships and marine assets, Article 9.1: excluding taxes and duties, though it cites para 6.15.2."
     }
    ],
-   "effect": "The amount recovered differs.",
+   "effect": "The amount recovered differs. The form is for ships and marine assets, so an Army user will rarely need it.",
    "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
    "status": "open"
   },
@@ -430,12 +430,22 @@
      "says": "Para 6.19.1: the parties may agree to arbitration; no value limit is given."
     },
     {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 160,
+     "says": "Para 6.19.4(d): the Goods Manual of the Ministry of Finance shall be referred to for dispute resolution."
+    },
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 251,
+     "says": "As a norm, arbitration only for disputes below Rs 10 crore. The figure is the value of the dispute, not of the contract."
+    },
+    {
      "document_id": "doe-arbitration-mediation-2024-06",
      "pdf_page": 3,
      "says": "As a norm, arbitration only for disputes below Rs 10 crore."
     }
    ],
-   "effect": "An arbitration clause may be used where DoE policy normally excludes it.",
+   "effect": "The DPM may bring in the Rs 10 crore norm through its reference to the Goods Manual, but does not say so.",
    "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
    "status": "open"
   },
@@ -513,6 +523,125 @@
    ],
    "effect": "Rule 225 did not move when Rule 155 did.",
    "refer_to": "Department of Expenditure",
+   "status": "open"
+  },
+  {
+   "id": "single-valid-offer-powers",
+   "question": "An open or limited tender leaves only one valid offer. Whose powers apply?",
+   "positions": [
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 199,
+     "says": "Para 7.6.10: the single-tender powers."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 116,
+     "says": "Para 5.22.2: after the stated checks, the CFA's limited or open tender powers."
+    }
+   ],
+   "effect": "For an Army case the DPM is the procedure. A reader of the Goods Manual may send the case too high.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "price-variation-minimum-period",
+   "question": "From what delivery period may a price variation clause be used?",
+   "positions": [
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 172,
+     "says": "Deliveries over 12 months, or shorter for volatile items."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 164,
+     "says": "Para 6.26.1(a): only over 18 months."
+    }
+   ],
+   "effect": "Rule 225(viii) of the GFR also gives 18 months, as found by the independent check (p 58).",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "performance-security-waiver",
+   "question": "Up to what value may performance security be left out?",
+   "positions": [
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 160,
+     "says": "'Rupees 50 (twenty-five) lakh': figures and words differ."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 169,
+     "says": "Para 6.28.5: small purchases up to Rs 5 lakh."
+    }
+   ],
+   "effect": "The manual contradicts itself, and the DPM limit is far lower.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "liquidated-damages-ceiling",
+   "question": "What is the ceiling on liquidated damages worked out on?",
+   "positions": [
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 222,
+     "says": "Para 9.3.9: the total contract value."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 154,
+     "says": "Para 6.15.3: the price of what was supplied with delay."
+    }
+   ],
+   "effect": "The ceiling is much lower under the DPM when only part of a contract is late.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "services-by-nomination",
+   "question": "Who must agree to a non-consultancy service given on nomination?",
+   "positions": [
+    {
+     "document_id": "doe-ncs-2025",
+     "pdf_page": 96,
+     "says": "Cites Rule 194 of the GFR, which is about consultants."
+    },
+    {
+     "document_id": "gfr-2017-consolidated-2026-01",
+     "pdf_page": 51,
+     "says": "Rule 204: the competent authority, in consultation with the Financial Adviser."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 267,
+     "says": "The CFA with the IFA's concurrence, for not more than three months."
+    }
+   ],
+   "effect": "The manual cites the wrong rule and leaves out the finance step.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
+   "status": "open"
+  },
+  {
+   "id": "limited-tender-number-of-firms",
+   "question": "How many firms must be invited to a limited tender for services?",
+   "positions": [
+    {
+     "document_id": "doe-ncs-2025",
+     "pdf_page": 164,
+     "says": "Not less than three."
+    },
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 267,
+     "says": "More than three."
+    }
+   ],
+   "effect": "Three is enough under the manual, but not under the DPM.",
+   "refer_to": "Service HQ, through DACIDS (FP): the referral route in DPM 2025 Vol I paras 1.5.1 and 1.7.1 (PDF pp 26-27)",
    "status": "open"
   }
  ]

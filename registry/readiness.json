@@ -34,6 +34,33 @@
    }
   },
   {
+   "document_id": "cag-army-11-2024-press",
+   "priority": 1,
+   "classification": "advisory",
+   "currency_status": "historical_report",
+   "applicability": "army_direct",
+   "category": "audit",
+   "sha256": "81395e1b32ef5c274998c8a296bfb7d035e01b31257a5a034c7d3ab2e7c31b54",
+   "pages": 6,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "no independent human review"
+    ]
+   }
+  },
+  {
    "document_id": "cag-army-15-2017",
    "priority": 1,
    "classification": "advisory",
@@ -144,6 +171,33 @@
    }
   },
   {
+   "document_id": "cag-army-36-2016",
+   "priority": 1,
+   "classification": "advisory",
+   "currency_status": "historical_report",
+   "applicability": "army_direct",
+   "category": "audit",
+   "sha256": "e083db08e48734b9c19ad444f56d0f4aa4615c391551a17d1f071e3597b45256",
+   "pages": 58,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "no independent human review"
+    ]
+   }
+  },
+  {
    "document_id": "certin-sbom-v2",
    "priority": 1,
    "classification": "advisory",
@@ -202,7 +256,110 @@
    }
   },
   {
+   "document_id": "cvc-cte-intensive-exam-2022",
+   "priority": 1,
+   "classification": "governing",
+   "currency_status": "unverified",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "audit",
+   "sha256": "fccdd677445fa998f37456f2ce7d3a71a5006def24bad59af72d2b9fd5d0f7db",
+   "pages": 58,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer",
+     "text not verified by a person",
+     "currency unverified",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "cvc-ip-sop-2023-06",
+   "priority": 1,
+   "classification": "governing",
+   "currency_status": "unverified",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "finance",
+   "sha256": "d1266021d3bce199286831f7454765070e56619b67d578acceffc7807ff316ce",
+   "pages": 10,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer",
+     "text not verified by a person",
+     "currency unverified",
+     "start date to be confirmed by a person",
+     "never compared with other sources for conflicts",
+     "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
    "document_id": "cvc-manuals-updation-2026-03",
+   "priority": 1,
+   "classification": "governing",
+   "currency_status": "unverified",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "audit",
+   "sha256": null,
+   "pages": null,
+   "page_origin": null,
+   "blockers": {
+    "R1_link": [
+     "address never opened from here"
+    ],
+    "R1_copy": [
+     "no file held",
+     "reuse not confirmed"
+    ],
+    "R2_search": [
+     "no file held",
+     "reuse not confirmed"
+    ],
+    "R3_assured": [
+     "no file held",
+     "reuse not confirmed",
+     "currency unverified",
+     "start date to be confirmed by a person",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "cvc-master-circulars-2026",
    "priority": 1,
    "classification": "governing",
    "currency_status": "unverified",
@@ -717,7 +874,7 @@
      "cites an order not held or explained: 21(6)/2016-MA of 2016-05-26",
      "cites an order not held or explained: Minutes of the 14th Standing Committee of 2022-09-20",
      "never compared with other sources for conflicts",
-     "amendments not yet admitted or marked: doe-alb-2026-11, doe-gfr151-2026-05",
+     "amendments not yet admitted or marked: doe-alb-2026-11, doe-debarment-2026-05, doe-force-majeure-2026-04, doe-gfr151-2026-05",
      "no independent human review"
     ]
    }
@@ -1204,8 +1361,13 @@
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
      "start date to be confirmed by a person",
+     "open conflict: arbitration-value-limit",
+     "open conflict: liquidated-damages-ceiling",
      "open conflict: mii-order-version-in-goods-manual",
+     "open conflict: performance-security-waiver",
+     "open conflict: price-variation-minimum-period",
      "open conflict: secretary-contract-powers",
+     "open conflict: single-valid-offer-powers",
      "cites an order not held or explained: 50(9)/2010-PI-IV of 2013-12-10",
      "cites an order not held or explained: 21(6)/2016-MA of 2016-05-26",
      "cites an order not held or explained: F.20/2/2014-PPD(Pt.) of 2016-09-29",
@@ -1215,7 +1377,7 @@
      "cites an order not held or explained: SC-18013/1/2013-ASO-I of 2015-09-08",
      "cites an order not held or explained: F.4/1/2022-PPD of 2022-08-29",
      "cites an order not held or explained: Minutes of the 14th Standing Committee of 2022-09-20",
-     "amendments not yet admitted or marked: doe-alb-2026-11, doe-gfr151-2026-05",
+     "amendments not yet admitted or marked: doe-alb-2026-11, doe-debarment-2026-05, doe-force-majeure-2026-04, doe-gfr151-2026-05",
      "no independent human review"
     ]
    }
@@ -1642,6 +1804,8 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "start date to be confirmed by a person",
+     "open conflict: limited-tender-number-of-firms",
+     "open conflict: services-by-nomination",
      "cites an order not held or explained: F.6/2/2023-PPD of 2023-01-13",
      "cites an order not held or explained: F.20/2/2014-PPD(Pt.) of 2016-09-29",
      "cites an order not held or explained: DoE OM on e-publishing of 2012-03-05",
@@ -1651,7 +1815,7 @@
      "cites an order not held or explained: 21(6)/2016-MA of 2016-05-26",
      "cites an order not held or explained: Minutes of the 14th Standing Committee of 2022-09-20",
      "never compared with other sources for conflicts",
-     "amendments not yet admitted or marked: doe-alb-2026-11, doe-gfr151-2026-05",
+     "amendments not yet admitted or marked: doe-alb-2026-11, doe-debarment-2026-05, doe-force-majeure-2026-04, doe-gfr151-2026-05",
      "no independent human review"
     ]
    }
@@ -2546,13 +2710,19 @@
      "open conflict: gem-availability-report-exception",
      "open conflict: integrity-pact-threshold",
      "open conflict: limited-tender-form-limit",
+     "open conflict: limited-tender-number-of-firms",
      "open conflict: liquidated-damages-base",
+     "open conflict: liquidated-damages-ceiling",
      "open conflict: mii-order-version-in-dpm",
      "open conflict: non-consultancy-open-tender-limit",
      "open conflict: option-and-repeat-order-cap",
      "open conflict: performance-security-rate",
+     "open conflict: performance-security-waiver",
+     "open conflict: price-variation-minimum-period",
      "open conflict: qcbs-for-non-consultancy",
+     "open conflict: services-by-nomination",
      "open conflict: single-source-consultancy-approval",
+     "open conflict: single-valid-offer-powers",
      "cites an order not held or explained: 50(9)/2010-PI-IV of 2013-12-10",
      "cites an order not held or explained: MoD SOP on Emergency Procurement (undated)",
      "no independent human review"
@@ -2818,6 +2988,7 @@
      "open conflict: non-consultancy-open-tender-limit",
      "open conflict: performance-security-rate",
      "open conflict: purchase-order-without-contract-limit",
+     "open conflict: services-by-nomination",
      "cites an order not held or explained: 14(37)/2015-E.II.A of 2024-07-12",
      "contains a provision that has ended: Note to Rule 133(3) (2025-03-31)",
      "amendments not yet admitted or marked: doe-gfr-rule310-2026-05, doe-gfr151-2026-05",
@@ -3561,6 +3732,63 @@
    }
   },
   {
+   "document_id": "pac-ls17-55",
+   "priority": 1,
+   "classification": "advisory",
+   "currency_status": "historical_report",
+   "applicability": "army_direct",
+   "category": "audit",
+   "sha256": "139cf6420cda04ede4e5698d1ca0862196e373ea37631af1debb53aa99930ef1",
+   "pages": 100,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "on hold: A scan. Pages 8 to 59 have not been read by anyone in this project.",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "pac-ls17-82",
+   "priority": 1,
+   "classification": "advisory",
+   "currency_status": "historical_report",
+   "applicability": "army_direct",
+   "category": "audit",
+   "sha256": "96fa48d179f257dcb9bc07271c9053bb160eaafa38d1a08e4f3f5e16f47c2d69",
+   "pages": 23,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "no independent human review"
+    ]
+   }
+  },
+  {
    "document_id": "qco-footwear-leather-2024-03",
    "priority": 1,
    "classification": "governing",
@@ -3773,6 +4001,60 @@
      "on hold: CSIR copy; not confirmed whether the portal or address has changed since. Contains names of officials.",
      "never compared with other sources for conflicts",
      "never searched for cited orders",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "cag-army-13-2018-press",
+   "priority": 2,
+   "classification": "advisory",
+   "currency_status": "historical_report",
+   "applicability": "army_direct",
+   "category": "audit",
+   "sha256": "4f91522d0033979ff5305301b889d771438b71e0e2bc05ee9bcc73c10a34089e",
+   "pages": 5,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "cag-army-16-2019-press",
+   "priority": 2,
+   "classification": "advisory",
+   "currency_status": "historical_report",
+   "applicability": "army_direct",
+   "category": "audit",
+   "sha256": "9e95cef6a0c66b2e227bbbbaa8572c485ec3d890732a2c361ab2b5e28deb4247",
+   "pages": 3,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
      "no independent human review"
     ]
    }
@@ -4130,7 +4412,7 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "carries a restriction marking",
-     "on hold: Marked for departmental use. Kept as a link only unless CGDA gives written permission.",
+     "on hold: Marked 'For the use in DAD', with a DAD/CGDA copyright line and a notice that it should not be quoted in correspondence outside the Department (PDF page 2). Link only, unless CGDA gives written permission.",
      "currency unverified",
      "no independent human review"
     ]
@@ -4630,7 +4912,6 @@
      "held from a mirror, not the issuer",
      "text not verified by a person",
      "currency unverified",
-     "start date to be confirmed by a person",
      "never compared with other sources for conflicts",
      "never searched for cited orders",
      "no independent human review"
@@ -6036,7 +6317,7 @@
      "cites an order not held or explained: CVC Circular 04/06/23 of 2023-06-14",
      "cites an order not held or explained: Minutes of the 14th Standing Committee of 2022-09-20",
      "never compared with other sources for conflicts",
-     "amendments not yet admitted or marked: doe-alb-2026-11, doe-gfr151-2026-05, doe-works-amend-2026-06",
+     "amendments not yet admitted or marked: doe-alb-2026-11, doe-debarment-2026-05, doe-force-majeure-2026-04, doe-gfr151-2026-05, doe-works-amend-2026-06",
      "no independent human review"
     ]
    }
@@ -6958,6 +7239,33 @@
    }
   },
   {
+   "document_id": "cag-army-38-2016",
+   "priority": 3,
+   "classification": "advisory",
+   "currency_status": "historical_report",
+   "applicability": "other_organisation_comparative",
+   "category": "audit",
+   "sha256": "1749be1a11c417b0e4f81328cf9057eb64fb5b0747d0504e16286d569201d98d",
+   "pages": 86,
+   "page_origin": "digital",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "no independent human review"
+    ]
+   }
+  },
+  {
    "document_id": "certin-oem-guidelines-2026-06",
    "priority": 3,
    "classification": "advisory",
@@ -7038,6 +7346,39 @@
     "R3_assured": [
      "no file held",
      "reuse not confirmed",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "cvc-ip-sop-2021-06",
+   "priority": 3,
+   "classification": "historical",
+   "currency_status": "superseded",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "finance",
+   "sha256": "34392c0c0f536dbd6cae99941ca92be2f8ec412d05a5543a048cf6f1abc8491b",
+   "pages": 30,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "held from a mirror, not the issuer",
+     "text not verified by a person",
+     "on hold: Page 1 prints home addresses and personal e-mail addresses of two monitors. Keep as a link only, or remove those details before any sharing.",
      "no independent human review"
     ]
    }
@@ -7270,6 +7611,37 @@
      "reuse not confirmed",
      "no approved rights and personal-details review for this file",
      "text not verified by a person",
+     "no independent human review"
+    ]
+   }
+  },
+  {
+   "document_id": "doe-court-order-rejection-2013-04",
+   "priority": 3,
+   "classification": "historical",
+   "currency_status": "unverified",
+   "applicability": "all_central_ministries_including_mod",
+   "category": "finance",
+   "sha256": "57f546f148c5f0a1d9ae88f6df3e3dd754e953013163254ad1aac6feccaac334",
+   "pages": 2,
+   "page_origin": "scanned",
+   "blockers": {
+    "R1_link": [],
+    "R1_copy": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file"
+    ],
+    "R2_search": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "scanned file: text is wholly or partly OCR and must be labelled so"
+    ],
+    "R3_assured": [
+     "reuse not confirmed",
+     "no approved rights and personal-details review for this file",
+     "text not verified by a person",
+     "on hold: A court order. Needs a legal reviewer before use.",
+     "currency unverified",
      "no independent human review"
     ]
    }

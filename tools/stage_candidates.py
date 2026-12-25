@@ -18,7 +18,7 @@ import urllib.request
 from inspect_pdf import assess
 
 ROOT = Path(__file__).resolve().parents[1]
-LIMIT = 40 * 1024 * 1024
+LIMIT = 80 * 1024 * 1024
 UA = "PRISM-Public-Document-Research/0.2"
 RETRY_STATUS = {429, 500, 502, 503, 504}
 PER_HOST = 3

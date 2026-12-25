@@ -1,0 +1,338 @@
+{
+ "schema_version": 1,
+ "date": "2026-12-25",
+ "reviewer": "automated assessment, not a human sign-off",
+ "purpose": "Passages that would give a wrong answer if quoted alone. An answering system must show the right-hand text with them. Most were found by the independent check and then compared with the page. The source files are not changed.",
+ "documents": {
+  "dfpm-2026": "ca29811d5896b86b94811f0b4b9481d146d40214759e1ee75ada67a93bf931f9",
+  "dfpr-2024": "7fcbe7283f66175422d79cf005e49e6007ad6ae156bbf217d66a36f3d47c0fad",
+  "doe-consultancy-2025": "31caec8d7ae51762a61a408f4393d717ebe55a98140214d0e42fcf04f30b0bf0",
+  "doe-goods-2024": "351b1f6f4cde096e5be83a9e331ca0fa25c0ceda91596c2b4db6a028aaef3b4c",
+  "doe-ncs-2025": "0fa8bf9d0c1e8511df565e6c5f5958b62b842c700f4bc7bac18c43bc5011ecad",
+  "dpm-2025-vol1": "a818cf6dbacb6dd2e204de1b0b238540758aab43f901eab4bd54c9aef29500f8",
+  "dpm-2025-vol2": "7daf974395a5ddc45b4d24e493b712ee7e97032c60de74d5edb3c5578a9fbe90",
+  "gfr-2017-consolidated-2026-01": "7f9fb511b47360ecd3c08280c885bdfe5113cb9b583b5b74a38ec419f1cccfb6"
+ },
+ "traps": [
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 196
+    },
+    {
+     "document_id": "doe-ncs-2025",
+     "pdf_page": 152
+    },
+    {
+     "document_id": "doe-consultancy-2025",
+     "pdf_page": 154
+    }
+   ],
+   "what": "Says that no fixed percentage should mark an abnormally low bid.",
+   "use_instead": "doe-alb-2026-11: a bid more than 30 per cent below the estimate must be examined. It is not rejected automatically.",
+   "review": "text read; the later order was compared as a page image"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 92
+    },
+    {
+     "document_id": "doe-consultancy-2025",
+     "pdf_page": 75
+    },
+    {
+     "document_id": "doe-ncs-2025",
+     "pdf_page": 75
+    }
+   ],
+   "what": "Debarment text of 2021.",
+   "use_instead": "doe-gfr151-2026-05 and doe-debarment-2026-05.",
+   "review": "text read; the later order was compared as a page image"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 221
+    },
+    {
+     "document_id": "doe-consultancy-2025",
+     "pdf_page": 187
+    },
+    {
+     "document_id": "doe-ncs-2025",
+     "pdf_page": 189
+    }
+   ],
+   "what": "Force majeure text without the 2026 relief.",
+   "use_instead": "doe-force-majeure-2026-04, for its conditions and dates.",
+   "review": "text read; the later order was compared as a page image"
+  },
+  {
+   "kind": "changed_by_later_order",
+   "places": [
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 130
+    },
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 132
+    }
+   ],
+   "what": "Scientific departments: Rs 1 lakh without quotation, Rs 10 lakh by purchase committee.",
+   "use_instead": "The order of 05.06.2025, for research items. The Army is not covered.",
+   "review": "text read; the later order was compared as a page image"
+  },
+  {
+   "kind": "old_text_left_in",
+   "places": [
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 276
+    },
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 277
+    },
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 199
+    }
+   ],
+   "what": "Annexures 2 and 3 quote the repealed DFPR 1978 (Rs 20 crore and 5 crore), and the single-offer rule relies on it.",
+   "use_instead": "DFPR 2024 Rule 11 (PDF p 18): Rs 100 crore and Rs 25 crore. It has no single-offer text.",
+   "review": "text of each page read by the automated assessor"
+  },
+  {
+   "kind": "old_text_left_in",
+   "places": [
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 27
+    }
+   ],
+   "what": "A worked example still uses the old Rs 25 lakh open tender limit.",
+   "use_instead": "Rs 50 lakh, under GFR Rule 161 as amended in July 2024.",
+   "review": "text of each page read by the automated assessor"
+  },
+  {
+   "kind": "old_text_left_in",
+   "places": [
+    {
+     "document_id": "gfr-2017-consolidated-2026-01",
+     "pdf_page": 57
+    }
+   ],
+   "what": "Rule 225(iv)(a) keeps Rs 2.5 lakh for simple purchase orders, although Rule 155 rose to Rs 5 lakh.",
+   "use_instead": "Not settled. See the conflict purchase-order-without-contract-limit.",
+   "review": "text of each page read by the automated assessor"
+  },
+  {
+   "kind": "old_text_left_in",
+   "places": [
+    {
+     "document_id": "gfr-2017-consolidated-2026-01",
+     "pdf_page": 30
+    }
+   ],
+   "what": "The special power for repair works by scientific departments ended on 31.03.2025. No extension is shown.",
+   "use_instead": "Do not quote it as current.",
+   "review": "text of each page read by the automated assessor"
+  },
+  {
+   "kind": "old_text_left_in",
+   "places": [
+    {
+     "document_id": "doe-ncs-2025",
+     "pdf_page": 217
+    },
+    {
+     "document_id": "doe-consultancy-2025",
+     "pdf_page": 216
+    }
+   ],
+   "what": "Secretary powers of Rs 100 crore and Rs 25 crore.",
+   "use_instead": "Not for the Army: the next page excludes spending from Defence Services Estimates.",
+   "review": "text of each page read by the automated assessor"
+  },
+  {
+   "kind": "scope",
+   "places": [
+    {
+     "document_id": "dfpr-2024",
+     "pdf_page": 29
+    }
+   ],
+   "what": "DFPR 2024 does not cover Defence Services Estimates (Rule 21(2)(b)).",
+   "use_instead": "DFPDS 2026 for Army revenue procurement.",
+   "review": "text of each page read by the automated assessor"
+  },
+  {
+   "kind": "scope",
+   "places": [
+    {
+     "document_id": "dfpm-2026",
+     "pdf_page": 9
+    }
+   ],
+   "what": "'As Next Higher CFA' covers only regularisation of cases already concluded.",
+   "use_instead": "Do not present it as a route for fresh sanction.",
+   "review": "text of each page read by the automated assessor"
+  },
+  {
+   "kind": "sample_or_example",
+   "places": [
+    {
+     "document_id": "doe-ncs-2025",
+     "pdf_page": 234
+    },
+    {
+     "document_id": "doe-consultancy-2025",
+     "pdf_page": 238
+    }
+   ],
+   "what": "Sample tender form: penalty of 0.5 per cent of the total value per DAY.",
+   "use_instead": "The rule on N p 188 is 0.5 per cent per WEEK, on the delayed part.",
+   "review": "text of each page read by the automated assessor"
+  },
+  {
+   "kind": "sample_or_example",
+   "places": [
+    {
+     "document_id": "doe-ncs-2025",
+     "pdf_page": 257
+    },
+    {
+     "document_id": "doe-consultancy-2025",
+     "pdf_page": 259
+    }
+   ],
+   "what": "Sample award letter: security deposit of 10 per cent.",
+   "use_instead": "GFR Rule 171 as amended: 3 to 5 per cent. For the DPM rate see the conflict performance-security-rate.",
+   "review": "text of each page read by the automated assessor"
+  },
+  {
+   "kind": "sample_or_example",
+   "places": [
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 372
+    }
+   ],
+   "what": "An example allows arbitration for claims up to Rs 100 crore.",
+   "use_instead": "The norm on G p 251 is below Rs 10 crore.",
+   "review": "text of each page read by the automated assessor"
+  },
+  {
+   "kind": "printing_error",
+   "places": [
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 140
+    }
+   ],
+   "what": "Purchases up to Rs 50,000 without quotation send the reader to para 4.11.",
+   "use_instead": "Read the paragraph itself. The independent check gives 4.12.",
+   "review": "text of each page read by the automated assessor"
+  },
+  {
+   "kind": "printing_error",
+   "places": [
+    {
+     "document_id": "doe-ncs-2025",
+     "pdf_page": 99
+    }
+   ],
+   "what": "'Rs 50 (Rupees Fifty-five) Lakhs'.",
+   "use_instead": "A person must decide which is meant.",
+   "review": "text of each page read by the automated assessor"
+  },
+  {
+   "kind": "printing_error",
+   "places": [
+    {
+     "document_id": "doe-goods-2024",
+     "pdf_page": 160
+    }
+   ],
+   "what": "'Rupees 50 (twenty-five) lakh'.",
+   "use_instead": "A person must decide. See the conflict performance-security-waiver.",
+   "review": "text of each page read by the automated assessor"
+  },
+  {
+   "kind": "printing_error",
+   "places": [
+    {
+     "document_id": "doe-ncs-2025",
+     "pdf_page": 76
+    },
+    {
+     "document_id": "doe-consultancy-2025",
+     "pdf_page": 75
+    }
+   ],
+   "what": "Footnotes send the reader to para 8.7.2-3-a for the debarment period.",
+   "use_instead": "The independent check found that this is not the debarment paragraph.",
+   "review": "text of each page read by the automated assessor"
+  },
+  {
+   "kind": "printing_error",
+   "places": [
+    {
+     "document_id": "gfr-2017-consolidated-2026-01",
+     "pdf_page": 39
+    }
+   ],
+   "what": "Rule 162 footnote: 'up to' Rs 1 crore 'and above' for scientific departments.",
+   "use_instead": "The order of 05.06.2025.",
+   "review": "text of each page read by the automated assessor"
+  },
+  {
+   "kind": "printing_error",
+   "places": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 248
+    }
+   ],
+   "what": "Mid-course corrections 'not exceeding -15%'.",
+   "use_instead": "A person must decide whether plus or minus is meant.",
+   "review": "text of each page read by the automated assessor"
+  },
+  {
+   "kind": "printing_error",
+   "places": [
+    {
+     "document_id": "dpm-2025-vol1",
+     "pdf_page": 290
+    }
+   ],
+   "what": "Paragraph 14.8.1, 'Direct Bank Transfer', carries text that describes a transferable letter of credit.",
+   "use_instead": "A person must decide.",
+   "review": "text of each page read by the automated assessor"
+  },
+  {
+   "kind": "printing_error",
+   "places": [
+    {
+     "document_id": "dpm-2025-vol2",
+     "pdf_page": 133
+    },
+    {
+     "document_id": "dpm-2025-vol2",
+     "pdf_page": 134
+    }
+   ],
+   "what": "The page footer is printed over the line on the fixed element of the price formula. The 50 per cent figure is broken in the text layer on p 134.",
+   "use_instead": "Read the page image.",
+   "review": "text of each page read by the automated assessor"
+  }
+ ]
+}

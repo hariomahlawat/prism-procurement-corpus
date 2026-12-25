@@ -15,7 +15,7 @@ import collections
 import json
 import sys
 
-from validate_register import REGISTERS, RIGHTS_ADMISSIBLE, ROOT, current_file, load, validate
+from validate_register import MUST_MARK, REGISTERS, RIGHTS_ADMISSIBLE, ROOT, current_file, load, validate
 
 LEVELS = ("R1_link", "R1_copy", "R2_search", "R3_assured")
 RULES = {"governing", "operational"}
@@ -59,7 +59,7 @@ def assess(d, files, rights, conflicts, missing, by_id, checked):
         if d["classification"] in RULES and latest and (d["id"], latest["sha256"], subject) not in checked:
             assured.append(label)
     assured += [f"contains a provision that has ended: {e['reference']} ({e['ended']})" for e in d.get("ended_provisions", [])]
-    later = [r["id"] for r in d.get("relations", []) if r["type"] == "amended_by" and by_id[r["id"]]["status"] != "admitted"]
+    later = [r["id"] for r in d.get("relations", []) if r["type"] in MUST_MARK and by_id[r["id"]]["status"] != "admitted"]
     if later and d["classification"] in RULES:
         assured.append("amendments not yet admitted or marked: " + ", ".join(sorted(later)))
     assured.append("no independent human review")
@@ -78,7 +78,7 @@ def inventory(registers):
             for p in c["positions"]:
                 open_conflicts[p["document_id"]].add(c["id"])
     for c in citations["citations"]:
-        if c["status"] == "missing":
+        if c["status"] in {"missing", "not_searched"} and not c.get("accepted_by"):
             missing[c["document_id"]].append(c["cited"])
     rights = {(r["document_id"], r["sha256"]): r["decision"] for r in review["documents"]}
     checked = {(c["document_id"], c["sha256"], c["subject"]) for c in checks["checks"]}

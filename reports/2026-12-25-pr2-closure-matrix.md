@@ -128,3 +128,24 @@ From the extended report: E3, E10, E11 and E12 are done, and the gates asked for
 | E2 | The full Make in India chain, with ministry lists, is in `make-in-india-chain-2026-12-25.json` | Closed as a record |
 | (own) | `doe-gem-automobiles-2021-08` was shown as current. The order of 18.01.2022 removed its Rs 30 lakh limit, so it is now marked replaced | Corrected |
 | (own) | When several files are held, the inventory now relies on the issuer's copy before a later mirror | Corrected |
+
+## Rechecks of batches 4 and 5, first WP-D check, DoE manuals review, and lane B3, batch 7
+
+| Finding | Correction | Status |
+|---|---|---|
+| W-1 | Both DFPDS and DFPM conflicts now quote DFPM para 2 (p 8) | Closed, for recheck |
+| W-2, W-3 | Mixed works rule limited to cases above the power for special items. `doe-conferences-2018-05` took effect on 30.05.2018 | Closed, for recheck |
+| W-4 | New status `not_searched`: 26 orders. 36 were looked for and not found. A registered reviewer other than the proposer may accept a missing order, with a reason and a warning for readers | Closed, for recheck |
+| **W-5** | Split into two rules, 2.7.1 and 2.8.1. The entry no longer says that an emergency purchase escapes the 50 per cent cut | Closed, for recheck |
+| W-6 | Three rules corrected from the page text: ECHS note, areas for the tripled transport power, ADG RVS | Closed, for recheck |
+| **R-1** | `verify` refuses any file, hidden file or symbolic link that the manifest does not list. Five negative tests | Closed, for recheck |
+| **R-2** | All held files are in new bundles and in `preservation.json`. CI fails when one is not listed | Closed, for recheck |
+| R-3 | Explained in `OFFLINE.md`, which now also requires conflicts and later orders to be shown beside the text | Closed |
+| E-1, E-2 | DPM 6.19.4(d) and the Goods Manual norm added. DPMF 40 named as the form for ships and marine assets | Closed, for recheck |
+| M-2, M-3 links | New relation `clarifies`. The force majeure and debarment orders are linked to all four manuals. Admission treats the link like an amendment: the affected paragraphs must be marked | Closed, for recheck |
+| M-5 to M-10 | Six new conflicts, 32 in all. Each side read again on its page | Recorded; **each needs a ruling** |
+| M-1, M-4, M-14 to M-21, G-3, G-5, G-8, F-2 | `misleading-passages-2026-12-25.json`: 22 passages with what to use instead. M-11 to M-13 are not recorded separately | Recorded |
+| DoE list entries 83, 187, 200 | Settled as advised: repeat, left out, registered as background and on hold | Closed |
+| E20 | 18 of the independent checker's draft questions added, 28 in all. Two test that the system refuses to answer | Drafted; **a named officer must agree the answers** |
+| E14 | The two Defence Accounts files marked for departmental use are on hold, with the exact marking. The Office Manual also says it should not be quoted outside the Department | Closed; permission is for CGDA |
+| E15, E16 | No current IFA instruction, other Defence Accounts site or GeM page could be reached. Listed in the gap register | Open; **needs a person in India** |

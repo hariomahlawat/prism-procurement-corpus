@@ -3,8 +3,8 @@
  "date": "2026-12-25",
  "storage": "not yet designated. The bundles were handed to the project owner privately in the working session. Nothing was uploaded to GitHub, Hugging Face or any cloud drive.",
  "rule": "Bundles are for keeping, not for publication. The mod-use-only bundle may be used but never redistributed. Files in the rights-pending bundles still have undecided reuse rights.",
- "files": 161,
- "total_bytes": 345845107,
+ "files": 274,
+ "total_bytes": 608547476,
  "bundles": [
   {
    "bundle": "prism-mod-use-only-1.zip",
@@ -50,9 +50,71 @@
    "bundle": "prism-rights-pending-8.zip",
    "bytes": 31857695,
    "sha256": "a9c8e6d73dde976b5e0a62bdcd046e94b637b5ad38be856454e1b71a017c35fe"
+  },
+  {
+   "bundle": "prism-rights-pending-9.zip",
+   "bytes": 32251578,
+   "sha256": "87ca446bc10df70e1bf67d0853a3d60b3e1086eb163dc79a2c08603425ff1f8d"
+  },
+  {
+   "bundle": "prism-rights-pending-10.zip",
+   "bytes": 40884849,
+   "sha256": "27ef989a26023aec55dc40749bbcc1aeed7cadabeaf0aee3a180300725f08303"
+  },
+  {
+   "bundle": "prism-rights-pending-11.zip",
+   "bytes": 26241345,
+   "sha256": "784cb333899392c346c859c90c20b8e1ae3d6191c8cb01582956dba12b250bf3"
+  },
+  {
+   "bundle": "prism-rights-pending-12.zip",
+   "bytes": 41163502,
+   "sha256": "1049a55978d33d00325eda63510dc0c2d9c0b1f0b0433471013d05eadb6b7277"
+  },
+  {
+   "bundle": "prism-rights-pending-13.zip",
+   "bytes": 44970924,
+   "sha256": "329912beed2c2847c78584a45cd0833f6d63a4f2ef3fa0b8cb975bfd5ec7c522"
+  },
+  {
+   "bundle": "prism-rights-pending-14.zip",
+   "bytes": 37159926,
+   "sha256": "b6a5935eb479314296d05f5826fd29198f77a93dec4b2549056a8cc2a1dd026c"
+  },
+  {
+   "bundle": "prism-rights-pending-15.zip",
+   "bytes": 40048669,
+   "sha256": "c443673af1f9a04605dda0c3eebe759f1a83998ade6f20f333e046c2b4205a7a"
   }
  ],
  "entries": [
+  {
+   "document_id": "cabsec-gte-portal-2022-05",
+   "sha256": "e88959520d34b391a01fe758102eb1e58254974e96c8e28df3ced85965c6f139",
+   "bytes": 1876717,
+   "pages": 9,
+   "file": "cabsec-gte-portal-2022-05--e88959520d34.pdf",
+   "bundle": "prism-rights-pending-9.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "cag-army-11-2024-press",
+   "sha256": "81395e1b32ef5c274998c8a296bfb7d035e01b31257a5a034c7d3ab2e7c31b54",
+   "bytes": 167180,
+   "pages": 6,
+   "file": "cag-army-11-2024-press--81395e1b32ef.pdf",
+   "bundle": "prism-rights-pending-9.zip",
+   "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
+  },
+  {
+   "document_id": "cag-army-13-2018-press",
+   "sha256": "4f91522d0033979ff5305301b889d771438b71e0e2bc05ee9bcc73c10a34089e",
+   "bytes": 198012,
+   "pages": 5,
+   "file": "cag-army-13-2018-press--4f91522d0033.pdf",
+   "bundle": "prism-rights-pending-9.zip",
+   "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
+  },
   {
    "document_id": "cag-army-15-2017",
    "sha256": "f7d11e6f668a34db3f5d2f744e4610b0fab1d3e9b46cfd9e5954462ab336e4da",
@@ -60,6 +122,15 @@
    "pages": 153,
    "file": "cag-army-15-2017--f7d11e6f668a.pdf",
    "bundle": "prism-rights-pending-1.zip",
+   "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
+  },
+  {
+   "document_id": "cag-army-16-2019-press",
+   "sha256": "9e95cef6a0c66b2e227bbbbaa8572c485ec3d890732a2c361ab2b5e28deb4247",
+   "bytes": 587076,
+   "pages": 3,
+   "file": "cag-army-16-2019-press--9e95cef6a0c6.pdf",
+   "bundle": "prism-rights-pending-9.zip",
    "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
   },
   {
@@ -99,6 +170,24 @@
    "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
   },
   {
+   "document_id": "cag-army-36-2016",
+   "sha256": "e083db08e48734b9c19ad444f56d0f4aa4615c391551a17d1f071e3597b45256",
+   "bytes": 832975,
+   "pages": 58,
+   "file": "cag-army-36-2016--e083db08e487.pdf",
+   "bundle": "prism-rights-pending-9.zip",
+   "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
+  },
+  {
+   "document_id": "cag-army-38-2016",
+   "sha256": "1749be1a11c417b0e4f81328cf9057eb64fb5b0747d0504e16286d569201d98d",
+   "bytes": 1151628,
+   "pages": 86,
+   "file": "cag-army-38-2016--1749be1a11c4.pdf",
+   "bundle": "prism-rights-pending-9.zip",
+   "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
+  },
+  {
    "document_id": "cag-army-44-2015",
    "sha256": "cf27925bc039cd9e09b580319633ef44366d5918af8f35bd5b723ff6ce4f156a",
    "bytes": 3235555,
@@ -126,12 +215,75 @@
    "rights_status": "pending_document_specific_review"
   },
   {
+   "document_id": "certin-audit-policy-2025-07",
+   "sha256": "ad2b9b38d5af8e1c55d450f7122059d65546bf7be904ba5ace59cbd1fcc3bc09",
+   "bytes": 553513,
+   "pages": 69,
+   "file": "certin-audit-policy-2025-07--ad2b9b38d5af.pdf",
+   "bundle": "prism-rights-pending-9.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "certin-directions-2022-04",
+   "sha256": "202c2f3953d792dcfb3ecb3634fc82ab75437ee596de89b8d59a211e8e42431f",
+   "bytes": 434961,
+   "pages": 8,
+   "file": "certin-directions-2022-04--202c2f3953d7.pdf",
+   "bundle": "prism-rights-pending-9.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "certin-govt-security-guidelines",
+   "sha256": "bca0e5b8ac45f20fd5f41977634dbdaf6c0b7d7185feddabda0d8170e1a513d5",
+   "bytes": 1416712,
+   "pages": 76,
+   "file": "certin-govt-security-guidelines--bca0e5b8ac45.pdf",
+   "bundle": "prism-rights-pending-9.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "certin-oem-guidelines-2026-06",
+   "sha256": "137d933fe49f9bf0f1e95ccb896873ad56116649469922cbd4a647e270d82b7a",
+   "bytes": 246543,
+   "pages": 12,
+   "file": "certin-oem-guidelines-2026-06--137d933fe49f.pdf",
+   "bundle": "prism-rights-pending-9.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
    "document_id": "certin-sbom-v2",
    "sha256": "28aa48f329114d665f8e4f8c4d2f33baf4981e29168a318e6e719c11a5ff5151",
    "bytes": 1654189,
    "pages": 66,
    "file": "certin-sbom-v2--28aa48f32911.pdf",
    "bundle": "prism-rights-pending-1.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "cvc-cte-intensive-exam-2022",
+   "sha256": "fccdd677445fa998f37456f2ce7d3a71a5006def24bad59af72d2b9fd5d0f7db",
+   "bytes": 1535491,
+   "pages": 58,
+   "file": "cvc-cte-intensive-exam-2022--fccdd677445f.pdf",
+   "bundle": "prism-rights-pending-9.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "cvc-ip-sop-2021-06",
+   "sha256": "34392c0c0f536dbd6cae99941ca92be2f8ec412d05a5543a048cf6f1abc8491b",
+   "bytes": 6821928,
+   "pages": 30,
+   "file": "cvc-ip-sop-2021-06--34392c0c0f53.pdf",
+   "bundle": "prism-rights-pending-9.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "cvc-ip-sop-2023-06",
+   "sha256": "d1266021d3bce199286831f7454765070e56619b67d578acceffc7807ff316ce",
+   "bytes": 1185183,
+   "pages": 10,
+   "file": "cvc-ip-sop-2023-06--d1266021d3bc.pdf",
+   "bundle": "prism-rights-pending-9.zip",
    "rights_status": "pending_document_specific_review"
   },
   {
@@ -189,12 +341,30 @@
    "rights_status": "pending_document_specific_review"
   },
   {
+   "document_id": "ddp-mii-notification-2020-08",
+   "sha256": "1f8e4fba37ca26023843fead537d7abf2f8ba73c04f4905317d4f9ca1f7b1bd7",
+   "bytes": 301026,
+   "pages": 4,
+   "file": "ddp-mii-notification-2020-08--1f8e4fba37ca.pdf",
+   "bundle": "prism-rights-pending-9.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
    "document_id": "defence-accounts-code-2014",
    "sha256": "963d10f84fe3d83d7c4a628dcb26885e8a358736762cb6b0c5925ccaef71b57d",
    "bytes": 3159842,
    "pages": 315,
    "file": "defence-accounts-code-2014--963d10f84fe3.pdf",
    "bundle": "prism-rights-pending-3.zip",
+   "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
+  },
+  {
+   "document_id": "defence-works-procedure-2020-amend-2026-06",
+   "sha256": "eea669793237e02dd6b04e91c82613a1099ec541ff1e1053241b7ffda00d8db0",
+   "bytes": 574610,
+   "pages": 8,
+   "file": "defence-works-procedure-2020-amend-2026-06--eea669793237.pdf",
+   "bundle": "prism-rights-pending-9.zip",
    "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
   },
   {
@@ -279,6 +449,42 @@
    "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
   },
   {
+   "document_id": "dgr-security-corrigendum-2021-06",
+   "sha256": "2e603b3f3c4e6108109de538b8f033d25e1908ab6001038e16dbebb5f9e218ec",
+   "bytes": 13407755,
+   "pages": 25,
+   "file": "dgr-security-corrigendum-2021-06--2e603b3f3c4e.pdf",
+   "bundle": "prism-rights-pending-9.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "dgr-security-guidelines-2012-07",
+   "sha256": "0e2a4e399c983268509dae8113dd2517c93459649a5f26ef678385820ace178b",
+   "bytes": 282317,
+   "pages": 13,
+   "file": "dgr-security-guidelines-2012-07--0e2a4e399c98.pdf",
+   "bundle": "prism-rights-pending-9.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "dgr-security-guidelines-2013-01",
+   "sha256": "9dc3ff1fbe78fcb6c380914a4d1c144fe630e60e7011829f3ce857f760d776f3",
+   "bytes": 674989,
+   "pages": 7,
+   "file": "dgr-security-guidelines-2013-01--9dc3ff1fbe78.pdf",
+   "bundle": "prism-rights-pending-9.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "dgr-security-guidelines-2021-05",
+   "sha256": "b5f659bfbc08c996ebcf12ca022da2330c7523f874326fa2c5baf53746976e42",
+   "bytes": 16027679,
+   "pages": 28,
+   "file": "dgr-security-guidelines-2021-05--b5f659bfbc08.pdf",
+   "bundle": "prism-rights-pending-10.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
    "document_id": "doe-alb-2020-02",
    "sha256": "b8525933ac55568dbf36a2b9a43cbeb26dca4ca8c23773532c4a09a276ad21a9",
    "bytes": 116462,
@@ -324,6 +530,15 @@
    "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
   },
   {
+   "document_id": "doe-bee-star-2013-01",
+   "sha256": "c97c6f707090c0f945d24d6460a09eb0ddd649d9e65e9c6c940ddc388e343a62",
+   "bytes": 399944,
+   "pages": 1,
+   "file": "doe-bee-star-2013-01--c97c6f707090.pdf",
+   "bundle": "prism-rights-pending-10.zip",
+   "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
+  },
+  {
    "document_id": "doe-bid-security-2020-11",
    "sha256": "a982d5da006936a9536e7b2fb35b925fe35fc9623c157cbbae18320eae0a3e71",
    "bytes": 938087,
@@ -340,6 +555,15 @@
    "file": "doe-bid-security-return-2022-04--2595ef011266.pdf",
    "bundle": "prism-rights-pending-3.zip",
    "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
+  },
+  {
+   "document_id": "doe-conferences-2018-05",
+   "sha256": "c3808dcbc8b776b00502b4f14907ee3b04473dc2ef7acb18ff483e83adab276f",
+   "bytes": 1435323,
+   "pages": 3,
+   "file": "doe-conferences-2018-05--c3808dcbc8b7.pdf",
+   "bundle": "prism-rights-pending-10.zip",
+   "rights_status": "pending_document_specific_review"
   },
   {
    "document_id": "doe-consultancy-2017-amend-2021-08",
@@ -384,6 +608,15 @@
    "pages": 7,
    "file": "doe-consultancy-criteria-corr-2026-09--40c1fcf93be4.pdf",
    "bundle": "prism-rights-pending-3.zip",
+   "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
+  },
+  {
+   "document_id": "doe-court-order-rejection-2013-04",
+   "sha256": "57f546f148c5f0a1d9ae88f6df3e3dd754e953013163254ad1aac6feccaac334",
+   "bytes": 678010,
+   "pages": 2,
+   "file": "doe-court-order-rejection-2013-04--57f546f148c5.pdf",
+   "bundle": "prism-rights-pending-10.zip",
    "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
   },
   {
@@ -522,6 +755,15 @@
    "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
   },
   {
+   "document_id": "doe-gem-automobiles-2022-01",
+   "sha256": "0fbd2a9d2a366f18fa2965c0770bd2b22a74ad8114461580c4db4e1b04351e62",
+   "bytes": 227138,
+   "pages": 2,
+   "file": "doe-gem-automobiles-2022-01--0fbd2a9d2a36.pdf",
+   "bundle": "prism-rights-pending-10.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
    "document_id": "doe-gem-npae-2018-08",
    "sha256": "8cf15bc80246092477d7509e8702f36672da6685b195dec0ec04e3230ad32f44",
    "bytes": 1474576,
@@ -621,6 +863,15 @@
    "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
   },
   {
+   "document_id": "doe-gfr-2017-om-2017-03",
+   "sha256": "5212dd6a602cf0f6ba877e851336da9f08986e4890758afec8ede5e5ceb1f8ca",
+   "bytes": 373248,
+   "pages": 1,
+   "file": "doe-gfr-2017-om-2017-03--5212dd6a602c.pdf",
+   "bundle": "prism-rights-pending-10.zip",
+   "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
+  },
+  {
    "document_id": "doe-gfr-amend-2019-04",
    "sha256": "4ed52186b9291ab3481cba3f472ae06893a0a0a9f25da92a593e987b8c1cb53c",
    "bytes": 639715,
@@ -636,6 +887,15 @@
    "pages": 10,
    "file": "doe-gfr-amend-2024-07--e567a567c856.pdf",
    "bundle": "prism-rights-pending-4.zip",
+   "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
+  },
+  {
+   "document_id": "doe-gfr-contingency-fund-2022-05",
+   "sha256": "8c0f45575102d9d4a4076487397c1f2f7e72c14cde5b2cfcb39ed0dc2c967207",
+   "bytes": 200982,
+   "pages": 3,
+   "file": "doe-gfr-contingency-fund-2022-05--8c0f45575102.pdf",
+   "bundle": "prism-rights-pending-10.zip",
    "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
   },
   {
@@ -738,6 +998,15 @@
    "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
   },
   {
+   "document_id": "doe-gte-authority-2020-05",
+   "sha256": "92fe709fd5cbac7db48dfd45dafdfd435032e827c64b56f48b3ba3f88afdd306",
+   "bytes": 163689,
+   "pages": 1,
+   "file": "doe-gte-authority-2020-05--92fe709fd5cb.pdf",
+   "bundle": "prism-rights-pending-10.zip",
+   "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
+  },
+  {
    "document_id": "doe-gte-clar-2020-08",
    "sha256": "1b1eed900506f0b30dcf72218ffd90574cd3565e5cb7e254a138303504b9cad2",
    "bytes": 453437,
@@ -783,12 +1052,39 @@
    "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
   },
   {
+   "document_id": "doe-gte-drugs-2024-06",
+   "sha256": "9754f5599b0a78dc3f22b8ce22bae980ecc7e8083cb7a93dd00d0cb7cf868689",
+   "bytes": 1966724,
+   "pages": 8,
+   "file": "doe-gte-drugs-2024-06--9754f5599b0a.pdf",
+   "bundle": "prism-rights-pending-10.zip",
+   "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
+  },
+  {
+   "document_id": "doe-gte-drugs-2024-08",
+   "sha256": "f56890a5b55a092907b49b862856630d099561df813b2d8a79213072083a410a",
+   "bytes": 1941227,
+   "pages": 9,
+   "file": "doe-gte-drugs-2024-08--f56890a5b55a.pdf",
+   "bundle": "prism-rights-pending-10.zip",
+   "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
+  },
+  {
    "document_id": "doe-gte-drugs-2025-01",
    "sha256": "e4ef16f51ac7959d34ad638384aa2d600cafd7deea924c45456df2687b92bb2b",
    "bytes": 2552636,
    "pages": 10,
    "file": "doe-gte-drugs-2025-01--e4ef16f51ac7.pdf",
    "bundle": "prism-rights-pending-5.zip",
+   "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
+  },
+  {
+   "document_id": "doe-gte-medical-devices-2024-06",
+   "sha256": "e4e3da7076cc344c0b5c4f2c2f53cfddede6b5490b895ec5f32cd99d9f29d131",
+   "bytes": 3038389,
+   "pages": 16,
+   "file": "doe-gte-medical-devices-2024-06--e4e3da7076cc.pdf",
+   "bundle": "prism-rights-pending-10.zip",
    "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
   },
   {
@@ -810,6 +1106,15 @@
    "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
   },
   {
+   "document_id": "doe-gte-proposals-2020-10",
+   "sha256": "4e25670e0a2282b839a5bd235c934f6223475c4bc661a423eaab4c2e56b5c8e7",
+   "bytes": 2402003,
+   "pages": 6,
+   "file": "doe-gte-proposals-2020-10--4e25670e0a22.pdf",
+   "bundle": "prism-rights-pending-10.zip",
+   "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
+  },
+  {
    "document_id": "doe-gte-proposals-2020-11",
    "sha256": "2b1631635cd28a00e26068bb5ea2c6c331098094a26ed45dab74fb7308f1cc9e",
    "bytes": 330974,
@@ -817,6 +1122,15 @@
    "file": "doe-gte-proposals-2020-11--2b1631635cd2.pdf",
    "bundle": "prism-rights-pending-5.zip",
    "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
+  },
+  {
+   "document_id": "doe-gte-recommendations-2023",
+   "sha256": "69619e5374d2e0d989d9a713c2fe80ab2da7d7e6ba187d7c7ba0d8dece6cf82d",
+   "bytes": 8224345,
+   "pages": 42,
+   "file": "doe-gte-recommendations-2023--69619e5374d2.pdf",
+   "bundle": "prism-rights-pending-10.zip",
+   "rights_status": "pending_document_specific_review"
   },
   {
    "document_id": "doe-gte-relax-2021-06",
@@ -828,6 +1142,15 @@
    "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
   },
   {
+   "document_id": "doe-gte-research-2021-01",
+   "sha256": "4094196040c342c900a902ed8a16132702dcffaced6cf2a92920aca3a2da30cc",
+   "bytes": 1071861,
+   "pages": 3,
+   "file": "doe-gte-research-2021-01--4094196040c3.pdf",
+   "bundle": "prism-rights-pending-10.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
    "document_id": "doe-gte-rule-2020-05",
    "sha256": "e67968a09d9dc82bb5857e17543015f7ab0a317528a84286b00069cfdbd1acfe",
    "bytes": 368248,
@@ -835,6 +1158,24 @@
    "file": "doe-gte-rule-2020-05--e67968a09d9d.pdf",
    "bundle": "prism-rights-pending-5.zip",
    "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
+  },
+  {
+   "document_id": "doe-gte-semiconductor-2022-04",
+   "sha256": "cfeae2b2c620a0b644324ac626ec28e22474784de9b7c90af6313fb164623eb3",
+   "bytes": 1290536,
+   "pages": 2,
+   "file": "doe-gte-semiconductor-2022-04--cfeae2b2c620.pdf",
+   "bundle": "prism-rights-pending-10.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "doe-gte-spares-2020-10",
+   "sha256": "93acd861af64a9d28738087a1568c388738487450cd183fe64f85470ac0b1630",
+   "bytes": 1273986,
+   "pages": 2,
+   "file": "doe-gte-spares-2020-10--93acd861af64.pdf",
+   "bundle": "prism-rights-pending-10.zip",
+   "rights_status": "pending_document_specific_review"
   },
   {
    "document_id": "doe-hospitality-2017-10",
@@ -1062,6 +1403,15 @@
    "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
   },
   {
+   "document_id": "doe-prepaid-electricity-2021-07",
+   "sha256": "e2c1d328b0922a286d87dea45c291dfef60037af6a7860fcf5e2ffdfacc0e781",
+   "bytes": 101858,
+   "pages": 1,
+   "file": "doe-prepaid-electricity-2021-07--e2c1d328b092.pdf",
+   "bundle": "prism-rights-pending-10.zip",
+   "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
+  },
+  {
    "document_id": "doe-project-management-2021",
    "sha256": "9874a1e3e2742982e558c4d65cec3a86377461815ebdce5d8157b88b8f28938a",
    "bytes": 2628406,
@@ -1278,6 +1628,15 @@
    "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
   },
   {
+   "document_id": "doe-vehicle-scrapping-2022-12",
+   "sha256": "d9257a3b213a375bc113909751e733770f1a3b0babf490ca9b565c2dc51e0ae9",
+   "bytes": 64919,
+   "pages": 1,
+   "file": "doe-vehicle-scrapping-2022-12--d9257a3b213a.pdf",
+   "bundle": "prism-rights-pending-10.zip",
+   "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
+  },
+  {
    "document_id": "doe-vsv2-2023",
    "sha256": "eabde7677dc8f156f5860a8eb667b7bd3e8fb704e567b1bdb3e5af3b6857d208",
    "bytes": 5235284,
@@ -1312,6 +1671,123 @@
    "file": "doe-works-amend-2026-06--8ea11b2d2f01.pdf",
    "bundle": "prism-rights-pending-8.zip",
    "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
+  },
+  {
+   "document_id": "dot-mii-2018-08",
+   "sha256": "d97ed6a642c43c315ea6a355da6b921e66d1e9678f3ab43d4b7abcb65bdddaeb",
+   "bytes": 4976807,
+   "pages": 12,
+   "file": "dot-mii-2018-08--d97ed6a642c4.pdf",
+   "bundle": "prism-rights-pending-11.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "dot-mii-2021-08",
+   "sha256": "6fcf2d566b5ed9eb18d6bd5f9ff32b0334dd79df22387a7a34bd607284499066",
+   "bytes": 2624715,
+   "pages": 6,
+   "file": "dot-mii-2021-08--6fcf2d566b5e.pdf",
+   "bundle": "prism-rights-pending-11.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "dot-mii-2021-08",
+   "sha256": "ab22e759a3fc371834c792fd7ba58187bd0fdd67c918807308a034c7a4087be7",
+   "bytes": 2441511,
+   "pages": 6,
+   "file": "dot-mii-2021-08--ab22e759a3fc.pdf",
+   "bundle": "prism-rights-pending-11.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "dot-mii-2024-10",
+   "sha256": "0d797b6cc301091035eef9a4e08d3e439f98d6449ccfe0c16147a5c1c06b958c",
+   "bytes": 1060751,
+   "pages": 21,
+   "file": "dot-mii-2024-10--0d797b6cc301.pdf",
+   "bundle": "prism-rights-pending-11.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "dot-trusted-sources-2021-03",
+   "sha256": "d95b0eacbdeda3ac50ed2d5acc74e5467ceaebe6fe8f8200b06d47f65266a261",
+   "bytes": 91924,
+   "pages": 3,
+   "file": "dot-trusted-sources-2021-03--d95b0eacbded.pdf",
+   "bundle": "prism-rights-pending-11.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "dpiit-land-border-format-2023-04",
+   "sha256": "9b1971cc089196aae1c77244ddab2b3367ddee827e9c2072efc4c6a3fe01313e",
+   "bytes": 5930617,
+   "pages": 20,
+   "file": "dpiit-land-border-format-2023-04--9b1971cc0891.pdf",
+   "bundle": "prism-rights-pending-11.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "dpiit-mii-committee-16-2024-04",
+   "sha256": "9041651d1ec5ab0c9b9130090bf29784a35f1f8d2d49b6ec63c252169dd1e4e9",
+   "bytes": 9113916,
+   "pages": 28,
+   "file": "dpiit-mii-committee-16-2024-04--9041651d1ec5.pdf",
+   "bundle": "prism-rights-pending-11.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "dpiit-mii-committee-17-2024-11",
+   "sha256": "9ef7659fd00e6e8ab0292d4ff9b2abc83e0b2015e9d83e0e8294c549da079416",
+   "bytes": 21590752,
+   "pages": 20,
+   "file": "dpiit-mii-committee-17-2024-11--9ef7659fd00e.pdf",
+   "bundle": "prism-rights-pending-12.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "dpiit-mii-grievance-2021-09",
+   "sha256": "38bb5d5bbd87e7e09c97f47c79a7a167db7d4e00b910785bfcf801b9403e663d",
+   "bytes": 312400,
+   "pages": 2,
+   "file": "dpiit-mii-grievance-2021-09--38bb5d5bbd87.pdf",
+   "bundle": "prism-rights-pending-12.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "dpiit-mii-notified-items",
+   "sha256": "47ecc03a5ae6cd5ceac6ca6666faa5819b896fece3c86986fb29c56eeec576e6",
+   "bytes": 316114,
+   "pages": 2,
+   "file": "dpiit-mii-notified-items--47ecc03a5ae6.pdf",
+   "bundle": "prism-rights-pending-12.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "dpiit-mii-paper-2021-02",
+   "sha256": "e77e08e6e89e431e35d7deeba3d05b2c81389765d79731908412a8a734ae242d",
+   "bytes": 395822,
+   "pages": 2,
+   "file": "dpiit-mii-paper-2021-02--e77e08e6e89e.pdf",
+   "bundle": "prism-rights-pending-12.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "dpiit-mii-scope-2022-11",
+   "sha256": "eea664a76ac1983cc3737520bebe172730f0f81ee8c26eb56c35da7fe6a5511d",
+   "bytes": 485226,
+   "pages": 2,
+   "file": "dpiit-mii-scope-2022-11--eea664a76ac1.pdf",
+   "bundle": "prism-rights-pending-12.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "dpiit-mii-services-value-2021-03",
+   "sha256": "b13e5628b65f6018354efa4dc61008e335f5eaed9a3626acbb30cb27f5e02af3",
+   "bytes": 392625,
+   "pages": 1,
+   "file": "dpiit-mii-services-value-2021-03--b13e5628b65f.pdf",
+   "bundle": "prism-rights-pending-12.zip",
+   "rights_status": "pending_document_specific_review"
   },
   {
    "document_id": "dpiit-ppp-mii-2018-05",
@@ -1351,6 +1827,15 @@
   },
   {
    "document_id": "dpiit-ppp-mii-2024-07",
+   "sha256": "39cd7b3ea841d0e3c948ca577d860afc402b09c8401f37659798f9ec3b5de114",
+   "bytes": 1237091,
+   "pages": 10,
+   "file": "dpiit-ppp-mii-2024-07--39cd7b3ea841.pdf",
+   "bundle": "prism-rights-pending-12.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "dpiit-ppp-mii-2024-07",
    "sha256": "893b59ded228ebc0f800dfbd4bceeaab38f1ae7746fe724df7b43c296e428b0a",
    "bytes": 1314594,
    "pages": 11,
@@ -1374,6 +1859,33 @@
    "pages": 1,
    "file": "dpiit-ppp-mii-2025-07--6a1652c02bda.pdf",
    "bundle": "prism-rights-pending-8.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "dpiit-ppp-mii-faq",
+   "sha256": "3fdc535bda8a56facad41fd4bd9738fda222f1bd0e4cff11cff1577aec3d1725",
+   "bytes": 622015,
+   "pages": 7,
+   "file": "dpiit-ppp-mii-faq--3fdc535bda8a.pdf",
+   "bundle": "prism-rights-pending-12.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "dpiit-ppp-mii-faq",
+   "sha256": "97debeb80ec149e9d31e9d923492834bb87966193edf736f7ebf07333e38c426",
+   "bytes": 597625,
+   "pages": 7,
+   "file": "dpiit-ppp-mii-faq--97debeb80ec1.pdf",
+   "bundle": "prism-rights-pending-12.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "dpiit-uk-class2-2026-07",
+   "sha256": "02257ea83c8ca1169e70e5b50642e78f7d2dff115e7c2ba895598f850cf17b25",
+   "bytes": 8270610,
+   "pages": 4,
+   "file": "dpiit-uk-class2-2026-07--02257ea83c8c.pdf",
+   "bundle": "prism-rights-pending-12.zip",
    "rights_status": "pending_document_specific_review"
   },
   {
@@ -1413,6 +1925,33 @@
    "rights_status": "use_only_no_redistribution_per_project_owner"
   },
   {
+   "document_id": "echs-financial-instructions-2022-23",
+   "sha256": "eed35e9817a665aa2bdd69b0c9f7228f2c8c174a217a2a7ae179c9d227cba3a5",
+   "bytes": 3248938,
+   "pages": 34,
+   "file": "echs-financial-instructions-2022-23--eed35e9817a6.pdf",
+   "bundle": "prism-rights-pending-12.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "ewaste-amend-2024-03",
+   "sha256": "e15a599fd195bc4ad69a5d64134d22366228e2dd0a8d0953d7a76aba175689e0",
+   "bytes": 751811,
+   "pages": 3,
+   "file": "ewaste-amend-2024-03--e15a599fd195.pdf",
+   "bundle": "prism-rights-pending-12.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "ewaste-rules-2022",
+   "sha256": "d03f8744bc79d67a94b06e1020537e93d15572b0cf1d575cb32b76c89f30a5fb",
+   "bytes": 1609623,
+   "pages": 38,
+   "file": "ewaste-rules-2022--d03f8744bc79.pdf",
+   "bundle": "prism-rights-pending-12.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
    "document_id": "gem-gtc-4-v129",
    "sha256": "6e1e97a8f9baf8f5a4b993ba3a422fc17d5ddd8ca193b92609b84678fae8edf8",
    "bytes": 741220,
@@ -1420,6 +1959,87 @@
    "file": "gem-gtc-4-v129--6e1e97a8f9ba.pdf",
    "bundle": "prism-rights-pending-8.zip",
    "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "gem-im-buyer-manual-2018",
+   "sha256": "eae5683f136443f42df30b8c1a363c6dd5aa5ad6efe91073ab8ba466437e5cdb",
+   "bytes": 1330594,
+   "pages": 15,
+   "file": "gem-im-buyer-manual-2018--eae5683f1364.pdf",
+   "bundle": "prism-rights-pending-12.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "gfr-2017",
+   "sha256": "3f0ba7da7c89afeaeff68c334dad3737ec316105a15bd44695758c7b79668041",
+   "bytes": 9240924,
+   "pages": 208,
+   "file": "gfr-2017--3f0ba7da7c89.pdf",
+   "bundle": "prism-rights-pending-13.zip",
+   "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
+  },
+  {
+   "document_id": "gfr-2017",
+   "sha256": "5f41d83604a9222b8773e2d93acd2a1ffad12cc12c3309007e30b3e4c4e13a7d",
+   "bytes": 18890115,
+   "pages": 208,
+   "file": "gfr-2017--5f41d83604a9.pdf",
+   "bundle": "prism-rights-pending-13.zip",
+   "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
+  },
+  {
+   "document_id": "gfr-2017-consolidated-2023-01",
+   "sha256": "4e0ef53c601f902819fc592f8f7f0efe2d345a8d838d31fa4ceba1faf9db4b07",
+   "bytes": 2072719,
+   "pages": 176,
+   "file": "gfr-2017-consolidated-2023-01--4e0ef53c601f.pdf",
+   "bundle": "prism-rights-pending-13.zip",
+   "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
+  },
+  {
+   "document_id": "gfr-2017-consolidated-2023-07",
+   "sha256": "8a1e139261460082897ab2f8f63810b1b5f17d5186606779de1aca55c02d9eb5",
+   "bytes": 2438048,
+   "pages": 176,
+   "file": "gfr-2017-consolidated-2023-07--8a1e13926146.pdf",
+   "bundle": "prism-rights-pending-13.zip",
+   "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
+  },
+  {
+   "document_id": "gfr-2017-consolidated-2023-12",
+   "sha256": "cfd2bd2ac66a9d697fa7a57df7fa59977ccde8445fad8676947c0ba89beb5f84",
+   "bytes": 1473072,
+   "pages": 174,
+   "file": "gfr-2017-consolidated-2023-12--cfd2bd2ac66a.pdf",
+   "bundle": "prism-rights-pending-13.zip",
+   "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
+  },
+  {
+   "document_id": "gfr-2017-consolidated-2024-07",
+   "sha256": "9a705ae712470d44b062ebbe91467b00e3b7a5e28a6b8dc3991998fd4370c9c7",
+   "bytes": 2092310,
+   "pages": 177,
+   "file": "gfr-2017-consolidated-2024-07--9a705ae71247.pdf",
+   "bundle": "prism-rights-pending-13.zip",
+   "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
+  },
+  {
+   "document_id": "gfr-2017-consolidated-2025-01",
+   "sha256": "f84f108e2a52fa4766ea08c89b330aef7d6050b2e79a0861679e0d6c2eb6ccac",
+   "bytes": 2207578,
+   "pages": 195,
+   "file": "gfr-2017-consolidated-2025-01--f84f108e2a52.pdf",
+   "bundle": "prism-rights-pending-13.zip",
+   "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
+  },
+  {
+   "document_id": "gfr-2017-consolidated-2025-07",
+   "sha256": "91e5fb4fdc15ea9e2ab08a8ecf4fe57869666f24cc858aa7c0bf3f9c5144ea7b",
+   "bytes": 2539031,
+   "pages": 176,
+   "file": "gfr-2017-consolidated-2025-07--91e5fb4fdc15.pdf",
+   "bundle": "prism-rights-pending-13.zip",
+   "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
   },
   {
    "document_id": "gfr-2017-consolidated-2026-01",
@@ -1440,12 +2060,102 @@
    "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
   },
   {
+   "document_id": "india-uk-ceta-annex-15a",
+   "sha256": "46301259ed0ff8dbf3d0aaf5c5a53716470921de9c1a5684a5fe31b9fce7dd4d",
+   "bytes": 235058,
+   "pages": 14,
+   "file": "india-uk-ceta-annex-15a--46301259ed0f.pdf",
+   "bundle": "prism-rights-pending-13.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "labour-codes-faq-2026-10",
+   "sha256": "f6837ef4696609ccf20221dcf48fc83d135029d313147367c8fe2f9bd72ea90d",
+   "bytes": 705008,
+   "pages": 59,
+   "file": "labour-codes-faq-2026-10--f6837ef46966.pdf",
+   "bundle": "prism-rights-pending-13.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "meity-cctv-circular-2026-02",
+   "sha256": "19a2bb4a93a3c8e18b32f3a8f5ab5433390823838dcb1bded5420c9a58b6e679",
+   "bytes": 150465,
+   "pages": 2,
+   "file": "meity-cctv-circular-2026-02--19a2bb4a93a3.pdf",
+   "bundle": "prism-rights-pending-13.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "meity-cctv-components-2026-12",
+   "sha256": "71a9a564013199b518aea0e86568e865d68d5de114c40b50ece481dda1a95b1f",
+   "bytes": 1291388,
+   "pages": 3,
+   "file": "meity-cctv-components-2026-12--71a9a5640131.pdf",
+   "bundle": "prism-rights-pending-13.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "meity-cloud-empanelment-2026-07",
+   "sha256": "ee4457332e7d1e2c7a8127c9a0a946c719090de93b1610b7033cd4c63e312349",
+   "bytes": 1633082,
+   "pages": 164,
+   "file": "meity-cloud-empanelment-2026-07--ee4457332e7d.pdf",
+   "bundle": "prism-rights-pending-13.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "meity-cloud-procurement-guidelines",
+   "sha256": "d149decc80a4d2b3eec7ecdd1cb983ca1898f22db2e42806135cf99de666ffc5",
+   "bytes": 921680,
+   "pages": 59,
+   "file": "meity-cloud-procurement-guidelines--d149decc80a4.pdf",
+   "bundle": "prism-rights-pending-14.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "meity-mii-cyber-2018-07",
+   "sha256": "8649d21b71e23a2a876cb5fceaa3594f635f6153f6bab7f0461a252c1434742c",
+   "bytes": 1570889,
+   "pages": 6,
+   "file": "meity-mii-cyber-2018-07--8649d21b71e2.pdf",
+   "bundle": "prism-rights-pending-14.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "meity-mii-electronics-2017-09",
+   "sha256": "f07fb7d4b004a093bc27059d8d12657ab17e757e5ad8e1f64c0426168c56ff8d",
+   "bytes": 6491295,
+   "pages": 22,
+   "file": "meity-mii-electronics-2017-09--f07fb7d4b004.pdf",
+   "bundle": "prism-rights-pending-14.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
    "document_id": "meity-mii-mobile-2018-08",
    "sha256": "5ca1e3a321efc61d2f5ad0d333c459e3bb5865be8d9fcd3a99982cd5ed8f2d64",
    "bytes": 2055155,
    "pages": 7,
    "file": "meity-mii-mobile-2018-08--5ca1e3a321ef.pdf",
    "bundle": "prism-rights-pending-8.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "meity-mii-mobile-2021-03",
+   "sha256": "73ac00e811570f0c05815d41003beb4de0d7e69cf8868957a4d997b54fd9ce10",
+   "bytes": 1240093,
+   "pages": 6,
+   "file": "meity-mii-mobile-2021-03--73ac00e81157.pdf",
+   "bundle": "prism-rights-pending-14.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "meity-model-specs-2021-08",
+   "sha256": "3d2dd17cc589a70332ab2ac8bfbe904d5ddd1220439be7b8154b38fe4beb61d2",
+   "bytes": 1574063,
+   "pages": 6,
+   "file": "meity-model-specs-2021-08--3d2dd17cc589.pdf",
+   "bundle": "prism-rights-pending-14.zip",
    "rights_status": "pending_document_specific_review"
   },
   {
@@ -1464,6 +2174,60 @@
    "pages": 2,
    "file": "meity-pppmii-advisory--b29e9228b709.pdf",
    "bundle": "prism-rights-pending-8.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "mhi-mii-automobile-2020",
+   "sha256": "db0d59137647c3619eb39e347da181ca21d373eabdb6fabea75133aad26b8ae1",
+   "bytes": 1100803,
+   "pages": 4,
+   "file": "mhi-mii-automobile-2020--db0d59137647.pdf",
+   "bundle": "prism-rights-pending-14.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "mhi-mii-boilers-2025-04",
+   "sha256": "182d431983709cd51dc9e490e96ebc8ef4029a4423155baf0aee00031b0b5ef4",
+   "bytes": 1741231,
+   "pages": 4,
+   "file": "mhi-mii-boilers-2025-04--182d43198370.pdf",
+   "bundle": "prism-rights-pending-14.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "mod-br-streamlining-2022-02",
+   "sha256": "b49e7d9feb9a192e18c3e0fdd930217ab6d2ab57e8676161fefe4cf90c44ca78",
+   "bytes": 2239420,
+   "pages": 22,
+   "file": "mod-br-streamlining-2022-02--b49e7d9feb9a.pdf",
+   "bundle": "prism-rights-pending-14.zip",
+   "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending"
+  },
+  {
+   "document_id": "mod-desw-dgr-powers-2018-05",
+   "sha256": "5d3407a49437d23fe0d314c3406672c2a20ab376f39af002fb8a6bd89ed523e6",
+   "bytes": 1319866,
+   "pages": 3,
+   "file": "mod-desw-dgr-powers-2018-05--5d3407a49437.pdf",
+   "bundle": "prism-rights-pending-14.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "mod-echs-alc-drugs-2025-04",
+   "sha256": "4f686102b8506398a6c6bf499b45cf39e0257f2408ee4ca6161324ca0656769d",
+   "bytes": 5904719,
+   "pages": 44,
+   "file": "mod-echs-alc-drugs-2025-04--4f686102b850.pdf",
+   "bundle": "prism-rights-pending-14.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "mod-echs-hiring-2021-08",
+   "sha256": "2c28d075e10a53ec806c3f332783b7ed5478e1dc51a66337669f440912e937bc",
+   "bytes": 361424,
+   "pages": 2,
+   "file": "mod-echs-hiring-2021-08--2c28d075e10a.pdf",
+   "bundle": "prism-rights-pending-14.zip",
    "rights_status": "pending_document_specific_review"
   },
   {
@@ -1500,6 +2264,294 @@
    "pages": 2,
    "file": "mse-order-amend-2018--7a987906e53e.pdf",
    "bundle": "prism-rights-pending-8.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "msme-classification-2020-06",
+   "sha256": "e3e6ddbc244b4128fdf017972720b885b40b2804074aa4f6c604801a3331b138",
+   "bytes": 1606447,
+   "pages": 7,
+   "file": "msme-classification-2020-06--e3e6ddbc244b.pdf",
+   "bundle": "prism-rights-pending-14.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "msme-classification-2025-03",
+   "sha256": "45310e54698781d38330b825f591d6a56611e9f1710fe96cf665631e4f62ad55",
+   "bytes": 1947449,
+   "pages": 9,
+   "file": "msme-classification-2025-03--45310e546987.pdf",
+   "bundle": "prism-rights-pending-14.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "msme-reclassification-2022-10",
+   "sha256": "8897db9664d051e8e7bb1857f33aa0c5057f040f7570ae23fe974298d8ded78a",
+   "bytes": 840665,
+   "pages": 2,
+   "file": "msme-reclassification-2022-10--8897db9664d0.pdf",
+   "bundle": "prism-rights-pending-14.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "msme-traders-2021-07",
+   "sha256": "1ac4d2bdcc92018459c13e9d5e2ad3b3a142647ef772d5c9ed4056f8f29d37f4",
+   "bytes": 3404436,
+   "pages": 6,
+   "file": "msme-traders-2021-07--1ac4d2bdcc92.pdf",
+   "bundle": "prism-rights-pending-14.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "msme-udyam-assist-2023-03",
+   "sha256": "e870f33b79834eb7cfdf73960adc1b697af2e0314abffa0a653a0216129e5b12",
+   "bytes": 375721,
+   "pages": 1,
+   "file": "msme-udyam-assist-2023-03--e870f33b7983.pdf",
+   "bundle": "prism-rights-pending-14.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "msme-udyam-nic-2020-12",
+   "sha256": "bc1cee52e8fe2764bc0aa3e100d0dfd623db35480073c60f38a37c7d0b40712c",
+   "bytes": 294185,
+   "pages": 1,
+   "file": "msme-udyam-nic-2020-12--bc1cee52e8fe.pdf",
+   "bundle": "prism-rights-pending-14.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "msmed-act-2006",
+   "sha256": "2ecd1527ad2f91b591c1e4f38ae4b0133e85eb8d4a47179274828b8879115697",
+   "bytes": 242312,
+   "pages": 13,
+   "file": "msmed-act-2006--2ecd1527ad2f.pdf",
+   "bundle": "prism-rights-pending-14.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "msmed-amendment-act-2026",
+   "sha256": "b3f0dd79c46e32af3c0e5b497c90d0bfe5d943352b15c664f1b3a40707fde1e2",
+   "bytes": 472265,
+   "pages": 8,
+   "file": "msmed-amendment-act-2026--b3f0dd79c46e.pdf",
+   "bundle": "prism-rights-pending-14.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "osh-central-rules-2026",
+   "sha256": "e70b1398caedc1f28f0e135bbed9fd942d5435669eeffdef04ef2050b3665fae",
+   "bytes": 2976282,
+   "pages": 318,
+   "file": "osh-central-rules-2026--e70b1398caed.pdf",
+   "bundle": "prism-rights-pending-14.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "osh-code-2020",
+   "sha256": "9ce8f68b88f725fbce4fadfb45d9ddc3ed7a5f59d92a2ebd3d5bd7ebb1c83891",
+   "bytes": 531293,
+   "pages": 86,
+   "file": "osh-code-2020--9ce8f68b88f7.pdf",
+   "bundle": "prism-rights-pending-14.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "pac-ls17-55",
+   "sha256": "139cf6420cda04ede4e5698d1ca0862196e373ea37631af1debb53aa99930ef1",
+   "bytes": 9391811,
+   "pages": 100,
+   "file": "pac-ls17-55--139cf6420cda.pdf",
+   "bundle": "prism-rights-pending-15.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "pac-ls17-82",
+   "sha256": "96fa48d179f257dcb9bc07271c9053bb160eaafa38d1a08e4f3f5e16f47c2d69",
+   "bytes": 311618,
+   "pages": 23,
+   "file": "pac-ls17-82--96fa48d179f2.pdf",
+   "bundle": "prism-rights-pending-15.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "pharma-mii-devices-2021-02",
+   "sha256": "83b719b5a0c0658b2d2d5141bd1e38c40a54f7970c4285740ec84c52516327be",
+   "bytes": 1221489,
+   "pages": 56,
+   "file": "pharma-mii-devices-2021-02--83b719b5a0c0.pdf",
+   "bundle": "prism-rights-pending-15.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "pharma-mii-devices-2021-03",
+   "sha256": "e485f87f8dbd34ce8544237bb0076c14fe6aa539ad11b0d29cf5a57a174a8f1d",
+   "bytes": 3399404,
+   "pages": 12,
+   "file": "pharma-mii-devices-2021-03--e485f87f8dbd.pdf",
+   "bundle": "prism-rights-pending-15.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "pharma-mii-guidelines-2021-02",
+   "sha256": "a9b6eaba6b81ad8c2d29667391c8d8cd2978fea6dbc6e98693fecd26317f5b25",
+   "bytes": 1149814,
+   "pages": 3,
+   "file": "pharma-mii-guidelines-2021-02--a9b6eaba6b81.pdf",
+   "bundle": "prism-rights-pending-15.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "pharma-mii-pli-2024-10",
+   "sha256": "a17abb929f23d9777f6958d4f7e725ba34cd28d4203d599ab3d5a22d7b775bd5",
+   "bytes": 851691,
+   "pages": 24,
+   "file": "pharma-mii-pli-2024-10--a17abb929f23.pdf",
+   "bundle": "prism-rights-pending-15.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "power-mii-order-2020-07",
+   "sha256": "c64b7e72190e0861e6476d50f40d55e55806018a8663b179a7ab4f180fa7a483",
+   "bytes": 4363418,
+   "pages": 16,
+   "file": "power-mii-order-2020-07--c64b7e72190e.pdf",
+   "bundle": "prism-rights-pending-15.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "qco-footwear-leather-2024-03",
+   "sha256": "720694f0d2988e2f127c9d7d807d33f1fab55e40d43dc3fc810121d881b7bebd",
+   "bytes": 1193504,
+   "pages": 4,
+   "file": "qco-footwear-leather-2024-03--720694f0d298.pdf",
+   "bundle": "prism-rights-pending-15.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "qco-footwear-leather-2024-08",
+   "sha256": "e0056551f195966d8db8d8750b30430dfad5e9eb5246ac3a8fc630dc530d4ae3",
+   "bytes": 1819544,
+   "pages": 2,
+   "file": "qco-footwear-leather-2024-08--e0056551f195.pdf",
+   "bundle": "prism-rights-pending-15.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "qco-footwear-leather-2026-06",
+   "sha256": "905b16193ac61dc3bf0782dc9b703c035e6b06a1aef23fe054a6f5035bfc1d07",
+   "bytes": 1161595,
+   "pages": 2,
+   "file": "qco-footwear-leather-2026-06--905b16193ac6.pdf",
+   "bundle": "prism-rights-pending-15.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "qco-footwear-rubber-2024-08",
+   "sha256": "388015467b5a9d5bc4eebb55e24b0cb3ca11d58b167e881c4913ceb14476e9b4",
+   "bytes": 1823156,
+   "pages": 2,
+   "file": "qco-footwear-rubber-2024-08--388015467b5a.pdf",
+   "bundle": "prism-rights-pending-15.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "qco-helmet-police-2023-10",
+   "sha256": "3a0abdaa91b05b1c563706bbaa56f06d9c9b953a59f8c0f8454e99c1b92f4ce3",
+   "bytes": 1318705,
+   "pages": 3,
+   "file": "qco-helmet-police-2023-10--3a0abdaa91b0.pdf",
+   "bundle": "prism-rights-pending-15.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "qco-protective-textiles-2022",
+   "sha256": "468fec962a71a0b354ace42d060642069a10d69efd89ac95f2623e884a652875",
+   "bytes": 1600368,
+   "pages": 4,
+   "file": "qco-protective-textiles-2022--468fec962a71.pdf",
+   "bundle": "prism-rights-pending-15.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "qco-protective-textiles-2024-09",
+   "sha256": "05f7d4f557eeceb70541f8877bd31f9bb3cdb7204daa3e64847488d6bef9f92d",
+   "bytes": 2141642,
+   "pages": 2,
+   "file": "qco-protective-textiles-2024-09--05f7d4f557ee.pdf",
+   "bundle": "prism-rights-pending-15.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "qco-transition-2026-06",
+   "sha256": "74747115815219db3f76e0a4efbed9316a531e9f73e2cf4a5af413657509c3ab",
+   "bytes": 783108,
+   "pages": 6,
+   "file": "qco-transition-2026-06--747471158152.pdf",
+   "bundle": "prism-rights-pending-15.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "startup-definition-2026-02",
+   "sha256": "0abeaeaa40c732e837c5d0604cb13378678e0731eb411c95f644f1970192fe45",
+   "bytes": 1277266,
+   "pages": 10,
+   "file": "startup-definition-2026-02--0abeaeaa40c7.pdf",
+   "bundle": "prism-rights-pending-15.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "steel-dmisp-amend-2026-10",
+   "sha256": "a65811e30bed21749fe842602c431d5d9d3ecba19858a76a52a7557902934353",
+   "bytes": 1309813,
+   "pages": 2,
+   "file": "steel-dmisp-amend-2026-10--a65811e30bed.pdf",
+   "bundle": "prism-rights-pending-15.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "steel-dmisp-policy-2025-12",
+   "sha256": "c56993f83440898d5a74dda8a6d69e18d43ff2ab8a66983d261fe7c60c65875e",
+   "bytes": 1184864,
+   "pages": 55,
+   "file": "steel-dmisp-policy-2025-12--c56993f83440.pdf",
+   "bundle": "prism-rights-pending-15.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "stqc-cctv-series-2024",
+   "sha256": "0ad1f87923739941872271f29fc2ddcc14b8727be244fbfe7680940a7bab8cb5",
+   "bytes": 343814,
+   "pages": 2,
+   "file": "stqc-cctv-series-2024--0ad1f8792373.pdf",
+   "bundle": "prism-rights-pending-15.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "stqc-cctv-supply-chain-guidance",
+   "sha256": "152fb2a45f5bdb4e4e6e5f5185cfdf0f33b77ebcf8303eb9bfb45ad9040da6c3",
+   "bytes": 201087,
+   "pages": 4,
+   "file": "stqc-cctv-supply-chain-guidance--152fb2a45f5b.pdf",
+   "bundle": "prism-rights-pending-15.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "textiles-mii-technical-textiles-2019-10",
+   "sha256": "ee199c0ae2860d0dcecfd87451def445f1042b2261d1f0fd49093cfd2c479f6b",
+   "bytes": 1845175,
+   "pages": 3,
+   "file": "textiles-mii-technical-textiles-2019-10--ee199c0ae286.pdf",
+   "bundle": "prism-rights-pending-15.zip",
+   "rights_status": "pending_document_specific_review"
+  },
+  {
+   "document_id": "wages-central-rules-2026",
+   "sha256": "39fd8e7c94ea7515c285f1a5e35fe77697adce4a0f557fe0f1393bb82d9b91aa",
+   "bytes": 1352183,
+   "pages": 69,
+   "file": "wages-central-rules-2026--39fd8e7c94ea.pdf",
+   "bundle": "prism-rights-pending-15.zip",
    "rights_status": "pending_document_specific_review"
   }
  ]

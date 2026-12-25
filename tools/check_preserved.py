@@ -1,5 +1,6 @@
 """Check a private folder of preserved files against registry/preservation.json. Reads only; sends nothing.
 
+python3 tools/check_preserved.py --list    only check that every held file is in the list; needs no files
 python3 tools/check_preserved.py FOLDER    FOLDER holds the bundles (.zip) or the PDFs unpacked from them
 """
 import argparse
@@ -30,11 +31,27 @@ def compare(manifest, files):
     return [e["file"] for sha, e in wanted.items() if sha not in held], [name for sha, name in held.items() if sha not in wanted]
 
 
+def unlisted(manifest, assessment):
+    """Files the register calls held but the preservation list leaves out."""
+    listed = {e["sha256"] for e in manifest["entries"]}
+    return sorted({c["document_id"] for c in assessment["candidates"] if c["status"] == "staged" and c["sha256"] not in listed})
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("folder", type=Path)
+    parser.add_argument("folder", type=Path, nargs="?")
+    parser.add_argument("--list", action="store_true")
+    args = parser.parse_args()
+    if not args.list and args.folder is None:
+        parser.error("give a folder, or --list")
     manifest = json.loads((ROOT / "registry/preservation.json").read_text())
-    missing, unknown = compare(manifest, found(parser.parse_args().folder))
+    absent = unlisted(manifest, json.loads((ROOT / "registry/assessment.json").read_text()))
+    if absent:
+        sys.exit(f"FAIL: held but not in registry/preservation.json: {', '.join(absent)}")
+    if args.list:
+        print(f"PASS: every held file is in the preservation list ({len(manifest['entries'])} files)")
+        return
+    missing, unknown = compare(manifest, found(args.folder))
     print(f"{len(manifest['entries']) - len(missing)} of {len(manifest['entries'])} files present with the recorded SHA-256")
     for name in missing:
         print(f"missing or altered: {name}")

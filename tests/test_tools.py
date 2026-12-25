@@ -223,10 +223,21 @@ class RegisterRules(unittest.TestCase):
         self.refused("neither registered nor explained", cite())
         self.refused("unknown registered_id", cite(status="registered", registered_id="nope"))
         self.refused("reason required", cite(status="obsolete", reason=""))
+        gap = {"accepted_by": "Priya Talbot", "accepted_on": "2026-02-01", "acceptance_reason": "never published", "reader_warning": "cites an order nobody here has seen"}
+        self.refused("neither registered nor explained", cite(status="not_searched"))
+        self.refused("looked for and not found", cite(status="not_searched", **gap))
+        self.refused("registered reviewer, a reason", cite(**{**gap, "accepted_by": "Claude"}))
+        self.refused("registered reviewer, a reason", cite(**{**gap, "reader_warning": ""}))
+        parts = registers()
+        cite(**gap)(*parts)
+        validate(*parts, today=TODAY)
         parts = registers(conflicts_acknowledged=["c-1"])
         add()(*parts)
         cite(status="obsolete", reason="replaced in 2024")(*parts)
         validate(*parts, today=TODAY)
+
+    def test_a_clarifying_order_must_be_marked_like_an_amendment(self):
+        self.refused("differ from the register", lambda d, *x: linked(d, kind="clarified_by"))
 
     def test_unchecked_is_not_the_same_as_no_conflict(self):
         for subject in validate_register.CHECK_SUBJECTS:
@@ -247,7 +258,7 @@ class RegisterRules(unittest.TestCase):
         self.refused("conflicts not checked", lambda *parts: (second(*parts), parts[-1]["checks"][0].update(checked_by="asha verma")))
         settled = {"id": "c-1", "question": "Which?", "refer_to": "Ministry", "status": "resolved", "resolution": "x", "resolved_on": "2026-02-01",
                    "positions": [{"document_id": "doc-a", "pdf_page": 3, "says": "x"}]}
-        self.refused("proposer resolved a conflict", lambda *parts: (second(*parts), parts[5]["conflicts"].append({**settled, "resolved_by": "Asha Verma"})))
+        self.refused("proposer resolved a conflict or accepted", lambda *parts: (second(*parts), parts[5]["conflicts"].append({**settled, "resolved_by": "Asha Verma"})))
         parts = registers()
         second(*parts)
         parts[5]["conflicts"].append({**settled, "resolved_by": "Priya Talbot"})
@@ -531,6 +542,12 @@ class Questions(unittest.TestCase):
         self.check()
         self.check(sources=[{"document_id": "doc-a", "pdf_page": 1}, {"document_id": "doc-b", "pdf_page": 1}], conflicts=["rate"])
 
+    def test_only_a_refusal_question_may_leave_out_its_sources(self):
+        self.check(sources=[], no_source_reason="tests that the system refuses")
+        for change in ({"sources": []}, {"no_source_reason": "both given"}):
+            with self.subTest(change), self.assertRaisesRegex(RegisterError, "no_source_reason"):
+                self.check(**change)
+
     def test_unrelated_conflict_on_the_same_page_needs_a_reason(self):
         one = [{"document_id": "doc-a", "pdf_page": 1}]
         self.check(sources=one, unrelated_conflicts={"rate": "the answer uses para 2 only"})
@@ -614,6 +631,18 @@ class Releases(unittest.TestCase):
                                            ("stale", good, "d" * 40), ("empty", {**good, "files": []}, None)):
                 with self.subTest(name), self.assertRaises(RegisterError):
                     release_manifest.verify(manifest, d, commit)
+            for name in ("dpm-2025-vol1.pdf", "notes/README.md", ".hidden", "a.json.bak"):
+                extra = Path(d) / name
+                extra.parent.mkdir(exist_ok=True)
+                extra.write_bytes(b"x")
+                with self.subTest(name), self.assertRaisesRegex(RegisterError, "not in the manifest"):
+                    release_manifest.verify(good, d)
+                extra.unlink()
+            (Path(d) / "README.md").write_bytes(b"card")
+            self.assertEqual(release_manifest.verify(good, d), 1)
+            (Path(d) / "link.pdf").symlink_to(Path(d) / "a.json")
+            with self.assertRaisesRegex(RegisterError, "not in the manifest"):
+                release_manifest.verify(good, d)
 
     def test_history_cannot_be_rewritten(self):
         old = {"candidates": [{"n": 1}, {"n": 2}]}
@@ -640,6 +669,11 @@ class Releases(unittest.TestCase):
             missing, unknown = check_preserved.compare(manifest, check_preserved.found(d))
         self.assertEqual((missing, len(unknown)), (["two"], 1))
 
+    def test_a_held_file_missing_from_the_preservation_list_is_named(self):
+        rows = [{"document_id": "a", "status": "staged", "sha256": "1"}, {"document_id": "b", "status": "staged", "sha256": "2"},
+                {"document_id": "c", "status": "failed", "sha256": None}]
+        self.assertEqual(check_preserved.unlisted({"entries": [{"sha256": "1"}]}, {"candidates": rows}), ["b"])
+
     def test_private_files_are_recognised(self):
         names = ["README.md", "registry/assessment.json", "staging/a.json", "x/a.PDF", "a.ocr.txt", ".env"]
         self.assertEqual(check_history.private_files(names), names[2:])
@@ -649,7 +683,7 @@ class Releases(unittest.TestCase):
         for path in (ROOT / "registry/evidence").glob("*.json"):
             text = path.read_text()
             for sha in re.findall(r'"(?:source_)?sha256": "([0-9a-f]{64})"', text):
-                self.assertIn(sha, known, path.name)
+                self.assertTrue(sha in known, f"{path.name}: {sha}")
 
 
 if __name__ == "__main__":

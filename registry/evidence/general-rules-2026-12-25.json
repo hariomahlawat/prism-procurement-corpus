@@ -282,7 +282,7 @@
    "document_id": "dfpds-2026",
    "pdf_page": 21,
    "paragraph": "Sch 1 note 4",
-   "rule": "GOC-in-C NC, EC and CC, Corps under them and UB Area: three times for winter stocking and operational need.",
+   "rule": "GOC-in-C NC, EC and CC, their Corps, and UB Area: three times the power for winter stocking and operational purposes. Only for formations responsible for operations in J&K, Ladakh, Himachal Pradesh, Uttarakhand, Sikkim and Arunachal Pradesh.",
    "affects": "ASP 1 transport rows",
    "confirmed_on_image": true
   },
@@ -426,7 +426,7 @@
    "document_id": "dfpds-2026",
    "pdf_page": 28,
    "paragraph": "RVS note",
-   "rule": "ADG RVS uses the power only when officiating as DG RVS (also p 24).",
+   "rule": "ADG RVS uses the power only when officiating as DG RVS, or when no DG RVS is posted (also p 24).",
    "affects": "RVS rows",
    "confirmed_on_image": false
   },
@@ -529,9 +529,9 @@
   {
    "document_id": "dfpm-2026",
    "pdf_page": 23,
-   "paragraph": "Note",
-   "rule": "Cases above Rs 100 crore follow DoE OM of 05.08.2016.",
-   "affects": "Rows above 100 crore",
+   "paragraph": "Schedule 24 (ECHS), Note",
+   "rule": "ECHS cases above Rs 100 crore follow the DoE order of 05.08.2016. The note is printed under Schedule 24 only.",
+   "affects": "Schedule 24 rows",
    "confirmed_on_image": true
   },
   {
@@ -585,8 +585,8 @@
   {
    "document_id": "dpm-2025-vol1",
    "pdf_page": 47,
-   "paragraph": "2.8 and 2.7.2(b)",
-   "rule": "Emergency procurement is for Indian goods unless RM approves, and is not by itself STE.",
+   "paragraph": "2.8.1",
+   "rule": "Emergency powers belong to certain specified authorities and are used when the Government notifies the event. This paragraph does not say that an emergency purchase escapes the 50 per cent cut for single tenders.",
    "affects": "Emergency rows",
    "confirmed_on_image": false
   },
@@ -621,6 +621,14 @@
    "rule": "Post-contract powers delegated to Service HQs by eight MoD (Finance) IDs; AMC/CMC by STE up to Rs 25 crore.",
    "affects": "Post-contract and AMC cases",
    "confirmed_on_image": true
+  },
+  {
+   "document_id": "dpm-2025-vol1",
+   "pdf_page": 47,
+   "paragraph": "2.7.1(a) and (b), from p 46",
+   "rule": "Goods or services made in India for the Defence Services with transferred technology or through indigenous design are bought only from the industry concerned, up to the committed period. Such cases are not treated as single tender or PAC.",
+   "affects": "STE cut",
+   "confirmed_on_image": false
   }
  ]
 }

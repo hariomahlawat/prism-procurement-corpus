@@ -20,6 +20,7 @@ FILES = {**{f"registry/{n}.json": f"manifests/{n}.json" for n in REGISTERS}, "re
          **{f"registry/{n}": f"registry/{n}" for n in ("gaps.md", "readiness.md", "readiness.json", "preservation.json")}}
 DESTINATION = "https://huggingface.co/datasets/hariomahlawat/prism-procurement-corpus"
 LEVELS = {False: "R1 link: details and source links only; no document file or text", True: "admitted originals, with details and source links"}
+ALLOWED_EXTRA = {"release.json", "README.md", ".gitattributes"}  # the manifest, and the page and settings of the dataset site
 COMMIT = re.compile(r"[0-9a-f]{40}")
 
 
@@ -74,6 +75,12 @@ def verify(manifest, folder, expect_commit=None):
         need(target.is_relative_to(base), f"{e['path']}: path leaves the release folder")
         need(target.is_file(), f"{e['path']}: missing")
         need(hashlib.sha256(target.read_bytes()).hexdigest() == e["sha256"], f"{e['path']}: sha256 mismatch")
+    listed = {(base / e["path"]).resolve() for e in entries}
+    for path in sorted(base.rglob("*")):
+        inside = path.relative_to(base)
+        if path.is_dir() and not path.is_symlink() or inside.parts[0] == ".git" or str(inside) in ALLOWED_EXTRA:
+            continue
+        need(path.resolve() in listed and not path.is_symlink(), f"{inside}: in the folder but not in the manifest")
     return len(entries)
 
 

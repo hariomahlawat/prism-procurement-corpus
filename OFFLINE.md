@@ -21,7 +21,7 @@ Needs Python 3.11 or later. No network is used.
 python3 tools/check_preserved.py /path/to/private/folder
 ```
 
-The folder may hold the zip bundles or the PDFs from them. Every file is compared by SHA-256. A missing or altered file is named, and the command fails. Do this after every copy to new storage, and keep two copies in different places.
+The folder may hold the zip bundles or the PDFs from them. Every file is compared by SHA-256. A missing or altered file is named, and the command fails. It also fails if the register holds a file that the list leaves out. Extra files are named, but do not fail the check, because a private folder may hold more. Do this after every copy to new storage, and keep two copies in different places.
 
 ## 3. Get a document again, or get a missing one
 
@@ -47,7 +47,7 @@ All of these must be true. None can be skipped by a tool.
 5. A named reviewer is in `registry/reviewers.json` and has admitted each document used as current text.
 6. The test questions in `registry/questions.json` have answers agreed by that reviewer.
 
-The system must carry over, for every document: `classification`, `currency_status`, `effective_date`, `valid_until`, `hold`, `applicability`, `relations`, and open conflicts. Without them an old or withdrawn rule looks the same as a current one.
+The system must show the reader every open conflict, later amendment, clarification and accepted gap **beside the text**; storing them is not enough. It must carry over, for every document: `classification`, `currency_status`, `effective_date`, `valid_until`, `hold`, `applicability`, `relations`, and open conflicts. Without them an old or withdrawn rule looks the same as a current one.
 
 - **MoD manuals** (DPM 2025, DFPDS 2026, DFPM 2026): use only. Never copy them into a public repository, release or shared folder.
 - **Search text** must be labelled "for finding only", with its page number and, for scans, "OCR, not verified".
@@ -58,4 +58,4 @@ The system must carry over, for every document: `classification`, `currency_stat
 python3 tools/release_manifest.py build --commit FULL_40_CHARACTER_COMMIT > release.json
 ```
 
-It reads only committed files, pins the Git revision and lists the SHA-256 of each file and the planned destination. While nothing is admitted, a release can hold **details and source links only**. Building the manifest is not approval. The owner approves the upload, and only after PR 2 is merged.
+`verify` fails if the copy holds any file that the manifest does not list, apart from `release.json`, `README.md` and `.gitattributes`. It reads only committed files, pins the Git revision and lists the SHA-256 of each file and the planned destination. While nothing is admitted, a release can hold **details and source links only**. Building the manifest is not approval. The owner approves the upload, and only after PR 2 is merged.

@@ -60,6 +60,10 @@
         {
           "type": "references",
           "id": "doe-consultancy-2022"
+        },
+        {
+          "type": "companion",
+          "id": "cvc-ip-sop-2023-06"
         }
       ],
       "effective_evidence": "PDF p 4, para 1 and 6 of the issue order (image page): takes effect 1 November 2025",
@@ -433,6 +437,14 @@
         {
           "type": "consolidates",
           "id": "doe-pbp-2023-01"
+        },
+        {
+          "type": "clarified_by",
+          "id": "doe-force-majeure-2026-04"
+        },
+        {
+          "type": "clarified_by",
+          "id": "doe-debarment-2026-05"
         }
       ],
       "effective_basis": "not_checked"
@@ -479,6 +491,14 @@
         {
           "type": "supersedes",
           "id": "doe-consultancy-2022"
+        },
+        {
+          "type": "clarified_by",
+          "id": "doe-force-majeure-2026-04"
+        },
+        {
+          "type": "clarified_by",
+          "id": "doe-debarment-2026-05"
         }
       ],
       "effective_basis": "not_stated"
@@ -525,6 +545,14 @@
         {
           "type": "supersedes",
           "id": "doe-consultancy-2022"
+        },
+        {
+          "type": "clarified_by",
+          "id": "doe-force-majeure-2026-04"
+        },
+        {
+          "type": "clarified_by",
+          "id": "doe-debarment-2026-05"
         }
       ],
       "effective_basis": "not_checked"
@@ -589,7 +617,7 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "pp 1-2 amend paras 5b, 5h and 11 of the 2021 guidelines. pp 3-9 reprint the 2021 guidelines WITHOUT the changes, so the old paras 5b, 5h and 11 appear there. Use pp 1-2 for those paras.",
+      "notes": "pp 1-2 amend paras 5b, 5h and 11 of the 2021 guidelines. pp 3-9 reprint the 2021 guidelines WITHOUT the changes, so the old paras 5b, 5h and 11 appear there. Use pp 1-2 for those paras. Changes the guidelines of 02.11.2021, which the four DoE manuals reprint.",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
@@ -601,6 +629,22 @@
         {
           "type": "companion",
           "id": "dpm-2025-vol1"
+        },
+        {
+          "type": "clarifies",
+          "id": "doe-goods-2024"
+        },
+        {
+          "type": "clarifies",
+          "id": "doe-works-2025"
+        },
+        {
+          "type": "clarifies",
+          "id": "doe-ncs-2025"
+        },
+        {
+          "type": "clarifies",
+          "id": "doe-consultancy-2025"
         }
       ],
       "hold": "The date written beside the signature on p 2 appears to read 08/6/26, while the OM is typed 08.05.2026. Confirm the issue date with DoE.",
@@ -678,11 +722,29 @@
           "source_type": "issuer"
         }
       ],
-      "notes": "Extension of not less than two and not more than four months for obligations due on or after 28.02.2026. Valid only if \"the parties to the contract\" were not in default on 27.02.2026.",
+      "notes": "Extension of not less than two and not more than four months for obligations due on or after 28.02.2026. Valid only if \"the parties to the contract\" were not in default on 27.02.2026. Applies the force majeure paragraphs of the four DoE manuals to the West Asia situation; it does not change their text.",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
       "applicability": "all_central_ministries_including_mod",
       "priority": 1,
-      "effective_basis": "not_stated"
+      "effective_basis": "not_stated",
+      "relations": [
+        {
+          "type": "clarifies",
+          "id": "doe-goods-2024"
+        },
+        {
+          "type": "clarifies",
+          "id": "doe-works-2025"
+        },
+        {
+          "type": "clarifies",
+          "id": "doe-ncs-2025"
+        },
+        {
+          "type": "clarifies",
+          "id": "doe-consultancy-2025"
+        }
+      ]
     },
     {
       "id": "doe-project-management-amendment-2024",
@@ -1310,6 +1372,14 @@
         {
           "type": "amended_by",
           "id": "doe-gfr151-2026-05"
+        },
+        {
+          "type": "clarified_by",
+          "id": "doe-force-majeure-2026-04"
+        },
+        {
+          "type": "clarified_by",
+          "id": "doe-debarment-2026-05"
         }
       ],
       "effective_basis": "not_stated"
@@ -3267,7 +3337,13 @@
       "reference_number": "14(12)/2008-E-II(A)",
       "rights_evidence_url": "https://doe.gov.in/website-policies",
       "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=20",
-      "effective_basis": "not_stated"
+      "effective_basis": "not_stated",
+      "relations": [
+        {
+          "type": "companion",
+          "id": "cvc-ip-sop-2023-06"
+        }
+      ]
     },
     {
       "id": "doe-erv-it-2013",
@@ -4663,7 +4739,13 @@
       "applicability": "all_central_ministries_including_mod",
       "priority": 2,
       "effective_basis": "not_stated",
-      "restriction_marking": "All rights reserved; no reproduction without the prior written permission of the Central Vigilance Commission (PDF p 7)"
+      "restriction_marking": "All rights reserved; no reproduction without the prior written permission of the Central Vigilance Commission (PDF p 7)",
+      "relations": [
+        {
+          "type": "companion",
+          "id": "cvc-master-circulars-2026"
+        }
+      ]
     },
     {
       "id": "dgads-manual-vol1a",
@@ -5001,7 +5083,6 @@
       "applicability": "all_central_ministries_including_mod",
       "priority": 2,
       "reference_number": "F.6/15/2018-PPD",
-      "relations": [],
       "listing_evidence_url": "https://doe.gov.in/orders-circulars/459?page=15",
       "effective_basis": "not_stated"
     },
@@ -6319,8 +6400,8 @@
       "rights_evidence_url": "https://cdaguwahati.gov.in/pages/copyrightpolicy.html",
       "applicability": "army_direct",
       "priority": 2,
-      "hold": "Marked for departmental use. Kept as a link only unless CGDA gives written permission.",
-      "restriction_marking": "For the use in DAD (PDF p 2)"
+      "hold": "Marked 'For the use in DAD', with a DAD/CGDA copyright line and a notice that it should not be quoted in correspondence outside the Department (PDF page 2). Link only, unless CGDA gives written permission.",
+      "restriction_marking": "©DAD/CGDA; For the use in DAD; should not be quoted in correspondence with offices outside the Department (PDF p 2)"
     },
     {
       "id": "dad-accounting-handbook-2014",
@@ -6876,8 +6957,7 @@
       "rights_evidence_url": "https://doe.gov.in/website-policies",
       "applicability": "all_central_ministries_including_mod",
       "priority": 2,
-      "effective_basis": "not_stated",
-      "relations": []
+      "effective_basis": "not_stated"
     },
     {
       "id": "doe-bee-star-2013-01",
@@ -6901,8 +6981,7 @@
       "rights_evidence_url": "https://doe.gov.in/website-policies",
       "applicability": "all_central_ministries_including_mod",
       "priority": 2,
-      "effective_basis": "not_stated",
-      "relations": []
+      "effective_basis": "not_stated"
     },
     {
       "id": "defence-works-procedure-2020-amend-2026-06",
@@ -7034,7 +7113,6 @@
       "notes": "Reference 25(02)/2019/WE/D(Res). Historical. Valid from 15.07.2021 for two years, or until the DFPDS revision then under way was finalised, or until the polyclinic building was built, whichever was earlier, so 14.07.2023 is only the latest possible end date (computed). DFPDS 2026 p 63 note 8 now points to a letter of 25 Jul 2024 on the same file number, which was not found. Do not use these figures for a current case.",
       "applicability": "army_direct",
       "priority": 3,
-      "relations": [],
       "valid_until": "2023-07-14",
       "effective_basis": "stated_in_document",
       "effective_evidence": "PDF p 1: from 15.07.2021 for two years, or earlier on revision of DFPDS"
@@ -7060,7 +7138,6 @@
       "notes": "Reference B/49791/Bud Gen/AG/ECHS. Yearly instruction, now expired; useful as evidence. Page 2 confirms the number and date of DFPDS 2021. Annexes carry a DGFP clarification on part outsourcing (01.10.2021) and CGDA IFA Wing letter IFA/17/Vol.II of 14.02.2017 (scan partly blackened). valid_until is the end of the financial year, not a printed date.",
       "applicability": "army_direct",
       "priority": 3,
-      "relations": [],
       "valid_until": "2023-03-31",
       "effective_basis": "not_stated"
     },
@@ -7072,7 +7149,7 @@
       "classification": "governing",
       "version": null,
       "issue_date": "2018-05-30",
-      "effective_date": null,
+      "effective_date": "2018-05-30",
       "currency_status": "unverified",
       "status": "staged",
       "rights_status": "pending_document_specific_review",
@@ -7099,7 +7176,8 @@
           "id": "dfpm-2026"
         }
       ],
-      "effective_basis": "not_stated"
+      "effective_basis": "stated_in_document",
+      "effective_evidence": "PDF p 3, para 9: immediate effect"
     },
     {
       "id": "mod-br-streamlining-2022-02",
@@ -7126,7 +7204,6 @@
       "notes": "Reference 04/696/2015/D&P (BR-I). Border Roads Organisation only: road works and movement powers, not Army revenue procurement. The file is a bundle of several letters, including MoRTH ones. Dark photographed scan with no text layer.",
       "applicability": "other_organisation_comparative",
       "priority": 3,
-      "relations": [],
       "rights_evidence_url": "https://bro.gov.in/copyright-policy",
       "hold": "Outside Army revenue procurement unless the owner decides that Border Roads material is in scope. A dark photographed scan of several letters.",
       "effective_basis": "not_stated"
@@ -8018,7 +8095,6 @@
       "notes": "Tells buyers to answer complaints made through the PPP-MII grievance portal.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 3,
-      "relations": [],
       "effective_basis": "not_stated"
     },
     {
@@ -8105,7 +8181,6 @@
       "notes": "Reference P-45021/112/2020-PP (BE-II) (E-43780). Form filled by the bidder, not the buyer. Useful for checking that a bidder has the right registration. A DPIIT FAQ of October 2026 is reported but was not opened.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 3,
-      "relations": [],
       "effective_basis": "not_stated"
     },
     {
@@ -8311,7 +8386,6 @@
       "notes": "Reference F.No.33(1)/2017-IPHW. Do not use. Replaced by the notification of 07.09.2020 (not obtained). For six products a new method notified on 20.11.2026 takes over about May 2027.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 3,
-      "relations": [],
       "effective_basis": "not_stated"
     },
     {
@@ -8335,7 +8409,6 @@
       "notes": "Reference 1(10)/2017-CLES. Replaced by the order of 06.12.2019, which was not obtained; MeitY reported in 2024-25 that a further revision was in progress. It shows the basic idea: the local supplier must own the intellectual property.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 2,
-      "relations": [],
       "effective_basis": "not_stated"
     },
     {
@@ -8359,7 +8432,6 @@
       "notes": "Reference W-43/4/2020-IPHW. Vendor-neutral starting point for a specification. The hardware levels are from 2021 and are dated; update them to need. No later version was found.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 2,
-      "relations": [],
       "effective_basis": "not_stated"
     },
     {
@@ -8504,7 +8576,6 @@
       "notes": "Reference 11/05/2018-Coord.. Reported as replaced by an order of 16.11.2021 (210 items), which was not obtained. The 2020 order is written for bodies under the Power Ministry (para 10); check the 2021 text before using it for Army or MES electrical stores.",
       "applicability": "other_organisation_comparative",
       "priority": 3,
-      "relations": [],
       "effective_basis": "not_stated"
     },
     {
@@ -8650,7 +8721,6 @@
       "notes": "Reference 5/2(1)/2020/E-P&G/Policy. Confirms that vehicle maintenance and repair (codes 45200 and 45403) may be registered as an MSME activity, which matters for repair contracts. A later change is known or likely but is not registered.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 3,
-      "relations": [],
       "effective_basis": "not_stated"
     },
     {
@@ -8674,7 +8744,6 @@
       "notes": "Reference S.O. 1296(E). An Udyam Assist certificate equals a Udyam certificate only for priority sector lending. Do not accept it by itself for MSE purchase preference.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 2,
-      "relations": [],
       "effective_basis": "not_stated"
     },
     {
@@ -9084,7 +9153,6 @@
       "notes": "Reference 20-1236/2021-AS-I. Binds telecom licence holders, not Army buyers of telecom stores. From 15.06.2021 licensees may connect only trusted products. An Army network linked through a licensee may meet this rule indirectly.",
       "applicability": "other_organisation_comparative",
       "priority": 3,
-      "relations": [],
       "effective_basis": "not_stated"
     },
     {
@@ -9574,7 +9642,6 @@
       "notes": "Reference S.O. 3701(E). Covers gum boots and similar items through the main order S.O. 1422(E), which was not obtained. The old-stock date in this amendment (31.07.2026) is reported as extended to 31.07.2027. A later change is known or likely but is not registered.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 3,
-      "relations": [],
       "effective_basis": "not_stated"
     },
     {
@@ -9598,7 +9665,6 @@
       "notes": "Reference S.O. 4649(E). Compulsory mark for non-metal helmets for firemen, civil defence and police, and industrial safety helmets (IS 2925). It does not cover ballistic or combat helmets.",
       "applicability": "all_central_ministries_including_mod",
       "priority": 2,
-      "relations": [],
       "effective_basis": "not_stated"
     },
     {
@@ -9630,6 +9696,341 @@
       ],
       "effective_basis": "stated_in_document",
       "effective_evidence": "PDF p 5: from publication, 25.06.2026"
+    },
+    {
+      "id": "cag-army-36-2016",
+      "title": "Report No. 36 of 2016 - Working of Army Base Workshops (Performance Audit), year ended March 2016",
+      "issuer": "Comptroller and Auditor General of India",
+      "category": "audit",
+      "classification": "advisory",
+      "version": null,
+      "issue_date": null,
+      "effective_date": null,
+      "currency_status": "historical_report",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2016/Report_36_of_2016_Union_Government_Defence_PA.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference Report No. 36 of 2016. Full report. Chapter 4 covers buying spares: late orders, trade orders where the OEM was required, defective stores not replaced. Useful for provisioning and spares cases. Audit findings do not bind; the rules quoted are pre-DPM 2025. Tabled 10 March 2017 per the press brief.",
+      "applicability": "army_direct",
+      "priority": 1,
+      "rights_evidence_url": "https://cag.gov.in/en/page-copyright",
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "cag-army-38-2016",
+      "title": "Report No. 38 of 2016 - Working of Canteen Stores Department (Performance Audit)",
+      "issuer": "Comptroller and Auditor General of India",
+      "category": "audit",
+      "classification": "advisory",
+      "version": null,
+      "issue_date": null,
+      "effective_date": null,
+      "currency_status": "historical_report",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2017/Report_38_of_2016_Union_Government_Defence_PA.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference Report No. 38 of 2016. CSD buys for resale, so this is comparative only. Useful point: para 5.1.3 on keeping procurement and vigilance duties apart. Only the parts cited were read.",
+      "applicability": "other_organisation_comparative",
+      "priority": 3,
+      "rights_evidence_url": "https://cag.gov.in/en/page-copyright",
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "cag-army-13-2018-press",
+      "title": "Press brief: Report No. 13 of 2018, Defence Services - Army",
+      "issuer": "Comptroller and Auditor General of India",
+      "category": "audit",
+      "classification": "advisory",
+      "version": null,
+      "issue_date": "2018-08-07",
+      "effective_date": null,
+      "currency_status": "historical_report",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://cag.gov.in/uploads/PressRelease/PR-Press-13-of-2018-1-05f5f6fb85a2021-47277784.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference Report No. 13 of 2018. Press brief only; full report not posted. Main lesson: restate liquidated damages in every delivery extension (para 2.2). Paras 2.1 and 2.2 are Ministry contracts with a foreign firm.",
+      "applicability": "army_direct",
+      "priority": 2,
+      "rights_evidence_url": "https://cag.gov.in/en/page-copyright",
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "cag-army-16-2019-press",
+      "title": "Press brief: Report No. 16 of 2019, Defence Services - Army, year ended March 2018",
+      "issuer": "Comptroller and Auditor General of India",
+      "category": "audit",
+      "classification": "advisory",
+      "version": null,
+      "issue_date": "2020-02-03",
+      "effective_date": null,
+      "currency_status": "historical_report",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://cag.gov.in/uploads/PressRelease/PR-Press-Brief-Report-no-16-05f19941ebcdbc7-81616480.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference Report No. 16 of 2019. Press brief only; full report not posted. Chapter 2 on high-altitude clothing and rations is treated fully in PAC reports 55 and 82.",
+      "applicability": "army_direct",
+      "priority": 2,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "pac-ls17-55"
+        }
+      ],
+      "rights_evidence_url": "https://cag.gov.in/en/page-copyright",
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "cag-army-11-2024-press",
+      "title": "Press brief: Report No. 11 of 2024, Defence Services - Army, year ended March 2021",
+      "issuer": "Comptroller and Auditor General of India",
+      "category": "audit",
+      "classification": "advisory",
+      "version": null,
+      "issue_date": "2024-12-17",
+      "effective_date": null,
+      "currency_status": "historical_report",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://cag.gov.in/uploads/PressRelease/PR-English-Press-Release-on-Audit-Report-No-11-of-2024-0676193eab6e9e8-69621331.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference Report No. 11 of 2024. Press brief only; full report not posted. Item 7 is a clear depot-level lesson on limited tenders and last purchase price.",
+      "applicability": "army_direct",
+      "priority": 1,
+      "rights_evidence_url": "https://cag.gov.in/en/page-copyright",
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "pac-ls17-55",
+      "title": "PAC 55th Report (17th Lok Sabha) - Provisioning, Procurement and Issue of High Altitude Clothing, Equipment, Ration and Housing",
+      "issuer": "Lok Sabha Secretariat",
+      "category": "audit",
+      "classification": "advisory",
+      "version": null,
+      "issue_date": "2022-12-14",
+      "effective_date": null,
+      "currency_status": "historical_report",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://sansad.in/getFile/app/lsscommittee/Public%20Accounts/17_Public_Accounts_55.pdf?source=app",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference PAC No. 2284. Best public account of Army revenue buying practice: limited tender against open tender, local purchase, user trials, changed test methods. Recommendations do not bind a buyer. It quotes DPM 2009, now replaced by DPM 2025. Scan without text; pages 60-100 were read by OCR, pages 8-59 were not read.",
+      "applicability": "army_direct",
+      "priority": 1,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "cag-army-16-2019-press"
+        },
+        {
+          "type": "companion",
+          "id": "pac-ls17-82"
+        }
+      ],
+      "hold": "A scan. Pages 8 to 59 have not been read by anyone in this project.",
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "pac-ls17-82",
+      "title": "PAC 82nd Report (17th Lok Sabha) - Action taken on the 55th Report",
+      "issuer": "Lok Sabha Secretariat",
+      "category": "audit",
+      "classification": "advisory",
+      "version": null,
+      "issue_date": "2023-12-18",
+      "effective_date": null,
+      "currency_status": "historical_report",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://sansad.in/getFile/app/lsscommittee/Public%20Accounts/17_Public_Accounts_82.pdf?source=app",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Reference PAC No. 2312. Read with the 55th Report. Key fact: the Empowered Committee for special clothing was dissolved on 8 July 2022 and buying moved to DFPDS 2021 powers. Check DFPDS 2026 for today's powers.",
+      "applicability": "army_direct",
+      "priority": 1,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "pac-ls17-55"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "cvc-ip-sop-2023-06",
+      "title": "CVC Circular No. 04/06/23 - Adoption and implementation of Integrity Pact, revised Standard Operating Procedure",
+      "issuer": "Central Vigilance Commission",
+      "category": "finance",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2023-06-14",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.sebi.gov.in/pdf/Imp.%20Pol.%20Cir.%20Man/%28iii%29%20Integrity%20Pact/Integrity%20Pact%2014%20June%202023.pdf",
+          "source_type": "government_mirror"
+        }
+      ],
+      "notes": "Reference 015/VGL/091; Circular No. 04/06/23. Latest Integrity Pact procedure obtained. Replaces 05/01/22 of 25.01.2022. IEM advice is not binding; dispute mediation is capped at five meetings. For MoD cases read it with the integrity-pact provisions of DPM 2025. Search results mention a later circular 09/09/23 of 05.09.2023 on the same file and a later change on IEMs; neither was opened.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "doe-integrity-pact-2011"
+        },
+        {
+          "type": "supersedes",
+          "id": "cvc-ip-sop-2021-06"
+        },
+        {
+          "type": "companion",
+          "id": "dpm-2025-vol1"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "cvc-ip-sop-2021-06",
+      "title": "CVC Circular No. 06/05/21 - Adoption of Integrity Pact, revised Standard Operating Procedure (enclosed with a Ministry of Education memorandum of 03.01.2022)",
+      "issuer": "Central Vigilance Commission",
+      "category": "finance",
+      "classification": "historical",
+      "version": null,
+      "issue_date": "2021-06-03",
+      "effective_date": null,
+      "currency_status": "superseded",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.du.ac.in/uploads/new-web/23032023_Intergrity-pact-circular.pdf",
+          "source_type": "public_institution_mirror"
+        }
+      ],
+      "notes": "Reference 015/VGL/091; Circular No. 06/05/21. Do not use for new cases. Replaced by 05/01/22 of 25.01.2022 (not obtained), then by 04/06/23 of 14.06.2023. The thresholds in the covering memorandum are the Education Ministry's own.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "relations": [
+        {
+          "type": "superseded_by",
+          "id": "cvc-ip-sop-2023-06"
+        }
+      ],
+      "hold": "Page 1 prints home addresses and personal e-mail addresses of two monitors. Keep as a link only, or remove those details before any sharing.",
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "cvc-cte-intensive-exam-2022",
+      "title": "CVC Circular No. 19/09/22 - Revised Guidelines on Intensive Examination of Public Procurement Contracts, 2022",
+      "issuer": "Central Vigilance Commission",
+      "category": "audit",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2022-09-05",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://archive.nitm.ac.in/nitmeghalaya/ckfinder/userfiles/files/Revised%20Guidelines%20on%20Intensive%20Examination%20of%20Public%20Procurement%20Contracts%202022.pdf",
+          "source_type": "public_institution_mirror"
+        }
+      ],
+      "notes": "Reference 021/VGL/032; Circular No. 19/09/22. How CVC's technical examiners pick and examine contracts. Binds vigilance officers on reporting and time limits; for a buyer it is a guide to the records to keep. Stores purchases of Rs 5 crore and above and medical equipment of Rs 50 lakh and above are reported each quarter; nomination, single-tender and proprietary contracts above the limits count too. Issued after the July 2022 withdrawal. The record list is written mainly for works. cvc.gov.in was not reachable, so current status could not be checked there.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "cvc-master-circulars-2026",
+      "title": "CVC Master Circulars 01/MC/2026 to 11/MC/2026 (one volume)",
+      "issuer": "Central Vigilance Commission",
+      "category": "audit",
+      "classification": "governing",
+      "version": null,
+      "issue_date": "2026-07-27",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "pending_document_specific_review",
+      "candidates": [
+        {
+          "url": "https://www.bhel.com/sites/default/files/Master_Circulars_%20CVC_%202026.pdf",
+          "source_type": "government_mirror"
+        }
+      ],
+      "notes": "Reference 01/MC/2026 to 11/MC/2026. Current CVC rules on vigilance, each replacing earlier circulars on its subject. None is on tendering itself. For a buyer: a complaint does not by itself stop a tender (03/MC, para 15); staff on sensitive posts rotate after three years (09/MC, para 4.1); vigilance officers examine at least six contracts a year (02/MC, para 3 list, item ix). Whether they reach uniformed officers should be confirmed. Searched for procurement terms, not read in full. cvc.gov.in was not reachable, so current status could not be checked there.",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 1,
+      "relations": [
+        {
+          "type": "companion",
+          "id": "cvc-vigilance-manual-2026"
+        }
+      ],
+      "effective_basis": "not_stated"
+    },
+    {
+      "id": "doe-court-order-rejection-2013-04",
+      "title": "Delhi High Court order of 13.04.2012: give the reasons when a tender is rejected or refused",
+      "issuer": "Department of Expenditure",
+      "category": "finance",
+      "classification": "historical",
+      "version": null,
+      "issue_date": "2013-04-30",
+      "effective_date": null,
+      "currency_status": "unverified",
+      "status": "staged",
+      "rights_status": "publisher_conditional_reuse_policy_located_document_review_pending",
+      "candidates": [
+        {
+          "url": "https://doe.gov.in/files/circulars_document/court_order.pdf",
+          "source_type": "issuer"
+        }
+      ],
+      "notes": "Background only. W.P.(C) 2092/2012: when a tender is rejected or tender documents are not issued, and the party asks why, the reasons must be given. The file holds only the two-page court order. The date and reference number are those in the DoE list; DoE's covering communication is not in the file. A legal reviewer should say how it applies today.",
+      "rights_evidence_url": "https://doe.gov.in/website-policies",
+      "listing_evidence_url": "https://doe.gov.in/orders-circulars/459",
+      "applicability": "all_central_ministries_including_mod",
+      "priority": 3,
+      "reference_number": "F.26/5/2013-PPD",
+      "effective_basis": "not_stated",
+      "hold": "A court order. Needs a legal reviewer before use."
     }
   ]
 }
